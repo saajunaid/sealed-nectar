@@ -1,0 +1,2495 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="dashboard">
+  <meta name="design-style" content="terracotta">
+  <title>The Sealed Nectar (Ar-Raheeq Al-Makhtum) — Digital Museum &amp; Seerah Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Terracotta-inspired Ivory & Courtyard Light Palette */
+      --background: #faf6ef;
+      --surface-container-low: #f3ece0;
+      --surface-container: #ebe1d0;
+      --surface-container-high: #e2d5bf;
+      --surface-elevated: #fffdf9;
+
+      /* Ink */
+      --on-surface: #231914;
+      --on-surface-variant: #57483f;
+
+      /* Borders */
+      --outline: #9e8a78;
+      --outline-variant: #ddd0be;
+
+      /* Accents */
+      --primary: #b84a24;
+      --on-primary: #ffffff;
+      --primary-container: #f7ebe0;
+      --on-primary-container: #7d2e12;
+      --secondary: #8f6524;
+      --tertiary: #1d6356;
+      --tertiary-container: #e1efe9;
+      --on-tertiary-container: #13473d;
+      --error: #b82929;
+      --on-error: #ffffff;
+      --positive: #1d6356;
+      --warning: #b5893e;
+      --focus: #b84a24;
+
+      /* Data series */
+      --data-1: #b84a24;
+      --data-2: #1d6356;
+      --data-3: #b5893e;
+      --data-4: #8c3838;
+      --data-context: #a39384;
+
+      /* Typography — Crisp, sharp sans-serif per user request */
+      --font-headline: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      --font-body: 'Inter', 'Plus Jakarta Sans', sans-serif;
+      --font-label: 'JetBrains Mono', monospace;
+
+      --display-size: clamp(1.85rem, 1.35rem + 1.8vw, 2.75rem);
+      --headline-size: clamp(1.35rem, 1.1rem + 0.8vw, 1.75rem);
+      --subhead-size: clamp(1.0625rem, 1rem + 0.3vw, 1.25rem);
+      --body-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+      --label-size: 0.75rem;
+
+      /* Shape & Elevation */
+      --rounded: 0.5rem;
+      --rounded-lg: 0.875rem;
+      --rounded-arch: 24px 24px 10px 10px;
+      --rounded-full: 9999px;
+      --soft-shadow: 0 4px 18px rgb(35 25 20 / 0.05);
+      --soft-shadow-raised: 0 10px 30px rgb(35 25 20 / 0.1);
+      --warm-hairline: 1px solid var(--outline-variant);
+      --brass-gradient: linear-gradient(90deg, transparent, var(--secondary), transparent);
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.25rem;
+      --space-2xl: 3.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 140ms;
+      --dur-short: 240ms;
+      --dur-long: 440ms;
+
+      /* Sidebar dimensions */
+      --sidebar-width: 268px;
+      --sidebar-collapsed: 72px;
+
+      /* SVG Scene palette tokens */
+      --sky-top: #dce8ef;
+      --sky-bot: #f5e6cf;
+      --sun-glow: #e8b86d;
+      --stone-light: #e8dcc8;
+      --stone-mid: #cbb89d;
+      --stone-dark: #8e775c;
+      --dome-green: #1d6356;
+      --dome-dark: #114037;
+      --gold-leaf: #c9973e;
+      --kaaba-black: #221d1a;
+      --water-tone: #2d7a78;
+      --scene-overlay-bg: rgb(15 20 18 / 0.74);
+      --scene-overlay-text: #ffffff;
+      --scene-overlay-sub: #f4efe6;
+      --backdrop-scrim: rgb(0 0 0 / 0.45);
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+
+      /* Midnight-Emerald & Burnished Gold Dark Mode */
+      --background: #071411;
+      --surface-container-low: #0c1f1a;
+      --surface-container: #112923;
+      --surface-container-high: #18372f;
+      --surface-elevated: #142f28;
+
+      --on-surface: #f4efe6;
+      --on-surface-variant: #b8c7c1;
+
+      --outline: #44695d;
+      --outline-variant: #21443a;
+
+      --primary: #dfb15b;
+      --on-primary: #091713;
+      --primary-container: #2b2615;
+      --on-primary-container: #f8dfa5;
+      --secondary: #c99a45;
+      --tertiary: #5ec9b3;
+      --tertiary-container: #12362e;
+      --on-tertiary-container: #a8ece0;
+      --error: #f27474;
+      --on-error: #1a0606;
+      --positive: #5ec9b3;
+      --warning: #dfb15b;
+      --focus: #dfb15b;
+
+      --data-1: #dfb15b;
+      --data-2: #5ec9b3;
+      --data-3: #e07a52;
+      --data-4: #87b5d6;
+      --data-context: #47685e;
+
+      --soft-shadow: 0 6px 24px rgb(0 0 0 / 0.28);
+      --soft-shadow-raised: 0 12px 34px rgb(0 0 0 / 0.42);
+
+      --sky-top: #091b1e;
+      --sky-bot: #1a3533;
+      --sun-glow: #dfb15b;
+      --stone-light: #2b443d;
+      --stone-mid: #1d322c;
+      --stone-dark: #10201c;
+      --dome-green: #2c8a77;
+      --dome-dark: #18574a;
+      --gold-leaf: #e2b862;
+      --kaaba-black: #0f1211;
+      --water-tone: #3da39c;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      background: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Accessibility focus ring */
+    :focus-visible {
+      outline: 2px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    /* App Shell Layout — Fixes collapsed sidebar overflow/stretching */
+    .app-shell {
+      display: grid;
+      grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+      min-height: 100vh;
+      transition: grid-template-columns var(--dur-short) var(--ease-out);
+    }
+    .app-shell.is-collapsed {
+      grid-template-columns: var(--sidebar-collapsed) minmax(0, 1fr);
+    }
+
+    /* Collapsible Left Navigation Rail */
+    .sidebar {
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      width: var(--sidebar-width);
+      background: var(--surface-container-low);
+      border-right: var(--warm-hairline);
+      display: flex;
+      flex-direction: column;
+      z-index: 40;
+      transition: width var(--dur-short) var(--ease-out);
+      overflow-x: visible;
+      overflow-y: auto;
+      scrollbar-width: thin;
+    }
+    .app-shell.is-collapsed .sidebar {
+      width: var(--sidebar-collapsed);
+      overflow: visible;
+    }
+
+    .sidebar-brand {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      padding: var(--space-md);
+      border-bottom: var(--warm-hairline);
+      min-height: 68px;
+    }
+    .app-shell.is-collapsed .sidebar-brand {
+      justify-content: center;
+      padding: var(--space-md) var(--space-xs);
+    }
+    .brand-emblem {
+      width: 40px;
+      height: 40px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      border-radius: var(--rounded);
+      background: var(--primary-container);
+      color: var(--primary);
+      border: 1px solid var(--outline-variant);
+    }
+    .brand-text {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      transition: opacity var(--dur-micro) var(--ease-out);
+    }
+    .brand-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 0.95rem;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .brand-sub {
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      color: var(--secondary);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .app-shell.is-collapsed .brand-text {
+      display: none;
+    }
+
+    .sidebar-nav {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      padding: var(--space-md) var(--space-sm);
+    }
+    .app-shell.is-collapsed .sidebar-nav {
+      align-items: center;
+      padding: var(--space-md) var(--space-xs);
+    }
+
+    .nav-item {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border: 1px solid transparent;
+      border-radius: var(--rounded);
+      background: transparent;
+      color: var(--on-surface-variant);
+      font-weight: 500;
+      font-size: 0.875rem;
+      text-align: left;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .nav-item:hover {
+      background: var(--surface-container);
+      color: var(--on-surface);
+    }
+    .nav-item.is-active {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: var(--outline-variant);
+      font-weight: 600;
+    }
+    .nav-item svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+    .nav-label {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .app-shell.is-collapsed .nav-item {
+      width: 46px;
+      height: 46px;
+      padding: 0;
+      justify-content: center;
+    }
+    .app-shell.is-collapsed .nav-label {
+      display: none;
+    }
+
+    /* Neat Tooltip when Sidebar is Collapsed */
+    .app-shell.is-collapsed .nav-item::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      left: calc(100% + 10px);
+      top: 50%;
+      transform: translateY(-50%) translateX(-4px);
+      background: var(--on-surface);
+      color: var(--background);
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+      padding: 6px 10px;
+      border-radius: var(--rounded);
+      box-shadow: var(--soft-shadow-raised);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 60;
+      transition: opacity var(--dur-micro) var(--ease-out), transform var(--dur-micro) var(--ease-out);
+    }
+    .app-shell.is-collapsed .nav-item:hover::after,
+    .app-shell.is-collapsed .nav-item:focus-visible::after {
+      opacity: 1;
+      transform: translateY(-50%) translateX(0);
+    }
+
+    .sidebar-footer {
+      padding: var(--space-sm);
+      border-top: var(--warm-hairline);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .app-shell.is-collapsed .sidebar-footer {
+      align-items: center;
+    }
+    .collapse-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      width: 100%;
+      padding: var(--space-sm);
+      border-radius: var(--rounded);
+      border: var(--warm-hairline);
+      background: var(--surface-elevated);
+      color: var(--on-surface);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .collapse-btn:hover {
+      background: var(--surface-container);
+    }
+    .app-shell.is-collapsed .collapse-btn {
+      width: 46px;
+      padding: 0;
+    }
+    .app-shell.is-collapsed .collapse-label {
+      display: none;
+    }
+
+    /* Main Workspace */
+    .main-column {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Static Top Header (per design_foundation header rule) */
+    header.top-bar {
+      position: static !important;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      padding: var(--space-md) var(--space-xl);
+      background: var(--surface-container-low);
+      border-bottom: var(--warm-hairline);
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      min-width: 0;
+    }
+    .mobile-menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--rounded);
+      border: var(--warm-hairline);
+      background: var(--surface-elevated);
+      color: var(--on-surface);
+      cursor: pointer;
+    }
+    .header-meta {
+      display: flex;
+      flex-direction: column;
+    }
+    .header-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      color: var(--secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+    }
+    .header-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: 1.125rem;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .header-controls {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      flex-wrap: wrap;
+    }
+    .theme-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded-full);
+      border: var(--warm-hairline);
+      background: var(--surface-elevated);
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: 0.8125rem;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .theme-toggle-btn:hover {
+      background: var(--surface-container-high);
+    }
+    .bookmark-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+    }
+
+    /* Content Container */
+    .content-area {
+      width: 100%;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: var(--space-xl);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-2xl);
+    }
+
+    /* Section visibility & structure */
+    .museum-section {
+      display: none;
+      flex-direction: column;
+      gap: var(--space-lg);
+      animation: fadeUp var(--dur-short) var(--ease-out);
+    }
+    .museum-section.is-visible {
+      display: flex;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+      padding-bottom: var(--space-md);
+      border-bottom: var(--warm-hairline);
+    }
+    .section-kicker {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--primary);
+      font-weight: 600;
+    }
+    .section-title {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      margin: 0;
+    }
+    .section-lede {
+      color: var(--on-surface-variant);
+      max-width: 68ch;
+      margin: 0;
+    }
+
+    /* Hero Banner */
+    .hero-card {
+      background: linear-gradient(135deg, var(--surface-container-low), var(--primary-container));
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-xl);
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: var(--space-xl);
+      align-items: center;
+      box-shadow: var(--soft-shadow);
+    }
+    .hero-h1 {
+      font-family: var(--font-headline);
+      font-size: var(--display-size);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      margin: 0 0 var(--space-sm) 0;
+    }
+    .hero-h1 span {
+      color: var(--primary);
+    }
+    .hero-desc {
+      color: var(--on-surface-variant);
+      margin: 0 0 var(--space-lg) 0;
+      max-width: 60ch;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: 0 var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: none;
+      background: var(--primary);
+      color: var(--on-primary);
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out), opacity var(--dur-micro) var(--ease-out);
+    }
+    .btn-primary:hover { opacity: 0.92; transform: translateY(-1px); }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: 0 var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: var(--warm-hairline);
+      background: var(--surface-elevated);
+      color: var(--on-surface);
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .btn-secondary:hover { background: var(--surface-container-high); }
+
+    /* Clean Sharp Stat Cards (Arch Top) */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+    .arch-card {
+      background: var(--surface-elevated);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-arch);
+      padding: var(--space-lg) var(--space-md);
+      text-align: center;
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .arch-card.is-featured {
+      background: var(--primary-container);
+      border-color: var(--primary);
+    }
+    .stat-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--on-surface-variant);
+      font-weight: 600;
+    }
+    .stat-value {
+      font-family: var(--font-headline);
+      font-size: clamp(1.75rem, 1.4rem + 1vw, 2.35rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      color: var(--on-surface);
+      font-variant-numeric: tabular-nums;
+    }
+    .stat-note {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--tertiary);
+    }
+
+    /* Ornament Rule */
+    .ornament-rule {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      color: var(--secondary);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .ornament-rule::before,
+    .ornament-rule::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--brass-gradient);
+    }
+
+    /* Filter Toolbar (Always-visible labels above inputs) */
+    .filter-bar {
+      display: grid;
+      grid-template-columns: minmax(220px, 1fr) auto;
+      gap: var(--space-md);
+      align-items: end;
+      background: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md);
+    }
+    .input-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .input-label {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--on-surface-variant);
+    }
+    .text-input, .select-input {
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-elevated);
+      color: var(--on-surface);
+      width: 100%;
+    }
+    .select-input {
+      padding-right: 2rem;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+    }
+    .filter-pill {
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded-full);
+      border: var(--warm-hairline);
+      background: var(--surface-elevated);
+      color: var(--on-surface-variant);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+    .filter-pill:hover {
+      background: var(--surface-container);
+      color: var(--on-surface);
+    }
+    .filter-pill.is-active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+    }
+
+    /* Adaptive Grids */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(295px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+    .two-col-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    /* 3D Interactive Flip Cards for People & Relationships */
+    .flip-card {
+      perspective: 1100px;
+      min-height: 330px;
+      cursor: pointer;
+    }
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      min-height: 330px;
+      transition: transform 0.55s var(--ease-out);
+      transform-style: preserve-3d;
+    }
+    .flip-card.is-flipped .flip-card-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: var(--surface-elevated);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+    .flip-back {
+      transform: rotateY(180deg);
+      background: var(--surface-container-low);
+      border-color: var(--secondary);
+    }
+    .person-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .role-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: var(--rounded-full);
+      background: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+    .role-badge.is-warn {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .person-name {
+      font-family: var(--font-headline);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: var(--space-xs) 0 0 0;
+    }
+    .person-arabic {
+      font-size: 0.8125rem;
+      color: var(--secondary);
+      font-weight: 600;
+    }
+    .person-summary {
+      font-size: 0.875rem;
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+    .person-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      color: var(--on-surface-variant);
+    }
+    .flip-hint {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-label);
+      font-size: 0.7rem;
+      color: var(--primary);
+      font-weight: 600;
+      padding-top: var(--space-sm);
+      border-top: var(--warm-hairline);
+    }
+
+    /* Visual Landmark Cards (Mosques, Mountains, Wells, Visitor's Guide) */
+    .visual-card {
+      background: var(--surface-elevated);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      overflow: hidden;
+      box-shadow: var(--soft-shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-micro) var(--ease-out);
+    }
+    .visual-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--soft-shadow-raised);
+    }
+    .visual-scene {
+      position: relative;
+      height: 185px;
+      width: 100%;
+      background: var(--surface-container);
+      border-bottom: var(--warm-hairline);
+      overflow: hidden;
+    }
+    .visual-scene svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+    .scene-chip {
+      position: absolute;
+      top: var(--space-sm);
+      left: var(--space-sm);
+      padding: 4px 10px;
+      border-radius: var(--rounded-full);
+      background: var(--scene-overlay-bg);
+      color: var(--scene-overlay-text);
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+      font-weight: 600;
+      backdrop-filter: blur(4px);
+    }
+    .scene-coords {
+      position: absolute;
+      bottom: var(--space-sm);
+      right: var(--space-sm);
+      padding: 3px 8px;
+      border-radius: var(--rounded);
+      background: var(--scene-overlay-bg);
+      color: var(--scene-overlay-sub);
+      font-family: var(--font-label);
+      font-size: 0.6875rem;
+    }
+    .visual-body {
+      padding: var(--space-md) var(--space-lg);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+      flex: 1;
+    }
+    .visual-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: var(--space-sm);
+    }
+    .visual-title {
+      font-family: var(--font-headline);
+      font-size: 1.125rem;
+      font-weight: 700;
+      margin: 0;
+    }
+    .bookmark-btn {
+      min-width: 36px;
+      min-height: 36px;
+      border-radius: var(--rounded-full);
+      border: var(--warm-hairline);
+      background: var(--surface-container-low);
+      color: var(--on-surface-variant);
+      display: inline-grid;
+      place-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .bookmark-btn.is-saved {
+      background: var(--primary-container);
+      color: var(--primary);
+      border-color: var(--primary);
+    }
+
+    /* Timeline Events & Expandable Accordions */
+    .timeline-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-md);
+      border-left: 2px solid var(--outline-variant);
+      padding-left: var(--space-lg);
+      margin-left: var(--space-sm);
+    }
+    .timeline-card {
+      position: relative;
+      background: var(--surface-elevated);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      box-shadow: var(--soft-shadow);
+    }
+    .timeline-card::before {
+      content: "";
+      position: absolute;
+      left: calc(-1 * var(--space-lg) - 7px);
+      top: 22px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--primary);
+      border: 2px solid var(--background);
+    }
+    .timeline-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-xs);
+    }
+    .date-tag {
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 600;
+      color: var(--secondary);
+    }
+    .accordion-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: 0 var(--space-md);
+      border-radius: var(--rounded-full);
+      border: var(--warm-hairline);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      cursor: pointer;
+      margin-top: var(--space-sm);
+    }
+    .accordion-panel {
+      display: none;
+      margin-top: var(--space-md);
+      padding-top: var(--space-md);
+      border-top: var(--warm-hairline);
+      color: var(--on-surface-variant);
+      font-size: 0.9375rem;
+    }
+    .accordion-panel.is-open {
+      display: block;
+    }
+
+    /* Info Panels & Tables */
+    .panel {
+      background: var(--surface-elevated);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--soft-shadow);
+    }
+    .chart-box {
+      min-height: 300px;
+      position: relative;
+      width: 100%;
+    }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    .data-table th {
+      text-align: left;
+      padding: var(--space-sm) var(--space-md);
+      background: var(--surface-container);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--on-surface-variant);
+    }
+    .data-table td {
+      padding: var(--space-sm) var(--space-md);
+      border-bottom: var(--warm-hairline);
+      vertical-align: top;
+    }
+
+    /* Quiz Styling */
+    .quiz-option {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      width: 100%;
+      min-height: 48px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: var(--warm-hairline);
+      background: var(--surface-elevated);
+      color: var(--on-surface);
+      text-align: left;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+    .quiz-option:hover:not(:disabled) {
+      background: var(--surface-container);
+    }
+    .quiz-option.is-correct {
+      background: var(--tertiary-container);
+      border-color: var(--tertiary);
+      color: var(--on-tertiary-container);
+      font-weight: 600;
+    }
+    .quiz-option.is-wrong {
+      background: var(--primary-container);
+      border-color: var(--error);
+      color: var(--error);
+    }
+
+    .source-footer {
+      margin-top: var(--space-xl);
+      padding-top: var(--space-lg);
+      border-top: var(--warm-hairline);
+      font-size: 0.8125rem;
+      color: var(--on-surface-variant);
+    }
+
+    /* Mobile Drawer Overlay & Breakpoints */
+    .sidebar-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--backdrop-scrim);
+      z-index: 35;
+    }
+    @media (max-width: 820px) {
+      .hero-card { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .app-shell, .app-shell.is-collapsed {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 268px !important;
+        transform: translateX(-100%);
+        transition: transform var(--dur-short) var(--ease-out);
+      }
+      .sidebar.is-mobile-open {
+        transform: translateX(0);
+      }
+      .sidebar-backdrop.is-visible {
+        display: block;
+      }
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .collapse-btn {
+        display: none;
+      }
+      .app-shell.is-collapsed .nav-label,
+      .app-shell.is-collapsed .brand-text {
+        display: flex;
+      }
+      .app-shell.is-collapsed .nav-item {
+        width: 100%;
+        justify-content: flex-start;
+        padding: var(--space-sm) var(--space-md);
+      }
+      .content-area {
+        padding: var(--space-md);
+      }
+      header.top-bar {
+        padding: var(--space-md);
+      }
+      .filter-bar {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar-backdrop" id="sidebar-backdrop" onclick="toggleMobileSidebar(false)"></div>
+
+  <div class="app-shell" id="app-shell">
+    <!-- Left Navigation Rail -->
+    <aside class="sidebar" id="sidebar" aria-label="Museum Sections">
+      <div class="sidebar-brand">
+        <!-- Modern Architectural Dome & Open-Book Geometric Emblem -->
+        <div class="brand-emblem" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3c-2.5 2.2-5 4.2-5 7.5V14h10v-3.5C17 7.2 14.5 5.2 12 3z"/>
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H12v4H6.5A2.5 2.5 0 0 1 4 19.5z"/>
+            <path d="M20 19.5A2.5 2.5 0 0 0 17.5 17H12v4h5.5a2.5 2.5 0 0 0 2.5-2.5z"/>
+            <path d="M12 3v-1"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">The Sealed Nectar</span>
+          <span class="brand-sub">Ar-Raheeq Al-Makhtum</span>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <button class="nav-item is-active" data-section="overview" data-tooltip="Museum Overview" onclick="navigateTo('overview')">
+          <i data-lucide="compass" aria-hidden="true"></i>
+          <span class="nav-label">Museum Overview</span>
+        </button>
+        <button class="nav-item" data-section="people" data-tooltip="People &amp; Relationships" onclick="navigateTo('people')">
+          <i data-lucide="users" aria-hidden="true"></i>
+          <span class="nav-label">People &amp; Relationships</span>
+        </button>
+        <button class="nav-item" data-section="timeline" data-tooltip="Timeline &amp; Events" onclick="navigateTo('timeline')">
+          <i data-lucide="calendar-clock" aria-hidden="true"></i>
+          <span class="nav-label">Timeline &amp; Events</span>
+        </button>
+        <button class="nav-item" data-section="character" data-tooltip="Character &amp; Shama'il" onclick="navigateTo('character')">
+          <i data-lucide="heart-handshake" aria-hidden="true"></i>
+          <span class="nav-label">Noble Character</span>
+        </button>
+        <button class="nav-item" data-section="mosques" data-tooltip="Mosques Directory" onclick="navigateTo('mosques')">
+          <i data-lucide="landmark" aria-hidden="true"></i>
+          <span class="nav-label">Mosques Directory</span>
+        </button>
+        <button class="nav-item" data-section="geography" data-tooltip="Mountains &amp; Wells" onclick="navigateTo('geography')">
+          <i data-lucide="mountain" aria-hidden="true"></i>
+          <span class="nav-label">Mountains &amp; Wells</span>
+        </button>
+        <button class="nav-item" data-section="calendar" data-tooltip="Calendar Origins" onclick="navigateTo('calendar')">
+          <i data-lucide="moon" aria-hidden="true"></i>
+          <span class="nav-label">Calendar Origins</span>
+        </button>
+        <button class="nav-item" data-section="guide" data-tooltip="Saudi Visitor's Guide" onclick="navigateTo('guide')">
+          <i data-lucide="map-pin" aria-hidden="true"></i>
+          <span class="nav-label">Saudi Visitor's Guide</span>
+        </button>
+        <button class="nav-item" data-section="quiz" data-tooltip="Knowledge Quiz" onclick="navigateTo('quiz')">
+          <i data-lucide="award" aria-hidden="true"></i>
+          <span class="nav-label">Knowledge Quiz</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="collapse-btn" id="collapse-btn" onclick="toggleSidebarCollapse()" aria-label="Collapse or expand navigation bar">
+          <i data-lucide="panel-left-close" id="collapse-icon" aria-hidden="true"></i>
+          <span class="collapse-label" id="collapse-label">Collapse Rail</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="main-column">
+      <header class="top-bar">
+        <div class="header-left">
+          <button class="mobile-menu-btn" onclick="toggleMobileSidebar(true)" aria-label="Open navigation menu">
+            <i data-lucide="menu" aria-hidden="true"></i>
+          </button>
+          <div class="header-meta">
+            <span class="header-kicker">Interactive Seerah Digital Museum</span>
+            <h2 class="header-title" id="current-view-title">Overview &amp; Prophetic Chronology</h2>
+          </div>
+        </div>
+        <div class="header-controls">
+          <span class="bookmark-pill" id="saved-count-pill">
+            <i data-lucide="bookmark" style="width:14px;height:14px;" aria-hidden="true"></i>
+            <span id="saved-count-text">0 Saved</span>
+          </span>
+          <button class="theme-toggle-btn" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Toggle Light and Dark Theme">
+            <i data-lucide="moon" id="theme-icon" style="width:16px;height:16px;" aria-hidden="true"></i>
+            <span id="theme-label">Midnight-Emerald Mode</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="content-area">
+        <!-- 1. OVERVIEW -->
+        <section class="museum-section is-visible" id="sec-overview">
+          <div class="hero-card">
+            <div>
+              <span class="section-kicker">Ar-Raheeq Al-Makhtum &bull; Safiur Rahman Mubarakpuri</span>
+              <h1 class="hero-h1">The Life of Prophet <span>Muhammad</span> (peace be upon him)</h1>
+              <p class="hero-desc">
+                An interactive encyclopedic digital museum chronicling 63 years of history—from pre-Islamic Makkah and the first revelation in Cave Hira to the establishment of Madinah, sacred geography, key biographies, and the origins of the Hijri calendar.
+              </p>
+              <div class="hero-actions">
+                <button class="btn-primary" onclick="navigateTo('people')">
+                  <i data-lucide="users" style="width:18px;height:18px;" aria-hidden="true"></i>
+                  Explore 45+ Profiles
+                </button>
+                <button class="btn-secondary" onclick="navigateTo('timeline')">
+                  <i data-lucide="calendar-clock" style="width:18px;height:18px;" aria-hidden="true"></i>
+                  Interactive Timeline
+                </button>
+                <button class="btn-secondary" onclick="navigateTo('quiz')">
+                  <i data-lucide="award" style="width:18px;height:18px;" aria-hidden="true"></i>
+                  Take Seerah Quiz
+                </button>
+              </div>
+            </div>
+
+            <!-- Clean Architectural Hero Emblem Panel -->
+            <div class="panel" style="padding: var(--space-md);">
+              <div style="height:220px; border-radius: var(--rounded); overflow:hidden; border: var(--warm-hairline);" id="hero-illustration"></div>
+              <p style="margin: var(--space-sm) 0 0 0; font-size:0.8125rem; color:var(--on-surface-variant);">
+                Masjid an-Nabawi &amp; the Hijaz Horizon — Digital Architectural Study
+              </p>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="arch-card is-featured">
+              <span class="stat-label">Prophetic Mission</span>
+              <span class="stat-value">23 Years</span>
+              <span class="stat-note">610 CE &ndash; 632 CE</span>
+            </div>
+            <div class="arch-card">
+              <span class="stat-label">Makkan Phase</span>
+              <span class="stat-value">13 Years</span>
+              <span class="stat-note">Faith &amp; Perseverance</span>
+            </div>
+            <div class="arch-card">
+              <span class="stat-label">Madinan Phase</span>
+              <span class="stat-value">10 Years</span>
+              <span class="stat-note">Community &amp; Covenant</span>
+            </div>
+            <div class="arch-card">
+              <span class="stat-label">Noble Lifespan</span>
+              <span class="stat-value">63 Years</span>
+              <span class="stat-note">571 CE &ndash; 632 CE</span>
+            </div>
+          </div>
+
+          <div class="two-col-grid">
+            <div class="panel">
+              <h3 style="margin-top:0; font-family:var(--font-headline);">Phases of the Seerah (Chronological Span)</h3>
+              <p style="font-size:0.875rem; color:var(--on-surface-variant);">Distribution of the 63 lunar-solar years across four foundational chapters documented in <em>The Sealed Nectar</em>.</p>
+              <div class="chart-box">
+                <canvas id="seerahPhaseChart"></canvas>
+              </div>
+            </div>
+            <div class="panel" style="display:flex; flex-direction:column; justify-content:space-between; gap:var(--space-md);">
+              <div>
+                <h3 style="margin-top:0; font-family:var(--font-headline);">Museum Wing Directory</h3>
+                <p style="font-size:0.875rem; color:var(--on-surface-variant);">Navigate directly to any specialized archive or continue where you left off.</p>
+                <div class="two-col-grid" style="gap:var(--space-sm); margin-top:var(--space-md);">
+                  <button class="btn-secondary" style="justify-content:flex-start;" onclick="navigateTo('mosques')">
+                    <i data-lucide="landmark" style="width:16px;height:16px;" aria-hidden="true"></i> 10 Historic Mosques
+                  </button>
+                  <button class="btn-secondary" style="justify-content:flex-start;" onclick="navigateTo('geography')">
+                    <i data-lucide="mountain" style="width:16px;height:16px;" aria-hidden="true"></i> 7 Mountains &amp; 8 Wells
+                  </button>
+                  <button class="btn-secondary" style="justify-content:flex-start;" onclick="navigateTo('calendar')">
+                    <i data-lucide="moon" style="width:16px;height:16px;" aria-hidden="true"></i> Calendar &amp; Nasi' History
+                  </button>
+                  <button class="btn-secondary" style="justify-content:flex-start;" onclick="navigateTo('guide')">
+                    <i data-lucide="map-pin" style="width:16px;height:16px;" aria-hidden="true"></i> Saudi Visitor's Guide
+                  </button>
+                </div>
+              </div>
+              <div class="ornament-rule">Quiz Mastery Status</div>
+              <div id="overview-quiz-status" style="font-size:0.875rem; color:var(--on-surface-variant);">
+                No quiz attempts recorded yet. Choose Beginner or Deep-Dive mode in the Knowledge Quiz wing.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. PEOPLE & RELATIONSHIPS -->
+        <section class="museum-section" id="sec-people">
+          <div class="section-header">
+            <span class="section-kicker">Biographical Archive &bull; 3D Memorization Flip-Cards</span>
+            <h1 class="section-title">People &amp; Relationships in the Seerah</h1>
+            <p class="section-lede">
+              Explore granular profiles across the Mothers of the Believers, children, Banu Hashim family, Companions (Sahabah), allies &amp; delegations, and key opponents. Click or press Enter on any card to flip and review historical roles.
+            </p>
+          </div>
+
+          <div class="filter-bar">
+            <div class="input-group">
+              <label class="input-label" for="people-search">Search by Name, Trait, or Event</label>
+              <input type="text" id="people-search" class="text-input" placeholder="e.g., Khadijah, Bilal, Negus, Badr..." oninput="renderPeople()">
+            </div>
+            <div class="input-group">
+              <span class="input-label">Category Filter</span>
+              <div class="pill-row" id="people-filters">
+                <button class="filter-pill is-active" data-cat="all" onclick="setPeopleCategory('all', this)">All (47)</button>
+                <button class="filter-pill" data-cat="wives" onclick="setPeopleCategory('wives', this)">Wives (11)</button>
+                <button class="filter-pill" data-cat="children" onclick="setPeopleCategory('children', this)">Children (7)</button>
+                <button class="filter-pill" data-cat="family" onclick="setPeopleCategory('family', this)">Banu Hashim (7)</button>
+                <button class="filter-pill" data-cat="sahabah" onclick="setPeopleCategory('sahabah', this)">Companions (11)</button>
+                <button class="filter-pill" data-cat="allies" onclick="setPeopleCategory('allies', this)">Allies &amp; Envoys (6)</button>
+                <button class="filter-pill" data-cat="opponents" onclick="setPeopleCategory('opponents', this)">Opponents (5)</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="people-count-bar" style="font-family:var(--font-label); font-size:var(--label-size); color:var(--on-surface-variant);"></div>
+          <div class="card-grid" id="people-grid"></div>
+        </section>
+
+        <!-- 3. TIMELINE & EVENTS -->
+        <section class="museum-section" id="sec-timeline">
+          <div class="section-header">
+            <span class="section-kicker">Chronological Archive &bull; Hijri &amp; Gregorian Dates</span>
+            <h1 class="section-title">Interactive Seerah Timeline &amp; Events</h1>
+            <p class="section-lede">
+              From Pre-Islamic Arabia and the Year of the Elephant to the Farewell Pilgrimage. Each entry opens with a two-sentence summary and expands into the deeper historical narrative.
+            </p>
+          </div>
+
+          <div class="filter-bar">
+            <div class="input-group">
+              <label class="input-label" for="timeline-search">Search Events, Battles, or Treaties</label>
+              <input type="text" id="timeline-search" class="text-input" placeholder="e.g., Hudaybiyah, Uhud, Revelation..." oninput="renderTimeline()">
+            </div>
+            <div class="input-group">
+              <span class="input-label">Historical Era</span>
+              <div class="pill-row" id="timeline-filters">
+                <button class="filter-pill is-active" onclick="setTimelineEra('all', this)">All Eras</button>
+                <button class="filter-pill" onclick="setTimelineEra('pre', this)">Pre-Islamic</button>
+                <button class="filter-pill" onclick="setTimelineEra('makkah', this)">Makkah Period</button>
+                <button class="filter-pill" onclick="setTimelineEra('hijrah', this)">The Hijrah</button>
+                <button class="filter-pill" onclick="setTimelineEra('madinah', this)">Madinan Expeditions</button>
+                <button class="filter-pill" onclick="setTimelineEra('conquest', this)">Conquest &amp; Farewell</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-list" id="timeline-container"></div>
+        </section>
+
+        <!-- 4. PHYSICAL DESCRIPTION & NOBLE CHARACTER -->
+        <section class="museum-section" id="sec-character">
+          <div class="section-header">
+            <span class="section-kicker">Ash-Shama'il Al-Muhammadiyyah</span>
+            <h1 class="section-title">Physical Description &amp; Noble Character</h1>
+            <p class="section-lede">
+              Recorded testimonies from Companions such as 'Ali ibn Abi Talib, Anas ibn Malik, and Hind ibn Abi Halah describing the appearance, daily habits, speech, and moral perfection of the Messenger of Allah.
+            </p>
+          </div>
+
+          <div class="two-col-grid" id="character-grid"></div>
+        </section>
+
+        <!-- 5. MOSQUES DIRECTORY -->
+        <section class="museum-section" id="sec-mosques">
+          <div class="section-header">
+            <span class="section-kicker">Sacred Architecture Directory</span>
+            <h1 class="section-title">Historic Mosques of the Seerah</h1>
+            <p class="section-lede">
+              Ten foundational mosques across Makkah and Madinah, featuring custom architectural studies, geographic coordinates, and their roles in the Prophetic biography.
+            </p>
+          </div>
+
+          <div class="filter-bar">
+            <div class="input-group">
+              <label class="input-label" for="mosque-search">Search Mosques</label>
+              <input type="text" id="mosque-search" class="text-input" placeholder="e.g., Quba, Qiblatayn, Haram..." oninput="renderMosques()">
+            </div>
+            <div class="input-group">
+              <span class="input-label">City Filter</span>
+              <div class="pill-row">
+                <button class="filter-pill is-active" onclick="setMosqueCity('all', this)">All Cities (10)</button>
+                <button class="filter-pill" onclick="setMosqueCity('Makkah', this)">Makkah Region</button>
+                <button class="filter-pill" onclick="setMosqueCity('Madinah', this)">Madinah Region</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-grid" id="mosques-grid"></div>
+        </section>
+
+        <!-- 6. MOUNTAINS & WELLS -->
+        <section class="museum-section" id="sec-geography">
+          <div class="section-header">
+            <span class="section-kicker">Sacred Topography &amp; Water Sources</span>
+            <h1 class="section-title">Historic Mountains &amp; Wells</h1>
+            <p class="section-lede">
+              Seven decisive peaks and eight historic wells from Makkah, Badr, and Madinah—complete with topographic visual cards, coordinates, and Seerah significance.
+            </p>
+          </div>
+
+          <div class="filter-bar">
+            <div class="input-group">
+              <label class="input-label" for="geo-search">Search Mountains or Wells</label>
+              <input type="text" id="geo-search" class="text-input" placeholder="e.g., Hira, Uhud, Zamzam, Rumah..." oninput="renderGeography()">
+            </div>
+            <div class="input-group">
+              <span class="input-label">Landmark Type</span>
+              <div class="pill-row">
+                <button class="filter-pill is-active" onclick="setGeoType('all', this)">All Landmarks (15)</button>
+                <button class="filter-pill" onclick="setGeoType('Mountain', this)">Mountains (7)</button>
+                <button class="filter-pill" onclick="setGeoType('Well', this)">Historic Wells (8)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-grid" id="geography-grid"></div>
+        </section>
+
+        <!-- 7. CALENDAR ORIGINS & HISTORY -->
+        <section class="museum-section" id="sec-calendar">
+          <div class="section-header">
+            <span class="section-kicker">Chronometry &amp; Historical Reckoning</span>
+            <h1 class="section-title">Calendar Origins: From Pre-Islamic Nasi' to the Hijri Era</h1>
+            <p class="section-lede">
+              How ancient Arabian timekeeping evolved—from pre-Islamic intercalation (<em>Nasi'</em>) and regional dating anchored to the Era of 'Isa (Jesus, AS) and the Year of the Elephant, to Caliph 'Umar's establishment of the Hijri lunar calendar.
+            </p>
+          </div>
+
+          <div class="two-col-grid">
+            <div class="panel">
+              <h3 style="margin-top:0; font-family:var(--font-headline);">1. Pre-Islamic Arabian Intercalation (<em>An-Nasi'</em>)</h3>
+              <p style="font-size:0.9375rem; color:var(--on-surface-variant);">
+                Before Islam, Arabs relied on a pure lunar year (354–355 days) for religious months, including four Sacred Months (Dhul-Qi'dah, Dhul-Hijjah, Muharram, and Rajab). Because lunar months drift ~11 days earlier each solar year, the tribe of Kinanah (known as <em>Al-Qalammas</em>) practiced <strong>An-Nasi'</strong>—inserting an extra intercalary month roughly every three years to pin Hajj to autumn harvest markets and arbitrarily shifting sacred months to permit warfare.
+              </p>
+              <p style="font-size:0.9375rem; color:var(--on-surface-variant); margin-bottom:0;">
+                During the Farewell Pilgrimage (10 AH / 632 CE), Prophet Muhammad (peace be upon him) declared that time had returned to its original divinely ordained cycle (Qur'an 9:36–37), permanently abolishing <em>Nasi'</em> and fixing the pure 12-month lunar calendar.
+              </p>
+            </div>
+
+            <div class="panel">
+              <h3 style="margin-top:0; font-family:var(--font-headline);">2. Anchoring Dates: From the Era of 'Isa (AS) &amp; 'Am al-Fil to 17 AH</h3>
+              <p style="font-size:0.9375rem; color:var(--on-surface-variant);">
+                Pre-Islamic Makkan society did not use a continuous numbered year; they dated events from dramatic turning points—such as the rebuilding of the Kaaba, the death of Ka'b bin Lu'ayy, and most famously <strong>'Am al-Fil (Year of the Elephant, c. 570/571 CE)</strong>. Meanwhile, northern Arab kingdoms (Ghassanids, Lakhmids) and Levantine trade records referenced the Seleucid Era and the <strong>Era of Prophet 'Isa (Jesus, AS)</strong> (Anno Domini / Common Era), which modern historians use to synchronize Seerah chronologies.
+              </p>
+              <p style="font-size:0.9375rem; color:var(--on-surface-variant); margin-bottom:0;">
+                In <strong>17 AH (638 CE)</strong>, Governor Abu Musa al-Ash'ari wrote to Caliph 'Umar ibn al-Khattab noting that undated official letters caused confusion. After consulting 'Ali and 'Uthman (RA), 'Umar anchored Year 1 to the <strong>Hijrah (Migration to Madinah, 622 CE)</strong> and set the year's start to <strong>1 Muharram</strong> (16 July 622 CE), preserving the sanctity of the pilgrimage season just completed in Dhul-Hijjah.
+              </p>
+            </div>
+          </div>
+
+          <!-- Interactive Epoch Converter / Synchronization Tool -->
+          <div class="panel">
+            <h3 style="margin-top:0; font-family:var(--font-headline);">Interactive Seerah Chronology Synchronizer</h3>
+            <p style="font-size:0.875rem; color:var(--on-surface-variant);">Slide across the 63-year lifespan of the Prophet (peace be upon him) to see how Pre-Hijri Makkan reckoning, Hijri Year (AH), and Gregorian (Era of 'Isa / CE) align.</p>
+            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:var(--space-md); align-items:end; margin-top:var(--space-md);">
+              <div class="input-group">
+                <label class="input-label" for="epoch-slider">Prophetic Life Timeline (571 CE &ndash; 632 CE)</label>
+                <input type="range" id="epoch-slider" min="571" max="632" value="622" oninput="updateEpochDisplay(this.value)">
+              </div>
+              <div class="arch-card" style="padding:var(--space-md);">
+                <span class="stat-label">Gregorian (Era of 'Isa / CE)</span>
+                <span class="stat-value" id="epoch-ce" style="font-size:1.6rem;">622 CE</span>
+              </div>
+              <div class="arch-card" style="padding:var(--space-md);">
+                <span class="stat-label">Hijri / Makkan Reckoning</span>
+                <span class="stat-value" id="epoch-ah" style="font-size:1.6rem;">1 AH</span>
+              </div>
+            </div>
+            <div id="epoch-milestone" style="margin-top:var(--space-md); padding:var(--space-md); background:var(--surface-container-low); border-radius:var(--rounded); font-size:0.9375rem;"></div>
+          </div>
+
+          <div class="panel" style="overflow-x:auto;">
+            <h3 style="margin-top:0; font-family:var(--font-headline);">Historical Calendar Comparison</h3>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>System</th>
+                  <th>Year Length</th>
+                  <th>Epoch Anchor</th>
+                  <th>Historical Role in Seerah</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Makkan Event Reckoning</strong></td>
+                  <td>~354 days (+ intercalary <em>Nasi'</em>)</td>
+                  <td><em>'Am al-Fil</em> (Year of the Elephant, 571 CE)</td>
+                  <td>Used in Makkah to record the birth of the Prophet and early Makkan events.</td>
+                </tr>
+                <tr>
+                  <td><strong>Era of 'Isa (Jesus, AS) / CE</strong></td>
+                  <td>365.2425 days (Solar)</td>
+                  <td>Traditional birth year of 'Isa (AS)</td>
+                  <td>Used by Christian kingdoms (Abyssinia, Byzantium, Najran) and modern Seerah scholarship.</td>
+                </tr>
+                <tr>
+                  <td><strong>Islamic Hijri Calendar (AH)</strong></td>
+                  <td>354 or 355 days (Pure Lunar)</td>
+                  <td>1 Muharram 1 AH (16 July 622 CE)</td>
+                  <td>Instituted by Caliph 'Umar (RA) in 17 AH; governs Islamic worship, Hajj, and Ramadan.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- 8. SAUDI ARABIA VISITOR'S GUIDE -->
+        <section class="museum-section" id="sec-guide">
+          <div class="section-header">
+            <span class="section-kicker">Pilgrimage &amp; Heritage Field Guide</span>
+            <h1 class="section-title">Saudi Arabia Seerah Visitor's Guide</h1>
+            <p class="section-lede">
+              Practical historical orientation for visiting Makkah, Madinah, Badr, and Ta'if—filterable between world-renowned sanctuaries and lesser-known hidden gems of Prophetic history.
+            </p>
+          </div>
+
+          <div class="filter-bar">
+            <div class="input-group">
+              <label class="input-label" for="guide-city">Filter by City / Region</label>
+              <select id="guide-city" class="select-input" onchange="renderGuide()">
+                <option value="all">All Regions</option>
+                <option value="Makkah">Makkah</option>
+                <option value="Madinah">Madinah</option>
+                <option value="Badr &amp; Region">Badr, Hudaybiyah &amp; Ta'if</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <span class="input-label">Prominence Filter</span>
+              <div class="pill-row">
+                <button class="filter-pill is-active" onclick="setGuideTier('all', this)">All Sites (12)</button>
+                <button class="filter-pill" onclick="setGuideTier('Famous', this)">Famous Landmarks</button>
+                <button class="filter-pill" onclick="setGuideTier('Hidden Gem', this)">Hidden Gems &amp; Lesser-Known</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-grid" id="guide-grid"></div>
+        </section>
+
+        <!-- 9. KNOWLEDGE QUIZ -->
+        <section class="museum-section" id="sec-quiz">
+          <div class="section-header">
+            <span class="section-kicker">Interactive Assessment &bull; Persistent Score Tracking</span>
+            <h1 class="section-title">Multi-Level Seerah Knowledge Quiz</h1>
+            <p class="section-lede">
+              Test your mastery of <em>The Sealed Nectar</em>. Choose Kids / Beginner mode for foundational milestones or Adult / Deep-Dive mode for detailed treaties, companions, and geography.
+            </p>
+          </div>
+
+          <div class="panel">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-md); margin-bottom:var(--space-lg);">
+              <div class="pill-row">
+                <button class="filter-pill is-active" id="quiz-mode-beginner" onclick="startQuiz('beginner')">Kids / Beginner (8 Qs)</button>
+                <button class="filter-pill" id="quiz-mode-deep" onclick="startQuiz('deep')">Adult / Deep-Dive (10 Qs)</button>
+              </div>
+              <div style="display:flex; align-items:center; gap:var(--space-md);">
+                <span class="role-badge" id="quiz-progress-badge">Question 1 of 8</span>
+                <span class="role-badge is-warn" id="quiz-score-badge">Score: 0</span>
+              </div>
+            </div>
+
+            <div id="quiz-stage"></div>
+            <div id="quiz-feedback" style="margin-top:var(--space-md);"></div>
+          </div>
+        </section>
+
+        <footer class="source-footer">
+          <strong>Primary Source Attribution:</strong> Historical chronology, genealogies, treaties, and geographical accounts synthesized from <em>Ar-Raheeq Al-Makhtum (The Sealed Nectar)</em> by Safiur Rahman Mubarakpuri, supplemented by classical <em>Ash-Shama'il</em> and Hijaz historical topography. Landmark visual cards feature bespoke architectural and topographic illustrations designed for offline museum clarity.
+        </footer>
+      </main>
+    </div>
+  </div>
+
+  <api-shim></api-shim>
+  <script>
+    // =========================================================================
+    // STATE & PERSISTENCE (notebookAppApi)
+    // =========================================================================
+    let appState = {
+      theme: 'light',
+      sidebarCollapsed: false,
+      activeSection: 'overview',
+      savedIds: [],
+      quizBest: { beginner: null, deep: null }
+    };
+
+    let currentPeopleCat = 'all';
+    let currentTimelineEra = 'all';
+    let currentMosqueCity = 'all';
+    let currentGeoType = 'all';
+    let currentGuideTier = 'all';
+    let seerahChartInstance = null;
+
+    // Quiz runtime state
+    let quizMode = 'beginner';
+    let quizIdx = 0;
+    let quizScore = 0;
+    let quizAnswered = false;
+
+    async function saveAppState() {
+      if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+        try {
+          await window.notebookAppApi.setAppState(appState);
+        } catch (e) {
+          // Graceful fallback in non-host environments
+        }
+      }
+    }
+
+    // =========================================================================
+    // DATA: PEOPLE & RELATIONSHIPS (47 Granular Profiles)
+    // =========================================================================
+    const PEOPLE_DATA = [
+      // WIVES (Mothers of the Believers - 11)
+      { id: 'w1', cat: 'wives', catLabel: `Mother of Believers`, name: `Khadijah bint Khuwaylid`, arabic: `أم المؤمنين خديجة بنت خويلد`, dates: `Married 595 CE (25 yrs before Hijrah)`, traits: `Wisdom, Wealth, Steadfast Loyalty`, role: `First to embrace Islam; financed and comforted the Prophet for 25 years until the Year of Sorrow (619 CE).` },
+      { id: 'w2', cat: 'wives', catLabel: `Mother of Believers`, name: `Sawdah bint Zam'ah`, arabic: `سودة بنت زمعة`, dates: `Married 10th Prophetic Year (620 CE)`, traits: `Generosity, Warmth, Humility`, role: `Early Abyssinian emigrant widowed in Makkah; cared for the Prophet's household and young daughters after Khadijah.` },
+      { id: 'w3', cat: 'wives', catLabel: `Mother of Believers`, name: `'Aishah bint Abi Bakr`, arabic: `عائشة بنت أبي بكر`, dates: `Consummated 1 AH / 623 CE`, traits: `Scholarly Brilliance, Eloquence, Sharp Memory`, role: `Daughter of Abu Bakr; transmitted over 2,200 Prophetic traditions and taught generations of scholars in Madinah.` },
+      { id: 'w4', cat: 'wives', catLabel: `Mother of Believers`, name: `Hafsah bint 'Umar`, arabic: `حفصة بنت عمر`, dates: `Married 3 AH / 625 CE`, traits: `Devotion, Literacy, Fasting`, role: `Daughter of 'Umar ibn al-Khattab; entrusted as the guardian of the first compiled manuscript (Mushaf) of the Qur'an.` },
+      { id: 'w5', cat: 'wives', catLabel: `Mother of Believers`, name: `Zainab bint Khuzaimah`, arabic: `زينب بنت خزيمة`, dates: `Married 3 AH / 625 CE`, traits: `Extreme Charity, Compassion`, role: `Known even before Islam as "Umm al-Masakin" (Mother of the Poor); passed away a few months after marriage.` },
+      { id: 'w6', cat: 'wives', catLabel: `Mother of Believers`, name: `Umm Salamah (Hind bint Abi Umayyah)`, arabic: `أم سلمة هند بنت أبي أمية`, dates: `Married 4 AH / 626 CE`, traits: `Strategic Counsel, Patience, Jurisprudence`, role: `Early Abyssinia and Madinah emigrant; her wise counsel at Hudaybiyah resolved the Companions' hesitation.` },
+      { id: 'w7', cat: 'wives', catLabel: `Mother of Believers`, name: `Zainab bint Jahsh`, arabic: `زينب بنت جحش`, dates: `Married 5 AH / 627 CE`, traits: `Craftsmanship, Almsgiving, Piety`, role: `Prophet's cousin; her marriage abolished pre-Islamic adoption taboos, and she was noted for donating all her handiwork.` },
+      { id: 'w8', cat: 'wives', catLabel: `Mother of Believers`, name: `Juwairiyah bint al-Harith`, arabic: `جويرية بنت الحارث`, dates: `Married 5 AH / 627 CE`, traits: `Grace, Devotion, Peacemaker`, role: `Daughter of the Banu al-Mustaliq chief; her marriage led Companions to free 100 captive families of her tribe.` },
+      { id: 'w9', cat: 'wives', catLabel: `Mother of Believers`, name: `Umm Habibah (Ramlah bint Abi Sufyan)`, arabic: `أم حبيبة رملة بنت أبي سفيان`, dates: `Married 7 AH / 628 CE`, traits: `Firmness in Faith, Dignity`, role: `Daughter of Quraysh leader Abu Sufyan; remained steadfast in Abyssinia; Negus officiated her marriage proxy.` },
+      { id: 'w10', cat: 'wives', catLabel: `Mother of Believers`, name: `Safiyah bint Huyayy`, arabic: `صفية بنت حيي`, dates: `Married 7 AH / 628 CE`, traits: `Forbearance, Nobility, Gentleness`, role: `Noblewoman from Khaybar of the lineage of Prophet Harun (AS); praised by the Prophet for her dignity and patience.` },
+      { id: 'w11', cat: 'wives', catLabel: `Mother of Believers`, name: `Maimunah bint al-Harith`, arabic: `ميمونة بنت الحارث`, dates: `Married 7 AH / 629 CE`, traits: `Piety, Kinship Bonds`, role: `Married during 'Umrat al-Qada' (Compensatory Umrah); strengthened bonds between Madinah and Makkan clans; last marriage.` },
+
+      // CHILDREN (7)
+      { id: 'c1', cat: 'children', catLabel: `Son`, name: `Al-Qasim ibn Muhammad`, arabic: `القاسم بن محمد`, dates: `Born pre-Prophethood (~598 CE)`, traits: `Firstborn Son`, role: `The Prophet's eldest child, from whom he received his affectionate agnomen "Abul-Qasim"; passed away in infancy.` },
+      { id: 'c2', cat: 'children', catLabel: `Son`, name: `'Abdullah (At-Tayyib / At-Tahir)`, arabic: `عبد الله بن محمد`, dates: `Born in Makkah (~611 CE)`, traits: `Pure & Blessed`, role: `Younger son of Khadijah; passed away in childhood, prompting Quraysh taunts answered by Surah Al-Kawthar.` },
+      { id: 'c3', cat: 'children', catLabel: `Son`, name: `Ibrahim ibn Muhammad`, arabic: `إبراهيم بن محمد`, dates: `8 AH &ndash; 10 AH (Madinah)`, traits: `Beloved Son`, role: `Born to Mariyah al-Qibtiyyah; passed away at 18 months—coinciding with a solar eclipse, which the Prophet clarified was a sign of Allah, not mourning.` },
+      { id: 'c4', cat: 'children', catLabel: `Daughter`, name: `Zainab bint Muhammad`, arabic: `زينب بنت محمد`, dates: `~600 CE &ndash; 8 AH`, traits: `Devotion, Endurance`, role: `Eldest daughter; remained in Makkah briefly for her husband Abul-'As, whose eventual conversion reunited them in Madinah.` },
+      { id: 'c5', cat: 'children', catLabel: `Daughter`, name: `Ruqaiyah bint Muhammad`, arabic: `رقية بنت محمد`, dates: `~601 CE &ndash; 2 AH`, traits: `Resilience, Grace`, role: `Married 'Uthman ibn 'Affan; migrated twice (to Abyssinia and Madinah); passed away during the Victory of Badr.` },
+      { id: 'c6', cat: 'children', catLabel: `Daughter`, name: `Umm Kulthum bint Muhammad`, arabic: `أم كلثوم بنت محمد`, dates: `~603 CE &ndash; 9 AH`, traits: `Modesty, Patience`, role: `Married 'Uthman ibn 'Affan after Ruqaiyah's passing, earning 'Uthman the title "Dhun-Nurayn" (Possessor of Two Lights).` },
+      { id: 'c7', cat: 'children', catLabel: `Daughter`, name: `Fatimah az-Zahra bint Muhammad`, arabic: `فاطمة الزهراء`, dates: `~605 CE &ndash; 11 AH`, traits: `Purity, Resemblance to the Prophet`, role: `Youngest daughter, married 'Ali ibn Abi Talib; mother of Al-Hasan and Al-Husayn; leader of the women of Paradise.` },
+
+      // FAMILY / BANU HASHIM (7)
+      { id: 'f1', cat: 'family', catLabel: `Grandfather`, name: `'Abdul-Muttalib ibn Hashim`, arabic: `عبد المطلب بن هاشم`, dates: `c. 497 &ndash; 578 CE`, traits: `Chieftain of Quraysh, Custodian of Zamzam`, role: `Rediscovered the Well of Zamzam, stood firm before Abraha's army, and raised young Muhammad until age 8.` },
+      { id: 'f2', cat: 'family', catLabel: `Paternal Uncle`, name: `Abu Talib ibn 'Abdul-Muttalib`, arabic: `أبو طالب`, dates: `c. 535 &ndash; 619 CE`, traits: `Protective Loyalty, Honor`, role: `Raised the Prophet from age 8 and shielded him fiercely against Quraysh throughout the Makkan boycott until his death.` },
+      { id: 'f3', cat: 'family', catLabel: `Uncle & Martyr`, name: `Hamzah ibn 'Abdul-Muttalib`, arabic: `حمزة بن عبد المطلب`, dates: `c. 568 CE &ndash; 3 AH (Uhud)`, traits: `Fearless Courage, "Lion of Allah"`, role: `Accepted Islam in the 6th year of Prophethood to defend his nephew; martyred heroically at the Battle of Uhud.` },
+      { id: 'f4', cat: 'family', catLabel: `Paternal Uncle`, name: `Al-'Abbas ibn 'Abdul-Muttalib`, arabic: `العباس بن عبد المطلب`, dates: `c. 568 CE &ndash; 32 AH`, traits: `Diplomacy, Kinship Stewardship`, role: `Represented Banu Hashim at the Second Pledge of 'Aqabah; embraced Islam openly before the Conquest of Makkah.` },
+      { id: 'f5', cat: 'family', catLabel: `Hostile Uncle`, name: `Abu Lahab ('Abdul-'Uzza)`, arabic: `أبو لهب`, dates: `d. 2 AH / 624 CE`, traits: `Bitter Hostility, Arrogance`, role: `Neighbor and uncle who relentlessly sabotaged the Prophet's call; condemned by name in Surah Al-Masad.` },
+      { id: 'f6', cat: 'family', catLabel: `Noble Mother`, name: `Aminah bint Wahb`, arabic: `آمنة بنت وهب`, dates: `d. 577 CE (Al-Abwa')`, traits: `Nobility of Banu Zuhrah`, role: `Mother of the Prophet; passed away at Al-Abwa' returning from visiting maternal kin in Yathrib when he was 6.` },
+      { id: 'f7', cat: 'family', catLabel: `Noble Father`, name: `'Abdullah ibn 'Abdul-Muttalib`, arabic: `عبد الله بن عبد المطلب`, dates: `c. 545 &ndash; 570 CE`, traits: `Virtue, Beloved Son`, role: `Passed away in Yathrib while returning from a trade caravan to Syria, months before the Prophet's birth.` },
+
+      // COMPANIONS / SAHABAH (11)
+      { id: 's1', cat: 'sahabah', catLabel: `1st Caliph & Closest Friend`, name: `Abu Bakr as-Siddiq`, arabic: `أبو بكر الصديق`, dates: `573 CE &ndash; 13 AH`, traits: `Unshakeable Belief, Generosity`, role: `First adult male to embrace Islam; freed enslaved believers; sole companion inside Cave Thawr during the Hijrah.` },
+      { id: 's2', cat: 'sahabah', catLabel: `2nd Caliph (Al-Faruq)`, name: `'Umar ibn al-Khattab`, arabic: `عمر بن الخطاب`, dates: `c. 584 CE &ndash; 23 AH`, traits: `Justice, Courage, Strategic Vision`, role: `His conversion in year 6 empowered public prayer at the Kaaba; later instituted the Hijri calendar in 17 AH.` },
+      { id: 's3', cat: 'sahabah', catLabel: `3rd Caliph (Dhun-Nurayn)`, name: `'Uthman ibn 'Affan`, arabic: `عثمان بن عفان`, dates: `576 CE &ndash; 35 AH`, traits: `Modesty, Munificence`, role: `Bought the Well of Rumah for Madinah's public use, funded the Tabuk expedition, and standardized the Qur'anic text.` },
+      { id: 's4', cat: 'sahabah', catLabel: `4th Caliph & Cousin`, name: `'Ali ibn Abi Talib`, arabic: `علي بن أبي طالب`, dates: `c. 600 CE &ndash; 40 AH`, traits: `Bravery, Deep Knowledge, Eloquence`, role: `First youth to accept Islam; slept in the Prophet's bed on the night of Hijrah to return Makkan trusts; bore the banner at Khaybar.` },
+      { id: 's5', cat: 'sahabah', catLabel: `First Ambassador`, name: `Mus'ab ibn 'Umair`, arabic: `مصعب بن عمير`, dates: `d. 3 AH / 625 CE (Uhud)`, traits: `Tact, Sacrifice, Oratory`, role: `Gave up Makkan luxury; sent to Yathrib after 'Aqabah where his gentle teaching won the Aus and Khazraj chiefs.` },
+      { id: 's6', cat: 'sahabah', catLabel: `First Mu'adhdhin`, name: `Bilal ibn Rabah`, arabic: `بلال بن رباح`, dates: `d. c. 20 AH`, traits: `Steadfastness ("Ahad, Ahad"), Melodious Voice`, role: `Endured scorching torture under Umayyah bin Khalaf; freed by Abu Bakr; called the Adhan atop the Kaaba upon Makkah's Conquest.` },
+      { id: 's7', cat: 'sahabah', catLabel: `Beloved Adopted Son`, name: `Zaid ibn Harithah`, arabic: `زيد بن حارثة`, dates: `d. 8 AH / 629 CE (Mu'tah)`, traits: `Devotion, Military Command`, role: `Only Companion named explicitly in the Qur'an; accompanied the Prophet to Ta'if; martyred commanding at Mu'tah.` },
+      { id: 's8', cat: 'sahabah', catLabel: `Trustee of the Ummah`, name: `Abu 'Ubaidah ibn al-Jarrah`, arabic: `أبو عبيدة بن الجراح`, dates: `583 CE &ndash; 18 AH`, traits: `Trustworthiness, Humility`, role: `One of the Ten Promised Paradise; earned the title "Amin hadhihil-Ummah" and led key northern expeditions.` },
+      { id: 's9', cat: 'sahabah', catLabel: `Sword of Allah`, name: `Khalid ibn al-Walid`, arabic: `خالد بن الوليد`, dates: `585 CE &ndash; 21 AH`, traits: `Tactical Genius, Undefeated Commander`, role: `Embraced Islam after Hudaybiyah; orchestrated the miraculous withdrawal at Mu'tah and commanded flanks at Makkah.` },
+      { id: 's10', cat: 'sahabah', catLabel: `Seeker of Truth`, name: `Salman al-Farsi`, arabic: `سلمان الفارسي`, dates: `d. c. 36 AH`, traits: `Wisdom, Perseverance`, role: `Journeyed from Persia seeking the final Prophet; proposed digging the defensive Trench (Khandaq) in 5 AH.` },
+      { id: 's11', cat: 'sahabah', catLabel: `Orator of Abyssinia`, name: `Ja'far ibn Abi Talib`, arabic: `جعفر بن أبي طالب`, dates: `d. 8 AH / 629 CE (Mu'tah)`, traits: `Eloquence, Generosity to the Poor`, role: `Delivered the unforgettable speech before Negus quoting Surah Maryam; martyred at Mu'tah holding the standard.` },
+
+      // FRIENDS, ALLIES & DELEGATIONS (6)
+      { id: 'a1', cat: 'allies', catLabel: `Just King`, name: `Ashamah (An-Najashi / Negus)`, arabic: `النجاشي أصحمة`, dates: `d. 9 AH / 630 CE`, traits: `Justice, Hospitality, Sincerity`, role: `Christian King of Abyssinia who sheltered Muslim refugees, rejected Quraysh extradition bribes, and embraced Islam quietly.` },
+      { id: 'a2', cat: 'allies', catLabel: `Syrian Scholar`, name: `Monk Bahira (Sergius)`, arabic: `الراهب بحيرى`, dates: `c. 582 CE (Busra)`, traits: `Scriptural Insight`, role: `Recognized the signs of prophethood in 12-year-old Muhammad during a trade journey to Busra and warned Abu Talib to guard him.` },
+      { id: 'a3', cat: 'allies', catLabel: `Nineveh Worker`, name: `'Addas of Ta'if`, arabic: `عداس`, dates: `Year 10 of Prophethood (619 CE)`, traits: `Humility, Open Heart`, role: `Christian servant from Nineveh who brought grapes to the injured Prophet in Ta'if and kissed his head upon hearing of Prophet Yunus (AS).` },
+      { id: 'a4', cat: 'allies', catLabel: `Diplomatic Delegation`, name: `An-Najashi's Christian Envoys`, arabic: `وفد النجاشي`, dates: `Late Makkan Period`, traits: `Receptivity, Spiritual Tears`, role: `Delegation of pious scholars from Abyssinia who visited Makkah, heard the Qur'an recited, and recognized its truth (Qur'an 5:83).` },
+      { id: 'a5', cat: 'allies', catLabel: `Tribal Confederacy`, name: `Banu Khuza'ah Allies`, arabic: `بنو خزاعة`, dates: `6 AH &ndash; 8 AH`, traits: `Treaty Fidelity`, role: `Entered the Prophet's alliance under the Treaty of Hudaybiyah; Quraysh's attack on them triggered the Conquest of Makkah.` },
+      { id: 'a6', cat: 'allies', catLabel: `Makkan Scholar`, name: `Waraqah ibn Nawfal`, arabic: `ورقة بن نوفل`, dates: `d. c. 610 CE`, traits: `Biblical Knowledge, Candor`, role: `Khadijah's elder cousin who confirmed that the angel in Cave Hira was the same Namus (Jibril) sent to Musa (AS).` },
+
+      // ENEMIES & OPPONENTS (5)
+      { id: 'o1', cat: 'opponents', catLabel: `Makkan Ringleader`, name: `Abu Jahl ('Amr ibn Hisham)`, arabic: `أبو جهل عمرو بن هشام`, dates: `d. 2 AH / 624 CE (Badr)`, traits: `Pride, Bitter Obstinacy`, role: `Arch-opponents of Islam in Makkah; organized the boycott of Banu Hashim and led Quraysh to defeat at Badr.` },
+      { id: 'o2', cat: 'opponents', catLabel: `Quraysh Chiefs`, name: `'Utbah & Shaibah ibn Rabi'ah`, arabic: `عتبة وشيبة بن ربيعة`, dates: `d. 2 AH / 624 CE (Badr)`, traits: `Tribal Aristocracy`, role: `Offered wealth and kingship to stop the Prophet's call; later fell in the opening single combat at the Battle of Badr.` },
+      { id: 'o3', cat: 'opponents', catLabel: `Quraysh Persecutor`, name: `'Uqbah ibn Abi Mu'ait`, arabic: `عقبة بن أبي معيط`, dates: `d. 2 AH / 624 CE (Badr)`, traits: `Cruelty, Mockery`, role: `Infamously placed camel entrails on the Prophet's back while he prayed at the Kaaba; captured and executed after Badr.` },
+      { id: 'o4', cat: 'opponents', catLabel: `Slaveholder & Foe`, name: `Umayyah ibn Khalaf`, arabic: `أمية بن خلف`, dates: `d. 2 AH / 624 CE (Badr)`, traits: `Brutality, Materialism`, role: `Tortured Bilal bin Rabah on the burning Makkan sands; slain at Badr by the very man he once enslaved.` },
+      { id: 'o5', cat: 'opponents', catLabel: `Leader of Hypocrites`, name: `'Abdullah ibn Ubayy ibn Salul`, arabic: `عبد الله بن أبي بن سلول`, dates: `d. 9 AH / 631 CE`, traits: `Duplicity, Resentment`, role: `Lost expected kingship of Yathrib when the Prophet arrived; withdrew 300 men before Uhud and sowed discord in Madinah.` }
+    ];
+
+    // =========================================================================
+    // DATA: TIMELINE & EVENTS
+    // =========================================================================
+    const TIMELINE_DATA = [
+      { id: 't1', era: 'pre', date: `570/571 CE (Year of the Elephant)`, title: `Birth of the Prophet & Abraha's Defeat`, summary: `Abraha's elephant army marched on Makkah to destroy the Kaaba but was vanquished by flocks of birds (Surah Al-Fil). Fifty days later, Prophet Muhammad (peace be upon him) was born in Makkah on Monday, 12th Rabi' al-Awwal.`, detail: `Raised initially by his mother Aminah and wet-nurse Halimah as-Sa'diyyah in the desert of Banu Sa'd, he grew up free from idol worship. Orphaned of his mother at age 6 and grandfather 'Abdul-Muttalib at age 8, he entered the loving care of his uncle Abu Talib.` },
+      { id: 't2', era: 'pre', date: `595 CE &amp; 605 CE`, title: `Marriage to Khadijah &amp; Placing the Black Stone`, summary: `Known throughout Makkah as As-Sadiq Al-Amin (The Truthful, The Trustworthy), he managed Khadijah's Syrian trade caravan and married her at age 25. Ten years later, his ingenious arbitration prevented tribal bloodshed during the Kaaba's reconstruction.`, detail: `When Quraysh quarreled over who would set Al-Hajar al-Aswad (the Black Stone) in place, Muhammad spread his cloak, placed the stone upon it, and had every tribal chief hold an edge to lift it together before he set it with his own hands.` },
+      { id: 't3', era: 'makkah', date: `610 CE (Ramadan, 13 BH)`, title: `First Revelation in Cave Hira`, summary: `While meditating in Cave Hira atop Jabal An-Nour at age 40, Angel Jibril appeared and commanded him: "Read! In the name of your Lord who created." Trembling, he returned to Khadijah, who reassured him and took him to Waraqah bin Nawfal.`, detail: `Following a brief pause in revelation (Fatrat al-Wahy), Surah Al-Muddaththir inaugurated the active Prophetic mission. Early converts—Khadijah, 'Ali, Zaid, and Abu Bakr—formed the secret core at Dar al-Arqam.` },
+      { id: 't4', era: 'makkah', date: `613 &ndash; 619 CE (Years 4&ndash;10)`, title: `Open Proclamation, Abyssinian Migration &amp; Boycott`, summary: `After three years of quiet invitation, the Prophet mounted Mount Safa to warn Quraysh openly, sparking fierce persecution and two migrations to Abyssinia under King Negus. Quraysh then imposed a three-year social and economic boycott in Shi'b Abi Talib.`, detail: `Shortly after the boycott parchment was eaten by termites and lifted, both Abu Talib and Khadijah passed away in the Year of Sorrow ('Am al-Huzn). A harsh rejection in Ta'if was followed by the miraculous Night Journey and Ascension (Al-Isra' wal-Mi'raj), where the five daily prayers were prescribed.` },
+      { id: 't5', era: 'hijrah', date: `1 AH / September 622 CE`, title: `The Hijrah (Migration to Madinah)`, summary: `Following the Pledges of 'Aqabah with Yathrib's tribes, the Prophet and Abu Bakr slipped out of Makkah while 'Ali slept in his bed, hiding three days in Cave Thawr. Arriving in Quba, they built Islam's first mosque before entering Madinah.`, detail: `In Madinah, the Prophet established Masjid an-Nabawi, forged a historic Brotherhood (Mu'akhat) between Muhajirun and Ansar, and drafted the Constitution of Madinah—a pluralistic civic charter safeguarding Muslim, Jewish, and allied communities.` },
+      { id: 't6', era: 'madinah', date: `2 AH &ndash; 3 AH (624&ndash;625 CE)`, title: `Battles of Badr &amp; Uhud`, summary: `At Badr (17 Ramadan 2 AH), 313 ill-equipped believers achieved a decisive victory over 1,000 Quraysh warriors with angelic aid. A year later at Uhud (3 AH), archers left their post on Jabal al-Rumat, turning early victory into a stern test where Hamzah was martyred.`, detail: `Badr established Madinah as an undeniable regional force, while Uhud taught enduring discipline in obeying prophetic command. During this era, the Qiblah shifted from Jerusalem to Makkah at Masjid al-Qiblatayn.` },
+      { id: 't7', era: 'madinah', date: `5 AH &ndash; 6 AH (627&ndash;628 CE)`, title: `Battle of the Trench &amp; Treaty of Hudaybiyah`, summary: `When a 10,000-strong Confederate army besieged Madinah, Salman al-Farsi's trench strategy thwarted the invasion without a pitched battle. In 6 AH, the Treaty of Hudaybiyah secured a ten-year truce that Qur'anic revelation called "a clear victory."`, detail: `Peace freed Muslims to send letters to emperors—Heraclius, Khosrau, Muqawqis, and Negus—and allowed thousands in Arabia to examine Islam's message peacefully, doubling Muslim numbers within two years.` },
+      { id: 't8', era: 'conquest', date: `8 AH / Ramadan 630 CE`, title: `Conquest of Makkah &amp; Battle of Hunayn`, summary: `After Quraysh's allies violated the Hudaybiyah truce, the Prophet marched peacefully into Makkah with 10,000 Companions, cleansing the Kaaba of 360 idols and granting general amnesty. Weeks later, the coalition at Hunayn was overcome after initial surprise.`, detail: `Standing at the door of the Kaaba, the Prophet asked his former persecutors what they expected; he echoed Prophet Yusuf's words: "No blame upon you today; go, for you are free."` },
+      { id: 't9', era: 'conquest', date: `10 AH &ndash; 11 AH (March &ndash; June 632 CE)`, title: `Farewell Pilgrimage &amp; Final Days`, summary: `In Dhul-Hijjah 10 AH, the Prophet delivered his Farewell Sermon on Mount Arafat before over 100,000 Muslims, affirming human equality, women's rights, and the completion of Islam. Three months later, on 12 Rabi' al-Awwal 11 AH, he passed away in 'Aishah's chamber.`, detail: `Resting his head in 'Aishah's lap after leading final counsel and praying behind Abu Bakr, his last whispered words were "Ar-Rafiq al-A'la" (With the Supreme Companion). He was buried where he passed away beneath Masjid an-Nabawi.` }
+    ];
+
+    // =========================================================================
+    // DATA: CHARACTER & SHAMA'IL
+    // =========================================================================
+    const CHARACTER_DATA = [
+      { title: `Countenance &amp; Stature`, kicker: `Physical Appearance`, body: `Neither overly tall nor short, broad-shouldered with a luminous complexion tinged with rosy warmth. Companions likened his face to the full moon on a clear night, framed by thick, slightly wavy dark hair reaching his earlobes or shoulders.` },
+      { title: `Eyes, Gait &amp; Seal of Prophethood`, kicker: `Bearing &amp; Dignity`, body: `Wide, deep-black eyes with long lashes and a calm, contemplative gaze. He walked briskly and purposefully, as if descending a slope, and bore the raised Seal of Prophethood—the size of a pigeon's egg—between his shoulder blades.` },
+      { title: `Speech &amp; Gentle Humor`, kicker: `Mannerisms`, body: `He spoke concisely and deliberately so listeners could memorize every word, never uttering obscenity or harshness. He smiled frequently, laughed modestly without guffaws, and shared lighthearted, strictly truthful humor with family and children.` },
+      { title: `Simplicity &amp; Daily Habits`, kicker: `Household Life`, body: `Months passed without a cooking fire lit in his home, subsisting on dates and water. He mended his own sandals, patched his garments, served his family, slept on a woven palm mat, and rose nightly in prolonged prayer until his feet swelled.` },
+      { title: `Al-Amin (Trustworthiness &amp; Mercy)`, kicker: `Moral Virtues`, body: `Even bitter enemies entrusted their valuables to him for safekeeping. Mercy defined his leadership: he forbade harming non-combatants, trees, or animals, forgave Makkah's persecutors, and shortened prayers when hearing a child cry.` },
+      { title: `Courage &amp; Generosity`, kicker: `Heroic Equilibrium`, body: `'Ali testified that in the fiercest heat of battle at Badr and Hunayn, Companions sought shelter behind the Prophet himself. In giving, he surpassed the blowing wind—never turning away a petitioner while possessing anything to share.` }
+    ];
+
+    // =========================================================================
+    // DATA: MOSQUES (10)
+    // =========================================================================
+    const MOSQUES_DATA = [
+      { id: 'm1', city: 'Makkah', scene: 'haram', name: `Masjid al-Haram`, coords: `21.4225° N, 39.8262° E`, era: `Ancient Foundations / Kaaba`, desc: `The holiest sanctuary in Islam enclosing the Kaaba, Maqam Ibrahim, Hijr Isma'il, and Zamzam—the focal point of prayer (Qiblah) and Hajj.` },
+      { id: 'm2', city: 'Madinah', scene: 'nabawi', name: `Masjid an-Nabawi`, coords: `24.4672° N, 39.6112° E`, era: `1 AH / 622 CE`, desc: `Built by the Prophet and his Companions upon arrival in Madinah; houses Ar-Rawdah ash-Sharifah ("a garden from the gardens of Paradise") and the Green Dome.` },
+      { id: 'm3', city: 'Madinah', scene: 'quba', name: `Quba Mosque`, coords: `24.4392° N, 39.6173° E`, era: `1 AH / 622 CE`, desc: `First mosque founded in Islamic history when the Prophet paused at Quba during the Hijrah; praying two rak'ahs here equals the reward of an 'Umrah.` },
+      { id: 'm4', city: 'Madinah', scene: 'qiblatayn', name: `Masjid al-Qiblatayn`, coords: `24.4842° N, 39.5787° E`, era: `2 AH / 624 CE`, desc: `Mosque of the Two Qiblahs, where revelation descended mid-prayer commanding the congregation to turn from Jerusalem toward the Kaaba in Makkah.` },
+      { id: 'm5', city: 'Madinah', scene: 'dome', name: `Masjid al-Jumu'ah`, coords: `24.4488° N, 39.6143° E`, era: `1 AH / 622 CE`, desc: `Located in Wadi Ranuna between Quba and central Madinah, where the Prophet led the very first Friday (Jumu'ah) congregation prayer and sermon.` },
+      { id: 'm6', city: 'Madinah', scene: 'arch', name: `Masjid al-Ghamamah`, coords: `24.4661° N, 39.6067° E`, era: `Prophetic Era`, desc: `Open prayer ground near Masjid an-Nabawi where the Prophet led Eid prayers and prayed for rain (Istisqa'), shaded immediately by a cloud (Ghamamah).` },
+      { id: 'm7', city: 'Makkah', scene: 'arch', name: `Masjid al-Bay'ah (Mina)`, coords: `21.4184° N, 39.8781° E`, era: `12&ndash;13 BH (621&ndash;622 CE)`, desc: `Marks the sheltered valley of 'Aqabah in Mina where the Ansar of Yathrib secretly pledged allegiance and protection to the Prophet before the Hijrah.` },
+      { id: 'm8', city: 'Makkah', scene: 'dome', name: `Masjid al-Jinn`, coords: `21.4328° N, 39.8289° E`, era: `Makkan Period`, desc: `Located near Jannat al-Mu'alla where a delegation of Jinn listened to the Prophet's Qur'anic recitation and pledged faith (Surah Al-Jinn).` },
+      { id: 'm9', city: 'Makkah', scene: 'arch', name: `Masjid al-Khayf (Mina)`, coords: `21.4133° N, 39.8832° E`, era: `Prophetic Era`, desc: `Situated at the foot of Mina's southern slope; seventy prophets prayed within its precincts, and the Prophet camped nearby during the Farewell Hajj.` },
+      { id: 'm10', city: 'Madinah', scene: 'seven', name: `The Seven Mosques (Al-Masajid al-Sab'ah)`, coords: `24.4776° N, 39.5965° E`, era: `5 AH / 627 CE`, desc: `Cluster of historic prayer stations along the western edge of Mount Sila', marking the command posts of the Prophet, Abu Bakr, 'Umar, and Salman during the Battle of the Trench.` }
+    ];
+
+    // =========================================================================
+    // DATA: MOUNTAINS & WELLS (15)
+    // =========================================================================
+    const GEOGRAPHY_DATA = [
+      // 7 Mountains
+      { id: 'g1', type: 'Mountain', scene: 'hira', name: `Jabal An-Nour (Cave Hira)`, coords: `21.4575° N, 39.8597° E`, region: `Makkah`, desc: `Steep 642 m peak northeast of Makkah housing Cave Hira, where the Prophet spent nights in contemplation and received the first verses of the Qur'an.` },
+      { id: 'g2', type: 'Mountain', scene: 'thawr', name: `Mount Thawr (Cave Thawr)`, coords: `21.3775° N, 39.8497° E`, region: `South Makkah`, desc: `Rugged rocky summit south of Makkah where the Prophet and Abu Bakr took refuge for three nights during the Hijrah while Quraysh scouts stood outside.` },
+      { id: 'g3', type: 'Mountain', scene: 'uhud', name: `Mount Uhud`, coords: `24.5036° N, 39.6119° E`, region: `North Madinah`, desc: `7 km red-granite ridge north of Madinah of which the Prophet declared: "Uhud is a mountain that loves us and we love it." Site of the 3 AH battle.` },
+      { id: 'g4', type: 'Mountain', scene: 'rumat', name: `Jabal al-Rumat (Archers' Hill)`, coords: `24.5015° N, 39.6114° E`, region: `Uhud Plain`, desc: `Small rocky mound opposite Mount Uhud where 50 archers led by 'Abdullah bin Jubair were stationed to guard the Muslim rear flank.` },
+      { id: 'g5', type: 'Mountain', scene: 'badr', name: `Jabal al-Mala'ikah (Mount of Angels)`, coords: `23.7764° N, 38.7917° E`, region: `Badr`, desc: `Sandstone dune overlooking the Badr valley, associated in Seerah accounts with the descent of angelic reinforcements during the Ramadan 2 AH battle.` },
+      { id: 'g6', type: 'Mountain', scene: 'safa', name: `Mounts Safa &amp; Marwah`, coords: `21.4227° N, 39.8273° E`, region: `Masjid al-Haram`, desc: `Two historic hills between which Hajar ran seeking water for Isma'il (AS); from Mount Safa, the Prophet first proclaimed Islam publicly to Quraysh.` },
+      { id: 'g7', type: 'Mountain', scene: 'arafat', name: `Mount Arafat (Jabal al-Rahmah)`, coords: `21.3549° N, 39.9841° E`, region: `Arafat Plain`, desc: `Granite hill ~20 km east of Makkah where the Prophet delivered his Farewell Sermon on 9 Dhul-Hijjah 10 AH—the essential pinnacle of Hajj.` },
+
+      // 8 Wells
+      { id: 'w_1', type: 'Well', scene: 'zamzam', name: `Well of Zamzam`, coords: `21.4225° N, 39.8266° E`, region: `Makkah`, desc: `Miraculous spring revealed for Hajar and Isma'il (AS), later rediscovered by 'Abdul-Muttalib; flows continuously beside the Kaaba.` },
+      { id: 'w_2', type: 'Well', scene: 'well', name: `Bi'r Rumah (Well of 'Uthman)`, coords: `24.4922° N, 39.5856° E`, region: `Madinah`, desc: `Freshwater well purchased by 'Uthman ibn 'Affan for 35,000 dirhams as a perpetual charitable endowment (Waqf) providing free water to Madinah.` },
+      { id: 'w_3', type: 'Well', scene: 'well', name: `Bi'r Aris (Well of the Ring)`, coords: `24.4389° N, 39.6169° E`, region: `Quba, Madinah`, desc: `Historic well facing Quba Mosque where the Prophet sat with Abu Bakr, 'Umar, and 'Uthman, and where the Prophet's silver signet ring later fell during 'Uthman's caliphate.` },
+      { id: 'w_4', type: 'Well', scene: 'well', name: `Bi'r Ghars`, coords: `24.4436° N, 39.6272° E`, region: `Quba Road, Madinah`, desc: `Sweet-water well east of Quba favored by the Prophet, who requested to be washed with seven waterskins from Bi'r Ghars upon his passing.` },
+      { id: 'w_5', type: 'Well', scene: 'well', name: `Bi'r Ha (Abu Talhah's Garden)`, coords: `24.4706° N, 39.6114° E`, region: `North Masjid an-Nabawi`, desc: `Well within Abu Talhah's lush palm grove north of Masjid an-Nabawi, donated entirely in charity when Qur'an 3:92 ("Give from what you love") was revealed.` },
+      { id: 'w_6', type: 'Well', scene: 'badrwell', name: `Bi'r Badr (Wells of Badr)`, coords: `23.7735° N, 38.7903° E`, region: `Badr Valley`, desc: `Strategic desert wells at Badr; acting on Al-Hubab ibn al-Mundhir's advice, the Prophet encamped at the foremost well and built a cistern to control water.` },
+      { id: 'w_7', type: 'Well', scene: 'well', name: `Bi'r Suqya`, coords: `24.4581° N, 39.6022° E`, region: `Madinah`, desc: `Historic well near Al-Anbariyyah where the Prophet reviewed the Muslim army departing for Badr and invoked blessings for Madinah's sustenance.` },
+      { id: 'w_8', type: 'Well', scene: 'well', name: `Bi'r Bu'adah (Buda'ah)`, coords: `24.4728° N, 39.6041° E`, region: `Northwest Madinah`, desc: `Ancient Madinan well near Saqifah Bani Sa'idah cited in Prophetic jurisprudence regarding the purity of flowing and abundant water.` }
+    ];
+
+    // =========================================================================
+    // DATA: SAUDI VISITOR'S GUIDE (12 Sites — Famous vs Hidden Gems)
+    // =========================================================================
+    const GUIDE_DATA = [
+      { id: 'v1', city: 'Makkah', tier: 'Famous', scene: 'haram', name: `Masjid al-Haram &amp; Kaaba Precinct`, coords: `21.4225° N, 39.8262° E`, tip: `Enter in Ihram with calm reverence; observe Maqam Ibrahim, Safa-Marwah gallery, and Zamzam stations.` },
+      { id: 'v2', city: 'Madinah', tier: 'Famous', scene: 'nabawi', name: `Masjid an-Nabawi &amp; Ar-Rawdah`, coords: `24.4672° N, 39.6112° E`, tip: `Reserve Ar-Rawdah entry slots via the Nusuk portal ahead of arrival; visit early morning for tranquil prayer.` },
+      { id: 'v3', city: 'Makkah', tier: 'Famous', scene: 'hira', name: `Hira Cultural District &amp; Jabal An-Nour`, coords: `21.4575° N, 39.8597° E`, tip: `Modern exhibition center at the base offers climate-controlled Seerah exhibits; hike Cave Hira before dawn to avoid heat.` },
+      { id: 'v4', city: 'Madinah', tier: 'Famous', scene: 'uhud', name: `Uhud Battlefield &amp; Martyrs' Cemetery`, coords: `24.5025° N, 39.6116° E`, tip: `Ascend the gentle slope of Archers' Hill (Jabal al-Rumat) for a panoramic view of Mount Uhud and the martyrs' resting place.` },
+      { id: 'v5', city: 'Madinah', tier: 'Famous', scene: 'quba', name: `Quba Mosque &amp; Pedestrian Boulevard`, coords: `24.4392° N, 39.6173° E`, tip: `Walk the 3 km shaded Quba Avenue linking Masjid an-Nabawi to Quba Mosque, echoing the Prophet's Saturday visits.` },
+      { id: 'v6', city: 'Makkah', tier: 'Famous', scene: 'arafat', name: `Arafat Plain &amp; Jabal al-Rahmah`, coords: `21.3549° N, 39.9841° E`, tip: `Accessible outside Hajj season for quiet reflection on the Farewell Sermon overlooking Masjid Namirah.` },
+      { id: 'v7', city: 'Madinah', tier: 'Hidden Gem', scene: 'well', name: `Bi'r Ghars &amp; 'Aliya Oasis Gardens`, coords: `24.4436° N, 39.6272° E`, tip: `Quiet historical well restored near Quba—far fewer crowds than central sites, surrounded by heritage date palms.` },
+      { id: 'v8', city: 'Madinah', tier: 'Hidden Gem', scene: 'well', name: `Well of 'Uthman (Bi'r Rumah) Farm`, coords: `24.4922° N, 39.5856° E`, tip: `Still active as an agricultural endowment (Waqf) after 1,400 years along Wadi al-Aqiq; tranquil example of Islamic philanthropy.` },
+      { id: 'v9', city: 'Makkah', tier: 'Hidden Gem', scene: 'thawr', name: `Southern Ridge of Mount Thawr`, coords: `21.3775° N, 39.8497° E`, tip: `Steep 90-minute ascent rewarding prepared hikers with perspective on the rugged Hijrah escape path.` },
+      { id: 'v10', city: 'Badr &amp; Region', tier: 'Hidden Gem', scene: 'badr', name: `Al-Hudaybiyah (Al-Shumaysi) Mosque Ruins`, coords: `21.4410° N, 39.6050° E`, tip: `Located along the Old Makkah-Jeddah road; marks the exact site of the 6 AH Treaty of Hudaybiyah and Pledge of Ridwan.` },
+      { id: 'v11', city: 'Badr &amp; Region', tier: 'Hidden Gem', scene: 'badrwell', name: `Badr Valley &amp; Al-'Arish Mosque`, coords: `23.7764° N, 38.7917° E`, tip: `Two hours southwest of Madinah; visit Masjid al-'Arish where the Prophet's command shelter stood during the first battle.` },
+      { id: 'v12', city: 'Badr &amp; Region', tier: 'Hidden Gem', scene: 'arch', name: `Al-Koo' &amp; 'Addas Mosques in Ta'if`, coords: `21.2586° N, 40.4062° E`, tip: `Cool mountain valleys of Al-Muthnah preserving the orchard precinct where 'Addas met the Prophet in the Year of Sorrow.` }
+    ];
+
+    // =========================================================================
+    // DATA: MULTI-LEVEL QUIZ
+    // =========================================================================
+    const QUIZ_BANK = {
+      beginner: [
+        { q: `In which cave atop Jabal An-Nour did Prophet Muhammad (peace be upon him) receive the first Qur'anic revelation?`, opts: [`Cave Thawr`, `Cave Hira`, `Cave Uhud`, `Cave Safa`], ans: 1, exp: `Angel Jibril appeared in Cave Hira on Jabal An-Nour in Ramadan 610 CE with the first verses of Surah Al-'Alaq.` },
+        { q: `Which loyal Companion stayed with the Prophet inside Cave Thawr during the Hijrah to Madinah?`, opts: [`Abu Bakr as-Siddiq`, `'Umar ibn al-Khattab`, `'Uthman ibn 'Affan`, `Khalid bin al-Walid`], ans: 0, exp: `Abu Bakr accompanied the Prophet in Cave Thawr for three nights before traveling toward Quba and Madinah.` },
+        { q: `What was the first mosque built in Islamic history upon the Prophet's arrival near Madinah?`, opts: [`Masjid al-Qiblatayn`, `Masjid al-Haram`, `Quba Mosque`, `Masjid al-Khayf`], ans: 2, exp: `The Prophet laid the foundations of Quba Mosque in 1 AH / 622 CE before proceeding into central Madinah.` },
+        { q: `Who was the Prophet's first wife and the very first person to embrace Islam?`, opts: [`'Aishah bint Abi Bakr`, `Khadijah bint Khuwaylid`, `Fatimah az-Zahra`, `Umm Salamah`], ans: 1, exp: `Khadijah bint Khuwaylid believed immediately, comforted the Prophet, and supported the mission for 25 years.` },
+        { q: `How many years did the Prophet's mission last in total across Makkah and Madinah?`, opts: [`10 years`, `13 years`, `23 years`, `40 years`], ans: 2, exp: `He received revelation for 13 years in Makkah and 10 years in Madinah—23 years in total.` },
+        { q: `Which Companion served as the first Mu'adhdhin (caller to prayer) in Islam?`, opts: [`Bilal ibn Rabah`, `Salman al-Farsi`, `Mus'ab bin 'Umair`, `Zaid bin Harithah`], ans: 0, exp: `Bilal ibn Rabah called the Adhan in Madinah and atop the Kaaba at the Conquest of Makkah.` },
+        { q: `Which historic well in Makkah is located inside Masjid al-Haram beside the Kaaba?`, opts: [`Bi'r Rumah`, `Bi'r Ghars`, `Well of Zamzam`, `Bi'r Badr`], ans: 2, exp: `Zamzam sprang forth for Hajar and Isma'il (AS) and was later rediscovered by 'Abdul-Muttalib.` },
+        { q: `In which year of the Hijrah was the peaceful Conquest of Makkah achieved?`, opts: [`2 AH`, `5 AH`, `8 AH`, `10 AH`], ans: 2, exp: `In Ramadan 8 AH (630 CE), 10,000 Muslims entered Makkah peacefully and pardoned the city.` }
+      ],
+      deep: [
+        { q: `Which Companion bought Bi'r Rumah (the Well of Rumah) as a public charitable endowment (Waqf) for Madinah?`, opts: [`Abu Bakr as-Siddiq`, `'Uthman ibn 'Affan`, `'Abdur-Rahman bin 'Awf`, `Talhah bin 'Ubaidullah`], ans: 1, exp: `'Uthman ibn 'Affan purchased Bi'r Rumah for 35,000 dirhams so every resident of Madinah could draw water freely.` },
+        { q: `Who proposed digging the defensive trench (Khandaq) around Madinah during the Battle of the Confederates (5 AH)?`, opts: [`Sa'd bin Mu'adh`, `Al-Hubab bin al-Mundhir`, `Salman al-Farsi`, `Abu 'Ubaidah bin al-Jarrah`], ans: 2, exp: `Salman al-Farsi shared the Persian defensive tactic of excavating a trench across Madinah's exposed northern approach.` },
+        { q: `Which Mother of the Believers gave the strategic advice at Hudaybiyah that resolved the Companions' hesitation to exit Ihram?`, opts: [`Hafsah bint 'Umar`, `Umm Salamah`, `Zainab bint Jahsh`, `Juwairiyah bint al-Harith`], ans: 1, exp: `Umm Salamah advised the Prophet to silently sacrifice his camel and shave his head first, prompting everyone to follow immediately.` },
+        { q: `What was the pre-Islamic Arabian practice of inserting an extra lunar month to shift sacred months, abolished at the Farewell Pilgrimage?`, opts: [`Al-Mu'akhat`, `An-Nasi'`, `Al-Qalammas`, `Al-Hilf`], ans: 1, exp: `An-Nasi' (intercalation) manipulated the sacred calendar; Qur'an 9:37 and the Farewell Sermon permanently prohibited it.` },
+        { q: `In which year AH did Caliph 'Umar ibn al-Khattab institute the official Islamic Hijri calendar starting from 1 Muharram 1 AH?`, opts: [`11 AH`, `13 AH`, `17 AH`, `21 AH`], ans: 2, exp: `In 17 AH (638 CE), responding to Abu Musa al-Ash'ari's administrative inquiry, 'Umar anchored Year 1 to the Hijrah.` },
+        { q: `Which Makkan tribe allied with the Prophet at Hudaybiyah, whose attack by Banu Bakr later triggered the Conquest of Makkah?`, opts: [`Banu Khuza'ah`, `Banu Thaqif`, `Banu Hawazin`, `Banu Hanifah`], ans: 0, exp: `Banu Khuza'ah entered the Prophet's covenant; Quraysh's covert support for Banu Bakr against them broke the truce.` },
+        { q: `Which mosque marks the valley where the Prophet led the very first Friday (Jumu'ah) congregation prayer?`, opts: [`Masjid al-Ghamamah`, `Masjid al-Jumu'ah`, `Masjid al-Khayf`, `Masjid al-Bay'ah`], ans: 1, exp: `Located in Wadi Ranuna between Quba and Madinah, Masjid al-Jumu'ah commemorates the first Friday prayer led on 1 AH.` },
+        { q: `What was the name of the Christian worker in Ta'if who kissed the Prophet's head upon hearing him mention Prophet Yunus (AS) of Nineveh?`, opts: [`Bahira`, `Waraqah`, `'Addas`, `Ashamah`], ans: 2, exp: `'Addas from Nineveh served grapes to the Prophet in the garden of 'Utbah and Shaibah after the rejection at Ta'if.` },
+        { q: `Which Companion became known as "Amin hadhihil-Ummah" (The Trustee of this Nation)?`, opts: [`Abu 'Ubaidah ibn al-Jarrah`, `Mu'adh bin Jabal`, `Zaid bin Harithah`, `Sa'd bin Abi Waqqas`], ans: 0, exp: `When Najran's delegation requested a trustworthy judge, the Prophet sent Abu 'Ubaidah with that enduring title.` },
+        { q: `From which Madinan well did the Prophet request to be washed with seven waterskins upon his passing?`, opts: [`Bi'r Aris`, `Bi'r Ha`, `Bi'r Ghars`, `Bi'r Bu'adah`], ans: 2, exp: `The Prophet favored the sweet water of Bi'r Ghars east of Quba and asked to be washed from it in his final illness.` }
+      ]
+    };
+
+    // =========================================================================
+    // PROCEDURAL ARCHITECTURAL & LANDSCAPE VISUAL GENERATOR (CSP-SAFE SVG)
+    // =========================================================================
+    function buildSceneSVG(sceneType) {
+      const sky = `<defs>
+        <linearGradient id="skyGrad-${sceneType}" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="var(--sky-top)"/>
+          <stop offset="100%" stop-color="var(--sky-bot)"/>
+        </linearGradient>
+      </defs>
+      <rect width="400" height="200" fill="url(#skyGrad-${sceneType})"/>
+      <circle cx="330" cy="46" r="24" fill="var(--sun-glow)" opacity="0.55"/>`;
+
+      if (sceneType === 'haram') {
+        return `<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sky}
+          <rect x="0" y="130" width="400" height="70" fill="var(--stone-light)"/>
+          <path d="M0 130 L400 130 L400 105 L360 105 L360 120 L330 120 L330 105 L70 105 L70 120 L40 120 L40 105 L0 105 Z" fill="var(--stone-mid)"/>
+          <!-- Twin Minarets -->
+          <rect x="65" y="42" width="14" height="88" fill="var(--stone-light)" stroke="var(--stone-dark)" stroke-width="1"/>
+          <polygon points="65,42 72,22 79,42" fill="var(--gold-leaf)"/>
+          <rect x="321" y="42" width="14" height="88" fill="var(--stone-light)" stroke="var(--stone-dark)" stroke-width="1"/>
+          <polygon points="321,42 328,22 335,42" fill="var(--gold-leaf)"/>
+          <!-- Kaaba -->
+          <rect x="165" y="88" width="70" height="72" rx="2" fill="var(--kaaba-black)"/>
+          <rect x="165" y="102" width="70" height="8" fill="var(--gold-leaf)"/>
+          <rect x="208" y="122" width="12" height="24" fill="var(--gold-leaf)" opacity="0.85"/>
+          <path d="M135 162 Q200 176 265 162" fill="none" stroke="var(--stone-dark)" stroke-width="1.5" stroke-dasharray="4 4"/>
+        </svg>`;
+      }
+      if (sceneType === 'nabawi') {
+        return `<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sky}
+          <rect x="0" y="142" width="400" height="58" fill="var(--stone-light)"/>
+          <!-- Colonnade -->
+          <rect x="35" y="104" width="330" height="42" fill="var(--stone-mid)"/>
+          <path d="M48 146 V120 Q58 108 68 120 V146 M82 146 V120 Q92 108 102 120 V146 M116 146 V120 Q126 108 136 120 V146 M264 146 V120 Q274 108 284 120 V146 M298 146 V120 Q308 108 318 120 V146 M332 146 V120 Q342 108 352 120 V146" fill="var(--stone-dark)" opacity="0.45"/>
+          <!-- Green Dome -->
+          <path d="M158 108 C158 62 242 62 242 108 Z" fill="var(--dome-green)"/>
+          <path d="M196 64 L200 50 L204 64 Z" fill="var(--gold-leaf)"/>
+          <rect x="150" y="108" width="100" height="38" fill="var(--stone-light)" stroke="var(--stone-dark)" stroke-width="1"/>
+          <!-- Minarets -->
+          <rect x="85" y="34" width="12" height="74" fill="var(--stone-light)" stroke="var(--stone-dark)" stroke-width="1"/>
+          <polygon points="85,34 91,16 97,34" fill="var(--gold-leaf)"/>
+          <rect x="303" y="34" width="12" height="74" fill="var(--stone-light)" stroke="var(--stone-dark)" stroke-width="1"/>
+          <polygon points="303,34 309,16 315,34" fill="var(--gold-leaf)"/>
+        </svg>`;
+      }
+      if (sceneType === 'quba' || sceneType === 'qiblatayn' || sceneType === 'dome' || sceneType === 'seven') {
+        const domes = sceneType === 'seven'
+          ? `<path d="M90 120 C90 95 130 95 130 120 Z" fill="var(--stone-light)" stroke="var(--stone-dark)"/><path d="M175 112 C175 80 225 80 225 112 Z" fill="var(--dome-green)"/><path d="M270 120 C270 95 310 95 310 120 Z" fill="var(--stone-light)" stroke="var(--stone-dark)"/>`
+          : `<path d="M155 112 C155 72 245 72 245 112 Z" fill="var(--stone-light)" stroke="var(--stone-dark)" stroke-width="1.2"/>
+             <path d="M198 76 L200 62 L202 76 Z" fill="var(--gold-leaf)"/>`;
+        return `<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sky}
+          <rect x="0" y="148" width="400" height="52" fill="var(--stone-mid)"/>
+          <rect x="75" y="112" width="250" height="44" fill="var(--stone-light)" stroke="var(--stone-dark)" stroke-width="1"/>
+          ${domes}
+          <rect x="100" y="42" width="13" height="76" fill="var(--stone-light)" stroke="var(--stone-dark)"/>
+          <polygon points="100,42 106.5,24 113,42" fill="var(--gold-leaf)"/>
+          <rect x="287" y="42" width="13" height="76" fill="var(--stone-light)" stroke="var(--stone-dark)"/>
+          <polygon points="287,42 293.5,24 300,42" fill="var(--gold-leaf)"/>
+          <path d="M180 156 V132 Q200 116 220 132 V156 Z" fill="var(--dome-dark)"/>
+        </svg>`;
+      }
+      if (sceneType === 'arch') {
+        return `<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sky}
+          <path d="M0 140 Q120 110 220 138 T400 130 V200 H0 Z" fill="var(--stone-mid)"/>
+          <rect x="85" y="96" width="230" height="56" rx="4" fill="var(--stone-light)" stroke="var(--stone-dark)"/>
+          <path d="M105 152 V122 Q125 104 145 122 V152 M165 152 V122 Q185 104 205 122 V152 M225 152 V122 Q245 104 265 122 V152" fill="var(--stone-dark)" opacity="0.55"/>
+          <path d="M175 96 C175 74 225 74 225 96 Z" fill="var(--gold-leaf)" opacity="0.85"/>
+        </svg>`;
+      }
+      if (sceneType === 'zamzam' || sceneType === 'well' || sceneType === 'badrwell') {
+        return `<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sky}
+          <path d="M0 145 Q180 132 400 148 V200 H0 Z" fill="var(--stone-mid)"/>
+          <!-- Stone Well Head & Oasis Palms -->
+          <path d="M72 150 Q78 100 66 72" stroke="var(--stone-dark)" stroke-width="5" fill="none"/>
+          <path d="M66 72 Q40 62 28 80 M66 72 Q92 60 105 78 M66 72 Q68 48 84 44" stroke="var(--dome-green)" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="200" cy="140" rx="58" ry="16" fill="var(--water-tone)" stroke="var(--stone-light)" stroke-width="4"/>
+          <rect x="142" y="140" width="116" height="36" fill="var(--stone-light)" stroke="var(--stone-dark)" stroke-width="1.5"/>
+          <path d="M142 158 H258 M170 140 V176 M200 140 V176 M230 140 V176" stroke="var(--stone-dark)" stroke-width="1" opacity="0.6"/>
+          <path d="M156 140 V92 H244 V140" fill="none" stroke="var(--gold-leaf)" stroke-width="2.5"/>
+        </svg>`;
+      }
+      // Mountains (hira, thawr, uhud, rumat, badr, safa, arafat)
+      const peakHighlight = sceneType === 'arafat'
+        ? `<rect x="197" y="42" width="6" height="26" fill="var(--stone-light)" stroke="var(--stone-dark)"/>`
+        : sceneType === 'hira' || sceneType === 'thawr'
+        ? `<ellipse cx="212" cy="96" rx="14" ry="10" fill="var(--kaaba-black)" opacity="0.75"/>`
+        : ``;
+      return `<svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${sky}
+        <polygon points="0,165 95,92 175,148 250,74 335,134 400,104 400,200 0,200" fill="var(--stone-mid)"/>
+        <polygon points="105,172 205,54 315,172" fill="var(--stone-dark)"/>
+        <polygon points="205,54 248,108 195,126 170,96" fill="var(--stone-light)" opacity="0.35"/>
+        ${peakHighlight}
+        <path d="M0 165 Q200 152 400 168 V200 H0 Z" fill="var(--stone-light)" opacity="0.65"/>
+      </svg>`;
+    }
+
+    // =========================================================================
+    // NAVIGATION, THEME & COLLAPSIBLE SIDEBAR
+    // =========================================================================
+    const SECTION_TITLES = {
+      overview: `Overview &amp; Prophetic Chronology`,
+      people: `People &amp; Relationships Archive`,
+      timeline: `Interactive Seerah Timeline &amp; Events`,
+      character: `Physical Description &amp; Noble Character`,
+      mosques: `Sacred Architecture: Mosques Directory`,
+      geography: `Sacred Geography: Mountains &amp; Historic Wells`,
+      calendar: `Calendar Origins: From Nasi' to the Hijri Era`,
+      guide: `Saudi Arabia Seerah Visitor's Guide`,
+      quiz: `Multi-Level Knowledge Quiz`
+    };
+
+    function navigateTo(sectionId) {
+      appState.activeSection = sectionId;
+      document.querySelectorAll('.museum-section').forEach(sec => sec.classList.remove('is-visible'));
+      const target = document.getElementById('sec-' + sectionId);
+      if (target) target.classList.add('is-visible');
+
+      document.querySelectorAll('.nav-item').forEach(btn => {
+        btn.classList.toggle('is-active', btn.dataset.section === sectionId);
+      });
+
+      const titleEl = document.getElementById('current-view-title');
+      if (titleEl && SECTION_TITLES[sectionId]) {
+        titleEl.innerHTML = SECTION_TITLES[sectionId];
+      }
+      toggleMobileSidebar(false);
+      saveAppState();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleSidebarCollapse() {
+      appState.sidebarCollapsed = !appState.sidebarCollapsed;
+      applySidebarState();
+      saveAppState();
+    }
+
+    function applySidebarState() {
+      const shell = document.getElementById('app-shell');
+      const label = document.getElementById('collapse-label');
+      const icon = document.getElementById('collapse-icon');
+      if (!shell) return;
+      shell.classList.toggle('is-collapsed', !!appState.sidebarCollapsed);
+      if (label) label.textContent = appState.sidebarCollapsed ? 'Expand' : 'Collapse Rail';
+      if (icon) {
+        icon.setAttribute('data-lucide', appState.sidebarCollapsed ? 'panel-left-open' : 'panel-left-close');
+        if (window.lucide) window.lucide.createIcons();
+      }
+    }
+
+    function toggleMobileSidebar(open) {
+      const sidebar = document.getElementById('sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      if (sidebar) sidebar.classList.toggle('is-mobile-open', !!open);
+      if (backdrop) backdrop.classList.toggle('is-visible', !!open);
+    }
+
+    function toggleTheme() {
+      appState.theme = appState.theme === 'light' ? 'dark' : 'light';
+      applyTheme();
+      saveAppState();
+    }
+
+    function applyTheme() {
+      document.documentElement.setAttribute('data-theme', appState.theme);
+      const label = document.getElementById('theme-label');
+      const icon = document.getElementById('theme-icon');
+      if (label) {
+        label.textContent = appState.theme === 'dark' ? 'Ivory Light Mode' : 'Midnight-Emerald Mode';
+      }
+      if (icon) {
+        icon.setAttribute('data-lucide', appState.theme === 'dark' ? 'sun' : 'moon');
+        if (window.lucide) window.lucide.createIcons();
+      }
+      renderOverviewChart();
+    }
+
+    function toggleBookmark(itemId) {
+      const idx = appState.savedIds.indexOf(itemId);
+      if (idx === -1) appState.savedIds.push(itemId);
+      else appState.savedIds.splice(idx, 1);
+      updateSavedPill();
+      renderMosques();
+      renderGeography();
+      renderGuide();
+      saveAppState();
+    }
+
+    function updateSavedPill() {
+      const el = document.getElementById('saved-count-text');
+      if (el) el.textContent = `${appState.savedIds.length} Saved`;
+    }
+
+    // =========================================================================
+    // RENDERERS
+    // =========================================================================
+    function renderOverviewChart() {
+      const canvas = document.getElementById('seerahPhaseChart');
+      if (!canvas || typeof Chart === 'undefined') return;
+      const styles = getComputedStyle(document.documentElement);
+      const textColor = styles.getPropertyValue('--on-surface').trim();
+      const gridColor = styles.getPropertyValue('--outline-variant').trim();
+      const c1 = styles.getPropertyValue('--data-3').trim();
+      const c2 = styles.getPropertyValue('--data-1').trim();
+      const c3 = styles.getPropertyValue('--data-2').trim();
+
+      if (seerahChartInstance) seerahChartInstance.destroy();
+      seerahChartInstance = new Chart(canvas, {
+        type: 'bar',
+        data: {
+          labels: [`Before Prophethood\n(571–610 CE)`, `Makkan Revelation\n(610–622 CE)`, `Madinan State\n(622–632 CE)`],
+          datasets: [{
+            label: `Duration (Years)`,
+            data: [40, 13, 10],
+            backgroundColor: [c1, c2, c3],
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: { enabled: true }
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              max: 45,
+              ticks: { color: textColor },
+              grid: { color: gridColor }
+            },
+            x: {
+              ticks: { color: textColor },
+              grid: { display: false }
+            }
+          }
+        }
+      });
+    }
+
+    function setPeopleCategory(cat, btn) {
+      currentPeopleCat = cat;
+      document.querySelectorAll('#people-filters .filter-pill').forEach(p => p.classList.remove('is-active'));
+      if (btn) btn.classList.add('is-active');
+      renderPeople();
+    }
+
+    function toggleFlipCard(cardEl) {
+      if (cardEl) cardEl.classList.toggle('is-flipped');
+    }
+
+    function renderPeople() {
+      const grid = document.getElementById('people-grid');
+      const countBar = document.getElementById('people-count-bar');
+      const searchEl = document.getElementById('people-search');
+      if (!grid) return;
+      const q = (searchEl ? searchEl.value : '').trim().toLowerCase();
+
+      const filtered = PEOPLE_DATA.filter(p => {
+        const catOk = currentPeopleCat === 'all' || p.cat === currentPeopleCat;
+        const text = `${p.name} ${p.catLabel} ${p.traits} ${p.role} ${p.dates}`.toLowerCase();
+        return catOk && (!q || text.includes(q));
+      });
+
+      if (countBar) countBar.textContent = `SHOWING ${filtered.length} OF ${PEOPLE_DATA.length} HISTORICAL PROFILES — CLICK ANY CARD TO FLIP`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `<div class="panel">No profiles match your search. Clear the search box or select "All" to view all 47 Seerah figures.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => {
+        const isOpponent = p.cat === 'opponents' || p.id === 'f5';
+        return `<div class="flip-card" tabindex="0" role="button" aria-label="Flip card for ${p.name}" onclick="toggleFlipCard(this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleFlipCard(this);}">
+          <div class="flip-card-inner">
+            <div class="flip-face">
+              <div>
+                <div class="person-head">
+                  <span class="role-badge ${isOpponent ? 'is-warn' : ''}">${p.catLabel}</span>
+                  <span class="person-arabic">${p.arabic}</span>
+                </div>
+                <h3 class="person-name">${p.name}</h3>
+                <p style="font-family:var(--font-label); font-size:0.75rem; color:var(--secondary); margin:4px 0 8px 0;">${p.dates}</p>
+                <p class="person-summary"><strong>Key Traits:</strong> ${p.traits}</p>
+              </div>
+              <div class="flip-hint">
+                <span>FRONT &bull; IDENTITY</span>
+                <span>Flip for Seerah Role &rarr;</span>
+              </div>
+            </div>
+            <div class="flip-face flip-back">
+              <div>
+                <span class="role-badge ${isOpponent ? 'is-warn' : ''}">Role in The Sealed Nectar</span>
+                <h3 class="person-name">${p.name}</h3>
+                <p class="person-summary" style="margin-top:8px; color:var(--on-surface);">${p.role}</p>
+              </div>
+              <div class="flip-hint">
+                <span>BACK &bull; MEMORIZATION</span>
+                <span>&larr; Flip Back</span>
+              </div>
+            </div>
+          </div>
+        </div>`;
+      }).join('');
+    }
+
+    function setTimelineEra(era, btn) {
+      currentTimelineEra = era;
+      document.querySelectorAll('#timeline-filters .filter-pill').forEach(p => p.classList.remove('is-active'));
+      if (btn) btn.classList.add('is-active');
+      renderTimeline();
+    }
+
+    function toggleNarrative(id, btn) {
+      const panel = document.getElementById('narr-' + id);
+      if (!panel) return;
+      const open = panel.classList.toggle('is-open');
+      if (btn) btn.textContent = open ? 'Collapse Narrative' : 'Expand Narrative';
+    }
+
+    function renderTimeline() {
+      const container = document.getElementById('timeline-container');
+      const searchEl = document.getElementById('timeline-search');
+      if (!container) return;
+      const q = (searchEl ? searchEl.value : '').trim().toLowerCase();
+
+      const filtered = TIMELINE_DATA.filter(t => {
+        const eraOk = currentTimelineEra === 'all' || t.era === currentTimelineEra;
+        const text = `${t.title} ${t.date} ${t.summary} ${t.detail}`.toLowerCase();
+        return eraOk && (!q || text.includes(q));
+      });
+
+      if (filtered.length === 0) {
+        container.innerHTML = `<div class="panel">No timeline events matched your filter.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(t => `
+        <article class="timeline-card">
+          <div class="timeline-top">
+            <span class="date-tag">${t.date}</span>
+            <span class="role-badge">${t.era.toUpperCase()}</span>
+          </div>
+          <h3 style="margin:0 0 6px 0; font-family:var(--font-headline); font-size:1.15rem;">${t.title}</h3>
+          <p style="margin:0; color:var(--on-surface-variant); font-size:0.9375rem;">${t.summary}</p>
+          <button class="accordion-btn" onclick="toggleNarrative('${t.id}', this)">Expand Narrative</button>
+          <div class="accordion-panel" id="narr-${t.id}">${t.detail}</div>
+        </article>
+      `).join('');
+    }
+
+    function renderCharacter() {
+      const grid = document.getElementById('character-grid');
+      if (!grid) return;
+      grid.innerHTML = CHARACTER_DATA.map(c => `
+        <article class="panel">
+          <span class="section-kicker">${c.kicker}</span>
+          <h3 style="margin:4px 0 8px 0; font-family:var(--font-headline);">${c.title}</h3>
+          <p style="margin:0; color:var(--on-surface-variant); font-size:0.9375rem;">${c.body}</p>
+        </article>
+      `).join('');
+    }
+
+    function setMosqueCity(city, btn) {
+      currentMosqueCity = city;
+      const bar = btn ? btn.parentElement : null;
+      if (bar) bar.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('is-active'));
+      if (btn) btn.classList.add('is-active');
+      renderMosques();
+    }
+
+    function renderMosques() {
+      const grid = document.getElementById('mosques-grid');
+      const searchEl = document.getElementById('mosque-search');
+      if (!grid) return;
+      const q = (searchEl ? searchEl.value : '').trim().toLowerCase();
+
+      const filtered = MOSQUES_DATA.filter(m => {
+        const cityOk = currentMosqueCity === 'all' || m.city === currentMosqueCity;
+        const text = `${m.name} ${m.city} ${m.desc}`.toLowerCase();
+        return cityOk && (!q || text.includes(q));
+      });
+
+      grid.innerHTML = filtered.map(m => {
+        const saved = appState.savedIds.includes(m.id);
+        return `<article class="visual-card">
+          <div class="visual-scene">
+            ${buildSceneSVG(m.scene)}
+            <span class="scene-chip">${m.city} &bull; ${m.era}</span>
+            <span class="scene-coords">${m.coords}</span>
+          </div>
+          <div class="visual-body">
+            <div class="visual-title-row">
+              <h3 class="visual-title">${m.name}</h3>
+              <button class="bookmark-btn ${saved ? 'is-saved' : ''}" onclick="toggleBookmark('${m.id}')" aria-label="Bookmark ${m.name}">
+                <i data-lucide="bookmark" style="width:16px;height:16px;" aria-hidden="true"></i>
+              </button>
+            </div>
+            <p style="margin:0; font-size:0.875rem; color:var(--on-surface-variant);">${m.desc}</p>
+          </div>
+        </article>`;
+      }).join('');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function setGeoType(type, btn) {
+      currentGeoType = type;
+      const bar = btn ? btn.parentElement : null;
+      if (bar) bar.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('is-active'));
+      if (btn) btn.classList.add('is-active');
+      renderGeography();
+    }
+
+    function renderGeography() {
+      const grid = document.getElementById('geography-grid');
+      const searchEl = document.getElementById('geo-search');
+      if (!grid) return;
+      const q = (searchEl ? searchEl.value : '').trim().toLowerCase();
+
+      const filtered = GEOGRAPHY_DATA.filter(g => {
+        const typeOk = currentGeoType === 'all' || g.type === currentGeoType;
+        const text = `${g.name} ${g.region} ${g.desc}`.toLowerCase();
+        return typeOk && (!q || text.includes(q));
+      });
+
+      grid.innerHTML = filtered.map(g => {
+        const saved = appState.savedIds.includes(g.id);
+        return `<article class="visual-card">
+          <div class="visual-scene">
+            ${buildSceneSVG(g.scene)}
+            <span class="scene-chip">${g.type} &bull; ${g.region}</span>
+            <span class="scene-coords">${g.coords}</span>
+          </div>
+          <div class="visual-body">
+            <div class="visual-title-row">
+              <h3 class="visual-title">${g.name}</h3>
+              <button class="bookmark-btn ${saved ? 'is-saved' : ''}" onclick="toggleBookmark('${g.id}')" aria-label="Bookmark ${g.name}">
+                <i data-lucide="bookmark" style="width:16px;height:16px;" aria-hidden="true"></i>
+              </button>
+            </div>
+            <p style="margin:0; font-size:0.875rem; color:var(--on-surface-variant);">${g.desc}</p>
+          </div>
+        </article>`;
+      }).join('');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function setGuideTier(tier, btn) {
+      currentGuideTier = tier;
+      const bar = btn ? btn.parentElement : null;
+      if (bar) bar.querySelectorAll('.filter-pill').forEach(p => p.classList.remove('is-active'));
+      if (btn) btn.classList.add('is-active');
+      renderGuide();
+    }
+
+    function renderGuide() {
+      const grid = document.getElementById('guide-grid');
+      const cityEl = document.getElementById('guide-city');
+      if (!grid) return;
+      const city = cityEl ? cityEl.value : 'all';
+
+      const filtered = GUIDE_DATA.filter(v => {
+        const tierOk = currentGuideTier === 'all' || v.tier === currentGuideTier;
+        const cityOk = city === 'all' || v.city === city;
+        return tierOk && cityOk;
+      });
+
+      grid.innerHTML = filtered.map(v => {
+        const saved = appState.savedIds.includes(v.id);
+        return `<article class="visual-card">
+          <div class="visual-scene">
+            ${buildSceneSVG(v.scene)}
+            <span class="scene-chip">${v.tier} &bull; ${v.city}</span>
+            <span class="scene-coords">${v.coords}</span>
+          </div>
+          <div class="visual-body">
+            <div class="visual-title-row">
+              <h3 class="visual-title">${v.name}</h3>
+              <button class="bookmark-btn ${saved ? 'is-saved' : ''}" onclick="toggleBookmark('${v.id}')" aria-label="Bookmark ${v.name}">
+                <i data-lucide="bookmark" style="width:16px;height:16px;" aria-hidden="true"></i>
+              </button>
+            </div>
+            <p style="margin:0; font-size:0.875rem; color:var(--on-surface-variant);"><strong>Visitor Note:</strong> ${v.tip}</p>
+          </div>
+        </article>`;
+      }).join('');
+      if (window.lucide) window.lucide.createIcons();
+    }
+
+    function updateEpochDisplay(val) {
+      const yr = Number(val);
+      const ceEl = document.getElementById('epoch-ce');
+      const ahEl = document.getElementById('epoch-ah');
+      const msEl = document.getElementById('epoch-milestone');
+      if (ceEl) ceEl.textContent = `${yr} CE`;
+      if (ahEl) {
+        if (yr < 622) ahEl.textContent = `${622 - yr} BH (Pre-Hijrah)`;
+        else ahEl.textContent = `${yr - 621} AH`;
+      }
+      if (msEl) {
+        let msg = `Year ${yr} CE in the Makkan or Madinan chronology.`;
+        if (yr === 571) msg = `571 CE ('Am al-Fil): Birth of Prophet Muhammad (peace be upon him) 50 days after Abraha's defeat.`;
+        else if (yr < 595) msg = `${yr} CE: Childhood under 'Abdul-Muttalib and Abu Talib; youth trade journeys to Syria.`;
+        else if (yr === 595) msg = `595 CE: Marriage to Khadijah bint Khuwaylid; known throughout Makkah as Al-Amin.`;
+        else if (yr < 610) msg = `${yr} CE: Arbitration of the Black Stone (605 CE) and contemplative retreats to Cave Hira.`;
+        else if (yr === 610) msg = `610 CE (13 BH): First Qur'anic Revelation in Cave Hira atop Jabal An-Nour.`;
+        else if (yr < 619) msg = `${yr} CE: Open Call from Mount Safa, migration to Abyssinia under Negus, and the Boycott of Banu Hashim.`;
+        else if (yr === 619) msg = `619 CE (3 BH): Year of Sorrow ('Am al-Huzn), journey to Ta'if, and Al-Isra' wal-Mi'raj.`;
+        else if (yr < 622) msg = `${yr} CE: Pledges of 'Aqabah with the Ansar of Yathrib preparing the sanctuary in Madinah.`;
+        else if (yr === 622) msg = `622 CE (1 AH): The Hijrah to Madinah; Quba Mosque &amp; Masjid an-Nabawi established.`;
+        else if (yr === 624) msg = `624 CE (2 AH): Victory at Badr and shift of the Qiblah toward Makkah.`;
+        else if (yr === 625) msg = `625 CE (3 AH): Battle of Uhud; enduring lessons in discipline on Archers' Hill.`;
+        else if (yr === 627) msg = `627 CE (5 AH): Battle of the Trench (Khandaq) inspired by Salman al-Farsi.`;
+        else if (yr === 628) msg = `628 CE (6 AH): Treaty of Hudaybiyah and royal letters sent to regional emperors.`;
+        else if (yr === 630) msg = `630 CE (8 AH): Peaceful Conquest of Makkah &amp; Battle of Hunayn.`;
+        else if (yr === 632) msg = `632 CE (10&ndash;11 AH): Farewell Pilgrimage abolishing An-Nasi', followed by the Prophet's passing in Rabi' al-Awwal 11 AH.`;
+        else msg = `${yr} CE: Consolidation of Madinah's covenant and expansion of the Islamic message across Arabia.`;
+        msEl.innerHTML = msg;
+      }
+    }
+
+    // =========================================================================
+    // QUIZ ENGINE
+    // =========================================================================
+    function startQuiz(mode) {
+      quizMode = mode;
+      quizIdx = 0;
+      quizScore = 0;
+      quizAnswered = false;
+      const b1 = document.getElementById('quiz-mode-beginner');
+      const b2 = document.getElementById('quiz-mode-deep');
+      if (b1) b1.classList.toggle('is-active', mode === 'beginner');
+      if (b2) b2.classList.toggle('is-active', mode === 'deep');
+      renderQuizQuestion();
+    }
+
+    function renderQuizQuestion() {
+      const stage = document.getElementById('quiz-stage');
+      const fb = document.getElementById('quiz-feedback');
+      const prog = document.getElementById('quiz-progress-badge');
+      const sc = document.getElementById('quiz-score-badge');
+      if (!stage) return;
+      if (fb) fb.innerHTML = '';
+      const questions = QUIZ_BANK[quizMode];
+
+      if (quizIdx >= questions.length) {
+        const pct = Math.round((quizScore / questions.length) * 100);
+        if (!appState.quizBest[quizMode] || pct > appState.quizBest[quizMode]) {
+          appState.quizBest[quizMode] = pct;
+          saveAppState();
+          updateQuizStatusOverview();
+        }
+        if (prog) prog.textContent = `Completed`;
+        if (sc) sc.textContent = `Final: ${quizScore}/${questions.length} (${pct}%)`;
+        stage.innerHTML = `
+          <div style="text-align:center; padding:var(--space-lg) 0;">
+            <span class="role-badge">Assessment Complete</span>
+            <h2 style="font-family:var(--font-headline); font-size:2rem; margin:12px 0 8px 0;">${quizScore} / ${questions.length} Correct (${pct}%)</h2>
+            <p style="color:var(--on-surface-variant); max-width:54ch; margin:0 auto var(--space-lg) auto;">
+              ${pct >= 80 ? 'Exceptional mastery of Ar-Raheeq Al-Makhtum!' : 'Great effort! Explore the People Flip-Cards and Timeline to strengthen every milestone.'}
+            </p>
+            <button class="btn-primary" onclick="startQuiz('${quizMode}')">Retake ${quizMode === 'beginner' ? 'Beginner' : 'Deep-Dive'} Quiz</button>
+          </div>`;
+        return;
+      }
+
+      const item = questions[quizIdx];
+      if (prog) prog.textContent = `Question ${quizIdx + 1} of ${questions.length}`;
+      if (sc) sc.textContent = `Score: ${quizScore}`;
+
+      stage.innerHTML = `
+        <h3 style="font-family:var(--font-headline); font-size:1.2rem; margin:0 0 var(--space-md) 0;">${item.q}</h3>
+        <div style="display:flex; flex-direction:column; gap:var(--space-sm);" id="quiz-options">
+          ${item.opts.map((opt, idx) => `<button class="quiz-option" onclick="selectQuizOption(${idx}, this)">${opt}</button>`).join('')}
+        </div>
+      `;
+    }
+
+    function selectQuizOption(idx, btn) {
+      if (quizAnswered) return;
+      quizAnswered = true;
+      const item = QUIZ_BANK[quizMode][quizIdx];
+      const buttons = document.querySelectorAll('#quiz-options .quiz-option');
+      buttons.forEach((b, i) => {
+        b.disabled = true;
+        if (i === item.ans) b.classList.add('is-correct');
+        else if (i === idx) b.classList.add('is-wrong');
+      });
+      if (idx === item.ans) quizScore++;
+
+      const sc = document.getElementById('quiz-score-badge');
+      if (sc) sc.textContent = `Score: ${quizScore}`;
+
+      const fb = document.getElementById('quiz-feedback');
+      if (fb) {
+        fb.innerHTML = `
+          <div style="padding:var(--space-md); border-radius:var(--rounded); background:var(--surface-container-low); border:var(--warm-hairline);">
+            <strong>${idx === item.ans ? 'Correct!' : 'Historical Note:'}</strong> ${item.exp}
+            <div style="margin-top:var(--space-sm);">
+              <button class="btn-primary" onclick="nextQuizQuestion()">${quizIdx + 1 < QUIZ_BANK[quizMode].length ? 'Next Question' : 'View Final Score'}</button>
+            </div>
+          </div>`;
+      }
+    }
+
+    function nextQuizQuestion() {
+      quizIdx++;
+      quizAnswered = false;
+      renderQuizQuestion();
+    }
+
+    function updateQuizStatusOverview() {
+      const el = document.getElementById('overview-quiz-status');
+      if (!el) return;
+      const b = appState.quizBest.beginner;
+      const d = appState.quizBest.deep;
+      if (b === null && d === null) return;
+      el.innerHTML = `<strong>Best Scores Saved:</strong> Beginner: ${b !== null ? b + '%' : 'Not taken'} &bull; Deep-Dive: ${d !== null ? d + '%' : 'Not taken'}`;
+    }
+
+    // =========================================================================
+    // INITIALIZATION
+    // =========================================================================
+    async function initMuseum() {
+      const heroIll = document.getElementById('hero-illustration');
+      if (heroIll) heroIll.innerHTML = buildSceneSVG('nabawi');
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+        try {
+          const loaded = await window.notebookAppApi.getAppState();
+          if (loaded && typeof loaded === 'object') {
+            appState = Object.assign({}, appState, loaded);
+            if (!Array.isArray(appState.savedIds)) appState.savedIds = [];
+            if (!appState.quizBest) appState.quizBest = { beginner: null, deep: null };
+          }
+        } catch (e) {
+          // Proceed with default state
+        }
+      }
+
+      applyTheme();
+      applySidebarState();
+      updateSavedPill();
+      updateQuizStatusOverview();
+      updateEpochDisplay(622);
+
+      renderPeople();
+      renderTimeline();
+      renderCharacter();
+      renderMosques();
+      renderGeography();
+      renderGuide();
+      startQuiz('beginner');
+
+      if (appState.activeSection && SECTION_TITLES[appState.activeSection]) {
+        navigateTo(appState.activeSection);
+      }
+
+      if (window.lucide) window.lucide.createIcons();
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    window.addEventListener('DOMContentLoaded', initMuseum);
+  </script>
+</body>
+</html>
