@@ -1,14 +1,16 @@
 import { Link } from '@tanstack/react-router'
-import { character, displayName, eventById, personById, placeById } from '../../content'
+import { character } from '../../content/misc'
+import { displayName } from '../../content/meta'
+import { eventRef, personRef, placeRef } from '../../content/lookup'
 import { useSaved } from '../../lib/storage'
 import { SaveButton, SectionHeader } from '../../components/ui'
 
 export function Saved() {
   const { saved } = useSaved()
   const rows = saved.map((s) => {
-    if (s.kind === 'person') { const p = personById.get(s.id); return p && { ...s, title: displayName(p), to: `/people/${s.id}` } }
-    if (s.kind === 'event') { const e = eventById.get(s.id); return e && { ...s, title: e.title, to: `/timeline/${s.id}` } }
-    if (s.kind === 'place') { const p = placeById.get(s.id); return p && { ...s, title: p.name, to: `/places/${s.id}` } }
+    if (s.kind === 'person') { const p = personRef[s.id]; return p && { ...s, title: displayName(p), to: `/people/${s.id}` } }
+    if (s.kind === 'event') { const e = eventRef[s.id]; return e && { ...s, title: e.title, to: `/timeline/${s.id}` } }
+    if (s.kind === 'place') { const p = placeRef[s.id]; return p && { ...s, title: p.name, to: `/places/${s.id}` } }
     const c = character.find((x) => x.id === s.id); return c && { ...s, title: c.title, to: `/character` }
   }).filter(Boolean) as { kind: 'person' | 'event' | 'place' | 'character'; id: string; title: string; to: string }[]
   return (

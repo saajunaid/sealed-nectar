@@ -1,7 +1,7 @@
 import type { Map as MLMap, MapMouseEvent } from 'maplibre-gl'
 import * as maplibregl from 'maplibre-gl'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { places } from '../../content'
+import { places } from '../../content/places'
 
 /** "Where in Arabia?" — tap where a place is; score by distance (spec §3.3, §3.8). */
 const ROUNDS = 5

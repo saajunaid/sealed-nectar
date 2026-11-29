@@ -1,9 +1,10 @@
 import { createHashHistory, createRootRoute, createRoute, createRouter, lazyRouteComponent } from '@tanstack/react-router'
 import { AppShell } from './components/shell/AppShell'
 import { NotFound } from './features/museum/NotFound'
+// The start page is loaded eagerly (it only needs the small lookup index) to save round trips on first visit.
+import { Overview } from './features/museum/Overview'
 
 // Every page is lazy-loaded so the shell paints first and each page only fetches its own content.
-const Overview = lazyRouteComponent(() => import('./features/museum/Overview'), 'Overview')
 const People = lazyRouteComponent(() => import('./features/museum/People'), 'People')
 const PersonDetail = lazyRouteComponent(() => import('./features/museum/People'), 'PersonDetail')
 const Timeline = lazyRouteComponent(() => import('./features/museum/Timeline'), 'Timeline')

@@ -1,7 +1,9 @@
 import { Link, useParams } from '@tanstack/react-router'
 import { AlertTriangle, ExternalLink, MapPin } from 'lucide-react'
 import { useMemo, useState } from 'react'
-import { eventById, photosForPlace, placeById, places } from '../../content'
+import { placeById, places } from '../../content/places'
+import { photosForPlace } from '../../content/photos'
+import { eventRef } from '../../content/lookup'
 import type { Place } from '../../schemas'
 import { Arabic, DeepSections, DraftBadge, ModeBlock, Paras, PillRow, SaveButton, SearchInput, SectionHeader, SourceList } from '../../components/ui'
 import { Gallery, PhotoPicture } from '../../components/Photo'
@@ -119,7 +121,7 @@ export function PlaceDetail() {
       </section>
       {p.eventIds.length > 0 && (
         <section><h2 className="h-card mb-2">Events here</h2>
-          <ul className="flex flex-wrap gap-2 list-none p-0">{p.eventIds.map((eid) => { const e = eventById.get(eid); return e && <li key={eid}><Link className="btn" to="/timeline/$id" params={{ id: eid }}>{e.title}</Link></li> })}</ul>
+          <ul className="flex flex-wrap gap-2 list-none p-0">{p.eventIds.map((eid) => { const e = eventRef[eid]; return e && <li key={eid}><Link className="btn" to="/timeline/$id" params={{ id: eid }}>{e.title}</Link></li> })}</ul>
         </section>
       )}
       <SourceList refs={p.sourceRefs} />

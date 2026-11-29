@@ -2,6 +2,25 @@ import { defineConfig } from 'vitest/config'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { readFileSync } from 'node:fs'
+
+/**
+ * Injects a tiny inline script that, on a #/places/<id> deep link, starts fetching that place's hero photo
+ * (its LCP element) in parallel with the app JS. The map of place -> first verified photo comes from the
+ * generated lookup index, so it can't drift from content.
+ */
+function heroPreload() {
+  return {
+    name: 'hero-photo-preload',
+    transformIndexHtml(html: string) {
+      const idx = JSON.parse(readFileSync('src/content/index.gen.json', 'utf8')) as { places: Record<string, { photoIds: string[] }> }
+      const map: Record<string, string> = {}
+      for (const [id, p] of Object.entries(idx.places)) if (p.photoIds[0]) map[id] = p.photoIds[0].replace(/-(\d+)$/, '/$1')
+      const js = `(function(){var m=${JSON.stringify(map)};var h=location.hash.match(/^#\\/places\\/([a-z0-9-]+)/);if(h&&m[h[1]]){var l=document.createElement('link');l.rel='preload';l.as='image';l.type='image/avif';l.fetchPriority='high';l.href='${BASE}photos/'+m[h[1]]+'-960.avif';document.head.appendChild(l)}})()`
+      return html.replace('</head>', `<script>${js}</script></head>`)
+    },
+  }
+}
 
 const BASE = '/sealed-nectar/'
 
@@ -9,6 +28,7 @@ export default defineConfig({
   base: BASE,
   plugins: [
     react(),
+    heroPreload(),
     tailwindcss(),
     VitePWA({
       strategies: 'injectManifest',

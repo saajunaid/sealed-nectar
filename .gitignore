@@ -7,3 +7,4 @@ test-results/
 playwright-report/
 *.tsbuildinfo
 .photo-cache/
+src/content/index.gen.json

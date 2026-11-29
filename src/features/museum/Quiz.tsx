@@ -1,7 +1,7 @@
 import { Link, useSearch } from '@tanstack/react-router'
 import { CheckCircle2, RotateCcw, XCircle } from 'lucide-react'
 import { useMemo, useState } from 'react'
-import { quizzes } from '../../content'
+import { quizzes } from '../../content/quizzes'
 import type { QuizQuestion } from '../../schemas'
 import { buildRound, bestScoreKey, review, score, type ReviewCard } from '../../lib/quiz'
 import { useStore } from '../../lib/storage'

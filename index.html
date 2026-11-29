@@ -20,7 +20,12 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!-- Static skeleton: paints before the JS arrives; React replaces it. -->
+      <div style="min-height:100dvh;background:var(--background,#faf6ef);color:var(--on-surface,#231914);font-family:system-ui,sans-serif">
+        <div style="height:64px;border-bottom:1px solid var(--outline-variant,#ddd0be);display:flex;align-items:center;padding:0 16px;font-weight:700">Seerah Explorer</div>
+        <p style="padding:24px 16px;margin:0;max-width:60ch">A digital museum of the life of the Prophet Muhammad ﷺ — loading…</p>
+      </div>
+    </div>
     <noscript>Seerah Explorer needs JavaScript.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>

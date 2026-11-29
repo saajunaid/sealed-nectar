@@ -1,5 +1,7 @@
 import { Link } from '@tanstack/react-router'
-import { credits, photos, places } from '../../content'
+import { credits } from '../../content/misc'
+import { photos } from '../../content/photos'
+import { counts, placeRef } from '../../content/lookup'
 import { OrnamentRule, SectionHeader } from '../../components/ui'
 import { Credit } from '../../components/Photo'
 
@@ -27,7 +29,7 @@ export function About() {
         <p className="mt-3 mb-0"><strong>Nothing leaves your device.</strong> There are no accounts, no analytics, no ads and no third-party servers. The map, photos and fonts are all served from this app's own site, and your saved items, quiz scores and settings stay in your browser's storage.</p>
       </section>
       <p><Link to="/credits">Full credits: photos, map data and software →</Link></p>
-      <p className="text-sm text-ink-soft">{places.length} places · {photos.filter((p) => p.verified).length} verified photos.</p>
+      <p className="text-sm text-ink-soft">{counts.places} places · {counts.verifiedPhotos} verified photos.</p>
     </div>
   )
 }
@@ -43,7 +45,7 @@ export function Credits() {
       </section>
       <section className="card p-5">
         <h2 className="h-card">Photos ({verified.length})</h2>
-        <ul className="pl-5 flex flex-col gap-1">{verified.map((p) => <li key={p.id}><strong>{places.find((x) => x.id === p.placeId)?.name}:</strong> {p.alt}. <Credit photo={p} className="inline" /></li>)}</ul>
+        <ul className="pl-5 flex flex-col gap-1">{verified.map((p) => <li key={p.id}><strong>{placeRef[p.placeId]?.name}:</strong> {p.alt}. <Credit photo={p} className="inline" /></li>)}</ul>
       </section>
       <section className="card p-5">
         <h2 className="h-card">Software</h2>

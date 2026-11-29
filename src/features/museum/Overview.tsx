@@ -1,6 +1,6 @@
 import { Link } from '@tanstack/react-router'
 import { ArrowRight, Map } from 'lucide-react'
-import { events, people, places, quizzes } from '../../content'
+import { counts } from '../../content/lookup'
 import { useLastVisited, useStore } from '../../lib/storage'
 import { NAV } from '../../components/shell/nav'
 import { OrnamentRule } from '../../components/ui'
@@ -93,7 +93,7 @@ export function Overview() {
               <n.icon size={22} className="text-primary shrink-0" aria-hidden />
               <span><strong className="block">{n.title}</strong>
                 <span className="text-sm text-ink-soft">{
-                  n.to === '/people' ? `${people.length} people` : n.to === '/timeline' ? `${events.length} events` : n.to === '/mosques' ? `${places.filter((p) => p.sections.includes('mosques')).length} mosques` : n.to === '/places' ? `${places.filter((p) => p.sections.includes('geography')).length} mountains & wells` : n.to === '/quiz' ? `${quizzes.length} questions` : n.to === '/map' ? 'Real map, works offline' : n.to === '/guide' ? `${places.filter((p) => p.sections.includes('guide')).length} places to visit` : 'Explore'
+                  n.to === '/people' ? `${counts.people} people` : n.to === '/timeline' ? `${counts.events} events` : n.to === '/mosques' ? `${counts.mosques} mosques` : n.to === '/places' ? `${counts.geography} mountains & wells` : n.to === '/quiz' ? `${counts.quizzes} questions` : n.to === '/map' ? 'Real map, works offline' : n.to === '/guide' ? `${counts.guide} places to visit` : 'Explore'
                 }</span>
               </span>
             </Link>

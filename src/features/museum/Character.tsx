@@ -1,4 +1,4 @@
-import { character } from '../../content'
+import { character } from '../../content/misc'
 import { DraftBadge, ModeBlock, Paras, Quote, SaveButton, SectionHeader, SourceList } from '../../components/ui'
 
 export function Character() {

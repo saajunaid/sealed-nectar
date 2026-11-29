@@ -1,7 +1,10 @@
 import { Link, useParams } from '@tanstack/react-router'
 import { ChevronDown, Lightbulb, MapPin } from 'lucide-react'
 import { useMemo, useState } from 'react'
-import { ERAS, displayName, eventById, events, personById, placeById, photosForPlace } from '../../content'
+import { ERAS, displayName } from '../../content/meta'
+import { eventById, events } from '../../content/events'
+import { personRef, placeRef } from '../../content/lookup'
+import { photosForPlace } from '../../content/photos'
 import type { TimelineEvent } from '../../schemas'
 import { DeepSections, DraftBadge, ModeBlock, Paras, PillRow, Quote, SaveButton, SearchInput, SectionHeader, SourceList } from '../../components/ui'
 import { Gallery } from '../../components/Photo'
@@ -67,8 +70,8 @@ function EventCard({ e }: { e: TimelineEvent }) {
 function Links({ e }: { e: TimelineEvent }) {
   return (
     <div className="flex flex-col gap-2">
-      {e.personIds.length > 0 && <div className="flex flex-wrap gap-2 items-center"><span className="label">People</span>{e.personIds.map((id) => { const p = personById.get(id); return p && <Link key={id} to="/people/$id" params={{ id }} className="tag no-underline">{displayName(p)}</Link> })}</div>}
-      {e.placeIds.length > 0 && <div className="flex flex-wrap gap-2 items-center"><span className="label">Places</span>{e.placeIds.map((id) => { const p = placeById.get(id); return p && <Link key={id} to="/places/$id" params={{ id }} className="tag no-underline">{p.name}</Link> })}</div>}
+      {e.personIds.length > 0 && <div className="flex flex-wrap gap-2 items-center"><span className="label">People</span>{e.personIds.map((id) => { const p = personRef[id]; return p && <Link key={id} to="/people/$id" params={{ id }} className="tag no-underline">{displayName(p)}</Link> })}</div>}
+      {e.placeIds.length > 0 && <div className="flex flex-wrap gap-2 items-center"><span className="label">Places</span>{e.placeIds.map((id) => { const p = placeRef[id]; return p && <Link key={id} to="/places/$id" params={{ id }} className="tag no-underline">{p.name}</Link> })}</div>}
     </div>
   )
 }
@@ -81,7 +84,7 @@ export function EventDetail() {
   const idx = events.findIndex((x) => x.id === e.id)
   const prev = events[idx - 1], next = events[idx + 1]
   const photos = e.placeIds.flatMap((pid) => photosForPlace(pid)).slice(0, 3)
-  const firstPlace = placeById.get(e.placeIds[0])
+  const firstPlace = placeRef[e.placeIds[0]]
   return (
     <article className="flex flex-col gap-6">
       <Link to="/timeline" className="text-sm">← Timeline</Link>

@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { calendar } from '../../content'
+import { calendar } from '../../content/misc'
 import { CE_MONTHS, HIJRI_MONTHS, ceToJD, ceYearLabel, ceYearToHijri, displayToArithmetic, formatCE, formatHijri, hijriYearLabel, hijriYearToCE, islamicToJD, jdToCE, jdToIslamic } from '../../lib/hijri'
 import { Arabic, DraftBadge, ModeBlock, OrnamentRule, Paras, SectionHeader, SourceList } from '../../components/ui'
 

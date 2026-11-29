@@ -1,7 +1,9 @@
 import { Link, useParams } from '@tanstack/react-router'
 import { RotateCcw, Network } from 'lucide-react'
 import { useMemo, useState } from 'react'
-import { PERSON_CATEGORIES, displayName, eventById, people, personById } from '../../content'
+import { PERSON_CATEGORIES, displayName } from '../../content/meta'
+import { people, personById } from '../../content/people'
+import { eventRef } from '../../content/lookup'
 import type { Person } from '../../schemas'
 import { Arabic, DeepSections, DraftBadge, ModeBlock, Paras, PillRow, Quote, SaveButton, SearchInput, SectionHeader, SourceList } from '../../components/ui'
 import { useTrackVisit } from './useTrackVisit'
@@ -106,7 +108,7 @@ export function PersonDetail() {
       )}
       {p.eventIds.length > 0 && (
         <section><h2 className="h-card mb-2">In these events</h2>
-          <ul className="flex flex-wrap gap-2 list-none p-0">{p.eventIds.map((eid) => { const e = eventById.get(eid); return e && <li key={eid}><Link className="btn" to="/timeline/$id" params={{ id: eid }}>{e.title}</Link></li> })}</ul>
+          <ul className="flex flex-wrap gap-2 list-none p-0">{p.eventIds.map((eid) => { const e = eventRef[eid]; return e && <li key={eid}><Link className="btn" to="/timeline/$id" params={{ id: eid }}>{e.title}</Link></li> })}</ul>
         </section>
       )}
       <Link to="/quiz" search={{ person: p.id }} className="btn self-start">Quiz yourself on {p.name.split(' ')[0]}</Link>
