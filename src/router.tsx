@@ -1,15 +1,21 @@
 import { createHashHistory, createRootRoute, createRoute, createRouter, lazyRouteComponent } from '@tanstack/react-router'
 import { AppShell } from './components/shell/AppShell'
-import { Overview } from './features/museum/Overview'
-import { People, PersonDetail } from './features/museum/People'
-import { EventDetail, Timeline } from './features/museum/Timeline'
-import { Character } from './features/museum/Character'
-import { PlaceDetail, PlacesList } from './features/museum/Places'
-import { CalendarPage } from './features/museum/Calendar'
-import { Quiz } from './features/museum/Quiz'
-import { Saved } from './features/museum/Saved'
-import { About, Credits } from './features/museum/About'
 import { NotFound } from './features/museum/NotFound'
+
+// Every page is lazy-loaded so the shell paints first and each page only fetches its own content.
+const Overview = lazyRouteComponent(() => import('./features/museum/Overview'), 'Overview')
+const People = lazyRouteComponent(() => import('./features/museum/People'), 'People')
+const PersonDetail = lazyRouteComponent(() => import('./features/museum/People'), 'PersonDetail')
+const Timeline = lazyRouteComponent(() => import('./features/museum/Timeline'), 'Timeline')
+const EventDetail = lazyRouteComponent(() => import('./features/museum/Timeline'), 'EventDetail')
+const Character = lazyRouteComponent(() => import('./features/museum/Character'), 'Character')
+const PlaceDetail = lazyRouteComponent(() => import('./features/museum/Places'), 'PlaceDetail')
+const CalendarPage = lazyRouteComponent(() => import('./features/museum/Calendar'), 'CalendarPage')
+const Quiz = lazyRouteComponent(() => import('./features/museum/Quiz'), 'Quiz')
+const Saved = lazyRouteComponent(() => import('./features/museum/Saved'), 'Saved')
+const About = lazyRouteComponent(() => import('./features/museum/About'), 'About')
+const Credits = lazyRouteComponent(() => import('./features/museum/About'), 'Credits')
+const PlacesList = lazyRouteComponent(() => import('./features/museum/Places'), 'PlacesList') as unknown as (p: { variant: 'mosques' | 'geography' | 'guide' }) => React.ReactNode
 
 const root = createRootRoute({ component: AppShell, notFoundComponent: () => <NotFound /> })
 const str = (v: unknown) => (typeof v === 'string' && v ? v : undefined)

@@ -35,11 +35,13 @@ export function PhotoPicture({ photo, scene, sizes = '(max-width: 640px) 100vw, 
           width={photo.width}
           height={photo.height}
           loading={eager ? 'eager' : 'lazy'}
+          fetchPriority={eager ? 'high' : 'auto'}
           decoding="async"
           onLoad={() => setLoaded(true)}
           onError={() => setFailed(true)}
           className="absolute inset-0 w-full h-full object-cover"
-          style={{ opacity: loaded ? 1 : 0, transition: 'opacity 300ms' }}
+          // Eager (hero) images are the LCP element: show them immediately, no fade.
+          style={eager ? undefined : { opacity: loaded ? 1 : 0, transition: 'opacity 300ms' }}
         />
       </picture>
     </div>

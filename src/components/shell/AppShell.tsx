@@ -2,7 +2,7 @@ import { Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-route
 import { Baby, GraduationCap, Menu, Moon, PanelLeftClose, PanelLeftOpen, Search, Sun, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useRegisterSW } from 'virtual:pwa-register/react'
-import { search, type SearchHit } from '../../lib/search'
+import type { SearchHit } from '../../lib/search'
 import { useMode, useSaved, useSidebarCollapsed, useTheme } from '../../lib/storage'
 import { NAV, TABS } from './nav'
 
@@ -22,6 +22,7 @@ function useApplyTheme() {
 }
 
 function currentTitle(path: string) {
+  if (path.startsWith('/places/')) return 'Place'
   const hit = [...NAV].sort((a, b) => b.to.length - a.to.length).find((n) => (n.to === '/' ? path === '/' : path.startsWith(n.to)))
   return hit?.title ?? 'Seerah Explorer'
 }
@@ -125,7 +126,8 @@ function SearchDialog({ onClose }: { onClose: () => void }) {
   const input = useRef<HTMLInputElement>(null)
   const navigate = useNavigate()
   useEffect(() => { input.current?.focus() }, [])
-  useEffect(() => { setHits(search(q)); setActive(0) }, [q])
+  // The search index (all content) loads only when search is opened.
+  useEffect(() => { let live = true; import('../../lib/search').then(({ search }) => { if (live) { setHits(search(q)); setActive(0) } }); return () => { live = false } }, [q])
   const go = (h: SearchHit) => { onClose(); navigate({ to: h.to }) }
   return (
     <div className="fixed inset-0 z-[70] flex items-start justify-center p-4 sm:pt-24" style={{ background: 'rgb(0 0 0 / 0.45)' }} onClick={onClose}>
@@ -158,6 +160,12 @@ function SearchDialog({ onClose }: { onClose: () => void }) {
 
 function UpdateToast() {
   const { needRefresh: [needRefresh, setNeedRefresh], offlineReady: [offlineReady, setOfflineReady], updateServiceWorker } = useRegisterSW()
+  // "Ready offline" is informational: hide it after a few seconds. The update prompt stays until acted on.
+  useEffect(() => {
+    if (!offlineReady || needRefresh) return
+    const t = setTimeout(() => setOfflineReady(false), 4000)
+    return () => clearTimeout(t)
+  }, [offlineReady, needRefresh, setOfflineReady])
   if (!needRefresh && !offlineReady) return null
   return (
     <div role="status" className="card fixed bottom-20 sm:bottom-6 right-4 left-4 sm:left-auto z-[75] p-4 flex items-center gap-3 max-w-md">

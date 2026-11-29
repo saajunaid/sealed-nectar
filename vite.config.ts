@@ -43,6 +43,8 @@ export default defineConfig({
   ],
   build: { target: 'es2022', chunkSizeWarningLimit: 1200 },
   worker: { format: 'es' },
+  // Large content JSON parses much faster as JSON.parse(string) than as a JS object literal.
+  json: { stringify: true },
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],
