@@ -4,8 +4,8 @@ Source of truth: `docs/SPEC.md`. Depiction & speech rules: `docs/DEPICTION_POLIC
 
 ## Non-negotiable content rules (spec §2)
 
-1. **Depiction.** Never draw or show the Prophet ﷺ, any prophet, his wives, children, family or any named companion — not a face, silhouette, shadow, back view or outline, in illustrations or photos. Show presence through places, objects, animals, light, calligraphy. The only drawn characters are three fictional present-day narrators. People cards use calligraphy/geometric fronts — never portraits, for anyone.
-2. **Speech.** Only narrators get speech bubbles. Words of the Prophet ﷺ or any historical person appear only as a `quote` with a `source` (Qur'an surah:ayah, or hadith collection + number). No source → narrate indirectly. Never invent or paraphrase dialogue as if spoken by him ﷺ.
+1. **Depiction.** Never draw or show the Prophet ﷺ, any prophet, his wives, children, family or any named companion — not a face, silhouette, shadow, back view or outline, in illustrations or photos. Show presence through places, objects, animals, light, calligraphy. **No drawn people at all** — Story Mode is narrated in author caption boxes (owner decision; no fictional narrators). People cards use calligraphy/geometric fronts — never portraits, for anyone.
+2. **Speech.** No speech bubbles anywhere. Words of the Prophet ﷺ or any historical person appear only as a `quote` with a `source` (Qur'an surah:ayah, or hadith collection + number). No source → narrate indirectly. Never invent or paraphrase dialogue as if spoken by him ﷺ.
 3. **Own words.** No verbatim passages from *The Sealed Nectar* (or islamqa.info / sunnah.com prose). Credit the book on About/Sources and in the footer.
 4. **Every content item** has `sourceRefs` and `reviewStatus: "draft" | "reviewed"`. Only a knowledgeable human sets `reviewed`. An AI never does.
 5. **Never fabricate** hadith references, dates, numbers or coordinates. Where reports differ, say so and give the book's view. If unsure of a hadith number, don't cite one — narrate indirectly and cite the book chapter. Hadith refs carry `refChecked: false` until checked on sunnah.com.

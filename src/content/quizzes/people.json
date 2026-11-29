@@ -2904,5 +2904,608 @@
    }
   ],
   "reviewStatus": "draft"
+ },
+ {
+  "id": "q-mariyah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Which land did Mariyah (RA) come from?",
+  "options": [
+   "Abyssinia",
+   "Yemen",
+   "Persia",
+   "Egypt"
+  ],
+  "answer": 3,
+  "explanation": "Mariyah (RA) was a Copt from Egypt. The ruler of Egypt sent her to Madinah with his reply to the Prophet's letter.",
+  "personId": "mariyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Letter to the Vicegerent of Egypt, called Muqawqas",
+    "pages": "print p. 354",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-mariyah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Who carried the letter of the Prophet ﷺ to al-Muqawqis, the ruler of Egypt?",
+  "options": [
+   "'Amr ibn Umayyah ad-Damri",
+   "Dihyah al-Kalbi",
+   "Hatib ibn Abi Balta'ah (RA)",
+   "Mus'ab ibn 'Umair (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Hatib ibn Abi Balta'ah (RA) was the envoy to al-Muqawqis, who answered politely and sent gifts, including Mariyah (RA) and her sister Sirin.",
+  "personId": "mariyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Letter to the Vicegerent of Egypt, called Muqawqas",
+    "pages": "print pp. 353–354",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-thuwaybah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who was the first woman to nurse baby Muhammad ﷺ after his mother?",
+  "options": [
+   "Halimah as-Sa'diyyah",
+   "Umm Ayman (RA)",
+   "Thuwaybah",
+   "Khadijah (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Thuwaybah, a servant in Abu Lahab's household, nursed him first, before Halimah took him to the desert.",
+  "personId": "thuwaybah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 56",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-thuwaybah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Because Thuwaybah nursed them both, which uncle was also a foster brother of the Prophet ﷺ?",
+  "options": [
+   "Abu Talib",
+   "Hamzah (RA)",
+   "Al-'Abbas (RA)",
+   "Abu Lahab"
+  ],
+  "answer": 1,
+  "explanation": "Thuwaybah had nursed Hamzah (RA) before, so he was both uncle and foster brother; Halimah nursed them both too.",
+  "personId": "thuwaybah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print pp. 56–57",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-fatimah-bint-asad-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Whose house did the Prophet ﷺ live in after his grandfather died, where Fatimah bint Asad (RA) helped care for him?",
+  "options": [
+   "Abu Talib's house",
+   "Abu Lahab's house",
+   "Al-'Abbas's house",
+   "Halimah's tent"
+  ],
+  "answer": 0,
+  "explanation": "At eight he went to live with his uncle Abu Talib, whose wife was Fatimah bint Asad (RA).",
+  "personId": "fatimah-bint-asad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 60",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-fatimah-bint-asad-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Fatimah bint Asad's father, Asad, was a son of which ancestor?",
+  "options": [
+   "Qusayy",
+   "'Abd Manaf",
+   "Hashim",
+   "'Abd al-Muttalib"
+  ],
+  "answer": 2,
+  "explanation": "The book lists Asad among the four sons of Hashim, so Fatimah (RA) and Abu Talib were both grandchildren of Hashim.",
+  "personId": "fatimah-bint-asad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad",
+    "pages": "print p. 50",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-safiyyah-bint-abdul-muttalib-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who was the son of Safiyyah bint 'Abd al-Muttalib (RA)?",
+  "options": [
+   "Talhah (RA)",
+   "Az-Zubayr (RA)",
+   "Khalid (RA)",
+   "Usamah (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Her son was az-Zubayr ibn al-'Awwam (RA), one of the bravest companions.",
+  "personId": "safiyyah-bint-abdul-muttalib",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud (Mutilation of the Martyrs)",
+    "pages": "print p. 284",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-safiyyah-bint-abdul-muttalib-2",
+  "set": "people",
+  "level": "deep",
+  "q": "During the siege of the Trench, where was Safiyyah (RA) when she protected the women and children?",
+  "options": [
+   "In the Prophet's Mosque",
+   "On Mount Sal'",
+   "In the trench itself",
+   "In a fort where Muslim families sheltered"
+  ],
+  "answer": 3,
+  "explanation": "She was in one of the forts with women, children and Hassan ibn Thabit (RA), and dealt with an enemy who came close.",
+  "personId": "safiyyah-bint-abdul-muttalib",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print p. 315",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umamah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ do with little Umamah (RA) during a prayer?",
+  "options": [
+   "Sent her outside to play",
+   "Carried her, putting her down when he prostrated",
+   "Asked her to lead the prayer",
+   "Gave her his prayer mat"
+  ],
+  "answer": 1,
+  "explanation": "He carried her as he prayed, set her down when he prostrated and picked her up when he stood.",
+  "personId": "umamah",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 516",
+    "collection": "Sahih al-Bukhari",
+    "number": "516",
+    "url": "https://sunnah.com/bukhari:516",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umamah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Who were Umamah's parents?",
+  "options": [
+   "'Ali (RA) and Fatimah (RA)",
+   "'Uthman (RA) and Ruqayyah (RA)",
+   "Abu al-'As (RA) and Zainab (RA)",
+   "Zaid (RA) and Umm Ayman (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Umamah (RA) was the daughter of Zainab (RA), eldest daughter of the Prophet ﷺ, and Abu al-'As ibn ar-Rabi' (RA).",
+  "personId": "umamah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 483",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-zainab-bint-ali-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who was the mother of Zainab bint 'Ali (RA)?",
+  "options": [
+   "Khadijah (RA)",
+   "Zainab bint Muhammad (RA)",
+   "Umm Kulthum (RA)",
+   "Fatimah (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Zainab (RA) was the daughter of Fatimah (RA) and 'Ali (RA), and sister of al-Hasan (RA) and al-Husayn (RA).",
+  "personId": "zainab-bint-ali",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 483",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-zainab-bint-ali-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Whom did Zainab bint 'Ali (RA) marry?",
+  "options": [
+   "Usamah ibn Zaid (RA)",
+   "'Abdullah ibn Ja'far (RA)",
+   "Al-Mughirah ibn Nawfal",
+   "'Abdullah ibn 'Abbas (RA)"
+  ],
+  "answer": 1,
+  "explanation": "She married her cousin 'Abdullah ibn Ja'far (RA), son of Ja'far ibn Abi Talib (RA), who was born in Abyssinia.",
+  "personId": "zainab-bint-ali",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 483",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-al-hasan-1",
+  "set": "people",
+  "level": "kids",
+  "q": "How did the Prophet ﷺ describe al-Hasan (RA) and al-Husayn (RA)?",
+  "options": [
+   "As his two sweet-smelling flowers of this world",
+   "As his two swords",
+   "As his two scribes",
+   "As his two guards"
+  ],
+  "answer": 0,
+  "explanation": "Sahih al-Bukhari reports that he called his two grandsons his fragrant flowers of this world.",
+  "personId": "al-hasan",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3753",
+    "collection": "Sahih al-Bukhari",
+    "number": "3753",
+    "url": "https://sunnah.com/bukhari:3753",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-al-hasan-2",
+  "set": "people",
+  "level": "deep",
+  "q": "In which year did al-Hasan (RA) step aside from the caliphate to end fighting between Muslims, in what became known as the Year of Unity?",
+  "options": [
+   "11 AH",
+   "35 AH",
+   "41 AH",
+   "61 AH"
+  ],
+  "answer": 2,
+  "explanation": "In 41 AH al-Hasan (RA) made peace, which Muslims see as fulfilling the Prophet's description of him as a reconciler.",
+  "personId": "al-hasan",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 2704",
+    "collection": "Sahih al-Bukhari",
+    "number": "2704",
+    "url": "https://sunnah.com/bukhari:2704",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-al-husayn-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who was the brother of al-Husayn (RA)?",
+  "options": [
+   "Usamah (RA)",
+   "Ja'far (RA)",
+   "Al-Hasan (RA)",
+   "Az-Zubayr (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Al-Husayn (RA) and al-Hasan (RA) were the two sons of Fatimah (RA) and 'Ali (RA).",
+  "personId": "al-husayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 483",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-al-husayn-2",
+  "set": "people",
+  "level": "deep",
+  "q": "When the delegation from Najran came, whom did the Prophet ﷺ bring out with him, according to the book?",
+  "options": [
+   "Abu Bakr (RA) and 'Umar (RA)",
+   "Al-Hasan and al-Husayn (RA), with Fatimah (RA) behind",
+   "Al-'Abbas (RA) and his sons",
+   "Zaid (RA) and Usamah (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Following Qur'an 3:61, he came out with his two grandsons wrapped in his cloak and Fatimah (RA) walking behind him.",
+  "personId": "al-husayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations (Najran's Delegation)",
+    "pages": "print p. 451",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-al-as-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What did Zainab (RA) send to free her husband Abu al-'As (RA) after Badr?",
+  "options": [
+   "A camel",
+   "A necklace",
+   "A sword",
+   "A letter"
+  ],
+  "answer": 1,
+  "explanation": "She sent a necklace as ransom. The Muslims freed him and gave the necklace back.",
+  "personId": "abu-al-as",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle Of Badr",
+    "pages": "print p. 231",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-al-as-2",
+  "set": "people",
+  "level": "deep",
+  "q": "After his caravan's goods were returned, what did Abu al-'As (RA) do in Makkah before declaring his Islam?",
+  "options": [
+   "Raised an army",
+   "Rebuilt his house",
+   "Freed all his servants",
+   "Returned every trust to its owner"
+  ],
+  "answer": 3,
+  "explanation": "He handed back everything people had trusted him with, then declared his Islam and emigrated to Madinah.",
+  "personId": "abu-al-as",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-usamah-ibn-zaid-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who were the parents of Usamah (RA)?",
+  "options": [
+   "Abu Bakr (RA) and Umm Ruman",
+   "'Ali (RA) and Fatimah (RA)",
+   "Ja'far (RA) and Asma' bint 'Umais",
+   "Zaid ibn Harithah (RA) and Umm Ayman (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Usamah (RA) was the son of Zaid ibn Harithah (RA) and Umm Ayman (RA), both very close to the Prophet ﷺ.",
+  "personId": "usamah-ibn-zaid",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Last Expeditions",
+    "pages": "print p. 470",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-usamah-ibn-zaid-2",
+  "set": "people",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ entrust to Usamah (RA) in Safar 11 AH?",
+  "options": [
+   "An embassy to Egypt",
+   "Command of an army bound for the Byzantine borderlands",
+   "The governorship of Makkah",
+   "Teaching the people of Yemen"
+  ],
+  "answer": 1,
+  "explanation": "Despite his youth, Usamah (RA) was given command of an army heading towards al-Balqa' and Palestine; Abu Bakr (RA) later sent it out.",
+  "personId": "usamah-ibn-zaid",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Last Expeditions",
+    "pages": "print p. 470",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-sufyan-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ announce about Abu Sufyan's house at the Conquest of Makkah?",
+  "options": [
+   "Whoever entered it would be safe",
+   "It would be pulled down",
+   "It would become a mosque",
+   "It would be given to the Helpers"
+  ],
+  "answer": 0,
+  "explanation": "As part of the general pardon, the Prophet ﷺ made the house of Abu Sufyan (RA) a place of safety.",
+  "personId": "abu-sufyan",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 391",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-sufyan-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Who questioned Abu Sufyan (RA) about the Prophet ﷺ while he was trading in Syria during the truce?",
+  "options": [
+   "An-Najashi",
+   "Al-Muqawqis",
+   "Chosroes of Persia",
+   "Heraclius, the Byzantine emperor"
+  ],
+  "answer": 3,
+  "explanation": "Heraclius questioned him, and though still an opponent, Abu Sufyan (RA) admitted the Prophet ﷺ did not lie or betray.",
+  "personId": "abu-sufyan",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Envoy to Caesar, King of Rome",
+    "pages": "print pp. 356–357",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-huyayy-ibn-akhtab-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Which tribe did Huyayy ibn Akhtab lead?",
+  "options": [
+   "Banu Qaynuqa'",
+   "Banu Thaqif",
+   "Banu an-Nadir",
+   "Banu Hashim"
+  ],
+  "answer": 2,
+  "explanation": "Huyayy was a chief of Banu an-Nadir, a Jewish tribe of Madinah that later moved to Khaybar.",
+  "personId": "huyayy-ibn-akhtab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani An-Nadeer Invasion",
+    "pages": "print p. 301",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-huyayy-ibn-akhtab-2",
+  "set": "people",
+  "level": "deep",
+  "q": "During the siege of the Trench, what did Huyayy persuade Ka'b ibn Asad of Banu Qurayzah to do?",
+  "options": [
+   "Join the Muslims",
+   "Leave for Syria",
+   "Break his tribe's pact with the Muslims",
+   "Pay blood money"
+  ],
+  "answer": 2,
+  "explanation": "Huyayy convinced Ka'b to abandon the pact with the Muslims, which led to the siege of Banu Qurayzah afterwards.",
+  "personId": "huyayy-ibn-akhtab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print p. 315",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
  }
 ]

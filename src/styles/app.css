@@ -183,12 +183,15 @@ button { font: inherit; color: inherit; }
 .input { min-height: 44px; width: 100%; padding: 0.5rem 1rem; border-radius: var(--rounded); border: 1px solid var(--outline); background: var(--surface-elevated); color: var(--on-surface); font: inherit; }
 .pill-row { display: flex; gap: 0.5rem; overflow-x: auto; padding-bottom: 4px; scrollbar-width: thin; }
 
-/* Flip cards (people) */
-.flip-card { perspective: 1100px; min-height: 360px; }
-.flip-card-inner { position: relative; width: 100%; height: 100%; min-height: 360px; transition: transform 0.55s var(--ease-out); transform-style: preserve-3d; }
+/* Flip cards (people). Both faces share one grid cell, so the card grows to fit the taller face
+   (absolute-positioned faces at a fixed height clipped the Arabic-name header when text ran long). */
+.flip-card { perspective: 1100px; display: grid; }
+.flip-card-inner { display: grid; transition: transform 0.55s var(--ease-out); transform-style: preserve-3d; }
 .flip-card.is-flipped .flip-card-inner { transform: rotateY(180deg); }
-.flip-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: var(--surface-elevated); border: var(--warm-hairline); border-radius: var(--rounded-lg); box-shadow: var(--soft-shadow); padding: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; overflow: hidden; }
-.flip-back { transform: rotateY(180deg); background: var(--surface-container-low); overflow-y: auto; }
+.flip-face { grid-area: 1 / 1; min-height: 360px; backface-visibility: hidden; -webkit-backface-visibility: hidden; background: var(--surface-elevated); border: var(--warm-hairline); border-radius: var(--rounded-lg); box-shadow: var(--soft-shadow); padding: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; overflow: hidden; }
+.flip-face > * { flex-shrink: 0; }
+.flip-back { transform: rotateY(180deg); background: var(--surface-container-low); }
+.card-arabic { font-size: clamp(1.4rem, 1.1rem + 1.2vw, 1.9rem); line-height: 1.6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; padding: 0 0.75rem; }
 .geo-pattern { background-image: radial-gradient(circle at 50% 50%, transparent 38%, var(--outline-variant) 39%, var(--outline-variant) 41%, transparent 42%), linear-gradient(45deg, transparent 47%, var(--outline-variant) 48%, var(--outline-variant) 52%, transparent 53%), linear-gradient(-45deg, transparent 47%, var(--outline-variant) 48%, var(--outline-variant) 52%, transparent 53%); background-size: 36px 36px; opacity: 0.55; }
 
 /* Visual cards (places) */
@@ -244,4 +247,43 @@ button { font: inherit; color: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- Story Mode comic ---------- */
+.comic-panel { margin: 0; background: #fffaf0; color: #2b1d14; border: 3px solid #2b1d14; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; break-inside: avoid; }
+.comic-caption { background: #fff3c4; border-top: 3px solid #2b1d14; padding: 0.6rem 0.8rem; font-size: 1rem; line-height: 1.45; font-family: var(--font-body); }
+.comic-quote { background: #f5ecd7; }
+.comic-quote .comic-caption { border-top: none; border-bottom: 3px solid #2b1d14; }
+.comic-fact { background: #e1efe9; justify-content: center; }
+.comic-fact-title { display: inline-block; background: #1d6356; color: #fff; font-family: var(--font-headline); font-weight: 800; padding: 0.15rem 0.6rem; border-radius: 4px; transform: rotate(-2deg); }
+.comic-title { font-family: var(--font-headline); font-weight: 800; font-size: clamp(1.8rem, 1.2rem + 2vw, 2.6rem); margin: 0.3rem 0; }
+.comic-cover { margin-bottom: 1rem; border: 3px solid #2b1d14; border-radius: 8px; overflow: hidden; background: #fffaf0; color: #2b1d14; }
+.comic-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.comic-folio { text-align: center; font-size: 0.75rem; color: var(--on-surface-variant); margin-top: 6px; }
+.comic-pages { display: none; }
+.comic-sources { margin-top: 1.5rem; }
+@media (min-width: 900px) {
+  .comic-single { display: none; }
+  .comic-pages { display: flex; flex-direction: column; gap: 1.5rem; }
+}
+@media print {
+  @page { size: A4; margin: 12mm; }
+  body { background: #fff !important; }
+  .no-print, .sidebar, .app-header, .bottom-tabs, footer:not(.comic-folio), .skip-link { display: none !important; }
+  .app-shell { display: block !important; }
+  main { padding: 0 !important; max-width: none !important; }
+  .comic-single { display: none !important; }
+  .comic-pages { display: block !important; }
+  .comic-page { break-after: page; page-break-after: always; height: 271mm; display: flex; flex-direction: column; }
+  .comic-cover { justify-content: center; }
+  .comic-cover svg { height: 205mm; width: 100%; }
+  .comic-grid { flex: 1; min-height: 0; gap: 5mm; grid-template-rows: repeat(2, minmax(0, 1fr)); }
+  .comic-panel { min-height: 0; }
+  .comic-quote [lang='ar'] { font-size: 14pt !important; line-height: 1.7 !important; }
+  .comic-quote blockquote { font-size: 10pt; }
+  .comic-quote .p-4 { padding: 3mm !important; gap: 2mm !important; }
+  .comic-panel svg { height: 92mm; width: 100%; }
+  .comic-caption { font-size: 11.5pt; line-height: 1.4; flex: 1; }
+  .comic-sources { height: auto; break-before: page; }
+  .comic-sources details { display: block; } .comic-sources details > * { display: block; }
 }

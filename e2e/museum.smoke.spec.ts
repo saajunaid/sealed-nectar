@@ -62,3 +62,30 @@ test('offline: app shell works offline after first visit; map works after Downlo
   await page.waitForFunction(() => document.querySelectorAll('.map-marker').length > 10, null, { timeout: 20_000 })
   await context.setOffline(false)
 })
+
+test('people: cards never clip; family tree shows wives with their children', async ({ page }) => {
+  await page.goto('./#/people')
+  await expect(page.locator('.flip-card').first()).toBeVisible()
+  const clipped = await page.evaluate(() => [...document.querySelectorAll('.flip-face')].filter((f) => f.scrollHeight > f.clientHeight + 1).length)
+  expect(clipped).toBe(0)
+  await page.getByRole('button', { name: 'Family tree' }).click()
+  const tree = page.locator('figure[aria-labelledby="tree-title"]')
+  await expect(tree.getByText('Khadijah bint Khuwaylid (RA)')).toBeVisible()
+  await expect(tree.getByText('Mariyah al-Qibtiyyah (RA)')).toBeVisible()
+  await expect(tree.getByText('Ibrahim ibn Muhammad').first()).toBeVisible()
+})
+
+test('story: Story mode, comic reader and A4 print', async ({ page, browserName }, info) => {
+  await page.goto('./#/timeline/year-of-the-elephant')
+  await page.getByRole('button', { name: /^Story/ }).click()
+  await page.getByRole('link', { name: /Read the comic/ }).click()
+  await expect(page.getByRole('heading', { name: 'The Year of the Elephant', level: 1 })).toBeVisible()
+  if (info.project.name === 'mobile') {
+    await page.getByRole('button', { name: 'Next panel' }).click()
+    await expect(page.getByText('2/16')).toBeVisible()
+  } else if (browserName === 'chromium') {
+    await page.emulateMedia({ media: 'print' })
+    const pdf = await page.pdf({ format: 'A4', printBackground: true })
+    expect(pdf.byteLength).toBeGreaterThan(50_000)
+  }
+})

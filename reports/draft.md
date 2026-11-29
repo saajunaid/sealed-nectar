@@ -1,10 +1,22 @@
 # Draft report (spec §2.3)
 
-Nothing goes public as "reviewed" without a knowledgeable human check. **107 of 107** core items are `draft` (+ quiz questions: 279 draft).
+Nothing goes public as "reviewed" without a knowledgeable human check. **119 of 119** core items are `draft` (+ quiz questions: 310 draft).
 
-## Hadith references not yet checked on sunnah.com (44)
+## Hadith references not yet checked on sunnah.com (56)
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1303 — Sahih al-Bukhari 1303
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043
+- mariyah: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043 (the eclipse on the day Ibrahim died)
+- mariyah: Sahih al-Bukhari 1303 — Sahih al-Bukhari 1303 (his tears for Ibrahim)
+- safiyyah-bint-abdul-muttalib: Sahih al-Bukhari 2753 — Sahih al-Bukhari 2753 (the warning to his near kin, naming Safiyyah)
+- umamah: Sahih al-Bukhari 516 — Sahih al-Bukhari 516 (praying while carrying Umamah)
+- al-hasan: Sahih al-Bukhari 3749 — Sahih al-Bukhari 3749 (carrying al-Hasan and asking Allah to love him)
+- al-hasan: Sahih al-Bukhari 3753 — Sahih al-Bukhari 3753 (his two fragrant flowers of this world)
+- al-hasan: Sahih al-Bukhari 2704 — Sahih al-Bukhari 2704 (a leader through whom Allah may reconcile two groups)
+- al-hasan: Jami' at-Tirmidhi 3768 — Jami' at-Tirmidhi 3768 (leaders of the youth of Paradise)
+- al-husayn: Sahih al-Bukhari 3753 — Sahih al-Bukhari 3753 (his two fragrant flowers of this world)
+- al-husayn: Jami' at-Tirmidhi 3768 — Jami' at-Tirmidhi 3768 (leaders of the youth of Paradise)
+- abu-al-as: Sahih al-Bukhari 3729 — Sahih al-Bukhari 3729 (praise of his son-in-law Abu al-'As)
+- abu-sufyan: Sahih al-Bukhari 7 — Sahih al-Bukhari 7 (Heraclius questions Abu Sufyan)
 - taif: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231 ('A'ishah (RA): the angel of the mountains)
 - taif: Sahih Muslim 1795 — Sahih Muslim 1795 ('A'ishah (RA): the angel of the mountains)
 - his-passing: Sahih al-Bukhari 198 — Sahih al-Bukhari 198
@@ -94,39 +106,51 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **107 of 
 - person `abdullah-ibn-abdul-muttalib` — 'Abdullah ibn 'Abdul-Muttalib
 - person `halimah` — Halimah as-Sa'diyyah
 - person `umm-ayman` — Umm Ayman (Barakah)
-- person `abu-bakr` — Abu Bakr as-Siddiq (RA)
-- person `umar` — 'Umar ibn al-Khattab (RA)
-- person `uthman` — 'Uthman ibn 'Affan (RA)
-- person `ali` — 'Ali ibn Abi Talib (RA)
-- person `musab` — Mus'ab ibn 'Umayr (RA)
-- person `bilal` — Bilal ibn Rabah (RA)
-- person `zaid-ibn-harithah` — Zaid ibn Harithah (RA)
-- person `jafar` — Ja'far ibn Abi Talib (RA)
-- person `abu-ubaydah` — Abu 'Ubaydah ibn al-Jarrah (RA)
-- person `asma-bint-abi-bakr` — Asma' bint Abi Bakr (RA)
-- person `sumayyah` — Sumayyah bint Khayyat (RA)
-- person `najashi` — Ashamah an-Najashi (RA)
+- person `abu-bakr` — Abu Bakr as-Siddiq
+- person `umar` — 'Umar ibn al-Khattab
+- person `uthman` — 'Uthman ibn 'Affan
+- person `ali` — 'Ali ibn Abi Talib
+- person `musab` — Mus'ab ibn 'Umayr
+- person `bilal` — Bilal ibn Rabah
+- person `zaid-ibn-harithah` — Zaid ibn Harithah
+- person `jafar` — Ja'far ibn Abi Talib
+- person `abu-ubaydah` — Abu 'Ubaydah ibn al-Jarrah
+- person `asma-bint-abi-bakr` — Asma' bint Abi Bakr
+- person `sumayyah` — Sumayyah bint Khayyat
+- person `najashi` — Ashamah an-Najashi
 - person `bahira` — Bahira the Monk
 - person `addas` — 'Addas of Ta'if
 - person `waraqah` — Waraqah ibn Nawfal
-- person `suraqah` — Suraqah ibn Malik (RA)
+- person `suraqah` — Suraqah ibn Malik
 - person `abu-jahl` — Abu Jahl ('Amr ibn Hisham)
 - person `utbah-and-shaybah` — 'Utbah and Shaybah, sons of Rabi'ah
 - person `uqbah` — 'Uqbah ibn Abi Mu'ayt
 - person `umayyah-ibn-khalaf` — Umayyah ibn Khalaf
-- person `hafsah` — Hafsah bint 'Umar (RA)
-- person `zainab-bint-khuzaymah` — Zainab bint Khuzaymah (RA)
-- person `umm-salamah` — Umm Salamah, Hind bint Abi Umayyah (RA)
-- person `zainab-bint-jahsh` — Zainab bint Jahsh (RA)
-- person `juwayriyah` — Juwayriyah bint al-Harith (RA)
-- person `umm-habibah` — Umm Habibah, Ramlah bint Abi Sufyan (RA)
-- person `safiyyah` — Safiyyah bint Huyayy (RA)
-- person `maymunah` — Maymunah bint al-Harith (RA)
+- person `hafsah` — Hafsah bint 'Umar
+- person `zainab-bint-khuzaymah` — Zainab bint Khuzaymah
+- person `umm-salamah` — Umm Salamah, Hind bint Abi Umayyah
+- person `zainab-bint-jahsh` — Zainab bint Jahsh
+- person `juwayriyah` — Juwayriyah bint al-Harith
+- person `umm-habibah` — Umm Habibah, Ramlah bint Abi Sufyan
+- person `safiyyah` — Safiyyah bint Huyayy
+- person `maymunah` — Maymunah bint al-Harith
 - person `ibrahim-ibn-muhammad` — Ibrahim ibn Muhammad
-- person `khalid-ibn-al-walid` — Khalid ibn al-Walid (RA)
-- person `salman-al-farsi` — Salman al-Farsi (RA)
+- person `khalid-ibn-al-walid` — Khalid ibn al-Walid
+- person `salman-al-farsi` — Salman al-Farsi
 - person `khuzaah` — Banu Khuza'ah
 - person `abdullah-ibn-ubayy` — 'Abdullah ibn Ubayy ibn Salul
+- person `mariyah` — Mariyah al-Qibtiyyah
+- person `thuwaybah` — Thuwaybah
+- person `fatimah-bint-asad` — Fatimah bint Asad
+- person `safiyyah-bint-abdul-muttalib` — Safiyyah bint 'Abd al-Muttalib
+- person `umamah` — Umamah bint Abi al-'As
+- person `zainab-bint-ali` — Zainab bint 'Ali
+- person `al-hasan` — Al-Hasan ibn 'Ali
+- person `al-husayn` — Al-Husayn ibn 'Ali
+- person `abu-al-as` — Abu al-'As ibn ar-Rabi'
+- person `usamah-ibn-zaid` — Usamah ibn Zaid
+- person `abu-sufyan` — Abu Sufyan ibn Harb
+- person `huyayy-ibn-akhtab` — Huyayy ibn Akhtab
 - place `masjid-al-haram` — Masjid al-Haram
 - place `zamzam` — Well of Zamzam
 - place `safa-and-marwah` — As-Safa and Al-Marwah

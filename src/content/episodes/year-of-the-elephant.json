@@ -1,0 +1,383 @@
+{
+ "id": "year-of-the-elephant",
+ "number": 1,
+ "eventId": "year-of-the-elephant",
+ "title": "The Year of the Elephant",
+ "subtitle": "How Allah protected His House, weeks before the Prophet ﷺ was born",
+ "cover": {
+  "bg": "makkah-valley",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "birds",
+    "x": 70,
+    "y": 25,
+    "scale": 1.3
+   },
+   {
+    "id": "elephant",
+    "x": 22,
+    "y": 72,
+    "scale": 1.1
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "yemen-city",
+    "time": "day",
+    "props": [
+     {
+      "id": "church",
+      "x": 55,
+      "y": 60,
+      "scale": 1.4
+     }
+    ]
+   },
+   "caption": "Far to the south of Makkah, in the land of Yemen, there lived a powerful governor named Abraha. He ruled for the king of Abyssinia, across the Red Sea.",
+   "alt": "A Yemeni town of tall stone tower-houses with a large church in the middle"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "yemen-city",
+    "time": "day",
+    "props": [
+     {
+      "id": "church",
+      "x": 50,
+      "y": 58,
+      "scale": 1.6
+     },
+     {
+      "id": "banners",
+      "x": 80,
+      "y": 72,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Abraha saw that every year the Arabs travelled to Makkah to visit the Ka'bah. So he built a huge, splendid church in San'a, hoping the pilgrims would come to Yemen instead.",
+   "alt": "The grand church of San'a decorated with banners"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 30,
+      "y": 72,
+      "scale": 1.2
+     },
+     {
+      "id": "kaaba",
+      "x": 80,
+      "y": 62,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "But the Arabs loved the Ka'bah. It was the House that Ibrahim (AS) and his son Isma'il (AS) had built for the worship of Allah, and they kept travelling to it.",
+   "alt": "A caravan of camels crossing the desert towards the small black cube of the Ka'bah"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "yemen-city",
+    "time": "night",
+    "props": [
+     {
+      "id": "church",
+      "x": 50,
+      "y": 58,
+      "scale": 1.5
+     },
+     {
+      "id": "lamp",
+      "x": 20,
+      "y": 40,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "One night, a man from the Arab tribe of Kinanah crept into the new church and spoiled its walls. When Abraha heard, he was furious, and he made up his mind to destroy the Ka'bah itself.",
+   "alt": "The church at night, lit by a single lamp"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "tents",
+      "x": 25,
+      "y": 68,
+      "scale": 1.1
+     },
+     {
+      "id": "banners",
+      "x": 55,
+      "y": 62,
+      "scale": 1
+     },
+     {
+      "id": "elephant-small",
+      "x": 80,
+      "y": 72,
+      "scale": 1.3
+     },
+     {
+      "id": "dust",
+      "x": 50,
+      "y": 80,
+      "scale": 1.4
+     }
+    ]
+   },
+   "caption": "He set out for Makkah with an enormous army. The Sealed Nectar says it numbered sixty thousand, with nine or thirteen elephants marching among them.",
+   "alt": "An army camp in the desert: rows of tents, banners and a cloud of dust, with an elephant at the edge"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "elephant",
+      "x": 50,
+      "y": 62,
+      "scale": 1.9
+     },
+     {
+      "id": "dust",
+      "x": 20,
+      "y": 82,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Abraha chose the biggest elephant for himself. No one in Arabia had ever seen an army like it.",
+   "alt": "A huge elephant wearing a red and gold saddle cloth, standing in the desert"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "The Arabs of Makkah did not number their years. They named each year after something important that happened in it — and this year became known for ever as the Year of the Elephant."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "dust",
+      "x": 15,
+      "y": 40,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "The people of Makkah knew they could not fight such an army. They climbed up into the hills and mountain tops around the city, leaving the valley empty.",
+   "alt": "The valley of Makkah with the Ka'bah at its centre and no one in the streets, dust rising beyond the hills"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 15,
+      "y": 30,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "Early Seerah writers report that 'Abd al-Muttalib, the leader of Makkah and grandfather of the Prophet ﷺ, said that the House had its own Lord, who would protect it.",
+   "alt": "The Ka'bah close up with its gold band, under an evening sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "elephant-kneel",
+      "x": 50,
+      "y": 64,
+      "scale": 1.6
+     }
+    ]
+   },
+   "caption": "The army reached the valley of Muhassir, between Muzdalifah and Mina. There the great elephant knelt down on the ground and would not get up to go towards the Ka'bah.",
+   "alt": "The great elephant kneeling in a rocky valley between mountains"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "elephant",
+      "x": 30,
+      "y": 66,
+      "scale": 1.2,
+      "flip": true
+     },
+     {
+      "id": "dust",
+      "x": 60,
+      "y": 80,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "When they turned it north, south or east, it walked off quickly. But whenever they pointed it towards the Ka'bah, it knelt down again.",
+   "alt": "The elephant walking away from the direction of Makkah, leaving a small cloud of dust"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "birds",
+      "x": 30,
+      "y": 30,
+      "scale": 1.6
+     },
+     {
+      "id": "birds",
+      "x": 70,
+      "y": 45,
+      "scale": 1.4
+     },
+     {
+      "id": "cloud",
+      "x": 80,
+      "y": 15,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Then Allah sent flocks of birds over the army. The book compares them to swallows or sparrows. Every bird held three little stones — one in its beak and one in each foot.",
+   "alt": "Flocks of small dark birds filling the sky, each carrying little stones"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "Have you not considered, [O Muḥammad], how your Lord dealt with the companions of the elephant? Did He not make their plan into misguidance? And He sent against them birds in flocks, Striking them with stones of hard clay, And He made them like eaten straw.",
+    "arabic": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَـٰبِ ٱلْفِيلِ أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍ وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍۭ",
+    "speaker": "The Qur'an, Surah al-Fil",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 105:1–5 (Sahih International translation)",
+     "surah": 105,
+     "ayah": "1-5",
+     "url": "https://quran.com/105/1-5",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah tells this story in the Qur'an, in Surah al-Fil (The Elephant)."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "stones",
+      "x": 30,
+      "y": 75,
+      "scale": 1.2
+     },
+     {
+      "id": "banners",
+      "x": 65,
+      "y": 70,
+      "scale": 0.9
+     },
+     {
+      "id": "dust",
+      "x": 50,
+      "y": 82,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "The stones struck the army and it was broken. Those who survived fled in every direction. Abraha himself fell ill on the way back and died soon after reaching San'a.",
+   "alt": "An abandoned army camp: scattered stones and fallen banners in drifting dust"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 12,
+      "y": 68,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "The people of Makkah came down from the hills. The Ka'bah stood safe — protected by Allah, not by any army.",
+   "alt": "The valley of Makkah in bright daylight with the Ka'bah standing safe at its centre"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 45,
+      "scale": 0.9
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "The book says this happened in the month of Muharram, about fifty days before a very special baby was born in Makkah, in that same Year of the Elephant: Muhammad ﷺ, who would become the final Messenger of Allah.",
+   "alt": "Makkah at night under the stars, a soft golden light glowing above the valley with his name in calligraphy"
+  }
+ ],
+ "badge": {
+  "name": "Year of the Elephant",
+  "description": "You read how Allah protected the Ka'bah in the year the Prophet ﷺ was born."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Abdul-Muttalib (the Elephant raid)",
+   "pages": "print pp. 51–53",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 105:1–5 (Sahih International translation)",
+   "surah": 105,
+   "ayah": "1-5",
+   "url": "https://quran.com/105/1-5",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

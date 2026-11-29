@@ -41,6 +41,22 @@
    {
     "type": "cousin",
     "personId": "waraqah"
+   },
+   {
+    "type": "grandchild",
+    "personId": "umamah"
+   },
+   {
+    "type": "grandchild",
+    "personId": "al-hasan"
+   },
+   {
+    "type": "grandchild",
+    "personId": "al-husayn"
+   },
+   {
+    "type": "grandchild",
+    "personId": "zainab-bint-ali"
    }
   ],
   "eventIds": [
@@ -294,6 +310,10 @@
    {
     "type": "sibling",
     "personId": "abdullah-ibn-muhammad"
+   },
+   {
+    "type": "sibling",
+    "personId": "ibrahim-ibn-muhammad"
    }
   ],
   "eventIds": [
@@ -380,6 +400,10 @@
    {
     "type": "sibling",
     "personId": "fatimah"
+   },
+   {
+    "type": "sibling",
+    "personId": "ibrahim-ibn-muhammad"
    }
   ],
   "eventIds": [
@@ -467,6 +491,18 @@
    {
     "type": "sibling",
     "personId": "abdullah-ibn-muhammad"
+   },
+   {
+    "type": "sibling",
+    "personId": "ibrahim-ibn-muhammad"
+   },
+   {
+    "type": "spouse",
+    "personId": "abu-al-as"
+   },
+   {
+    "type": "child",
+    "personId": "umamah"
    }
   ],
   "eventIds": [
@@ -573,6 +609,10 @@
    {
     "type": "spouse",
     "personId": "uthman"
+   },
+   {
+    "type": "sibling",
+    "personId": "ibrahim-ibn-muhammad"
    }
   ],
   "eventIds": [
@@ -674,6 +714,10 @@
    {
     "type": "spouse",
     "personId": "uthman"
+   },
+   {
+    "type": "sibling",
+    "personId": "ibrahim-ibn-muhammad"
    }
   ],
   "eventIds": [
@@ -787,6 +831,22 @@
    {
     "type": "grandparent",
     "personId": "abdullah-ibn-abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "ibrahim-ibn-muhammad"
+   },
+   {
+    "type": "child",
+    "personId": "al-hasan"
+   },
+   {
+    "type": "child",
+    "personId": "al-husayn"
+   },
+   {
+    "type": "child",
+    "personId": "zainab-bint-ali"
    }
   ],
   "eventIds": [
@@ -1730,7 +1790,7 @@
  },
  {
   "id": "abu-bakr",
-  "name": "Abu Bakr as-Siddiq (RA)",
+  "name": "Abu Bakr as-Siddiq",
   "arabic": "أَبُو بَكْرٍ الصِّدِّيق",
   "category": "companions",
   "honorific": "ra",
@@ -1844,7 +1904,7 @@
  },
  {
   "id": "umar",
-  "name": "'Umar ibn al-Khattab (RA)",
+  "name": "'Umar ibn al-Khattab",
   "arabic": "عُمَرُ بْنُ الْخَطَّاب",
   "category": "companions",
   "honorific": "ra",
@@ -1923,7 +1983,7 @@
  },
  {
   "id": "uthman",
-  "name": "'Uthman ibn 'Affan (RA)",
+  "name": "'Uthman ibn 'Affan",
   "arabic": "عُثْمَانُ بْنُ عَفَّان",
   "category": "companions",
   "honorific": "ra",
@@ -2026,7 +2086,7 @@
  },
  {
   "id": "ali",
-  "name": "'Ali ibn Abi Talib (RA)",
+  "name": "'Ali ibn Abi Talib",
   "arabic": "عَلِيُّ بْنُ أَبِي طَالِب",
   "category": "companions",
   "honorific": "ra",
@@ -2058,6 +2118,18 @@
    {
     "type": "uncle",
     "personId": "al-abbas"
+   },
+   {
+    "type": "child",
+    "personId": "al-hasan"
+   },
+   {
+    "type": "child",
+    "personId": "al-husayn"
+   },
+   {
+    "type": "child",
+    "personId": "zainab-bint-ali"
    }
   ],
   "eventIds": [
@@ -2142,7 +2214,7 @@
  },
  {
   "id": "musab",
-  "name": "Mus'ab ibn 'Umayr (RA)",
+  "name": "Mus'ab ibn 'Umayr",
   "arabic": "مُصْعَبُ بْنُ عُمَيْر",
   "category": "companions",
   "honorific": "ra",
@@ -2221,7 +2293,7 @@
  },
  {
   "id": "bilal",
-  "name": "Bilal ibn Rabah (RA)",
+  "name": "Bilal ibn Rabah",
   "arabic": "بِلَالُ بْنُ رَبَاح",
   "category": "companions",
   "honorific": "ra",
@@ -2301,7 +2373,7 @@
  },
  {
   "id": "zaid-ibn-harithah",
-  "name": "Zaid ibn Harithah (RA)",
+  "name": "Zaid ibn Harithah",
   "arabic": "زَيْدُ بْنُ حَارِثَة",
   "category": "companions",
   "honorific": "ra",
@@ -2389,7 +2461,7 @@
  },
  {
   "id": "jafar",
-  "name": "Ja'far ibn Abi Talib (RA)",
+  "name": "Ja'far ibn Abi Talib",
   "arabic": "جَعْفَرُ بْنُ أَبِي طَالِب",
   "category": "companions",
   "honorific": "ra",
@@ -2466,7 +2538,7 @@
  },
  {
   "id": "abu-ubaydah",
-  "name": "Abu 'Ubaydah ibn al-Jarrah (RA)",
+  "name": "Abu 'Ubaydah ibn al-Jarrah",
   "arabic": "أَبُو عُبَيْدَةَ بْنُ الْجَرَّاح",
   "category": "companions",
   "honorific": "ra",
@@ -2538,7 +2610,7 @@
  },
  {
   "id": "asma-bint-abi-bakr",
-  "name": "Asma' bint Abi Bakr (RA)",
+  "name": "Asma' bint Abi Bakr",
   "arabic": "أَسْمَاءُ بِنْتُ أَبِي بَكْر",
   "category": "companions",
   "honorific": "ra",
@@ -2595,7 +2667,7 @@
  },
  {
   "id": "sumayyah",
-  "name": "Sumayyah bint Khayyat (RA)",
+  "name": "Sumayyah bint Khayyat",
   "arabic": "سُمَيَّةُ بِنْتُ خَيَّاط",
   "category": "companions",
   "honorific": "ra",
@@ -2643,7 +2715,7 @@
  },
  {
   "id": "najashi",
-  "name": "Ashamah an-Najashi (RA)",
+  "name": "Ashamah an-Najashi",
   "arabic": "أَصْحَمَةُ النَّجَاشِيّ",
   "category": "allies",
   "honorific": "ra",
@@ -2866,7 +2938,7 @@
  },
  {
   "id": "suraqah",
-  "name": "Suraqah ibn Malik (RA)",
+  "name": "Suraqah ibn Malik",
   "arabic": "سُرَاقَةُ بْنُ مَالِك",
   "category": "allies",
   "honorific": "ra",
@@ -3188,7 +3260,7 @@
  },
  {
   "id": "hafsah",
-  "name": "Hafsah bint 'Umar (RA)",
+  "name": "Hafsah bint 'Umar",
   "arabic": "حفصة بنت عمر",
   "category": "wives",
   "honorific": "ra",
@@ -3236,7 +3308,7 @@
  },
  {
   "id": "zainab-bint-khuzaymah",
-  "name": "Zainab bint Khuzaymah (RA)",
+  "name": "Zainab bint Khuzaymah",
   "arabic": "زينب بنت خزيمة",
   "category": "wives",
   "honorific": "ra",
@@ -3287,7 +3359,7 @@
  },
  {
   "id": "umm-salamah",
-  "name": "Umm Salamah, Hind bint Abi Umayyah (RA)",
+  "name": "Umm Salamah, Hind bint Abi Umayyah",
   "arabic": "أم سلمة هند بنت أبي أمية",
   "category": "wives",
   "honorific": "ra",
@@ -3346,7 +3418,7 @@
  },
  {
   "id": "zainab-bint-jahsh",
-  "name": "Zainab bint Jahsh (RA)",
+  "name": "Zainab bint Jahsh",
   "arabic": "زينب بنت جحش",
   "category": "wives",
   "honorific": "ra",
@@ -3398,7 +3470,7 @@
  },
  {
   "id": "juwayriyah",
-  "name": "Juwayriyah bint al-Harith (RA)",
+  "name": "Juwayriyah bint al-Harith",
   "arabic": "جويرية بنت الحارث",
   "category": "wives",
   "honorific": "ra",
@@ -3448,7 +3520,7 @@
  },
  {
   "id": "umm-habibah",
-  "name": "Umm Habibah, Ramlah bint Abi Sufyan (RA)",
+  "name": "Umm Habibah, Ramlah bint Abi Sufyan",
   "arabic": "أم حبيبة رملة بنت أبي سفيان",
   "category": "wives",
   "honorific": "ra",
@@ -3459,7 +3531,12 @@
    "Dignity",
    "Loyalty"
   ],
-  "relationships": [],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abu-sufyan"
+   }
+  ],
   "eventIds": [
    "conquest-of-makkah"
   ],
@@ -3500,7 +3577,7 @@
  },
  {
   "id": "safiyyah",
-  "name": "Safiyyah bint Huyayy (RA)",
+  "name": "Safiyyah bint Huyayy",
   "arabic": "صفية بنت حيي",
   "category": "wives",
   "honorific": "ra",
@@ -3511,7 +3588,12 @@
    "Dignity",
    "Gentleness"
   ],
-  "relationships": [],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "huyayy-ibn-akhtab"
+   }
+  ],
   "eventIds": [
    "khaybar"
   ],
@@ -3559,7 +3641,7 @@
  },
  {
   "id": "maymunah",
-  "name": "Maymunah bint al-Harith (RA)",
+  "name": "Maymunah bint al-Harith",
   "arabic": "ميمونة بنت الحارث",
   "category": "wives",
   "honorific": "ra",
@@ -3640,6 +3722,18 @@
    {
     "type": "sibling",
     "personId": "umm-kulthum"
+   },
+   {
+    "type": "parent",
+    "personId": "mariyah"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-qasim"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-muhammad"
    }
   ],
   "eventIds": [],
@@ -3687,7 +3781,7 @@
  },
  {
   "id": "khalid-ibn-al-walid",
-  "name": "Khalid ibn al-Walid (RA)",
+  "name": "Khalid ibn al-Walid",
   "arabic": "خالد بن الوليد",
   "category": "companions",
   "honorific": "ra",
@@ -3771,7 +3865,7 @@
  },
  {
   "id": "salman-al-farsi",
-  "name": "Salman al-Farsi (RA)",
+  "name": "Salman al-Farsi",
   "arabic": "سلمان الفارسي",
   "category": "companions",
   "honorific": "ra",
@@ -3926,6 +4020,1207 @@
     "label": "The Sealed Nectar",
     "chapter": "Some Important Events that featured that Year",
     "pages": "print p. 435",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "mariyah",
+  "name": "Mariyah al-Qibtiyyah",
+  "arabic": "مارية القبطية",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Mother of Ibrahim, the son of the Prophet ﷺ, sent to Madinah from Egypt by al-Muqawqis",
+  "dates": "Reached Madinah c. 7 AH (628 CE) · d. 16 AH (637 CE), commonly reported",
+  "traits": [
+   "Gentle",
+   "Devoted",
+   "Patient"
+  ],
+  "relationships": [
+   {
+    "type": "child",
+    "personId": "ibrahim-ibn-muhammad"
+   }
+  ],
+  "eventIds": [
+   "hudaybiyah"
+  ],
+  "kids": [
+   "Mariyah (RA) came from Egypt. After the Treaty of al-Hudaybiyah, the Prophet ﷺ sent letters to rulers in other lands, inviting them to Islam. The ruler of Egypt, called al-Muqawqis, did not become Muslim, but he sent back polite gifts. Mariyah and her sister Sirin travelled to Madinah with them.",
+   "Mariyah (RA) became Muslim and joined the household of the Prophet ﷺ. She was the mother of his son Ibrahim, the only one of his children whose mother was not Khadijah (RA). Baby Ibrahim died while he was still very small, and the Prophet ﷺ wept for him. Mariyah lived on in Madinah until the time of 'Umar (RA)."
+  ],
+  "deep": {
+   "who": [
+    "Mariyah al-Qibtiyyah (RA), whose name means Mariyah the Copt, was a Christian woman from Egypt's Coptic community. The book counts her as one of two women the Prophet ﷺ had as concubines, the other being Rayhanah, and says that she reached him as a gift from al-Muqawqis, who governed Egypt at the time."
+   ],
+   "story": [
+    "Late in 6 AH, on his return from al-Hudaybiyah, the Prophet ﷺ decided to write to rulers beyond Arabia. Hatib ibn Abi Balta'ah (RA) took the letter to al-Muqawqis. According to the book, the governor heard the envoy respectfully, had the letter stored with care and sent a courteous written answer, but he did not become Muslim. Along with clothing and a riding animal he sent two young women of good Coptic families. Mariyah (RA) stayed in the household of the Prophet ﷺ; her sister Sirin was given to the poet Hassan ibn Thabit (RA).",
+    "Biographical reports say Mariyah (RA) accepted Islam, having been invited to it by Hatib (RA) on the journey. She gave birth to Ibrahim, usually dated to 8 AH. The book dates his death in Madinah, while he was still a small child, to 28 or 29 Shawwal 10 AH (27 January 632 CE). The hadith collections add that the sun was eclipsed that day; when people connected the eclipse with the child's death, the Prophet ﷺ taught them that eclipses are signs of Allah and do not happen because anyone has died or been born. He wept for his son, and explained that a grieving heart and tearful eyes are natural, so long as nothing is said that displeases Allah."
+   ],
+   "remembered": [
+    "Scholars differ calmly on her status. The book, following Ibn al-Qayyim, lists her as a concubine, and many scholars describe her as an umm walad, a woman who bore her master's child and so became free; for this reason she is not usually counted among the Mothers of the Believers. Some later writers count her as a wife. On either view she is honoured as the mother of the son of the Prophet ﷺ, and as a link between early Islam and the people of Egypt."
+   ],
+   "passing": [
+    "She outlived the Prophet ﷺ by some years. Biographical reports, not the book, say she died in Madinah in 16 AH, during the caliphate of 'Umar (RA), who led her funeral prayer, and that she was buried in al-Baqi'."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 485",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans (letters beyond Arabia)",
+    "pages": "print p. 350",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Letter to the Vicegerent of Egypt, called Muqawqas",
+    "pages": "print pp. 353–354",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1043 (the eclipse on the day Ibrahim died)",
+    "collection": "Sahih al-Bukhari",
+    "number": "1043",
+    "url": "https://sunnah.com/bukhari:1043",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1303 (his tears for Ibrahim)",
+    "collection": "Sahih al-Bukhari",
+    "number": "1303",
+    "url": "https://sunnah.com/bukhari:1303",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "thuwaybah",
+  "name": "Thuwaybah",
+  "arabic": "ثويبة",
+  "category": "hashim",
+  "honorific": "none",
+  "roleLine": "The first woman to nurse the Prophet ﷺ after his mother, before Halimah",
+  "dates": "Nursed him in his first days (c. 570 CE) · d. c. 7 AH (628 CE), reportedly",
+  "traits": [
+   "Caring",
+   "Remembered with gratitude"
+  ],
+  "relationships": [
+   {
+    "type": "foster",
+    "personId": "hamzah"
+   }
+  ],
+  "eventIds": [
+   "birth-and-early-years"
+  ],
+  "kids": [
+   "Thuwaybah was a servant in the house of Abu Lahab, an uncle of the Prophet ﷺ. When baby Muhammad ﷺ was born, she was the first woman to feed him after his own mother, before Halimah came to take him to the desert. She had already nursed his uncle Hamzah (RA), and later she nursed another boy called Abu Salamah (RA).",
+   "The Prophet ﷺ never forgot her kindness. Reports say that even when he lived far away in Madinah, he sent her gifts. Her story shows us that he always remembered the people who were good to him."
+  ],
+  "deep": {
+   "who": [
+    "Thuwaybah was a bondwoman in the household of Abu Lahab ibn 'Abd al-Muttalib, an uncle of the Prophet ﷺ. The book names her as the first woman to suckle him after his mother Aminah, nursing him alongside her own son Masruh. She had earlier nursed Hamzah ibn 'Abd al-Muttalib (RA), and later she nursed Abu Salamah ibn 'Abd al-Asad (RA)."
+   ],
+   "story": [
+    "Her nursing created lasting family ties. Because Thuwaybah fed all three boys, Hamzah (RA) became the foster brother of the Prophet ﷺ as well as his uncle, and so did Abu Salamah (RA), whose widow Umm Salamah (RA) the Prophet ﷺ later married. The book adds that Hamzah was nursed by both of the same women, Thuwaybah and Halimah as-Sa'diyyah. Reports suggest her care lasted only a few days before the baby was handed to Halimah, following the Makkan custom of sending infants to Bedouin nurses.",
+    "Later biographical reports, which are not in the book, describe how he and Khadijah (RA) treated her with honour. They say he kept sending her gifts and clothing from Madinah, and that when news of her death reached him he asked after her son. Reports also differ on when Abu Lahab set her free: some connect it with the joy of the birth, while others place it many years later. These accounts come from biographical collections and should be read with care."
+   ],
+   "remembered": [
+    "She is remembered for a quiet service at the very start of his life, and for the gratitude he showed her for decades afterwards. Scholars differ on whether she accepted Islam, so this app does not give her the companions' honorific. Her story teaches loyalty: kindness shown to a newborn was still being repaid when that child led the community in Madinah."
+   ],
+   "passing": [
+    "Biographical reports, not the book, say she died around 7 AH, after the conquest of Khaybar, and that her son Masruh had died before her. The date is not certain."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print pp. 56–57",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "fatimah-bint-asad",
+  "name": "Fatimah bint Asad",
+  "arabic": "فاطمة بنت أسد",
+  "category": "hashim",
+  "honorific": "ra",
+  "roleLine": "Wife of Abu Talib and mother of 'Ali (RA) and Ja'far (RA), who helped care for the Prophet ﷺ as a boy",
+  "dates": "d. in Madinah, commonly given as c. 4 AH (c. 625 CE); reports differ",
+  "traits": [
+   "Caring",
+   "Generous",
+   "Faithful"
+  ],
+  "relationships": [
+   {
+    "type": "spouse",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "child",
+    "personId": "ali"
+   },
+   {
+    "type": "child",
+    "personId": "jafar"
+   },
+   {
+    "type": "grandchild",
+    "personId": "al-hasan"
+   },
+   {
+    "type": "grandchild",
+    "personId": "al-husayn"
+   },
+   {
+    "type": "grandchild",
+    "personId": "zainab-bint-ali"
+   },
+   {
+    "type": "in-law",
+    "personId": "fatimah"
+   }
+  ],
+  "eventIds": [
+   "birth-and-early-years"
+  ],
+  "kids": [
+   "Fatimah bint Asad (RA) was the wife of Abu Talib, an uncle of the Prophet ﷺ. When the Prophet ﷺ was eight years old, his grandfather died, and he went to live in Abu Talib's house. Fatimah (RA) helped to look after him there, together with her own children.",
+   "Her sons included 'Ali (RA) and Ja'far (RA), who both became famous companions. Fatimah (RA) became Muslim and later moved to Madinah. The Prophet ﷺ loved and respected her, and many reports say he honoured her like a mother."
+  ],
+  "deep": {
+   "who": [
+    "Fatimah bint Asad (RA) was the daughter of Asad, one of the sons of Hashim, so she and her husband Abu Talib were both grandchildren of Hashim. The book lists Asad among Hashim's four sons. Biographers commonly say she was the first woman of Banu Hashim to bear children to a man of Banu Hashim. Her children with Abu Talib included Talib, 'Aqil, Ja'far (RA), 'Ali (RA) and a daughter, Umm Hani' (RA)."
+   ],
+   "story": [
+    "When 'Abd al-Muttalib died, his eight-year-old orphaned grandson passed into the care of Abu Talib. The book describes how Abu Talib raised the boy among his own children and gave him preference over them. The book does not name Fatimah (RA) in this account, but as the mother of that household she shared in his upbringing, and biographers remember her warmth towards him. Years later the care went the other way: the book notes that 'Ali (RA) had lived with the Prophet ﷺ from early childhood, and biographers explain that he took the boy in to lighten Abu Talib's load in a year of hardship.",
+    "Fatimah (RA) accepted Islam and later emigrated to Madinah. Biographical reports say the Prophet ﷺ visited her and treated her with great respect. Tradition holds that when she died he gave his own shirt for her shroud, went down into her grave before she was laid in it, and prayed for her; these accounts appear in later collections, and scholars discuss the strength of their chains."
+   ],
+   "remembered": [
+    "She is remembered as the woman who kept a home for the orphaned boy during his youth, and as the mother of two of the great men of Islam: 'Ali (RA), the fourth caliph, and Ja'far (RA), who spoke for the emigrants in Abyssinia and fell as a martyr at Mu'tah. Through 'Ali (RA) she was also the grandmother of al-Hasan (RA), al-Husayn (RA) and Zainab (RA), the children of Fatimah (RA)."
+   ],
+   "passing": [
+    "She died in Madinah during the lifetime of the Prophet ﷺ. Reports commonly place her death around 4 AH, though some give other dates, and they say she was buried in al-Baqi'. None of these details are in the book."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad",
+    "pages": "print p. 50",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 60",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Three years of Secret Call (The Early Converts)",
+    "pages": "print p. 77",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "safiyyah-bint-abdul-muttalib",
+  "name": "Safiyyah bint 'Abd al-Muttalib",
+  "arabic": "صفية بنت عبد المطلب",
+  "category": "hashim",
+  "honorific": "ra",
+  "roleLine": "Aunt of the Prophet ﷺ, sister of Hamzah (RA) and mother of az-Zubayr (RA)",
+  "dates": "d. 20 AH (c. 641 CE) in Madinah, commonly reported",
+  "traits": [
+   "Brave",
+   "Patient",
+   "Steadfast"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "hamzah"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-abbas"
+   },
+   {
+    "type": "sibling",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "sibling",
+    "personId": "abu-lahab"
+   },
+   {
+    "type": "in-law",
+    "personId": "khadijah"
+   }
+  ],
+  "eventIds": [
+   "open-dawah",
+   "uhud",
+   "trench"
+  ],
+  "kids": [
+   "Safiyyah (RA) was an aunt of the Prophet ﷺ, a daughter of 'Abd al-Muttalib and the sister of Hamzah (RA). Her son was az-Zubayr (RA), one of the bravest companions. She became Muslim and moved to Madinah.",
+   "When Hamzah (RA) was killed at Uhud, she was very sad, but she stayed patient and prayed for him. During the Battle of the Trench, the women and children were sheltering in a fort with no soldiers to guard it. Safiyyah (RA) saw an enemy creeping close. She bravely went out and stopped him, and the fort stayed safe."
+  ],
+  "deep": {
+   "who": [
+    "Safiyyah bint 'Abd al-Muttalib (RA) was one of the paternal aunts of the Prophet ﷺ. Biographers record that she and Hamzah (RA) had the same mother, Halah bint Wuhayb. After her first husband, al-Harith ibn Harb, died, she married al-'Awwam ibn Khuwaylid, a brother of Khadijah (RA), and their son was az-Zubayr ibn al-'Awwam (RA). The book shows az-Zubayr at Uhud pointing to this tie: he was a cousin of the Prophet ﷺ as the son of his aunt Safiyyah."
+   ],
+   "story": [
+    "She accepted Islam in Makkah. When the Prophet ﷺ called his near relatives to save themselves, the version of that hadith in Sahih al-Bukhari names her among those he addressed, making clear that being related to him would protect no one before Allah. She later emigrated to Madinah.",
+    "At Uhud in 3 AH her brother Hamzah (RA) was killed and his body was mistreated. The book relates that the Prophet ﷺ asked az-Zubayr (RA) to keep his mother away from the sight, but she replied that she already knew what had been done and would bear it patiently for the sake of Allah. She went to her brother, prayed for him and asked Allah to forgive him.",
+    "During the siege of the Trench in 5 AH she was in one of the forts where Muslim women and children sheltered, together with the poet Hassan ibn Thabit (RA). The book reports that a man from Banu Qurayzah was seen circling the fort, which had no fighting men to defend it. She went down and killed him herself. According to the book, this discouraged further attempts on the forts, since the attackers now assumed they were guarded."
+   ],
+   "remembered": [
+    "She is remembered for courage and steadfastness: a daughter of the leading family of Makkah who accepted Islam, raised one of its great defenders, met her brother's death with patience, and protected the families sheltering with her in a moment of danger. She was also a poet, and some of her elegies have been preserved."
+   ],
+   "passing": [
+    "She outlived the Prophet ﷺ. Biographical reports, not the book, say she died in Madinah in 20 AH, during the caliphate of 'Umar (RA), at an advanced age, and was buried in al-Baqi'."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print p. 259",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud (Mutilation of the Martyrs)",
+    "pages": "print pp. 284–285",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print p. 315",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 2753 (the warning to his near kin, naming Safiyyah)",
+    "collection": "Sahih al-Bukhari",
+    "number": "2753",
+    "url": "https://sunnah.com/bukhari:2753",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "umamah",
+  "name": "Umamah bint Abi al-'As",
+  "arabic": "أمامة بنت أبي العاص",
+  "category": "children",
+  "honorific": "ra",
+  "roleLine": "Granddaughter of the Prophet ﷺ, daughter of Zainab (RA) and Abu al-'As (RA)",
+  "dates": "Born in Makkah before her mother's emigration (year unknown) · year of death uncertain",
+  "traits": [
+   "Beloved",
+   "Gentle"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "parent",
+    "personId": "abu-al-as"
+   },
+   {
+    "type": "grandparent",
+    "personId": "khadijah"
+   },
+   {
+    "type": "aunt",
+    "personId": "fatimah"
+   },
+   {
+    "type": "aunt",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "aunt",
+    "personId": "umm-kulthum"
+   },
+   {
+    "type": "cousin",
+    "personId": "al-hasan"
+   },
+   {
+    "type": "cousin",
+    "personId": "al-husayn"
+   },
+   {
+    "type": "cousin",
+    "personId": "zainab-bint-ali"
+   },
+   {
+    "type": "spouse",
+    "personId": "ali"
+   }
+  ],
+  "eventIds": [
+   "badr"
+  ],
+  "kids": [
+   "Umamah (RA) was a granddaughter of the Prophet ﷺ. Her mother was Zainab (RA), his eldest daughter, and her father was Abu al-'As (RA).",
+   "The Prophet ﷺ loved her dearly. When she was little, he sometimes carried her while he led the prayer. When he went down to prostrate, he gently put her down, and when he stood up again, he picked her up. This shows how kind and patient he was with children, even during worship. When Umamah (RA) grew up, she married 'Ali (RA)."
+  ],
+  "deep": {
+   "who": [
+    "Umamah bint Abi al-'As (RA) was the daughter of Zainab (RA), eldest daughter of the Prophet ﷺ, and of Zainab's cousin and husband Abu al-'As ibn ar-Rabi' (RA). She was born in Makkah, before her mother left for Madinah after Badr; the exact year is not recorded with certainty."
+   ],
+   "story": [
+    "Her family was divided for several years. The book explains that Zainab (RA) could not emigrate until after Badr, when Abu al-'As (RA) kept his promise to let her go, and that the family was reunited only after he accepted Islam and came to Madinah. There the young Umamah (RA) became part of her grandfather's household.",
+    "Sahih al-Bukhari reports that the Prophet ﷺ once led a prayer while carrying Umamah (RA), setting her down when he prostrated and lifting her again when he rose. Scholars use this hadith to show that holding a small child does not spoil the prayer, and that gentleness with children has a place even in the mosque. Tradition holds that he was once given a fine necklace and placed it on Umamah, choosing her as the one of his family he loved most."
+   ],
+   "remembered": [
+    "She is remembered as the granddaughter whose place in the affection of the Prophet ﷺ is preserved in one of the best-known hadiths about kindness to children, and as a living link between the households of Zainab (RA) and Fatimah (RA)."
+   ],
+   "passing": [
+    "After Fatimah (RA) died in 11 AH, Umamah (RA) married 'Ali ibn Abi Talib (RA); reports say this was Fatimah's own wish. After 'Ali's death in 40 AH, reports say she married al-Mughirah ibn Nawfal. The year of her death is not known with certainty. These details come from biographical works, not the book."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 483",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 177",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 516 (praying while carrying Umamah)",
+    "collection": "Sahih al-Bukhari",
+    "number": "516",
+    "url": "https://sunnah.com/bukhari:516",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "zainab-bint-ali",
+  "name": "Zainab bint 'Ali",
+  "arabic": "زينب بنت علي",
+  "category": "children",
+  "honorific": "ra",
+  "roleLine": "Granddaughter of the Prophet ﷺ, daughter of Fatimah (RA) and 'Ali (RA)",
+  "dates": "b. c. 5–6 AH (c. 627 CE) in Madinah · d. c. 62 AH (c. 682 CE); reports differ",
+  "traits": [
+   "Patient",
+   "Eloquent",
+   "Steadfast"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "fatimah"
+   },
+   {
+    "type": "parent",
+    "personId": "ali"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-hasan"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-husayn"
+   },
+   {
+    "type": "grandparent",
+    "personId": "khadijah"
+   },
+   {
+    "type": "grandparent",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "grandparent",
+    "personId": "fatimah-bint-asad"
+   },
+   {
+    "type": "uncle",
+    "personId": "jafar"
+   },
+   {
+    "type": "cousin",
+    "personId": "umamah"
+   }
+  ],
+  "eventIds": [
+   "his-passing"
+  ],
+  "kids": [
+   "Zainab bint 'Ali (RA) was a granddaughter of the Prophet ﷺ. Her mother was Fatimah (RA) and her father was 'Ali (RA). Her brothers were al-Hasan (RA) and al-Husayn (RA), and she had a younger sister called Umm Kulthum.",
+   "Zainab (RA) was still a small child when her grandfather ﷺ passed away, and her mother died a few months later. She grew up to be a wise, strong and patient woman who spoke clearly and bravely. People remember her for staying firm and caring for her family in very hard times."
+  ],
+  "deep": {
+   "who": [
+    "Zainab bint 'Ali ibn Abi Talib (RA) was the elder daughter of Fatimah (RA) and 'Ali (RA). The book lists the children of Fatimah and 'Ali as al-Hasan (RA), al-Husayn (RA), Zainab and Umm Kulthum (RA). She was born in Madinah; biographers commonly date her birth to about 5 or 6 AH, though the year is not certain. She shared her name with her aunt Zainab (RA), the eldest daughter of the Prophet ﷺ."
+   ],
+   "story": [
+    "Because she was only a young child when the Prophet ﷺ died in 11 AH, few reports describe her own time with him, and nothing detailed should be claimed. What is certain is that she grew up in the household closest to him, among the grandchildren he loved, and that she lost first her grandfather and then, six months later, her mother Fatimah (RA), while still a little girl.",
+    "She later married her cousin 'Abdullah ibn Ja'far (RA), son of Ja'far ibn Abi Talib (RA), who had been born in Abyssinia while his parents were among the emigrants there. Biographers name several children from this marriage."
+   ],
+   "remembered": [
+    "She is remembered for knowledge, eloquence and endurance. Later generations admired her strength in grief, her protection of the surviving members of her family, and the clear and dignified way she spoke in their defence. Muslims honour her as a granddaughter of the Prophet ﷺ."
+   ],
+   "passing": [
+    "She was with her brother al-Husayn (RA) at Karbala in 61 AH and cared for the survivors afterwards. She died a little later, commonly given as about 62 AH; reports differ on where she is buried, with Damascus, Cairo and Madinah all named."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 483",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 63",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "al-hasan",
+  "name": "Al-Hasan ibn 'Ali",
+  "arabic": "الحسن بن علي",
+  "category": "children",
+  "honorific": "ra",
+  "roleLine": "Elder grandson of the Prophet ﷺ, son of Fatimah (RA) and 'Ali (RA)",
+  "dates": "b. Ramadan 3 AH (625 CE) · d. c. 49–50 AH (c. 670 CE); reports differ",
+  "traits": [
+   "Gentle",
+   "Generous",
+   "Peacemaker"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "fatimah"
+   },
+   {
+    "type": "parent",
+    "personId": "ali"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-husayn"
+   },
+   {
+    "type": "sibling",
+    "personId": "zainab-bint-ali"
+   },
+   {
+    "type": "grandparent",
+    "personId": "khadijah"
+   },
+   {
+    "type": "grandparent",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "grandparent",
+    "personId": "fatimah-bint-asad"
+   },
+   {
+    "type": "uncle",
+    "personId": "jafar"
+   },
+   {
+    "type": "cousin",
+    "personId": "umamah"
+   }
+  ],
+  "eventIds": [
+   "year-of-delegations",
+   "his-passing"
+  ],
+  "kids": [
+   "Al-Hasan (RA) was the first son of Fatimah (RA) and 'Ali (RA), and the oldest grandson of the Prophet ﷺ. He was born in Madinah. The Prophet ﷺ loved him very much. He carried him on his shoulder and asked Allah to love him too.",
+   "The Prophet ﷺ described al-Hasan (RA) and his brother al-Husayn (RA) as his two sweet-smelling flowers in this world. He also said that one day Allah might bring peace between two groups of Muslims through al-Hasan. Many years later, when al-Hasan was grown up, that is just what happened."
+  ],
+  "deep": {
+   "who": [
+    "Al-Hasan ibn 'Ali (RA) was the elder son of Fatimah (RA) and 'Ali ibn Abi Talib (RA), and so the eldest grandson of the Prophet ﷺ through his daughter. He was born in Madinah, most commonly dated to Ramadan 3 AH. Biographers say the Prophet ﷺ chose his name, and reports describe him as closely resembling his grandfather."
+   ],
+   "story": [
+    "He was about seven when his grandfather ﷺ died, so his memories of him belong to childhood: being carried, kissed and played with at home and in the mosque. Sahih al-Bukhari reports that the Prophet ﷺ carried him on his shoulder and asked Allah to love the boy, since he himself loved him. It also reports him calling al-Hasan (RA) and al-Husayn (RA) his two fragrant flowers of this world, and Jami' at-Tirmidhi records him naming the brothers as the leaders of the youth of Paradise.",
+    "When a Christian delegation from Najran came to Madinah to debate, the Qur'an (3:61) told the Prophet ﷺ to invite them to bring their sons and his, their women and his, and to pray earnestly together that Allah's curse fall on whoever was lying. The book relates that he came out with al-Hasan (RA) and al-Husayn (RA) wrapped in his cloak and Fatimah (RA) walking behind him, and that the delegation chose not to go ahead. In his final illness, the book says, he asked for the two boys, kissed them and urged that they be looked after."
+   ],
+   "remembered": [
+    "He is remembered for gentleness, generosity and, above all, for making peace. Sahih al-Bukhari reports that the Prophet ﷺ, speaking from the pulpit, described him as a leader through whom Allah might reconcile two great groups of Muslims. Muslims see this fulfilled in 41 AH, when he stepped aside from the caliphate to end the fighting between Muslims, so that the year became known as the Year of Unity."
+   ],
+   "passing": [
+    "He died in Madinah, most commonly dated to 49 or 50 AH, and was buried in al-Baqi'. Reports differ on the exact year and on the cause of his final illness."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 483",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations (Najran's Delegation)",
+    "pages": "print p. 451",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime (The Last day Alive)",
+    "pages": "print p. 478",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 3:61 (Sahih International translation)",
+    "surah": 3,
+    "ayah": "61",
+    "url": "https://quran.com/3/61",
+    "refChecked": true
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3749 (carrying al-Hasan and asking Allah to love him)",
+    "collection": "Sahih al-Bukhari",
+    "number": "3749",
+    "url": "https://sunnah.com/bukhari:3749",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3753 (his two fragrant flowers of this world)",
+    "collection": "Sahih al-Bukhari",
+    "number": "3753",
+    "url": "https://sunnah.com/bukhari:3753",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 2704 (a leader through whom Allah may reconcile two groups)",
+    "collection": "Sahih al-Bukhari",
+    "number": "2704",
+    "url": "https://sunnah.com/bukhari:2704",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Jami' at-Tirmidhi 3768 (leaders of the youth of Paradise)",
+    "collection": "Jami' at-Tirmidhi",
+    "number": "3768",
+    "url": "https://sunnah.com/tirmidhi:3768",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "al-husayn",
+  "name": "Al-Husayn ibn 'Ali",
+  "arabic": "الحسين بن علي",
+  "category": "children",
+  "honorific": "ra",
+  "roleLine": "Younger grandson of the Prophet ﷺ, son of Fatimah (RA) and 'Ali (RA)",
+  "dates": "b. Sha'ban 4 AH (626 CE) · d. 10 Muharram 61 AH (680 CE), at Karbala",
+  "traits": [
+   "Devoted",
+   "Brave",
+   "Principled"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "fatimah"
+   },
+   {
+    "type": "parent",
+    "personId": "ali"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-hasan"
+   },
+   {
+    "type": "sibling",
+    "personId": "zainab-bint-ali"
+   },
+   {
+    "type": "grandparent",
+    "personId": "khadijah"
+   },
+   {
+    "type": "grandparent",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "grandparent",
+    "personId": "fatimah-bint-asad"
+   },
+   {
+    "type": "uncle",
+    "personId": "jafar"
+   },
+   {
+    "type": "cousin",
+    "personId": "umamah"
+   }
+  ],
+  "eventIds": [
+   "year-of-delegations",
+   "his-passing"
+  ],
+  "kids": [
+   "Al-Husayn (RA) was the second son of Fatimah (RA) and 'Ali (RA), about a year younger than his brother al-Hasan (RA). He was born in Madinah, and his grandfather ﷺ loved him dearly.",
+   "The Prophet ﷺ often carried the two brothers, kissed them and played with them. He called them the leaders of the young people of Paradise. When the Prophet ﷺ was very ill, near the end of his life, he asked for al-Hasan (RA) and al-Husayn (RA). When they came, he kissed them and asked everyone to take good care of them."
+  ],
+  "deep": {
+   "who": [
+    "Al-Husayn ibn 'Ali (RA) was the younger son of Fatimah (RA) and 'Ali ibn Abi Talib (RA). He was born in Madinah, most commonly dated to Sha'ban 4 AH, about a year after his brother al-Hasan (RA). The book lists him among the children of Fatimah and 'Ali, with al-Hasan (RA), Zainab (RA) and Umm Kulthum (RA)."
+   ],
+   "story": [
+    "He was a small boy, about six years old, when the Prophet ﷺ died, so his place in the Seerah is that of a much-loved grandchild. Sahih al-Bukhari reports that the Prophet ﷺ called the two brothers his fragrant flowers of this world, and Jami' at-Tirmidhi reports him naming them the leaders of the youth of Paradise. Six months after his grandfather, he also lost his mother, and he grew up in the care of his father 'Ali (RA).",
+    "The book records two moments that include both boys. When the Christian delegation of Najran came to Madinah and the verse calling both sides to earnest prayer (Qur'an 3:61) was revealed, the Prophet ﷺ came out with al-Hasan (RA) and al-Husayn (RA) wrapped in his cloak and Fatimah (RA) walking behind him; the delegation decided not to go ahead. And in his last illness he asked for the two boys, kissed them and asked that they be well cared for."
+   ],
+   "remembered": [
+    "He is remembered for devotion in worship, generosity and firmness in what he believed to be right. For Muslims everywhere he stands, with his brother, as a living sign of the love the Prophet ﷺ had for his family, and of the duty to love and honour them."
+   ],
+   "passing": [
+    "He was killed at Karbala in Iraq on 10 Muharram 61 AH, an event that Muslims remember with deep sorrow."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 483",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations (Najran's Delegation)",
+    "pages": "print p. 451",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime (The Last day Alive)",
+    "pages": "print p. 478",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 3:61 (Sahih International translation)",
+    "surah": 3,
+    "ayah": "61",
+    "url": "https://quran.com/3/61",
+    "refChecked": true
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3753 (his two fragrant flowers of this world)",
+    "collection": "Sahih al-Bukhari",
+    "number": "3753",
+    "url": "https://sunnah.com/bukhari:3753",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Jami' at-Tirmidhi 3768 (leaders of the youth of Paradise)",
+    "collection": "Jami' at-Tirmidhi",
+    "number": "3768",
+    "url": "https://sunnah.com/tirmidhi:3768",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abu-al-as",
+  "name": "Abu al-'As ibn ar-Rabi'",
+  "arabic": "أبو العاص بن الربيع",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Son-in-law of the Prophet ﷺ, husband of Zainab (RA), known for keeping his word",
+  "dates": "Accepted Islam c. 6–7 AH (reports differ) · d. 12 AH (c. 634 CE), commonly reported",
+  "traits": [
+   "Trustworthy",
+   "Loyal",
+   "Honest"
+  ],
+  "relationships": [
+   {
+    "type": "spouse",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "child",
+    "personId": "umamah"
+   },
+   {
+    "type": "aunt",
+    "personId": "khadijah"
+   }
+  ],
+  "eventIds": [
+   "hijrah",
+   "badr"
+  ],
+  "kids": [
+   "Abu al-'As (RA) was married to Zainab (RA), the eldest daughter of the Prophet ﷺ. He was a merchant, and people in Makkah trusted him with their money. For many years he did not become Muslim, and he even fought against the Muslims at Badr, where he was captured.",
+   "Zainab (RA) sent a necklace to free him. The Muslims let him go without taking it, and he kept his promise to let Zainab go to Madinah. Later he gave back everyone's money in Makkah, became Muslim and joined his wife and daughter in Madinah. The family was together again."
+  ],
+  "deep": {
+   "who": [
+    "Abu al-'As ibn ar-Rabi' (RA) was a merchant of Quraysh from the clan of 'Abd Shams. His mother, Halah bint Khuwaylid, was a sister of Khadijah (RA), so he was Zainab's cousin through her mother, as the book notes. Biographers give his own name in several ways, most often Laqit. He married Zainab (RA) before the Hijrah, and their daughter was Umamah (RA)."
+   ],
+   "story": [
+    "When the call to Islam began, Zainab (RA) accepted it but her husband did not, and the couple stayed together in Makkah. The book notes that she could not emigrate with the rest of the family. Abu al-'As (RA) marched with Quraysh to Badr in 2 AH and was taken prisoner. Zainab sent a necklace as his ransom; out of regard for the Prophet ﷺ, the Muslims released him, gave the necklace back and asked only that he allow Zainab to go to Madinah. He kept that promise.",
+    "According to the book, in Jumada al-Ula 6 AH a Muslim patrol under Zaid ibn Harithah (RA) captured a Quraysh caravan he was leading. He reached Madinah, sought Zainab's protection and asked her help to recover the goods. The Prophet ﷺ encouraged the Muslims, without compelling them, to return his property, and they handed back all of it. He took it to Makkah, gave every trust to its owner, declared his Islam and emigrated, and the Prophet ﷺ reunited him with Zainab. Reports differ on the year of his Islam and on whether the first marriage was restored or a new contract made; the book gives the account above."
+   ],
+   "remembered": [
+    "He is remembered for honesty and faithfulness. Sahih al-Bukhari reports that the Prophet ﷺ later praised him as a son-in-law who had been truthful with him and had kept his word. His story shows that good character can be recognised even before faith, and that the Prophet ﷺ answered an opponent's loyalty with generosity."
+   ],
+   "passing": [
+    "Zainab (RA) died in 8 AH. Abu al-'As (RA) outlived the Prophet ﷺ and, by the common report, died in 12 AH, during the caliphate of Abu Bakr (RA)."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 483",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 177",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle Of Badr",
+    "pages": "print p. 231",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3729 (praise of his son-in-law Abu al-'As)",
+    "collection": "Sahih al-Bukhari",
+    "number": "3729",
+    "url": "https://sunnah.com/bukhari:3729",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "usamah-ibn-zaid",
+  "name": "Usamah ibn Zaid",
+  "arabic": "أسامة بن زيد",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Beloved young companion, son of Zaid (RA) and Umm Ayman (RA), and commander of the last army the Prophet ﷺ sent out",
+  "dates": "b. in Makkah after the start of Islam (year reported differently) · d. c. 54 AH (c. 674 CE)",
+  "traits": [
+   "Loyal",
+   "Courageous",
+   "Honest"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "zaid-ibn-harithah"
+   },
+   {
+    "type": "parent",
+    "personId": "umm-ayman"
+   }
+  ],
+  "eventIds": [
+   "hijrah",
+   "badr",
+   "uhud",
+   "farewell-hajj",
+   "his-passing"
+  ],
+  "kids": [
+   "Usamah (RA) was the son of Zaid ibn Harithah (RA) and Umm Ayman (RA), two people who were very close to the Prophet ﷺ. He grew up near the Prophet ﷺ, who loved him dearly.",
+   "He wanted to fight at Uhud, but he was too young, so he was sent home. Near the end of his life, the Prophet ﷺ chose Usamah (RA), who was still a young man, to lead a large army. Some people were surprised, but the Prophet ﷺ trusted him. After the Prophet ﷺ passed away, Abu Bakr (RA) sent the army out, and Usamah (RA) led it."
+  ],
+  "deep": {
+   "who": [
+    "Usamah ibn Zaid (RA) was the son of Zaid ibn Harithah (RA), the freed man the Prophet ﷺ had once adopted, and of Umm Ayman (RA), who had cared for the Prophet ﷺ since his infancy. He was born in Makkah after the coming of Islam; reports differ slightly on the year, but he was under twenty when the Prophet ﷺ died. Because of his parents' closeness to the Prophet ﷺ, he became known as the beloved son of a beloved man."
+   ],
+   "story": [
+    "The book lists him among the household who reached Madinah a few days after the Hijrah, and it keeps his memory of Badr: news of the victory arrived just as they finished burying Ruqayyah (RA). Before Uhud the Prophet ﷺ reviewed the army and sent back those too young to fight, and Usamah (RA) was among them.",
+    "The book also records a hard lesson. On one expedition he killed an enemy fighter who had just declared that there is no god but Allah, believing the man said it only out of fear. The Prophet ﷺ rebuked him strongly, making clear that no one can see into another person's heart.",
+    "At the Farewell Hajj the book relies on his account of the move from 'Arafah to Muzdalifah after sunset. In Safar 11 AH the Prophet ﷺ put him in command of an army bound for the Byzantine borderlands of al-Balqa' and Palestine. Some objected that he was too young; the book reports that the Prophet ﷺ defended him in public as fit to lead, as his father had been, and as one of those dearest to him. The army waited near Madinah as the illness worsened, and Abu Bakr (RA) sent it out as the first act of his caliphate. The book also names Usamah (RA) among those who helped wash the body of the Prophet ﷺ."
+   ],
+   "remembered": [
+    "He is remembered as a sign that Islam measures people by faith and character: the son of a freed man and an Abyssinian woman, trusted to lead senior companions. He is also remembered for the lesson he learned about judging only by what people openly declare."
+   ],
+   "passing": [
+    "He lived on into the time of Mu'awiyah (RA) and, by the common report, died around 54 AH, in or near Madinah."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 177",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle Of Badr (Madinah receives the News of Victory)",
+    "pages": "print p. 228",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud (Parading the Army)",
+    "pages": "print p. 249",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 378",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print p. 465",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Last Expeditions",
+    "pages": "print p. 470",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Burial and Farewell Preparations",
+    "pages": "print pp. 481–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abu-sufyan",
+  "name": "Abu Sufyan ibn Harb",
+  "arabic": "أبو سفيان بن حرب",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Long a leader of Quraysh against the Muslims, father of Umm Habibah (RA), who accepted Islam at the Conquest of Makkah",
+  "dates": "Accepted Islam Ramadan 8 AH (630 CE) · d. c. 31–34 AH (c. 652–655 CE); reports differ",
+  "traits": [
+   "Influential",
+   "Shrewd",
+   "Truthful under questioning"
+  ],
+  "relationships": [
+   {
+    "type": "child",
+    "personId": "umm-habibah"
+   }
+  ],
+  "eventIds": [
+   "year-of-grief",
+   "hijrah",
+   "badr",
+   "uhud",
+   "trench",
+   "hudaybiyah",
+   "conquest-of-makkah",
+   "hunayn"
+  ],
+  "kids": [
+   "Abu Sufyan (RA) was one of the leaders of Quraysh in Makkah. For many years he worked against the Prophet ﷺ, and he led the Makkan army at Uhud and at the Battle of the Trench. Yet his own daughter, Umm Habibah (RA), became Muslim and married the Prophet ﷺ.",
+   "When the Muslims came to Makkah in 8 AH, Abu Sufyan (RA) went to meet the Prophet ﷺ and became Muslim. The Prophet ﷺ forgave him and announced that anyone who went into Abu Sufyan's house would be safe. This shows how generous the Prophet ﷺ was, even to someone who had opposed him for so long."
+  ],
+  "deep": {
+   "who": [
+    "Abu Sufyan Sakhr ibn Harb (RA) was a chief of the house of Umayyah within 'Abd Shams, one of the leading clans of Quraysh, and a wealthy merchant who led caravans to Syria. His wife was Hind bint 'Utbah, and his children included Umm Habibah Ramlah (RA), later a Mother of the Believers, and Yazid (RA) and Mu'awiyah (RA)."
+   ],
+   "story": [
+    "In the Makkan years the book lists him among the Quraysh leaders who came to the dying Abu Talib seeking a settlement, and among those at the council that plotted against the Prophet ﷺ before the Hijrah. In 2 AH he led the caravan the Muslims went out to intercept; he turned it towards the coast, sent to Makkah for help, then told the Makkan army it could go home, though Abu Jahl insisted on marching to Badr. Afterwards he vowed revenge and led a small raid near Madinah. He commanded the Makkan army at Uhud in 3 AH and led Quraysh and their allies at the siege of the Trench in 5 AH.",
+    "During the truce of al-Hudaybiyah he was trading in Syria when the emperor Heraclius questioned him about the Prophet ﷺ. Sahih al-Bukhari and the book relate that, although still an opponent, he admitted the Prophet ﷺ came of a noble family and did not lie or betray. When Quraysh's allies broke the truce, he went to Madinah to renew it; his daughter Umm Habibah (RA) would not let him sit on the Prophet's bedding, and he went home without success.",
+    "In Ramadan 8 AH, with the Muslim army camped at Marr az-Zahran, al-'Abbas (RA) brought him to the Prophet ﷺ, and he accepted Islam. The Prophet ﷺ declared his house a place of safety, alongside the Sacred Mosque and people's own homes. At al-Ji'ranah, after Hunayn, he was among the new Muslims given generous gifts to win their hearts."
+   ],
+   "remembered": [
+    "He is remembered as a determined opponent who in the end accepted Islam, and as a clear example of the forgiveness the Prophet ﷺ showed at the Conquest."
+   ],
+   "passing": [
+    "He lived into the caliphate of 'Uthman (RA) and died in Madinah at a great age. Reports differ on the year, between about 31 and 34 AH."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Final Phase of the Diplomacy of Negotiation",
+    "pages": "print p. 120",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In An-Nadwah (Council) House",
+    "pages": "print p. 166",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle Of Badr",
+    "pages": "print pp. 210–212",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud (As-Sawiq Invasion)",
+    "pages": "print p. 240",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 255, 282",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print p. 311",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Envoy to Caesar, King of Rome",
+    "pages": "print pp. 356–357",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 389–392",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Distribution of the Booty at Al-Ji'ranah",
+    "pages": "print p. 411",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 484, 486",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 7 (Heraclius questions Abu Sufyan)",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "url": "https://sunnah.com/bukhari:7",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "huyayy-ibn-akhtab",
+  "name": "Huyayy ibn Akhtab",
+  "arabic": "حيي بن أخطب",
+  "category": "opponents",
+  "honorific": "none",
+  "roleLine": "Chief of the Jewish tribe of Banu an-Nadir in Madinah, and father of Safiyyah (RA)",
+  "dates": "d. 5 AH (627 CE), after the siege of Banu Qurayzah",
+  "traits": [
+   "Influential",
+   "Determined",
+   "Persuasive"
+  ],
+  "relationships": [
+   {
+    "type": "child",
+    "personId": "safiyyah"
+   }
+  ],
+  "eventIds": [
+   "hijrah",
+   "building-madinah",
+   "trench",
+   "khaybar"
+  ],
+  "kids": [
+   "Huyayy ibn Akhtab was a leader of Banu an-Nadir, a Jewish tribe living in Madinah. When the Prophet ﷺ arrived, Huyayy decided to oppose him, even though the Muslims and the Jewish tribes had agreed to live together in peace.",
+   "After his tribe broke that agreement, they had to leave Madinah, and Huyayy went to Khaybar. Then he helped to gather a huge army against the Muslims at the Battle of the Trench. He lost his life after that battle, for leading others to break their promises too. His daughter Safiyyah (RA) later became Muslim and married the Prophet ﷺ."
+  ],
+  "deep": {
+   "who": [
+    "Huyayy ibn Akhtab was a chief of Banu an-Nadir, one of the Jewish tribes settled in Yathrib before Islam, who lived in fortified homes among their palm groves. Biographical reports trace his family line back to Harun (AS). His daughter was Safiyyah (RA), later a Mother of the Believers."
+   ],
+   "story": [
+    "The book preserves Safiyyah's memory of the arrival of the Prophet ﷺ. Her father and her uncle Abu Yasir went to see him at Quba' and came home late and downcast; she heard them agree that he was indeed the one they had expected, and her father resolve to stay his enemy.",
+    "After the Hijrah the Jewish tribes and the Muslims became allies by agreement. In Rabi' al-Awwal 4 AH the Prophet ﷺ visited Banu an-Nadir to ask for their agreed share of a blood-money payment. The book reports that some of them plotted to drop a millstone on him, and that he left after a warning by revelation and gave the tribe ten days to leave. Counting on support promised by 'Abdullah ibn Ubayy, Huyayy sent word that they would stay, and the Muslims besieged their forts. When no help came, the tribe agreed to go, taking what their camels could carry apart from weapons, and Huyayy settled in Khaybar. Surah al-Hashr speaks of these events.",
+    "From Khaybar, leaders of Banu an-Nadir travelled to Makkah and to Ghatafan to build the alliance that besieged Madinah at the Trench in 5 AH. During the siege Huyayy persuaded Ka'b ibn Asad, chief of Banu Qurayzah, to break his pact with the Muslims, promising to share his fate if the allies withdrew, and he kept that promise when they left."
+   ],
+   "remembered": [
+    "He is remembered as a capable and determined leader who chose to oppose the Prophet ﷺ and worked to unite others against Madinah. His story helps explain how the early agreements in Madinah came to be broken."
+   ],
+   "passing": [
+    "When Banu Qurayzah surrendered, Huyayy was among those put to death in 5 AH. The book reports that he stayed firm in his hostility while accepting that what had happened was the decree of Allah. Two years later his daughter Safiyyah (RA), captured at Khaybar, was freed and married by the Prophet ﷺ."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Status Quo in Madinah (time of Emigration)",
+    "pages": "print p. 185",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani An-Nadeer Invasion",
+    "pages": "print pp. 301–304",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311, 315",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Invading Banu Quraiza",
+    "pages": "print p. 323",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar",
+    "pages": "print p. 372",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print p. 485",
     "refChecked": false
    }
   ],

@@ -57,7 +57,7 @@ export function useSaved() {
   return { saved, isSaved, toggle }
 }
 
-export type Mode = 'kids' | 'deep'
+export type Mode = 'kids' | 'deep' | 'story'
 export const useMode = () => useStore<Mode>('mode', 'kids')
 export type ThemePref = 'system' | 'light' | 'dark'
 export const useTheme = () => useStore<ThemePref>('theme', 'system')
