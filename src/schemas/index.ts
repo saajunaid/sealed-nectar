@@ -294,6 +294,25 @@ export const UmrahPage = z.object({
   reviewStatus: ReviewStatus,
 })
 
+/** Letters to kings and rulers (round 2). Words of the letters only as sourced quotes; otherwise indirect. */
+export const Letter = z.object({
+  id: Id,
+  recipient: z.string().min(1),
+  realm: z.string().min(1),
+  capital: z.string().min(1),
+  envoyName: z.string().min(1),
+  envoyId: Id.optional(),
+  hijriDisplay: z.string().min(1),
+  ceDisplay: z.string().min(1),
+  approx: z.boolean(),
+  kids: Paras,
+  deep: z.object({ theLetter: Paras, howItWasReceived: Paras, outcome: Paras }),
+  mapTo: z.object({ lng: z.number(), lat: z.number() }),
+  quotes: z.array(Quote).optional(),
+  sourceRefs: z.array(SourceRef).min(1),
+  reviewStatus: ReviewStatus,
+})
+
 export const Credits = z.object({
   book: z.object({ title: z.string(), arabicTitle: z.string(), author: z.string(), note: z.string() }),
   data: z.array(z.object({ name: z.string(), licence: z.string(), url: z.string().url(), note: z.string() })),

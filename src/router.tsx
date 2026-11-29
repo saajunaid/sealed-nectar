@@ -19,6 +19,7 @@ const Credits = lazyRouteComponent(() => import('./features/museum/About'), 'Cre
 const UmrahHome = lazyRouteComponent(() => import('./features/umrah/Umrah'), 'UmrahHome')
 const UmrahStepPage = lazyRouteComponent(() => import('./features/umrah/Umrah'), 'UmrahStepPage')
 const UmrahExtraPage = lazyRouteComponent(() => import('./features/umrah/Umrah'), 'UmrahExtraPage')
+const Letters = lazyRouteComponent(() => import('./features/museum/Letters'), 'Letters')
 const StoryList = lazyRouteComponent(() => import('./features/story/StoryReader'), 'StoryList')
 const StoryReader = lazyRouteComponent(() => import('./features/story/StoryReader'), 'StoryReader')
 const PlacesList = lazyRouteComponent(() => import('./features/museum/Places'), 'PlacesList') as unknown as (p: { variant: 'mosques' | 'geography' | 'guide' }) => React.ReactNode
@@ -56,11 +57,12 @@ const aboutRoute = createRoute({ getParentRoute: () => root, path: '/about', com
 const umrahRoute = createRoute({ getParentRoute: () => root, path: '/umrah', component: UmrahHome })
 const umrahStepRoute = createRoute({ getParentRoute: () => root, path: '/umrah/$step', component: UmrahStepPage })
 const umrahPageRoute = createRoute({ getParentRoute: () => root, path: '/umrah/page/$id', component: UmrahExtraPage })
+const lettersRoute = createRoute({ getParentRoute: () => root, path: '/letters', component: Letters })
 const storyRoute = createRoute({ getParentRoute: () => root, path: '/story', component: StoryList })
 const storyEpRoute = createRoute({ getParentRoute: () => root, path: '/story/$id', component: StoryReader })
 const creditsRoute = createRoute({ getParentRoute: () => root, path: '/credits', component: Credits })
 
-const tree = root.addChildren([indexRoute, peopleRoute, personRoute, timelineRoute, eventRoute, characterRoute, mosquesRoute, placesRoute, placeRoute, guideRoute, calendarRoute, quizRoute, mapRoute, savedRoute, aboutRoute, creditsRoute, storyRoute, storyEpRoute, umrahRoute, umrahStepRoute, umrahPageRoute])
+const tree = root.addChildren([indexRoute, peopleRoute, personRoute, timelineRoute, eventRoute, characterRoute, mosquesRoute, placesRoute, placeRoute, guideRoute, calendarRoute, quizRoute, mapRoute, savedRoute, aboutRoute, creditsRoute, storyRoute, storyEpRoute, umrahRoute, umrahStepRoute, umrahPageRoute, lettersRoute])
 
 export const router = createRouter({ routeTree: tree, history: createHashHistory(), defaultPreload: 'intent', scrollRestoration: true })
 

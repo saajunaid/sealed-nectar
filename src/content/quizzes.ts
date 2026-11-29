@@ -6,4 +6,5 @@ import qCharacter from './quizzes/character.json'
 import qCalendar from './quizzes/calendar.json'
 import qOverview from './quizzes/overview.json'
 import qStory from './quizzes/story.json'
-export const quizzes = [...qOverview, ...qTimeline, ...qPeople, ...qPlaces, ...qCharacter, ...qCalendar, ...qStory] as unknown as QuizQuestion[]
+import qLetters from './quizzes/letters.json'
+export const quizzes = [...qOverview, ...qTimeline, ...qPeople, ...qPlaces, ...qCharacter, ...qCalendar, ...qStory, ...qLetters] as unknown as QuizQuestion[]

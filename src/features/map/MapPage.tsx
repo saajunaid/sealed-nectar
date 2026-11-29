@@ -5,7 +5,7 @@ import type { Map as MLMap } from 'maplibre-gl'
 import { BASE, PMTILES_CACHE, PMTILES_URL, ensureProtocol, mapStyle } from './mapCore'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { eventById } from '../../content/events'
+import { eventById, events } from '../../content/events'
 import { placeById, places } from '../../content/places'
 import { photosForPlace } from '../../content/photos'
 import type { Place } from '../../schemas'
@@ -19,6 +19,7 @@ export const LAYER_META = {
   wells: { label: 'Wells', color: '#2d6f9a' },
   battles: { label: 'Battle sites', color: '#8c3838' },
   visitor: { label: 'Visitor sites', color: '#7a5a10' },
+  expeditions: { label: 'Expeditions', color: '#5b3f8a' },
 } as const
 type LayerId = keyof typeof LAYER_META
 
@@ -29,7 +30,8 @@ export function MapPage() {
   const map = useRef<MLMap | null>(null)
   const markers = useRef<{ m: maplibregl.Marker; p: Place }[]>([])
   const [ready, setReady] = useState(false)
-  const [visible, setVisible] = useState<Record<LayerId, boolean>>({ mosques: true, mountains: true, wells: true, battles: true, visitor: true })
+  const [visible, setVisible] = useState<Record<LayerId, boolean>>({ mosques: true, mountains: true, wells: true, battles: true, visitor: true, expeditions: false })
+  const expMarkers = useRef<maplibregl.Marker[]>([])
   const [mode, setMode] = useState<'explore' | 'hijrah' | 'game' | 'battle'>(search.route === 'hijrah' ? 'hijrah' : 'explore')
   const [battle, setBattle] = useState<string>('badr')
   const dark = document.documentElement.dataset.theme === 'dark'
@@ -77,7 +79,24 @@ export function MapPage() {
 
   useEffect(() => {
     markers.current.forEach(({ m, p }) => { m.getElement().style.display = visible[p.mapLayer] && mode !== 'game' ? '' : 'none' })
+    expMarkers.current.forEach((m) => { m.getElement().style.display = visible.expeditions && mode === 'explore' ? '' : 'none' })
   }, [visible, mode, ready])
+
+  // Expeditions layer: one marker per expedition/mission destination (approximate; mapView from the content).
+  useEffect(() => {
+    const m = map.current
+    if (!m || !ready) return
+    expMarkers.current.forEach((mk) => mk.remove())
+    expMarkers.current = events.filter((e) => (e.kind === 'ghazwah' || e.kind === 'sariyyah' || e.kind === 'major') && e.mapView).map((e) => {
+      const el = document.createElement('button')
+      el.type = 'button'; el.className = 'map-marker'; el.style.background = LAYER_META.expeditions.color; el.style.width = '22px'; el.style.height = '22px'
+      el.setAttribute('aria-label', `${e.title} (${e.date.hijriDisplay})`)
+      el.style.display = 'none'
+      const pop = document.createElement('div'); pop.style.padding = '10px 12px'; pop.style.maxWidth = '240px'
+      pop.innerHTML = `<strong>${escapeHtml(e.title)}</strong><br><span style="font-size:12px">${escapeHtml(e.date.hijriDisplay)} · ${escapeHtml(e.date.ceDisplay)}</span><p style="font-size:13px;margin:6px 0">${escapeHtml(e.summary)}</p><a href="#/timeline/${e.id}" style="font-weight:600">Read more →</a>`
+      return new maplibregl.Marker({ element: el }).setLngLat([e.mapView!.lng, e.mapView!.lat]).setPopup(new maplibregl.Popup({ offset: 14 }).setDOMContent(pop)).addTo(m)
+    })
+  }, [ready])
 
   // Fly-to from ?place= or ?event=
   useEffect(() => {

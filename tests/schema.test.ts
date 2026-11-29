@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { z } from 'zod'
-import { Calendar, CharacterTopic, Credits, Dua, Episode, Family, UmrahPage, UmrahStep, Person, Photo, Place, QuizQuestion, TimelineEvent } from '../src/schemas'
+import { Calendar, CharacterTopic, Credits, Dua, Episode, Family, Letter, UmrahPage, UmrahStep, Person, Photo, Place, QuizQuestion, TimelineEvent } from '../src/schemas'
 import { readDir, readJson } from './load'
 
 function parseAll<T extends z.ZodTypeAny>(schema: T, items: unknown[], label: string) {
@@ -18,6 +18,7 @@ describe('schemas', () => {
   it('character.json', () => parseAll(CharacterTopic, readJson<unknown[]>('character.json'), 'character'))
   it('calendar.json', () => parseAll(Calendar, [readJson('calendar.json')], 'calendar'))
   it('family.json', () => parseAll(Family, [readJson('family.json')], 'family'))
+  it('letters.json', () => parseAll(Letter, readJson<unknown[]>('letters.json'), 'letters'))
   it('credits.json', () => parseAll(Credits, [readJson('credits.json')], 'credits'))
   it('quizzes/*.json', () => {
     for (const { file, data } of readDir<unknown[]>('quizzes')) parseAll(QuizQuestion, data, file)
