@@ -1,0 +1,367 @@
+[
+ {
+  "id": "q-his-appearance-1",
+  "set": "character",
+  "level": "kids",
+  "q": "How did the Companions help later Muslims know what the Prophet ﷺ looked like?",
+  "options": [
+   "They painted pictures",
+   "They described him carefully in words",
+   "They made statues",
+   "They kept photographs"
+  ],
+  "answer": 1,
+  "explanation": "Muslims know about his appearance only from the descriptions his Companions passed on.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's ﷺ Attributes and Manners — Beauty of creation",
+    "pages": "print pp. 492–496",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-his-appearance-2",
+  "set": "character",
+  "level": "deep",
+  "q": "When al-Bara' (RA) was asked whether the Prophet's ﷺ face was like a sword, what did he answer?",
+  "options": [
+   "Yes, long and sharp",
+   "No, it was like the moon",
+   "He did not remember",
+   "It was like the sun at noon"
+  ],
+  "answer": 1,
+  "explanation": "Al-Bara' (RA) said his face was like the moon, not long and thin like a sword blade.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's ﷺ Attributes and Manners — Beauty of creation",
+    "pages": "print pp. 492–496",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3552 (al-Bara' (RA): his face was like the moon)",
+    "collection": "Sahih al-Bukhari",
+    "number": "3552",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-speech-and-smile-1",
+  "set": "character",
+  "level": "kids",
+  "q": "How did the Prophet ﷺ usually laugh?",
+  "options": [
+   "Very loudly",
+   "With a gentle smile",
+   "He never laughed",
+   "By clapping"
+  ],
+  "answer": 1,
+  "explanation": "His Companions said his laughter was mostly a smile.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's ﷺ Attributes and Manners — The perfection of Soul and Nobility",
+    "pages": "print pp. 496–503",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 6092 ('A'ishah (RA): his laughter was a smile)",
+    "collection": "Sahih al-Bukhari",
+    "number": "6092",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-speech-and-smile-2",
+  "set": "character",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ do when he disliked a food, according to Hind ibn Abi Halah (RA)?",
+  "options": [
+   "He criticised it",
+   "He neither praised nor criticised it",
+   "He asked for different food",
+   "He gave it away loudly"
+  ],
+  "answer": 1,
+  "explanation": "He would not speak badly of food; if he did not like it, he left it without comment.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's ﷺ Attributes and Manners — The perfection of Soul and Nobility",
+    "pages": "print pp. 496–503",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-simplicity-and-home-life-1",
+  "set": "character",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ do at home?",
+  "options": [
+   "Waited for servants to do everything",
+   "Helped his family, mended his sandals and sewed his clothes",
+   "Only slept",
+   "Counted his money"
+  ],
+  "answer": 1,
+  "explanation": "'A'ishah (RA) said he did ordinary household work like anyone else.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's ﷺ Attributes and Manners — The perfection of Soul and Nobility",
+    "pages": "print pp. 499–500",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 676 ('A'ishah (RA): he served his household)",
+    "collection": "Sahih al-Bukhari",
+    "number": "676",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-simplicity-and-home-life-2",
+  "set": "character",
+  "level": "deep",
+  "q": "On a journey, which job did the Prophet ﷺ choose when his Companions divided the work for a meal?",
+  "options": [
+   "Cooking the meat",
+   "Gathering firewood",
+   "Choosing the camp",
+   "Serving the food"
+  ],
+  "answer": 1,
+  "explanation": "The book relates that he gathered the firewood himself because he did not want special treatment.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's ﷺ Attributes and Manners — The perfection of Soul and Nobility",
+    "pages": "print pp. 500–502",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-honesty-al-amin-1",
+  "set": "character",
+  "level": "kids",
+  "q": "What does the name al-Amin mean?",
+  "options": [
+   "The Brave",
+   "The Trustworthy",
+   "The Rich",
+   "The Traveller"
+  ],
+  "answer": 1,
+  "explanation": "Makkah called him al-Amin because he was always honest and kept his word.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Rapid Review of Muhammad's Biography",
+    "pages": "print pp. 64–66",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-honesty-al-amin-2",
+  "set": "character",
+  "level": "deep",
+  "q": "Why did 'Ali (RA) stay behind in Makkah for three days after the Hijrah began?",
+  "options": [
+   "To guard the Ka'bah",
+   "To return the valuables people had left with the Prophet ﷺ",
+   "To fight Quraysh",
+   "To collect his family's camels"
+  ],
+  "answer": 1,
+  "explanation": "Even his enemies' trusts were returned, which shows how seriously he took honesty.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 176",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-mercy-to-children-1",
+  "set": "character",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ do when he heard a baby crying during prayer?",
+  "options": [
+   "He stopped praying",
+   "He made the prayer shorter",
+   "He asked the mother to leave",
+   "He made the prayer longer"
+  ],
+  "answer": 1,
+  "explanation": "He shortened the prayer out of mercy for the baby and the worried mother.",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 707 (shortening prayer when a baby cried)",
+    "collection": "Sahih al-Bukhari",
+    "number": "707",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-mercy-to-children-2",
+  "set": "character",
+  "level": "deep",
+  "q": "What lesson did the Prophet ﷺ give when a man said he had never kissed any of his ten children?",
+  "options": [
+   "Children should be kept at a distance",
+   "Whoever does not show mercy will not be shown mercy",
+   "Only girls should be kissed",
+   "Kissing children is only for grandparents"
+  ],
+  "answer": 1,
+  "explanation": "The report in Sahih al-Bukhari links showing mercy to receiving Allah's mercy.",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 5997 (kissing al-Hasan; mercy to children)",
+    "collection": "Sahih al-Bukhari",
+    "number": "5997",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-kindness-to-animals-1",
+  "set": "character",
+  "level": "kids",
+  "q": "In the Prophet's ﷺ story, how did the man help the thirsty dog?",
+  "options": [
+   "He gave it bread",
+   "He filled his shoe with water from a well",
+   "He took it home",
+   "He chased it away"
+  ],
+  "answer": 1,
+  "explanation": "He climbed down the well and brought water up in his shoe, and Allah forgave him.",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 2363 (the man who gave water to a thirsty dog)",
+    "collection": "Sahih al-Bukhari",
+    "number": "2363",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-kindness-to-animals-2",
+  "set": "character",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ say when asked if there is reward for kindness to animals?",
+  "options": [
+   "Only for kindness to camels",
+   "There is reward for caring for every living creature",
+   "Animals do not count",
+   "Only if the animal belongs to you"
+  ],
+  "answer": 1,
+  "explanation": "He taught that there is reward in being kind to any living being.",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 2363 (the man who gave water to a thirsty dog)",
+    "collection": "Sahih al-Bukhari",
+    "number": "2363",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-neighbours-guests-enemies-1",
+  "set": "character",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ do when he returned to Makkah as its leader?",
+  "options": [
+   "He punished everyone",
+   "He forgave the people and let them go free",
+   "He left the city empty",
+   "He made them pay gold"
+  ],
+  "answer": 1,
+  "explanation": "He forgave Quraysh, recalling the words of Yusuf (AS) to his brothers.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 391–397",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 12:92 (Sahih International translation)",
+    "surah": 12,
+    "ayah": "92",
+    "url": "https://quran.com/12/92",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-neighbours-guests-enemies-2",
+  "set": "character",
+  "level": "deep",
+  "q": "What happened after the Prophet ﷺ released the captured chief Thumamah ibn Uthal?",
+  "options": [
+   "He ran back to fight",
+   "He washed, returned and accepted Islam",
+   "He went to Abyssinia",
+   "He became a merchant in Madinah"
+  ],
+  "answer": 1,
+  "explanation": "The book records that Thumamah came back after being freed and became Muslim.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Activities continued",
+    "pages": "print p. 326",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ }
+]

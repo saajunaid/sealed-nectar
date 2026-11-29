@@ -1,1 +1,10 @@
 source/text/
+node_modules/
+dist/
+dev-dist/
+.vite/
+test-results/
+playwright-report/
+*.tsbuildinfo
+.photo-cache/
+src/content/index.gen.json

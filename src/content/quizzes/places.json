@@ -1,0 +1,1535 @@
+[
+ {
+  "id": "q-place-masjid-al-haram-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Who built the Ka'bah for the worship of Allah alone?",
+  "options": [
+   "Ibrahim (AS) and Isma'il (AS)",
+   "Nuh (AS) and his sons",
+   "Abrahah's builders",
+   "The tribe of Jurhum"
+  ],
+  "answer": 0,
+  "explanation": "The book tells how Ibrahim (AS) and his son Isma'il (AS) raised the House together.",
+  "placeId": "masjid-al-haram",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Arab Tribes",
+    "pages": "print pp. 18–19",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-haram-2",
+  "set": "places",
+  "level": "kids",
+  "q": "How did the young Muhammad ﷺ settle the quarrel about the Black Stone?",
+  "options": [
+   "He let the oldest chief decide",
+   "He put it on a cloak so every clan could lift it together",
+   "He asked them to draw lots",
+   "He left it on the ground"
+  ],
+  "answer": 1,
+  "explanation": "Each clan leader held the cloak's edge, then he set the stone in place himself, and the quarrel ended peacefully.",
+  "placeId": "masjid-al-haram",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Rebuilding Al-Ka'bah and the Arbitration Issue",
+    "pages": "print pp. 63–64",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-haram-3",
+  "set": "places",
+  "level": "deep",
+  "q": "Why was the area called al-Hijr (al-Hatim) left outside the rebuilt Ka'bah?",
+  "options": [
+   "A flood washed it away",
+   "Quraysh ran short of the clean money they had agreed to use",
+   "Abrahah's army destroyed it",
+   "It was added only after the conquest"
+  ],
+  "answer": 1,
+  "explanation": "Quraysh spent only lawful money on the building, and when it ran out they left the northern area outside the walls.",
+  "placeId": "masjid-al-haram",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Rebuilding Al-Ka'bah and the Arbitration Issue",
+    "pages": "print pp. 63–64",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-zamzam-1",
+  "set": "places",
+  "level": "kids",
+  "q": "For whom did Allah first make the water of Zamzam flow?",
+  "options": [
+   "Hajar and baby Isma'il (AS)",
+   "The army of Abrahah",
+   "The traders of Quraysh",
+   "The people of Ta'if"
+  ],
+  "answer": 0,
+  "explanation": "The water burst out for Hajar and her baby after their own supply ran out.",
+  "placeId": "zamzam",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Arab Tribes",
+    "pages": "print pp. 18–19",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-zamzam-2",
+  "set": "places",
+  "level": "kids",
+  "q": "Who dug out the well of Zamzam again after it had been lost?",
+  "options": [
+   "Abu Talib",
+   "'Abdul-Muttalib",
+   "Hashim",
+   "Abu Bakr (RA)"
+  ],
+  "answer": 1,
+  "explanation": "The Prophet's ﷺ grandfather 'Abdul-Muttalib was guided by a dream to the place and dug it out.",
+  "placeId": "zamzam",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad ﷺ",
+    "pages": "print pp. 51–52",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-zamzam-3",
+  "set": "places",
+  "level": "deep",
+  "q": "What did 'Abdul-Muttalib find buried in the well, according to the book?",
+  "options": [
+   "Old Qur'an pages",
+   "Swords, armour and two golden deer left by Jurhum",
+   "Idols from the Ka'bah",
+   "Coins from Abyssinia"
+  ],
+  "answer": 1,
+  "explanation": "Jurhum had hidden these things when they left Makkah; the gold was later used for the Ka'bah's door.",
+  "placeId": "zamzam",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad ﷺ",
+    "pages": "print pp. 51–52",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-safa-and-marwah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Why did Hajar run between Safa and Marwah?",
+  "options": [
+   "She was racing a friend",
+   "She was looking for water for baby Isma'il (AS)",
+   "She was hiding from Abrahah",
+   "She was collecting dates"
+  ],
+  "answer": 1,
+  "explanation": "Hajar searched for water for her baby, and Allah answered with Zamzam.",
+  "placeId": "safa-and-marwah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Arab Tribes",
+    "pages": "print pp. 18–19",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-safa-and-marwah-2",
+  "set": "places",
+  "level": "kids",
+  "q": "When the Prophet ﷺ asked the people on Safa if they would believe him, what did they say?",
+  "options": [
+   "They had never known him to lie",
+   "They were too busy to listen",
+   "They wanted to ask Abu Lahab first",
+   "They would think about it"
+  ],
+  "answer": 0,
+  "explanation": "Quraysh knew him as truthful, so they said they would believe him.",
+  "placeId": "safa-and-marwah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "On Mount As-Safa",
+    "pages": "print pp. 82–83",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-safa-and-marwah-3",
+  "set": "places",
+  "level": "deep",
+  "q": "Which surah was revealed about Abu Lahab after his harsh reply at Safa?",
+  "options": [
+   "Surah al-Kawthar",
+   "Surah al-Fil",
+   "Surah al-Masad",
+   "Surah al-Ikhlas"
+  ],
+  "answer": 2,
+  "explanation": "The book links Surah al-Masad (111) to Abu Lahab's response to the call on Safa.",
+  "placeId": "safa-and-marwah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "On Mount As-Safa",
+    "pages": "print pp. 82–83",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-an-nour-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What is the name of the cave on Jabal an-Nour?",
+  "options": [
+   "Thawr",
+   "Hira'",
+   "Uhud",
+   "Safa"
+  ],
+  "answer": 1,
+  "explanation": "The Cave of Hira' is on Jabal an-Nour, the Mountain of Light.",
+  "placeId": "jabal-an-nour",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In the Cave of Hira'",
+    "pages": "print pp. 67–68",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-an-nour-2",
+  "set": "places",
+  "level": "kids",
+  "q": "What was the first word the angel told the Prophet ﷺ in the cave?",
+  "options": [
+   "Pray",
+   "Run",
+   "Recite (Read)",
+   "Sleep"
+  ],
+  "answer": 2,
+  "explanation": "The first revelation began with the command to recite, at the start of Surah al-'Alaq.",
+  "placeId": "jabal-an-nour",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In the Cave of Hira'",
+    "pages": "print pp. 67–68",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 96:1–5 (Sahih International translation)",
+    "surah": 96,
+    "ayah": "1-5",
+    "url": "https://quran.com/96/1-5",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-an-nour-3",
+  "set": "places",
+  "level": "deep",
+  "q": "Which date does the book prefer for the first revelation?",
+  "options": [
+   "12 Rabi' al-Awwal, 571 CE",
+   "27 Rajab, 620 CE",
+   "Monday 21 Ramadan, 10 August 610 CE",
+   "1 Muharram, 622 CE"
+  ],
+  "answer": 2,
+  "explanation": "The book favours Monday 21 Ramadan (10 August 610 CE), while noting that scholars differ.",
+  "placeId": "jabal-an-nour",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In the Cave of Hira'",
+    "pages": "print pp. 67–68",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-thawr-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Who hid with the Prophet ﷺ in the Cave of Thawr?",
+  "options": [
+   "'Umar (RA)",
+   "Abu Bakr (RA)",
+   "Bilal (RA)",
+   "Zaid ibn Harithah (RA)"
+  ],
+  "answer": 1,
+  "explanation": "His close friend Abu Bakr (RA) travelled and hid with him.",
+  "placeId": "jabal-thawr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 169–171",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-thawr-2",
+  "set": "places",
+  "level": "kids",
+  "q": "Which way did they go to reach Thawr?",
+  "options": [
+   "North, on the road to Madinah",
+   "South, the way people did not expect",
+   "West, to the sea",
+   "East, to Ta'if"
+  ],
+  "answer": 1,
+  "explanation": "They went south to confuse the searchers, who expected them to head north.",
+  "placeId": "jabal-thawr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 169–171",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-thawr-3",
+  "set": "places",
+  "level": "deep",
+  "q": "How many nights did they stay in the cave, according to the book?",
+  "options": [
+   "One",
+   "Three",
+   "Seven",
+   "Ten"
+  ],
+  "answer": 1,
+  "explanation": "The book says they stayed three nights, Friday, Saturday and Sunday, before the guide brought the camels.",
+  "placeId": "jabal-thawr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 169–171",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-jinn-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What did the jinn do when they heard the Qur'an?",
+  "options": [
+   "They ran away scared",
+   "They listened, believed, and went to warn their people",
+   "They laughed at it",
+   "They fell asleep"
+  ],
+  "answer": 1,
+  "explanation": "The Qur'an says they listened quietly, believed, and returned to their people as warners.",
+  "placeId": "masjid-al-jinn",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 46:29 (Sahih International translation)",
+    "surah": 46,
+    "ayah": "29",
+    "url": "https://quran.com/46/29",
+    "refChecked": true
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–139",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-jinn-2",
+  "set": "places",
+  "level": "deep",
+  "q": "According to the book, where were the jinn listening when Surah al-Ahqaf 46:29 describes them?",
+  "options": [
+   "In Masjid al-Haram",
+   "In Wadi Nakhlah, on the way back from Ta'if",
+   "In the Cave of Thawr",
+   "At Quba"
+  ],
+  "answer": 1,
+  "explanation": "The book places that first listening at Wadi Nakhlah; the Makkah mosque is linked by tradition to a later meeting.",
+  "placeId": "masjid-al-jinn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–139",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-bayah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Where did the people of Yathrib come from to meet the Prophet ﷺ at 'Aqabah?",
+  "options": [
+   "The town that became Madinah",
+   "Ta'if",
+   "Abyssinia",
+   "Yemen"
+  ],
+  "answer": 0,
+  "explanation": "Yathrib was the old name of Madinah.",
+  "placeId": "masjid-al-bayah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First 'Aqabah Pledge",
+    "pages": "print p. 154",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-bayah-2",
+  "set": "places",
+  "level": "deep",
+  "q": "According to the book, how many people took the Second Pledge of 'Aqabah?",
+  "options": [
+   "Twelve men",
+   "Six men",
+   "Seventy-three men and two women",
+   "About one hundred men"
+  ],
+  "answer": 2,
+  "explanation": "The book counts seventy-three men and two women at the second meeting.",
+  "placeId": "masjid-al-bayah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second 'Aqabah Pledge",
+    "pages": "print pp. 157–162",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-bayah-3",
+  "set": "places",
+  "level": "deep",
+  "q": "When was the mosque at the site built, according to general sources?",
+  "options": [
+   "In the Prophet's ﷺ lifetime",
+   "Around 761 CE, under the Abbasid caliph al-Mansur",
+   "Under the Ottomans",
+   "In the 1980s"
+  ],
+  "answer": 1,
+  "explanation": "It is a later memorial, built in the Abbasid period.",
+  "placeId": "masjid-al-bayah",
+  "sourceRefs": [
+   {
+    "kind": "web",
+    "label": "Wikipedia: Bay'ah Mosque",
+    "url": "https://en.wikipedia.org/wiki/Bay%27ah_Mosque",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jannat-al-mualla-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Which wife of the Prophet ﷺ is buried in Jannat al-Mu'alla?",
+  "options": [
+   "'A'ishah (RA)",
+   "Khadijah (RA)",
+   "Sawdah (RA)",
+   "Hafsah (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Khadijah (RA) died in Makkah before the Hijrah and was buried in its old cemetery.",
+  "placeId": "jannat-al-mualla",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadijah passes away",
+    "pages": "print pp. 124–125",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jannat-al-mualla-2",
+  "set": "places",
+  "level": "kids",
+  "q": "What is the right way to act when visiting a graveyard?",
+  "options": [
+   "Touch the graves for blessings",
+   "Stay calm and ask Allah's mercy for the dead",
+   "Play games between the graves",
+   "Write names on the stones"
+  ],
+  "answer": 1,
+  "explanation": "We visit graves to remember the Hereafter and to pray for those who have died.",
+  "placeId": "jannat-al-mualla",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadijah passes away",
+    "pages": "print pp. 124–125",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jannat-al-mualla-3",
+  "set": "places",
+  "level": "deep",
+  "q": "How old was Khadijah (RA) when she died, according to the book?",
+  "options": [
+   "Forty",
+   "Fifty",
+   "Sixty-five",
+   "Seventy-five"
+  ],
+  "answer": 2,
+  "explanation": "The book gives her age as sixty-five, when the Prophet ﷺ was fifty.",
+  "placeId": "jannat-al-mualla",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadijah passes away",
+    "pages": "print pp. 124–125",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-taif-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Who went with the Prophet ﷺ to Ta'if?",
+  "options": [
+   "Abu Bakr (RA)",
+   "Zaid ibn Harithah (RA)",
+   "Hamzah (RA)",
+   "'Ali (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Zaid ibn Harithah (RA) travelled with him and was hurt trying to protect him.",
+  "placeId": "taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–139",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-taif-2",
+  "set": "places",
+  "level": "kids",
+  "q": "When the angel of the mountains offered to punish the people, what did the Prophet ﷺ choose?",
+  "options": [
+   "To punish them at once",
+   "To hope their children would worship Allah",
+   "To never return to Makkah",
+   "To ask for gold"
+  ],
+  "answer": 1,
+  "explanation": "He chose mercy and hoped for the people's future.",
+  "placeId": "taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–139",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-taif-3",
+  "set": "places",
+  "level": "deep",
+  "q": "Where was 'Addas originally from?",
+  "options": [
+   "Nineveh, the town of Yunus (AS)",
+   "Jerusalem",
+   "Abyssinia",
+   "Yemen"
+  ],
+  "answer": 0,
+  "explanation": "'Addas said he came from Nineveh, and the Prophet ﷺ spoke of Yunus (AS) as his brother prophet.",
+  "placeId": "taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–139",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-quba-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Why is Masjid Quba special?",
+  "options": [
+   "It is the biggest mosque in the world",
+   "It is the first mosque founded by the Prophet ﷺ",
+   "It is in Makkah",
+   "It has no roof"
+  ],
+  "answer": 1,
+  "explanation": "It was founded when the Prophet ﷺ arrived at Quba at the end of the Hijrah.",
+  "placeId": "masjid-quba",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 174–176",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-quba-2",
+  "set": "places",
+  "level": "kids",
+  "q": "How did the Prophet ﷺ travel to Quba on his later visits?",
+  "options": [
+   "Only by boat",
+   "Sometimes walking and sometimes riding",
+   "Always in a big procession",
+   "He never went back"
+  ],
+  "answer": 1,
+  "explanation": "Reports say he went to Quba often, sometimes on foot and sometimes riding.",
+  "placeId": "masjid-quba",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1193",
+    "collection": "Sahih al-Bukhari",
+    "number": "1193",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-quba-3",
+  "set": "places",
+  "level": "deep",
+  "q": "Who caught up with the Prophet ﷺ at Quba after returning people's valuables in Makkah?",
+  "options": [
+   "Abu Bakr (RA)",
+   "'Umar (RA)",
+   "'Ali (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 2,
+  "explanation": "'Ali (RA) stayed three days in Makkah to return the trusts, then joined him at Quba.",
+  "placeId": "masjid-quba",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 174–176",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-jumuah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What does 'Masjid al-Jumu'ah' mean?",
+  "options": [
+   "The Night Mosque",
+   "The Friday Mosque",
+   "The Mountain Mosque",
+   "The Well Mosque"
+  ],
+  "answer": 1,
+  "explanation": "Jumu'ah is the Friday prayer, which the Prophet ﷺ led in this valley on his way into Madinah.",
+  "placeId": "masjid-al-jumuah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 174–176",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-jumuah-2",
+  "set": "places",
+  "level": "deep",
+  "q": "About how many people prayed that first Jumu'ah with the Prophet ﷺ, according to the book?",
+  "options": [
+   "Twelve",
+   "Forty",
+   "A hundred",
+   "Three thousand"
+  ],
+  "answer": 2,
+  "explanation": "The book says he prayed the Friday prayer there with a hundred others.",
+  "placeId": "masjid-al-jumuah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 174–176",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-an-nabawi-1",
+  "set": "places",
+  "level": "kids",
+  "q": "How was the place for the Prophet's Mosque chosen?",
+  "options": [
+   "The leaders voted",
+   "It was where his camel knelt down",
+   "It was the highest hill",
+   "It was next to the sea"
+  ],
+  "answer": 1,
+  "explanation": "He said his camel was being guided, and the mosque was built where she knelt.",
+  "placeId": "masjid-an-nabawi",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 174–176",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A New Society being built",
+    "pages": "print p. 187",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-an-nabawi-2",
+  "set": "places",
+  "level": "kids",
+  "q": "What was the roof of the first mosque made of?",
+  "options": [
+   "Glass",
+   "Palm leaves",
+   "Gold",
+   "Stone domes"
+  ],
+  "answer": 1,
+  "explanation": "The first mosque was very simple, with palm-trunk pillars and a palm-leaf roof.",
+  "placeId": "masjid-an-nabawi",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A New Society being built",
+    "pages": "print p. 187",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-an-nabawi-3",
+  "set": "places",
+  "level": "deep",
+  "q": "Why was the Prophet ﷺ buried in 'A'ishah's (RA) room?",
+  "options": [
+   "It was the coolest room",
+   "Abu Bakr (RA) recalled that a prophet is buried where he dies",
+   "The cemetery was full",
+   "Quraysh asked for it"
+  ],
+  "answer": 1,
+  "explanation": "The book reports Abu Bakr's (RA) recollection, so the grave was dug where he passed away.",
+  "placeId": "masjid-an-nabawi",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Burial and Farewell Preparations",
+    "pages": "print pp. 481–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-qiblatayn-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What does 'Qiblatayn' mean?",
+  "options": [
+   "Two minarets",
+   "Two gates",
+   "Two wells",
+   "Two qiblahs (prayer directions)"
+  ],
+  "answer": 3,
+  "explanation": "The mosque is linked with the change of prayer direction from Jerusalem to the Ka'bah.",
+  "placeId": "masjid-al-qiblatayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions (change of the Qiblah)",
+    "pages": "print pp. 208–209",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-qiblatayn-2",
+  "set": "places",
+  "level": "deep",
+  "q": "According to the book, in which month of 2 AH was the qiblah changed to the Ka'bah?",
+  "options": [
+   "Sha'ban",
+   "Muharram",
+   "Rajab",
+   "Ramadan"
+  ],
+  "answer": 0,
+  "explanation": "The book dates the change to Sha'ban 2 AH; some other reports say Rajab.",
+  "placeId": "masjid-al-qiblatayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions (change of the Qiblah)",
+    "pages": "print pp. 208–209",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-ghamamah-1",
+  "set": "places",
+  "level": "deep",
+  "q": "What is established about the Prophet's prayers in the area of Masjid al-Ghamamah?",
+  "options": [
+   "He was born there",
+   "He led the Eid prayers and the prayer for rain at the musalla there",
+   "He was buried there",
+   "He received the first revelation there"
+  ],
+  "answer": 1,
+  "explanation": "The stories about a cloud are tradition; the Eid and rain prayers at the musalla are established.",
+  "placeId": "masjid-al-ghamamah",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 956",
+    "collection": "Sahih al-Bukhari",
+    "number": "956",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-khayf-1",
+  "set": "places",
+  "level": "kids",
+  "q": "In which valley near Makkah is Masjid al-Khayf?",
+  "options": [
+   "'Arafah",
+   "Badr",
+   "Mina",
+   "Quba"
+  ],
+  "answer": 2,
+  "explanation": "Masjid al-Khayf is the great mosque of Mina.",
+  "placeId": "masjid-al-khayf",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–470",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-khayf-2",
+  "set": "places",
+  "level": "deep",
+  "q": "A weaker report says that seventy prophets prayed at Masjid al-Khayf. How should this saying be presented?",
+  "options": [
+   "As a verse of the Qur'an",
+   "As an established fact",
+   "As something the book proves",
+   "As a weaker report"
+  ],
+  "answer": 3,
+  "explanation": "It comes from a weaker report, so it is labelled rather than stated as fact.",
+  "placeId": "masjid-al-khayf",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–470",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-seven-mosques-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Which battle are the Seven Mosques linked with?",
+  "options": [
+   "The Trench",
+   "Badr",
+   "Uhud",
+   "Hunayn"
+  ],
+  "answer": 0,
+  "explanation": "They stand at the foot of Mount Sila', near where the trench was dug in 5 AH.",
+  "placeId": "seven-mosques",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-seven-mosques-2",
+  "set": "places",
+  "level": "deep",
+  "q": "What is the largest of the Seven Mosques called?",
+  "options": [
+   "Masjid Salman",
+   "Masjid al-Fath",
+   "Masjid Quba",
+   "Masjid al-Ijabah"
+  ],
+  "answer": 1,
+  "explanation": "Masjid al-Fath, the Mosque of Victory, sits on the slope of Mount Sila'.",
+  "placeId": "seven-mosques",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-uhud-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Which uncle of the Prophet ﷺ is buried at the foot of Mount Uhud?",
+  "options": [
+   "Abu Talib",
+   "Al-'Abbas (RA)",
+   "Hamzah (RA)",
+   "Abu Lahab"
+  ],
+  "answer": 2,
+  "explanation": "Hamzah (RA) was martyred at Uhud and buried with the other martyrs.",
+  "placeId": "jabal-uhud",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-ar-rumat-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Who did the Prophet ﷺ place on Jabal ar-Rumat?",
+  "options": [
+   "Cooks",
+   "The cavalry",
+   "The women and children",
+   "Fifty archers"
+  ],
+  "answer": 3,
+  "explanation": "Fifty archers were told to stay on the hill whatever happened.",
+  "placeId": "jabal-ar-rumat",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-ar-rumat-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Who commanded the archers on Jabal ar-Rumat?",
+  "options": [
+   "'Abdullah ibn Jubayr (RA)",
+   "Khalid ibn al-Walid (RA)",
+   "Mus'ab ibn 'Umayr (RA)",
+   "Az-Zubayr (RA)"
+  ],
+  "answer": 0,
+  "explanation": "'Abdullah ibn Jubayr (RA) stayed at his post with a few archers until they were killed.",
+  "placeId": "jabal-ar-rumat",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-al-malaikah-1",
+  "set": "places",
+  "level": "deep",
+  "q": "What do we know for certain about the angels at Badr?",
+  "options": [
+   "The book names this hill as their landing place",
+   "The Qur'an says Allah sent angels to help; the hill's link to them is a local tradition",
+   "Nothing is said about angels at Badr",
+   "They appeared only at Uhud"
+  ],
+  "answer": 1,
+  "explanation": "Qur'an 8:9 mentions the angels; linking them to this hill is a tradition.",
+  "placeId": "jabal-al-malaikah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 8:9 (Sahih International translation)",
+    "surah": 8,
+    "ayah": "9",
+    "url": "https://quran.com/8/9",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-ar-rahmah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Where did the Prophet ﷺ give his Farewell Sermon?",
+  "options": [
+   "On top of Jabal al-Rahmah",
+   "In Masjid an-Nabawi",
+   "In the valley of 'Uranah at 'Arafah",
+   "At Mount Uhud"
+  ],
+  "answer": 2,
+  "explanation": "He gave it in the valley of 'Uranah, then stood near Jabal al-Rahmah until sunset.",
+  "placeId": "jabal-ar-rahmah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–470",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-ar-rahmah-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Do pilgrims need to climb Jabal al-Rahmah for their Hajj to be complete?",
+  "options": [
+   "Yes, it is a pillar of Hajj",
+   "Yes, but only men",
+   "Only on the 10th of Dhul-Hijjah",
+   "No; the whole of 'Arafah is a place of standing"
+  ],
+  "answer": 3,
+  "explanation": "The Prophet ﷺ taught that all of 'Arafah is a place of standing.",
+  "placeId": "jabal-ar-rahmah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–470",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-bir-rumah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Which companion bought Bi'r Rumah so that its water would be free for everyone?",
+  "options": [
+   "'Uthman (RA)",
+   "Abu Bakr (RA)",
+   "'Umar (RA)",
+   "'Ali (RA)"
+  ],
+  "answer": 0,
+  "explanation": "'Uthman ibn 'Affan (RA) bought it for the Muslims.",
+  "placeId": "bir-rumah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A New Society being built",
+    "pages": "print pp. 187–189",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-bir-aris-1",
+  "set": "places",
+  "level": "deep",
+  "q": "What fell into Bi'r Aris during the caliphate of 'Uthman (RA)?",
+  "options": [
+   "A copy of the Qur'an",
+   "The Prophet's silver ring",
+   "The key of the Ka'bah",
+   "A bucket of gold"
+  ],
+  "answer": 1,
+  "explanation": "The Prophet's signet ring slipped from 'Uthman's (RA) finger and was never found.",
+  "placeId": "bir-aris",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3674",
+    "collection": "Sahih al-Bukhari",
+    "number": "3674",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-bir-ghars-1",
+  "set": "places",
+  "level": "deep",
+  "q": "What do the sources say about Bi'r Ghars and the washing of the Prophet ﷺ?",
+  "options": [
+   "An authentic report says the seven waterskins came from Bi'r Ghars",
+   "The Qur'an mentions Bi'r Ghars",
+   "Only a weaker report links Bi'r Ghars with his washing after death; the authentic seven-waterskins report names no well",
+   "He was buried beside Bi'r Ghars"
+  ],
+  "answer": 2,
+  "explanation": "The authentic narration about seven waterskins in his last illness does not name a well; a separate, weaker report connects Bi'r Ghars with his washing after death.",
+  "placeId": "bir-ghars",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 198",
+    "collection": "Sahih al-Bukhari",
+    "number": "198",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sunan Ibn Majah 1468",
+    "collection": "Sunan Ibn Majah",
+    "number": "1468",
+    "refChecked": false,
+    "grading": "da'if (weak)"
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-bir-ghars-2",
+  "set": "places",
+  "level": "kids",
+  "q": "Near which famous mosque is Bi'r Ghars?",
+  "options": [
+   "Masjid al-Haram",
+   "Masjid al-Khayf",
+   "Masjid al-Qiblatayn",
+   "Masjid Quba"
+  ],
+  "answer": 3,
+  "explanation": "Bi'r Ghars is in the Quba area, north-east of Masjid Quba.",
+  "placeId": "bir-ghars",
+  "sourceRefs": [
+   {
+    "kind": "web",
+    "label": "Wikipedia: Gharas Well",
+    "url": "https://en.wikipedia.org/wiki/Gharas_Well",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-bir-ha-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What did Abu Talhah (RA) do with his favourite garden, Bayruha'?",
+  "options": [
+   "Gave it in charity for Allah's sake",
+   "Sold it",
+   "Built a palace on it",
+   "Kept it secret"
+  ],
+  "answer": 0,
+  "explanation": "When Qur'an 3:92 was revealed, he gave away what he loved most.",
+  "placeId": "bir-ha",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 3:92 (Sahih International translation)",
+    "surah": 3,
+    "ayah": "92",
+    "url": "https://quran.com/3/92",
+    "refChecked": true
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1461",
+    "collection": "Sahih al-Bukhari",
+    "number": "1461",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-wells-of-badr-1",
+  "set": "places",
+  "level": "deep",
+  "q": "Why did the Muslims move their camp to the well nearest the enemy at Badr?",
+  "options": [
+   "The Prophet ﷺ received a revelation",
+   "Al-Hubab ibn al-Mundhir (RA) advised it as a matter of planning",
+   "The other wells were dry",
+   "Quraysh invited them"
+  ],
+  "answer": 1,
+  "explanation": "Al-Hubab (RA) asked whether the first spot was revelation or planning, then proposed the better position.",
+  "placeId": "wells-of-badr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-bir-as-suqya-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Bi'r as-Suqya is near which old station in Madinah?",
+  "options": [
+   "The bus station",
+   "The airport",
+   "The Hejaz Railway station",
+   "The port"
+  ],
+  "answer": 2,
+  "explanation": "The small Masjid as-Suqya stands near the old Hejaz Railway station in al-'Anbariyyah.",
+  "placeId": "bir-as-suqya",
+  "sourceRefs": [
+   {
+    "kind": "web",
+    "label": "Arabic Wikipedia: Bi'r as-Suqya",
+    "url": "https://ar.wikipedia.org/wiki/%D8%A8%D8%A6%D8%B1_%D8%A7%D9%84%D8%B3%D9%82%D9%8A%D8%A7",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-bir-budaah-1",
+  "set": "places",
+  "level": "deep",
+  "q": "What rule about water is linked with Bi'r Buda'ah?",
+  "options": [
+   "Water must be boiled",
+   "Only rain water is pure",
+   "Well water cannot be used for wudu",
+   "Water is pure and is not made impure by anything"
+  ],
+  "answer": 3,
+  "explanation": "Scholars explain the hadith as referring to plentiful water whose colour, taste or smell has not changed.",
+  "placeId": "bir-budaah",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sunan Abi Dawud 66",
+    "collection": "Sunan Abi Dawud",
+    "number": "66",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-badr-battlefield-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Masjid al-'Arish at Badr is named after what?",
+  "options": [
+   "A shelter built for the Prophet ﷺ",
+   "A famous horse",
+   "A well",
+   "A king"
+  ],
+  "answer": 0,
+  "explanation": "'Arish means a shelter of palm branches, built on the suggestion of Sa'd ibn Mu'adh (RA).",
+  "placeId": "badr-battlefield",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-badr-battlefield-2",
+  "set": "places",
+  "level": "deep",
+  "q": "According to the book, how many Muslims were martyred at Badr?",
+  "options": [
+   "Seven",
+   "Fourteen",
+   "Seventy",
+   "Three hundred"
+  ],
+  "answer": 1,
+  "explanation": "Fourteen: six Emigrants and eight Helpers.",
+  "placeId": "badr-battlefield",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-hudaybiyah-3",
+  "set": "places",
+  "level": "kids",
+  "q": "What did the Muslims and Quraysh agree at al-Hudaybiyah?",
+  "options": [
+   "A trade deal",
+   "A marriage",
+   "A peace treaty",
+   "A race"
+  ],
+  "answer": 2,
+  "explanation": "They agreed a ten-year truce.",
+  "placeId": "hudaybiyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qu'dah 6 A.H.)",
+    "pages": "print pp. 339–348",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-hudaybiyah-4",
+  "set": "places",
+  "level": "deep",
+  "q": "What is known about where the Treaty of al-Hudaybiyah was agreed?",
+  "options": [
+   "It was signed inside the Ka'bah",
+   "It was agreed at Badr",
+   "A plaque marks the precise spot",
+   "Its precise location is not known; the al-Shumaysi area is traditionally associated with it"
+  ],
+  "answer": 3,
+  "explanation": "The general area is on the old Makkah–Jeddah road; the precise spot is not known.",
+  "placeId": "hudaybiyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qu'dah 6 A.H.)",
+    "pages": "print pp. 339–348",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ }
+]

@@ -1,0 +1,2908 @@
+[
+ {
+  "id": "q-khadijah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What work did Khadijah (RA) do before she married the Prophet ﷺ?",
+  "options": [
+   "She kept the keys of the Ka'bah",
+   "She ran a trading business",
+   "She was a shepherd",
+   "She taught poetry in the market"
+  ],
+  "answer": 1,
+  "explanation": "Khadijah (RA) was a businesswoman who sent goods to Syria with trusted men, and she hired Muhammad ﷺ because of his honesty.",
+  "personId": "khadijah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 62",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-khadijah-2",
+  "set": "people",
+  "level": "kids",
+  "q": "Who was the first person to believe in the Prophet ﷺ?",
+  "options": [
+   "Abu Talib",
+   "Waraqah ibn Nawfal",
+   "Abu Lahab",
+   "Khadijah (RA)"
+  ],
+  "answer": 3,
+  "explanation": "When he came home from the Cave of Hira, Khadijah (RA) comforted him and was the first to accept Islam.",
+  "personId": "khadijah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-khadijah-3",
+  "set": "people",
+  "level": "deep",
+  "q": "According to The Sealed Nectar, how old was Khadijah (RA) when she passed away?",
+  "options": [
+   "Sixty-five",
+   "Fifty",
+   "Forty",
+   "Eighty"
+  ],
+  "answer": 0,
+  "explanation": "The book gives her age at death as sixty-five, in Ramadan of the tenth year of Prophethood, when he was fifty.",
+  "personId": "khadijah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sawdah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Where did Sawdah (RA) and her first husband go to escape persecution?",
+  "options": [
+   "Ta'if",
+   "Syria",
+   "Abyssinia",
+   "Yemen"
+  ],
+  "answer": 2,
+  "explanation": "Sawdah (RA) and as-Sakran emigrated to Abyssinia, and he died after they returned to Makkah.",
+  "personId": "sawdah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sawdah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "What generous act of Sawdah (RA) does the book record from her later years?",
+  "options": [
+   "She gave her turn with the Prophet ﷺ to 'A'ishah (RA)",
+   "She freed a hundred captives",
+   "She paid for the first mosque",
+   "She led the women at Badr"
+  ],
+  "answer": 0,
+  "explanation": "The book notes that some years after the marriage she gave her turn to her co-wife 'A'ishah (RA).",
+  "personId": "sawdah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-aishah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Whose daughter was 'A'ishah (RA)?",
+  "options": [
+   "'Umar (RA)",
+   "Abu Bakr (RA)",
+   "'Uthman (RA)",
+   "Abu Talib"
+  ],
+  "answer": 1,
+  "explanation": "'A'ishah (RA) was the daughter of Abu Bakr as-Siddiq (RA), the Prophet's closest friend.",
+  "personId": "aishah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Marriage of the Prophet ﷺ to 'Aishah",
+    "pages": "print p. 146",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-aishah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "In whose room did the Prophet ﷺ spend the last week of his life?",
+  "options": [
+   "Fatimah's (RA)",
+   "Sawdah's (RA)",
+   "Hafsah's (RA)",
+   "'A'ishah's (RA)"
+  ],
+  "answer": 3,
+  "explanation": "His wives agreed that he could stay where he wished, and he moved to 'A'ishah's (RA) room, where he passed away.",
+  "personId": "aishah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime Companion",
+    "pages": "print pp. 472–480",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-aishah-3",
+  "set": "people",
+  "level": "deep",
+  "q": "Which surah contains the verses that declared 'A'ishah (RA) innocent of the slander?",
+  "options": [
+   "Surah an-Nur",
+   "Surah al-Ahzab",
+   "Surah Maryam",
+   "Surah al-Kahf"
+  ],
+  "answer": 0,
+  "explanation": "After the slander that followed the Banu al-Mustaliq campaign, verses of Surah an-Nur were revealed clearing her name.",
+  "personId": "aishah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Slander Affair",
+    "pages": "print pp. 334–335",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-al-qasim-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What does the Prophet's kunya \"Abu al-Qasim\" mean?",
+  "options": [
+   "The trustworthy one",
+   "Son of al-Qasim",
+   "Father of al-Qasim",
+   "The one who shares"
+  ],
+  "answer": 2,
+  "explanation": "Arabs often called a man after his eldest son, so the Prophet ﷺ was called Abu al-Qasim, father of al-Qasim.",
+  "personId": "al-qasim",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 63",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-al-qasim-2",
+  "set": "people",
+  "level": "deep",
+  "q": "What does The Sealed Nectar say about the sons of the Prophet ﷺ and Khadijah (RA)?",
+  "options": [
+   "All of them died in childhood",
+   "One of them fought at Badr",
+   "They were raised by Abu Talib",
+   "They migrated to Abyssinia"
+  ],
+  "answer": 0,
+  "explanation": "The book states that all his sons died young, while his daughters lived to accept Islam and emigrate to Madinah.",
+  "personId": "al-qasim",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 63",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abdullah-ibn-muhammad-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Which two titles was 'Abdullah, son of the Prophet ﷺ, also known by?",
+  "options": [
+   "Al-Amin and as-Sadiq",
+   "At-Tayyib and at-Tahir",
+   "Al-Faruq and as-Siddiq",
+   "Asadullah and Abu 'Umarah"
+  ],
+  "answer": 1,
+  "explanation": "The book says 'Abdullah was also called at-Tayyib, the good, and at-Tahir, the pure.",
+  "personId": "abdullah-ibn-muhammad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 63",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abdullah-ibn-muhammad-2",
+  "set": "people",
+  "level": "deep",
+  "q": "According to The Sealed Nectar, which uncle gloated when the Prophet's second son died?",
+  "options": [
+   "Abu Talib",
+   "Al-'Abbas",
+   "Hamzah",
+   "Abu Lahab"
+  ],
+  "answer": 3,
+  "explanation": "The book lists this among Abu Lahab's acts of hostility; other reports also name al-'As ibn Wa'il as using the same taunt.",
+  "personId": "abdullah-ibn-muhammad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecution",
+    "pages": "print pp. 92–94",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-zainab-bint-muhammad-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What did Zainab (RA) send to free her husband after the Battle of Badr?",
+  "options": [
+   "A necklace",
+   "A horse",
+   "A sword",
+   "Ten camels"
+  ],
+  "answer": 0,
+  "explanation": "She sent a necklace as ransom; the Muslims freed him, returned it and asked him to let Zainab come to Madinah.",
+  "personId": "zainab-bint-muhammad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle Of Badr",
+    "pages": "print p. 231",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-zainab-bint-muhammad-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Who was the husband of Zainab (RA), daughter of the Prophet ﷺ?",
+  "options": [
+   "'Uthman ibn 'Affan (RA)",
+   "'Ali ibn Abi Talib (RA)",
+   "Abu al-'As ibn ar-Rabi'",
+   "Zaid ibn Harithah (RA)"
+  ],
+  "answer": 2,
+  "explanation": "She married her maternal cousin Abu al-'As ibn ar-Rabi' before the Hijrah; he accepted Islam in 6 AH.",
+  "personId": "zainab-bint-muhammad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ruqayyah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Where did Ruqayyah (RA) and 'Uthman (RA) travel to escape persecution in Makkah?",
+  "options": [
+   "Ta'if",
+   "Abyssinia",
+   "Syria",
+   "Yemen"
+  ],
+  "answer": 1,
+  "explanation": "They were among the first group of Muslims who sailed to Abyssinia in the fifth year of Prophethood.",
+  "personId": "ruqayyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–100",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ruqayyah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Why did 'Uthman (RA) stay in Madinah during the Battle of Badr?",
+  "options": [
+   "He was guarding the city walls",
+   "He was on a trade journey",
+   "The Prophet ﷺ asked him to care for Ruqayyah (RA), who was gravely ill",
+   "He was away in Abyssinia"
+  ],
+  "answer": 2,
+  "explanation": "Ruqayyah (RA) was very ill, so the Prophet ﷺ asked 'Uthman (RA) to look after her; she died as news of the victory arrived.",
+  "personId": "ruqayyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Madinah receives the News of Victory",
+    "pages": "print p. 228",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umm-kulthum-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Whom did Umm Kulthum (RA) marry after her sister Ruqayyah (RA) died?",
+  "options": [
+   "'Ali ibn Abi Talib (RA)",
+   "Zaid ibn Harithah (RA)",
+   "Abu Bakr (RA)",
+   "'Uthman ibn 'Affan (RA)"
+  ],
+  "answer": 3,
+  "explanation": "'Uthman (RA) married Umm Kulthum (RA) after Ruqayyah's death, so he had married two daughters of the Prophet ﷺ.",
+  "personId": "umm-kulthum",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umm-kulthum-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Why was 'Uthman (RA) called Dhun-Nurayn, \"the one with two lights\"?",
+  "options": [
+   "He married two daughters of the Prophet ﷺ, Ruqayyah and Umm Kulthum",
+   "He built two mosques in Madinah",
+   "He migrated twice to Abyssinia",
+   "He compiled two copies of the Qur'an"
+  ],
+  "answer": 0,
+  "explanation": "He married Ruqayyah (RA) and, after her death, Umm Kulthum (RA), both daughters of the Prophet ﷺ.",
+  "personId": "umm-kulthum",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umm-kulthum-3",
+  "set": "people",
+  "level": "deep",
+  "q": "In which year does The Sealed Nectar place the death of Umm Kulthum (RA)?",
+  "options": [
+   "2 AH",
+   "5 AH",
+   "9 AH",
+   "11 AH"
+  ],
+  "answer": 2,
+  "explanation": "The book lists her death among the notable events of 9 AH, the year of the Tabuk expedition.",
+  "personId": "umm-kulthum",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk",
+    "pages": "print p. 435",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-fatimah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What did young Fatimah (RA) do when bullies put filth on her father's back while he prayed?",
+  "options": [
+   "She ran to call Hamzah",
+   "She removed it from his back",
+   "She hid in the house",
+   "She went to tell Abu Lahab"
+  ],
+  "answer": 1,
+  "explanation": "The book records that Fatimah (RA) came and cleared the filth from her father's back at the Ka'bah.",
+  "personId": "fatimah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecution",
+    "pages": "print pp. 92–94",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-fatimah-2",
+  "set": "people",
+  "level": "kids",
+  "q": "Whom did Fatimah (RA) marry?",
+  "options": [
+   "'Uthman ibn 'Affan (RA)",
+   "Zaid ibn Harithah (RA)",
+   "Ja'far ibn Abi Talib (RA)",
+   "'Ali ibn Abi Talib (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Fatimah (RA) married 'Ali ibn Abi Talib (RA) between the Battles of Badr and Uhud.",
+  "personId": "fatimah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-fatimah-3",
+  "set": "people",
+  "level": "deep",
+  "q": "In his last illness, what did the Prophet ﷺ tell Fatimah (RA) that made her smile?",
+  "options": [
+   "That she would follow him before anyone else in his family",
+   "That he would recover soon",
+   "That Makkah would be conquered",
+   "That she would lead the prayer"
+  ],
+  "answer": 0,
+  "explanation": "He first told her he would not recover, and she wept; then he told her that she would follow him before anyone else in his family, and she smiled.",
+  "personId": "fatimah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime Companion",
+    "pages": "print pp. 472–480",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abdul-muttalib-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Which famous well did 'Abdul-Muttalib dig up again after a dream?",
+  "options": [
+   "The well of Badr",
+   "Zamzam",
+   "Bir Rumah",
+   "The well of Quba"
+  ],
+  "answer": 1,
+  "explanation": "Guided by a dream, 'Abdul-Muttalib re-dug the buried well of Zamzam, and the custom of giving its water to pilgrims was revived.",
+  "personId": "abdul-muttalib",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad (The Prophetic Family)",
+    "pages": "print pp. 50–55",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abdul-muttalib-2",
+  "set": "people",
+  "level": "kids",
+  "q": "Who chose the name Muhammad for the baby?",
+  "options": [
+   "His grandfather 'Abdul-Muttalib",
+   "His uncle Abu Talib",
+   "Halimah as-Sa'diyyah",
+   "Umm Ayman"
+  ],
+  "answer": 0,
+  "explanation": "'Abdul-Muttalib carried his newborn grandson to the Ka'bah, thanked Allah and named him Muhammad.",
+  "personId": "abdul-muttalib",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 56",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abdul-muttalib-3",
+  "set": "people",
+  "level": "deep",
+  "q": "What was 'Abdul-Muttalib's given name?",
+  "options": [
+   "'Amr",
+   "Nawfal",
+   "Shaybah",
+   "'Abd Manaf"
+  ],
+  "answer": 2,
+  "explanation": "He was named Shaybah at birth; people later called him 'Abdul-Muttalib after seeing him arrive in Makkah with his uncle al-Muttalib.",
+  "personId": "abdul-muttalib",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad (The Prophetic Family)",
+    "pages": "print pp. 50–55",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-talib-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who looked after the Prophet ﷺ after his grandfather died?",
+  "options": [
+   "His uncle Abu Lahab",
+   "His uncle Abu Talib",
+   "His uncle al-'Abbas",
+   "Waraqah ibn Nawfal"
+  ],
+  "answer": 1,
+  "explanation": "When 'Abdul-Muttalib died, the eight-year-old boy went to live with his uncle Abu Talib.",
+  "personId": "abu-talib",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 60",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-talib-2",
+  "set": "people",
+  "level": "kids",
+  "q": "Where did Abu Talib take his nephew when he was twelve?",
+  "options": [
+   "On a trading journey to Syria",
+   "To Ta'if",
+   "To Abyssinia",
+   "To Yemen"
+  ],
+  "answer": 0,
+  "explanation": "Abu Talib took him on a business trip to Syria; at Busra they met the monk Bahira.",
+  "personId": "abu-talib",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 60",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-talib-3",
+  "set": "people",
+  "level": "deep",
+  "q": "When Abu Talib gathered Banu Hashim and Banu al-Muttalib to protect the Prophet ﷺ, who refused to join?",
+  "options": [
+   "Hamzah",
+   "Al-'Abbas",
+   "Abu Lahab",
+   "Ja'far"
+  ],
+  "answer": 2,
+  "explanation": "All of them, believers and non-believers, agreed to protect him except Abu Lahab, who sided with the idolaters.",
+  "personId": "abu-talib",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Talib assembles Bani Hashim",
+    "pages": "print p. 116",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-hamzah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What title is Hamzah (RA) remembered by?",
+  "options": [
+   "The Lion of Allah",
+   "The Sword of Allah",
+   "The Trustworthy",
+   "The Truthful"
+  ],
+  "answer": 0,
+  "explanation": "Hamzah (RA) is called Asadullah, the Lion of Allah, for his courage.",
+  "personId": "hamzah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print p. 261",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-hamzah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "What led Hamzah (RA) to declare his Islam in front of Quraysh?",
+  "options": [
+   "He heard the Qur'an recited at Hira",
+   "He learned that Abu Jahl had abused and struck his nephew",
+   "He saw a dream on a hunting trip",
+   "Abu Talib asked him to"
+  ],
+  "answer": 1,
+  "explanation": "Returning from a hunt, he heard that Abu Jahl had attacked the Prophet ﷺ, confronted him at the Ka'bah and announced his Islam.",
+  "personId": "hamzah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conversion of Hamzah bin 'Abdul-Muttalib",
+    "pages": "print pp. 108–109",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-hamzah-3",
+  "set": "people",
+  "level": "kids",
+  "q": "At which battle was Hamzah (RA) martyred?",
+  "options": [
+   "Badr",
+   "The Trench",
+   "Hunayn",
+   "Uhud"
+  ],
+  "answer": 3,
+  "explanation": "Hamzah (RA) was killed at Uhud in Shawwal 3 AH and buried there.",
+  "personId": "hamzah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print p. 261",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-al-abbas-1",
+  "set": "people",
+  "level": "kids",
+  "q": "At the secret night meeting of 'Aqabah, what did al-'Abbas want to make sure of?",
+  "options": [
+   "That the people of Madinah would pay him",
+   "That they would build a mosque",
+   "That they would truly protect his nephew",
+   "That they would fight the Romans"
+  ],
+  "answer": 2,
+  "explanation": "Though not yet Muslim, al-'Abbas told them to take the Prophet ﷺ only if they were really ready to defend him.",
+  "personId": "al-abbas",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second 'Aqabah Pledge",
+    "pages": "print pp. 157–158",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-al-abbas-2",
+  "set": "people",
+  "level": "deep",
+  "q": "At the Battle of Hunayn, what did the Prophet ﷺ ask al-'Abbas (RA) to do?",
+  "options": [
+   "Call the scattered Companions back",
+   "Carry the banner",
+   "Negotiate with Hawazin",
+   "Guard the captives"
+  ],
+  "answer": 0,
+  "explanation": "When the army scattered, al-'Abbas (RA), who had a strong voice, called the Companions back to the Prophet ﷺ.",
+  "personId": "al-abbas",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print p. 406",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-lahab-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What did Abu Lahab do when the Prophet ﷺ called the people together on Mount Safa?",
+  "options": [
+   "He believed straight away",
+   "He stayed silent",
+   "He spoke rudely to him in front of everyone",
+   "He offered to protect him"
+  ],
+  "answer": 2,
+  "explanation": "Abu Lahab cursed his nephew before the crowd, and Surah al-Masad was revealed about him.",
+  "personId": "abu-lahab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Open Preaching (Calling the Closest Kinspeople; On Mount As-Safa)",
+    "pages": "print pp. 81–83",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-lahab-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Which surah of the Qur'an names Abu Lahab?",
+  "options": [
+   "Surah al-Masad (111)",
+   "Surah al-Kawthar (108)",
+   "Surah al-Fil (105)",
+   "Surah Quraysh (106)"
+  ],
+  "answer": 0,
+  "explanation": "Surah al-Masad, also called Surah al-Lahab, was revealed about Abu Lahab and his wife after the call on Safa.",
+  "personId": "abu-lahab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Open Preaching (Calling the Closest Kinspeople; On Mount As-Safa)",
+    "pages": "print pp. 81–83",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-lahab-3",
+  "set": "people",
+  "level": "deep",
+  "q": "According to the book, what did Abu Lahab do to the Prophet's daughters Ruqayyah and Umm Kulthum?",
+  "options": [
+   "He gave them shelter in his house",
+   "He forced his two sons to divorce them",
+   "He took them to Abyssinia",
+   "He paid their dowries"
+  ],
+  "answer": 1,
+  "explanation": "As part of his hostility, he made his two sons end their marriages to the two daughters.",
+  "personId": "abu-lahab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecution",
+    "pages": "print pp. 92–94",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-aminah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Where did Aminah pass away?",
+  "options": [
+   "In Makkah",
+   "At al-Abwa'",
+   "In Ta'if",
+   "In the desert of Banu Sa'd"
+  ],
+  "answer": 1,
+  "explanation": "She fell ill on the way back from Yathrib and died at al-Abwa', between Makkah and Madinah.",
+  "personId": "aminah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 59",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-aminah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Why did Aminah travel to Yathrib with her young son?",
+  "options": [
+   "To trade in the market",
+   "To escape a drought",
+   "To visit her husband's grave",
+   "To meet Halimah's family"
+  ],
+  "answer": 2,
+  "explanation": "She went to honour the memory of 'Abdullah by visiting his grave, taking her son, Umm Ayman and 'Abdul-Muttalib.",
+  "personId": "aminah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 59",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abdullah-ibn-abdul-muttalib-1",
+  "set": "people",
+  "level": "kids",
+  "q": "How many camels were offered in place of 'Abdullah when the lot fell on him?",
+  "options": [
+   "Ten",
+   "Fifty",
+   "Twenty",
+   "One hundred"
+  ],
+  "answer": 3,
+  "explanation": "Lots were drawn again and again, adding ten camels each time, until at one hundred the lot fell on the camels.",
+  "personId": "abdullah-ibn-abdul-muttalib",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad (The Prophetic Family)",
+    "pages": "print pp. 50–55",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abdullah-ibn-abdul-muttalib-2",
+  "set": "people",
+  "level": "deep",
+  "q": "According to The Sealed Nectar, how old was 'Abdullah when he died?",
+  "options": [
+   "Twenty-five",
+   "Forty",
+   "Eighteen",
+   "Thirty"
+  ],
+  "answer": 0,
+  "explanation": "The book says he was twenty-five; most historians date his death to two months before his son's birth.",
+  "personId": "abdullah-ibn-abdul-muttalib",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad (The Prophetic Family)",
+    "pages": "print pp. 50–55",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-halimah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Why did Makkan families send their babies to the desert?",
+  "options": [
+   "To hide them from enemies",
+   "To learn to trade",
+   "So they would grow strong and learn pure Arabic",
+   "To visit the Ka'bah less often"
+  ],
+  "answer": 2,
+  "explanation": "Town families believed the fresh desert air and Bedouin way of life made children strong and their speech pure.",
+  "personId": "halimah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 57",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-halimah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "To which tribe did Halimah belong?",
+  "options": [
+   "Banu Sa'd ibn Bakr",
+   "Banu Zuhrah",
+   "Banu Makhzum",
+   "Banu an-Najjar"
+  ],
+  "answer": 0,
+  "explanation": "Halimah bint Abi Dhu'ayb and her husband al-Harith were from Banu Sa'd ibn Bakr.",
+  "personId": "halimah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 57",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umm-ayman-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What was Umm Ayman's real name?",
+  "options": [
+   "Barakah",
+   "Sumayyah",
+   "Halimah",
+   "Thuwaybah"
+  ],
+  "answer": 0,
+  "explanation": "Umm Ayman (RA) was her kunya; her name was Barakah.",
+  "personId": "umm-ayman",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad (The Prophetic Family)",
+    "pages": "print pp. 50–55",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umm-ayman-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Who was the son of Umm Ayman (RA) and Zaid ibn Harithah (RA)?",
+  "options": [
+   "'Abdullah ibn 'Abbas (RA)",
+   "Ja'far ibn Abi Talib (RA)",
+   "Usamah ibn Zaid (RA)",
+   "Mus'ab ibn 'Umayr (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Umm Ayman (RA) married Zaid ibn Harithah (RA), and their son was Usamah ibn Zaid (RA), who came to Madinah with the household.",
+  "personId": "umm-ayman",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 177",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-bakr-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What title did Abu Bakr (RA) earn by believing the news of the Night Journey straight away?",
+  "options": [
+   "Al-Faruq",
+   "As-Siddiq",
+   "Dhun-Nurayn",
+   "Sayf Allah"
+  ],
+  "answer": 1,
+  "explanation": "As-Siddiq means the one who confirms the truth. He confirmed the Night Journey when others mocked it.",
+  "personId": "abu-bakr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Isra' and Al-Mi'raj",
+    "pages": "print pp. 147–151",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-bakr-2",
+  "set": "people",
+  "level": "kids",
+  "q": "Where did Abu Bakr (RA) hide with the Prophet ﷺ for three nights during the Hijrah?",
+  "options": [
+   "The Cave of Hira",
+   "Dar al-Arqam",
+   "The Cave of Thawr",
+   "Shi'b Abi Talib"
+  ],
+  "answer": 2,
+  "explanation": "They hid in the cave on Mount Thawr, south of Makkah, while Quraysh searched for them.",
+  "personId": "abu-bakr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-bakr-3",
+  "set": "people",
+  "level": "deep",
+  "q": "Which verse did Abu Bakr (RA) recite to steady the Muslims when the Prophet ﷺ passed away?",
+  "options": [
+   "Qur'an 3:144",
+   "Qur'an 9:40",
+   "Qur'an 2:255",
+   "Qur'an 112:1"
+  ],
+  "answer": 0,
+  "explanation": "He recited 3:144, which reminds believers that Muhammad ﷺ is a Messenger like those who came before him.",
+  "personId": "abu-bakr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Bakr's Attitude",
+    "pages": "print pp. 476–481",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umar-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What did 'Umar (RA) read at his sister's house that changed his heart?",
+  "options": [
+   "A famous poem",
+   "Verses from Surah Ta-Ha",
+   "A letter from a king",
+   "A treaty of Quraysh"
+  ],
+  "answer": 1,
+  "explanation": "He read the opening verses of Surah Ta-Ha and asked to be taken to the Prophet ﷺ.",
+  "personId": "umar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conversion of 'Umar bin Al-Khattab",
+    "pages": "print pp. 109–114",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umar-2",
+  "set": "people",
+  "level": "kids",
+  "q": "What changed for the Muslims after 'Umar (RA) accepted Islam?",
+  "options": [
+   "They all moved to Ta'if",
+   "They stopped meeting together",
+   "They began to pray openly at the Ka'bah",
+   "They left for Abyssinia at once"
+  ],
+  "answer": 2,
+  "explanation": "With Hamzah (RA) and 'Umar (RA) on their side, the Muslims went out and prayed openly at the Ka'bah.",
+  "personId": "umar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conversion of 'Umar bin Al-Khattab",
+    "pages": "print pp. 109–114",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umar-3",
+  "set": "people",
+  "level": "deep",
+  "q": "Which title is 'Umar (RA) known by?",
+  "options": [
+   "Al-Faruq",
+   "As-Siddiq",
+   "Dhun-Nurayn",
+   "Amin al-Ummah"
+  ],
+  "answer": 0,
+  "explanation": "Al-Faruq means the one who separates truth from falsehood; the book says the Prophet ﷺ gave him this name.",
+  "personId": "umar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conversion of 'Umar bin Al-Khattab",
+    "pages": "print pp. 109–114",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-uthman-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Why was 'Uthman (RA) called Dhun-Nurayn, the owner of two lights?",
+  "options": [
+   "He lit two lamps in the mosque",
+   "He married two daughters of the Prophet ﷺ, one after the other",
+   "He built two mosques",
+   "He owned two famous swords"
+  ],
+  "answer": 1,
+  "explanation": "He married Ruqayyah (RA) and, after she died, her sister Umm Kulthum (RA).",
+  "personId": "uthman",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-uthman-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Why did 'Uthman (RA) not take part in the Battle of Badr?",
+  "options": [
+   "He was still in Abyssinia",
+   "He was a prisoner in Makkah",
+   "The Prophet ﷺ asked him to stay and care for his sick wife Ruqayyah (RA)",
+   "He was leading a trade caravan"
+  ],
+  "answer": 2,
+  "explanation": "Ruqayyah (RA) was gravely ill, so the Prophet ﷺ asked him to remain in Madinah with her.",
+  "personId": "uthman",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Madinah receives the News of Victory",
+    "pages": "print pp. 228–229",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-uthman-3",
+  "set": "people",
+  "level": "deep",
+  "q": "At al-Hudaybiyah, how did 'Uthman (RA) answer when Quraysh offered to let him perform tawaf alone?",
+  "options": [
+   "He refused while the Prophet ﷺ was kept out",
+   "He accepted at once",
+   "He asked to bring his family",
+   "He left for Ta'if instead"
+  ],
+  "answer": 0,
+  "explanation": "He would not worship at the Ka'bah while the Prophet ﷺ was barred from it.",
+  "personId": "uthman",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty",
+    "pages": "print pp. 341–342",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ali-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What brave thing did 'Ali (RA) do on the night of the Hijrah?",
+  "options": [
+   "He led the camels to Madinah",
+   "He slept in the Prophet's ﷺ bed",
+   "He hid in the Cave of Thawr",
+   "He spoke to the chiefs of Quraysh"
+  ],
+  "answer": 1,
+  "explanation": "He lay in the Prophet's ﷺ bed so the watchers outside thought the Prophet ﷺ was still at home.",
+  "personId": "ali",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ali-2",
+  "set": "people",
+  "level": "kids",
+  "q": "Who did 'Ali (RA) marry?",
+  "options": [
+   "Fatimah (RA)",
+   "Ruqayyah (RA)",
+   "Asma' (RA)",
+   "Sawdah (RA)"
+  ],
+  "answer": 0,
+  "explanation": "He married Fatimah (RA), the youngest daughter of the Prophet ﷺ, between Badr and Uhud.",
+  "personId": "ali",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ali-3",
+  "set": "people",
+  "level": "deep",
+  "q": "At which campaign did the Prophet ﷺ hand the banner to 'Ali (RA), whose eyes were sore?",
+  "options": [
+   "Badr",
+   "Uhud",
+   "Khaybar",
+   "Hunayn"
+  ],
+  "answer": 2,
+  "explanation": "At Khaybar he gave the banner to 'Ali (RA) and told him to invite the people to Islam first.",
+  "personId": "ali",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar",
+    "pages": "print pp. 369–373",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-musab-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Why did the Prophet ﷺ send Mus'ab (RA) to Madinah?",
+  "options": [
+   "To buy dates",
+   "To teach the people there about Islam",
+   "To build a fort",
+   "To bring back camels"
+  ],
+  "answer": 1,
+  "explanation": "He went as the first Muslim envoy, teaching the Qur'an and inviting people to Islam.",
+  "personId": "musab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Muslim Envoy in Madinah",
+    "pages": "print pp. 154–156",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-musab-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Which two chiefs of Madinah accepted Islam after Mus'ab (RA) invited them to sit and listen?",
+  "options": [
+   "Abu Sufyan and Abu Jahl",
+   "'Utbah and Shaybah",
+   "Suraqah and Bahira",
+   "Usayd ibn Hudayr (RA) and Sa'd ibn Mu'adh (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Usayd (RA) came angrily but listened, accepted Islam, and then brought Sa'd ibn Mu'adh (RA).",
+  "personId": "musab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Muslim Envoy in Madinah",
+    "pages": "print pp. 154–156",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-musab-3",
+  "set": "people",
+  "level": "kids",
+  "q": "What did Mus'ab (RA) carry for the Muslims at Badr and Uhud?",
+  "options": [
+   "The water skins",
+   "The food supplies",
+   "The standard (flag)",
+   "The tents"
+  ],
+  "answer": 2,
+  "explanation": "He was trusted with the standard and held it until he was martyred at Uhud.",
+  "personId": "musab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–227",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 271–274",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-bilal-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What special job did Bilal (RA) have in Madinah?",
+  "options": [
+   "He guarded the city gate",
+   "He looked after the camels",
+   "He wrote letters to kings",
+   "He called the adhan for prayer"
+  ],
+  "answer": 3,
+  "explanation": "Bilal (RA) became the caller to prayer, the first mu'adhdhin of Islam.",
+  "personId": "bilal",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Some Significant Instances of Devotion",
+    "pages": "print pp. 224–226",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-bilal-2",
+  "set": "people",
+  "level": "kids",
+  "q": "Who bought Bilal (RA) and set him free?",
+  "options": [
+   "Abu Bakr (RA)",
+   "'Umar (RA)",
+   "Abu Talib",
+   "Hamzah (RA)"
+  ],
+  "answer": 0,
+  "explanation": "Abu Bakr (RA) bought and freed him, as he did for several other persecuted Muslims.",
+  "personId": "bilal",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-bilal-3",
+  "set": "people",
+  "level": "deep",
+  "q": "Where did Bilal (RA) give the call to prayer on the day of the Conquest of Makkah?",
+  "options": [
+   "On Mount Safa",
+   "On top of the Ka'bah",
+   "Beside the well of Zamzam",
+   "On Jabal an-Nour"
+  ],
+  "answer": 1,
+  "explanation": "He climbed onto the Ka'bah and called the adhan from there.",
+  "personId": "bilal",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 396",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-zaid-ibn-harithah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who went with the Prophet ﷺ to Ta'if and tried to protect him from the stones?",
+  "options": [
+   "Zaid ibn Harithah (RA)",
+   "Abu Bakr (RA)",
+   "'Umar (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 0,
+  "explanation": "Zaid (RA) shielded the Prophet ﷺ and was hurt himself.",
+  "personId": "zaid-ibn-harithah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–137",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-zaid-ibn-harithah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "What makes Zaid ibn Harithah (RA) unique in the Qur'an?",
+  "options": [
+   "He wrote the first copy of it",
+   "He was the first to recite it at the Ka'bah",
+   "He is the only companion named in it",
+   "He is mentioned in Surah al-Fatihah"
+  ],
+  "answer": 2,
+  "explanation": "He is named in Qur'an 33:37, the only companion mentioned by name.",
+  "personId": "zaid-ibn-harithah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-zaid-ibn-harithah-3",
+  "set": "people",
+  "level": "deep",
+  "q": "In which battle was Zaid (RA) the first appointed commander?",
+  "options": [
+   "Badr",
+   "Mu'tah",
+   "Hunayn",
+   "Uhud"
+  ],
+  "answer": 1,
+  "explanation": "The Prophet ﷺ named Zaid (RA) first, then Ja'far (RA), then 'Abdullah ibn Rawahah (RA).",
+  "personId": "zaid-ibn-harithah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–385",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-jafar-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Which surah did Ja'far (RA) recite to the king of Abyssinia?",
+  "options": [
+   "Surah al-Fil",
+   "Surah Yasin",
+   "Surah Maryam",
+   "Surah al-Kahf"
+  ],
+  "answer": 2,
+  "explanation": "He recited the opening of Surah Maryam, about Yahya (AS), 'Isa (AS) and Maryam, and the king wept.",
+  "personId": "jafar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Machination against the Emigrants",
+    "pages": "print pp. 102–104",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-jafar-2",
+  "set": "people",
+  "level": "kids",
+  "q": "By what name is Ja'far (RA) remembered after the Battle of Mu'tah?",
+  "options": [
+   "Ja'far of the two wings",
+   "Ja'far the merchant",
+   "Ja'far the poet",
+   "Ja'far the builder"
+  ],
+  "answer": 0,
+  "explanation": "He is called Ja'far at-Tayyar, of the two wings, because Allah gave him wings in Paradise in place of his lost arms.",
+  "personId": "jafar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–385",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-jafar-3",
+  "set": "people",
+  "level": "deep",
+  "q": "When did Ja'far (RA) and the last group of emigrants from Abyssinia reach the Prophet ﷺ?",
+  "options": [
+   "Just before Badr",
+   "At Khaybar, in 7 AH",
+   "At the Conquest of Makkah",
+   "At the Farewell Hajj"
+  ],
+  "answer": 1,
+  "explanation": "They arrived as Khaybar was conquered, and the Prophet ﷺ gave them a share of the spoils.",
+  "personId": "jafar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar",
+    "pages": "print pp. 369–373",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-ubaydah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What is Abu 'Ubaydah (RA) known as?",
+  "options": [
+   "The sword of Allah",
+   "The lion of Allah",
+   "The truthful one",
+   "The trustworthy one of this Ummah"
+  ],
+  "answer": 3,
+  "explanation": "He was known for his honesty, so he was called Amin al-Ummah, the trustworthy one of this community.",
+  "personId": "abu-ubaydah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Early Converts",
+    "pages": "print pp. 77–78",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 451–452",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-ubaydah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "What did Abu 'Ubaydah (RA) do for the wounded Prophet ﷺ at Uhud?",
+  "options": [
+   "He carried the main standard",
+   "He gently removed the helmet rings from his cheek with his teeth",
+   "He led the archers on the hill",
+   "He rode to Madinah for help"
+  ],
+  "answer": 1,
+  "explanation": "He insisted on removing the rings himself and lost front teeth doing so.",
+  "personId": "abu-ubaydah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 271–274",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-asma-bint-abi-bakr-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Why is Asma' (RA) called she of the two waistbands?",
+  "options": [
+   "She wore two belts to look smart",
+   "She tore her waistband in two to tie up food for the Hijrah",
+   "She sewed two belts for her father",
+   "She was given two belts as a gift"
+  ],
+  "answer": 1,
+  "explanation": "She used her torn waistband to tie the provisions for the Prophet ﷺ and Abu Bakr (RA).",
+  "personId": "asma-bint-abi-bakr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-asma-bint-abi-bakr-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Who struck Asma' (RA) when she would not reveal where her father had gone?",
+  "options": [
+   "Abu Lahab",
+   "Umayyah ibn Khalaf",
+   "Suraqah ibn Malik",
+   "Abu Jahl"
+  ],
+  "answer": 3,
+  "explanation": "Abu Jahl struck her so hard that her earring broke, but she kept the secret.",
+  "personId": "asma-bint-abi-bakr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sumayyah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who were Sumayyah's (RA) husband and son?",
+  "options": [
+   "Abu Bakr (RA) and 'Abdullah",
+   "Yasir (RA) and 'Ammar (RA)",
+   "Harithah and Zaid (RA)",
+   "Rabah and Bilal (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Sumayyah (RA), Yasir (RA) and 'Ammar (RA) were a family who all accepted Islam early.",
+  "personId": "sumayyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sumayyah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "How is Sumayyah (RA) remembered in Islamic history?",
+  "options": [
+   "As the first martyr in Islam",
+   "As the first emigrant to Abyssinia",
+   "As the first to memorise the whole Qur'an",
+   "As the first Muslim in Madinah"
+  ],
+  "answer": 0,
+  "explanation": "She gave her life rather than leave her faith; the book calls her the first woman martyr.",
+  "personId": "sumayyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-najashi-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Why did the Prophet ﷺ let Muslims go to an-Najashi's (RA) land?",
+  "options": [
+   "He was a relative of Quraysh",
+   "He had a big army ready to fight Makkah",
+   "He was a fair king who did not let people be wronged",
+   "His land was close to Madinah"
+  ],
+  "answer": 2,
+  "explanation": "The Prophet ﷺ knew an-Najashi (RA) was just, so the Muslims would be safe with him.",
+  "personId": "najashi",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–102",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-najashi-2",
+  "set": "people",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ do when he learned that an-Najashi (RA) had died?",
+  "options": [
+   "He travelled to Abyssinia",
+   "He led the funeral prayer for him in his absence",
+   "He sent Ja'far (RA) to bury him",
+   "He wrote a letter to his son"
+  ],
+  "answer": 1,
+  "explanation": "He announced the death in Madinah and prayed the funeral prayer for him in absentia.",
+  "personId": "najashi",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Deputation to Abyssinia (Ethiopia)",
+    "pages": "print pp. 350–352",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Some Important Events that featured that Year",
+    "pages": "print p. 435",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-bahira-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who was the young Prophet ﷺ travelling with when he met Bahira?",
+  "options": [
+   "His grandfather 'Abdul-Muttalib",
+   "His uncle Abu Talib",
+   "Abu Bakr (RA)",
+   "Zaid ibn Harithah (RA)"
+  ],
+  "answer": 1,
+  "explanation": "He was about twelve, travelling to Syria in Abu Talib's trade caravan.",
+  "personId": "bahira",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bahira, the Monk",
+    "pages": "print pp. 59–60",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-bahira-2",
+  "set": "people",
+  "level": "deep",
+  "q": "What did Bahira advise Abu Talib to do?",
+  "options": [
+   "Take the boy back to Makkah and keep him safe",
+   "Leave the boy with him in Busra",
+   "Take the boy on to Rome",
+   "Send the boy to Yemen"
+  ],
+  "answer": 0,
+  "explanation": "He warned that the boy might be in danger further into Syria, so Abu Talib sent him home.",
+  "personId": "bahira",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bahira, the Monk",
+    "pages": "print pp. 59–60",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-addas-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What did 'Addas bring to the Prophet ﷺ in the garden near Ta'if?",
+  "options": [
+   "A cup of milk",
+   "A plate of grapes",
+   "Some bread",
+   "A jug of water"
+  ],
+  "answer": 1,
+  "explanation": "His masters sent him with grapes for the tired traveller.",
+  "personId": "addas",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–137",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-addas-2",
+  "set": "people",
+  "level": "deep",
+  "q": "'Addas came from Nineveh. Which prophet did the Prophet ﷺ mention in connection with that town?",
+  "options": [
+   "Ibrahim (AS)",
+   "Musa (AS)",
+   "Yunus (AS)",
+   "Nuh (AS)"
+  ],
+  "answer": 2,
+  "explanation": "He spoke of Nineveh as the town of Yunus (AS), son of Matta, and called him his brother in prophethood.",
+  "personId": "addas",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–137",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-waraqah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who took the Prophet ﷺ to see Waraqah after the first revelation?",
+  "options": [
+   "Abu Bakr (RA)",
+   "Khadijah (RA)",
+   "Abu Talib",
+   "'Ali (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Khadijah (RA) took him to her cousin Waraqah, who knew the earlier scriptures.",
+  "personId": "waraqah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In the Cave of Hira'",
+    "pages": "print pp. 67–70",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-waraqah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Waraqah said the angel who came to the Prophet ﷺ was the one Allah had sent to which earlier prophet?",
+  "options": [
+   "Nuh (AS)",
+   "Yusuf (AS)",
+   "Dawud (AS)",
+   "Musa (AS)"
+  ],
+  "answer": 3,
+  "explanation": "He called the angel the Namus that Allah had sent to Musa (AS).",
+  "personId": "waraqah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In the Cave of Hira'",
+    "pages": "print pp. 67–70",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-suraqah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What happened each time Suraqah (RA) came close to the Prophet ﷺ during the Hijrah?",
+  "options": [
+   "He got lost in the dark",
+   "His horse stumbled and he fell",
+   "His sword broke",
+   "A storm blew him back"
+  ],
+  "answer": 1,
+  "explanation": "His horse kept stumbling, and he understood that Allah was protecting the travellers.",
+  "personId": "suraqah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-suraqah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "What reward had Quraysh offered for capturing the Prophet ﷺ and Abu Bakr (RA)?",
+  "options": [
+   "One hundred camels for each",
+   "Ten camels",
+   "A bag of silver",
+   "A house in Makkah"
+  ],
+  "answer": 0,
+  "explanation": "The book says a price of a hundred camels was set on each of them.",
+  "personId": "suraqah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-suraqah-3",
+  "set": "people",
+  "level": "deep",
+  "q": "Who wrote Suraqah's (RA) note of safety?",
+  "options": [
+   "'Ali (RA)",
+   "Abu Bakr (RA)",
+   "'Abdullah ibn Urayqit",
+   "'Amir ibn Fuhayrah (RA)"
+  ],
+  "answer": 3,
+  "explanation": "'Amir ibn Fuhayrah (RA), Abu Bakr's (RA) freed servant, wrote it on a piece of parchment.",
+  "personId": "suraqah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-jahl-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What was Abu Jahl's real name?",
+  "options": [
+   "'Utbah ibn Rabi'ah",
+   "Umayyah ibn Khalaf",
+   "'Amr ibn Hisham",
+   "'Uqbah ibn Abi Mu'ayt"
+  ],
+  "answer": 2,
+  "explanation": "His name was 'Amr ibn Hisham, of the clan of Makhzum.",
+  "personId": "abu-jahl",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–227",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-jahl-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Before Badr, when the caravan had escaped and many Makkans wanted to return home, what did Abu Jahl do?",
+  "options": [
+   "He agreed and led them home",
+   "He insisted that the army march on to Badr",
+   "He went to Madinah to make peace",
+   "He handed command to 'Utbah"
+  ],
+  "answer": 1,
+  "explanation": "He pressed the army to go on to Badr to show Quraysh's strength, overruling those who wanted to turn back.",
+  "personId": "abu-jahl",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–227",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abu-jahl-3",
+  "set": "people",
+  "level": "deep",
+  "q": "Which two young Ansar companions brought Abu Jahl down at Badr?",
+  "options": [
+   "Mu'adh ibn 'Amr (RA) and Mu'awwidh ibn 'Afra' (RA)",
+   "Hamzah (RA) and 'Ali (RA)",
+   "Bilal (RA) and 'Ammar (RA)",
+   "Usayd (RA) and Sa'd (RA)"
+  ],
+  "answer": 0,
+  "explanation": "'Abdur-Rahman ibn 'Awf (RA) pointed him out to the two youths, who then attacked him.",
+  "personId": "abu-jahl",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–227",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-utbah-and-shaybah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What did 'Utbah offer the Prophet ﷺ if he would stop preaching?",
+  "options": [
+   "A new house in Ta'if",
+   "Money, leadership and even kingship",
+   "Camels for a journey",
+   "A place in the army"
+  ],
+  "answer": 1,
+  "explanation": "Quraysh sent 'Utbah with worldly offers, but the Prophet ﷺ answered by reciting the Qur'an.",
+  "personId": "utbah-and-shaybah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Representative negotiates with the Messenger ﷺ",
+    "pages": "print pp. 114–115",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-utbah-and-shaybah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Which surah did the Prophet ﷺ recite in reply to 'Utbah's offer?",
+  "options": [
+   "Surah Fussilat",
+   "Surah Yasin",
+   "Surah al-Kawthar",
+   "Surah al-Kahf"
+  ],
+  "answer": 0,
+  "explanation": "He recited the opening of Surah Fussilat (41), and 'Utbah went back deeply affected.",
+  "personId": "utbah-and-shaybah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Representative negotiates with the Messenger ﷺ",
+    "pages": "print pp. 114–115",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-utbah-and-shaybah-3",
+  "set": "people",
+  "level": "kids",
+  "q": "What did the two brothers send to the Prophet ﷺ in the garden near Ta'if?",
+  "options": [
+   "A horse",
+   "A letter",
+   "A plate of grapes, carried by 'Addas",
+   "A warm cloak"
+  ],
+  "answer": 2,
+  "explanation": "Moved by kinship and pity, they sent their servant 'Addas with grapes.",
+  "personId": "utbah-and-shaybah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–137",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-uqbah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Who removed the dirt that 'Uqbah put on the Prophet's ﷺ back at the Ka'bah?",
+  "options": [
+   "Khadijah (RA)",
+   "Asma' (RA)",
+   "Fatimah (RA)",
+   "Umm Ayman (RA)"
+  ],
+  "answer": 2,
+  "explanation": "His daughter Fatimah (RA) came and cleaned it from his back.",
+  "personId": "uqbah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-uqbah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Who stepped in when 'Uqbah twisted his cloak around the Prophet's ﷺ neck?",
+  "options": [
+   "Abu Bakr (RA)",
+   "Hamzah (RA)",
+   "'Umar (RA)",
+   "Abu Talib"
+  ],
+  "answer": 0,
+  "explanation": "Abu Bakr (RA) intervened and freed the Prophet ﷺ.",
+  "personId": "uqbah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Madinah receives the News of Victory",
+    "pages": "print p. 229",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umayyah-ibn-khalaf-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Umayyah ibn Khalaf was the master of which companion before he was freed?",
+  "options": [
+   "Zaid (RA)",
+   "Bilal (RA)",
+   "'Ammar (RA)",
+   "Suhayb (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Bilal (RA) was enslaved to Umayyah until Abu Bakr (RA) bought and freed him.",
+  "personId": "umayyah-ibn-khalaf",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umayyah-ibn-khalaf-2",
+  "set": "people",
+  "level": "deep",
+  "q": "Which companion, an old friend of Umayyah, took him captive at Badr?",
+  "options": [
+   "'Abdur-Rahman ibn 'Awf (RA)",
+   "Sa'd ibn Abi Waqqas (RA)",
+   "Talhah (RA)",
+   "Abu 'Ubaydah (RA)"
+  ],
+  "answer": 0,
+  "explanation": "'Abdur-Rahman (RA) took Umayyah and his son captive and tried to protect them.",
+  "personId": "umayyah-ibn-khalaf",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Some Significant Instances of Devotion",
+    "pages": "print pp. 224–226",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-hafsah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Whose daughter was Hafsah (RA)?",
+  "options": [
+   "Abu Bakr (RA)",
+   "'Uthman (RA)",
+   "'Umar (RA)",
+   "'Ali (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Hafsah (RA) was the daughter of 'Umar ibn al-Khattab (RA).",
+  "personId": "hafsah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-hafsah-2",
+  "set": "people",
+  "level": "deep",
+  "q": "What precious item was kept in the care of Hafsah (RA) after 'Umar (RA)?",
+  "options": [
+   "The Prophet's sword",
+   "The key of the Ka'bah",
+   "The treaty of al-Hudaybiyah",
+   "The written copy of the Qur'an gathered under Abu Bakr (RA)"
+  ],
+  "answer": 3,
+  "explanation": "The gathered pages of the Qur'an passed from Abu Bakr (RA) to 'Umar (RA) and then to her.",
+  "personId": "hafsah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-zainab-bint-khuzaymah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Zainab bint Khuzaymah (RA) was called 'mother of the ...'?",
+  "options": [
+   "Poor",
+   "Orphans",
+   "Believers' children",
+   "Travellers"
+  ],
+  "answer": 0,
+  "explanation": "She was called Umm al-Masakin, mother of the poor, for her kindness to them.",
+  "personId": "zainab-bint-khuzaymah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umm-salamah-1",
+  "set": "people",
+  "level": "deep",
+  "q": "What did Umm Salamah (RA) advise at al-Hudaybiyah when the companions hesitated?",
+  "options": [
+   "To return to Madinah at once",
+   "That the Prophet ﷺ sacrifice and shave first without a word",
+   "To fight Quraysh",
+   "To send another envoy"
+  ],
+  "answer": 1,
+  "explanation": "When they saw him do it, the companions all followed.",
+  "personId": "umm-salamah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qu'dah 6 A.H.)",
+    "pages": "print pp. 339–348",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umm-salamah-2",
+  "set": "people",
+  "level": "kids",
+  "q": "Umm Salamah (RA) was kept apart from her husband for about how long when he left for Madinah?",
+  "options": [
+   "A week",
+   "A month",
+   "A year",
+   "Ten years"
+  ],
+  "answer": 2,
+  "explanation": "Her relatives held her back for about a year before letting her go with her son.",
+  "personId": "umm-salamah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Vanguard of Migration",
+    "pages": "print pp. 163–164",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-zainab-bint-jahsh-1",
+  "set": "people",
+  "level": "deep",
+  "q": "Which pre-Islamic custom did the marriage of Zainab bint Jahsh (RA) help to end?",
+  "options": [
+   "Burying daughters alive",
+   "Intercalating the months",
+   "Blood feuds",
+   "Treating an adopted son exactly like a son by birth"
+  ],
+  "answer": 3,
+  "explanation": "Surah al-Ahzab explains that an adopted son is not a son by birth in marriage and inheritance.",
+  "personId": "zainab-bint-jahsh",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-juwayriyah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What did the companions do when the Prophet ﷺ married Juwayriyah (RA)?",
+  "options": [
+   "Freed a hundred families of her people",
+   "Held a great feast",
+   "Built her a house",
+   "Went to battle"
+  ],
+  "answer": 0,
+  "explanation": "They said her people were now the Prophet's in-laws and set them free.",
+  "personId": "juwayriyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani Al-Mustaliq (Muraisi') Ghazwah",
+    "pages": "print pp. 330–336",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umm-habibah-1",
+  "set": "people",
+  "level": "deep",
+  "q": "Who arranged the marriage of Umm Habibah (RA) while she was in Abyssinia?",
+  "options": [
+   "Abu Sufyan",
+   "An-Najashi, king of Abyssinia",
+   "Ja'far (RA)",
+   "Al-'Abbas (RA)"
+  ],
+  "answer": 1,
+  "explanation": "The Prophet ﷺ sent a letter to an-Najashi, who agreed and sent her to Madinah.",
+  "personId": "umm-habibah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umm-habibah-2",
+  "set": "people",
+  "level": "kids",
+  "q": "What did Umm Habibah (RA) do when her father sat down near the Prophet's mat?",
+  "options": [
+   "Gave him a gift",
+   "Called the Prophet ﷺ",
+   "Folded the mat away",
+   "Left the house"
+  ],
+  "answer": 2,
+  "explanation": "Her father was still an idol-worshipper, so she folded the Prophet's mat.",
+  "personId": "umm-habibah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-safiyyah-1",
+  "set": "people",
+  "level": "kids",
+  "q": "What was served at the wedding meal of Safiyyah (RA)?",
+  "options": [
+   "Roast lamb",
+   "Bread and honey",
+   "Rice and meat",
+   "Dates and butter"
+  ],
+  "answer": 3,
+  "explanation": "The simple wedding meal was dates and fat (butter) on the way back from Khaybar.",
+  "personId": "safiyyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 366–375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-maymunah-1",
+  "set": "people",
+  "level": "deep",
+  "q": "Where was the wedding of Maymunah (RA) held?",
+  "options": [
+   "At Sarif, outside Makkah",
+   "Inside Makkah",
+   "In Madinah",
+   "At al-Hudaybiyah"
+  ],
+  "answer": 0,
+  "explanation": "The three agreed days in Makkah ended, so the wedding took place at Sarif.",
+  "personId": "maymunah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print pp. 380–381",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ibrahim-ibn-muhammad-1",
+  "set": "people",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ teach when people linked an eclipse to Ibrahim's death?",
+  "options": [
+   "That it was a sign of mourning",
+   "That the sun and moon do not eclipse for anyone's death or life",
+   "That eclipses bring bad luck",
+   "That they should fast for three days"
+  ],
+  "answer": 1,
+  "explanation": "He corrected the superstition even at a moment of personal grief.",
+  "personId": "ibrahim-ibn-muhammad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1043",
+    "collection": "Sahih al-Bukhari",
+    "number": "1043",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ibrahim-ibn-muhammad-2",
+  "set": "people",
+  "level": "kids",
+  "q": "Who was the mother of Ibrahim, the Prophet's son?",
+  "options": [
+   "Khadijah (RA)",
+   "Hafsah (RA)",
+   "Mariyah",
+   "Maymunah (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Ibrahim's mother was Mariyah al-Qibtiyyah, who came from Egypt.",
+  "personId": "ibrahim-ibn-muhammad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-khalid-ibn-al-walid-1",
+  "set": "people",
+  "level": "kids",
+  "q": "In which battle did Khalid (RA) lead the Muslim army safely home after its commanders were martyred?",
+  "options": [
+   "Badr",
+   "Hunayn",
+   "The Trench",
+   "Mu'tah"
+  ],
+  "answer": 3,
+  "explanation": "At Mu'tah the Muslims chose Khalid (RA), and he withdrew the army in good order.",
+  "personId": "khalid-ibn-al-walid",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–386",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-khalid-ibn-al-walid-2",
+  "set": "people",
+  "level": "deep",
+  "q": "With whom did Khalid ibn al-Walid (RA) come to Madinah to accept Islam?",
+  "options": [
+   "'Amr ibn al-'As (RA) and 'Uthman ibn Talhah (RA)",
+   "Abu Sufyan and Hind",
+   "Suhayl ibn 'Amr and Abu Jandal",
+   "Ikrimah and Safwan"
+  ],
+  "answer": 0,
+  "explanation": "The book names 'Amr ibn al-'As (RA), Khalid (RA) and 'Uthman ibn Talhah (RA) as accepting Islam early in 7 AH.",
+  "personId": "khalid-ibn-al-walid",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qu'dah 6 A.H.)",
+    "pages": "print pp. 339–348",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-salman-al-farsi-1",
+  "set": "people",
+  "level": "kids",
+  "q": "Where did Salman (RA) learn about digging trenches for defence?",
+  "options": [
+   "Abyssinia",
+   "Persia",
+   "Syria",
+   "Yemen"
+  ],
+  "answer": 1,
+  "explanation": "He told the Prophet ﷺ that in Persia people dug trenches when besieged.",
+  "personId": "salman-al-farsi",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-khuzaah-1",
+  "set": "people",
+  "level": "deep",
+  "q": "Which tribe attacked Khuza'ah and broke the Treaty of al-Hudaybiyah?",
+  "options": [
+   "Thaqif",
+   "Hawazin",
+   "Banu Bakr",
+   "Ghatafan"
+  ],
+  "answer": 2,
+  "explanation": "Banu Bakr, helped by men of Quraysh, attacked Khuza'ah at al-Watir in Sha'ban 8 AH.",
+  "personId": "khuzaah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abdullah-ibn-ubayy-1",
+  "set": "people",
+  "level": "deep",
+  "q": "How many men did 'Abdullah ibn Ubayy take with him when he turned back before Uhud?",
+  "options": [
+   "About fifty",
+   "About one hundred",
+   "About one thousand",
+   "About three hundred"
+  ],
+  "answer": 3,
+  "explanation": "About three hundred, a third of the army, withdrew with him.",
+  "personId": "abdullah-ibn-ubayy",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Rebellion of 'Abdullah bin Ubai",
+    "pages": "print pp. 250–251",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-abdullah-ibn-ubayy-2",
+  "set": "people",
+  "level": "kids",
+  "q": "How did the Prophet ﷺ treat 'Abdullah ibn Ubayy, even though he caused trouble?",
+  "options": [
+   "He was patient with him and prayed at his funeral",
+   "He banished him",
+   "He never spoke to him",
+   "He put him in prison"
+  ],
+  "answer": 0,
+  "explanation": "The Prophet ﷺ was patient, and after his death asked forgiveness for him and prayed at his funeral.",
+  "personId": "abdullah-ibn-ubayy",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Some Important Events that featured that Year",
+    "pages": "print p. 435",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ }
+]

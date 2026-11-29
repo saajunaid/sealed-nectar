@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Seerah Explorer</title>
+    <meta name="description" content="A kids' digital museum of the life of the Prophet Muhammad ﷺ: people, events, places, real photos and an offline map." />
+    <meta name="theme-color" content="#faf6ef" />
+    <link rel="icon" href="/sealed-nectar/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/sealed-nectar/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Seerah" />
+    <script>
+      // Apply the saved/system theme before first paint (avoids a flash).
+      try {
+        var t = JSON.parse(localStorage.getItem('seerah:theme') || '"system"');
+        if (t === 'system') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      } catch (e) { document.documentElement.dataset.theme = 'light'; }
+    </script>
+  </head>
+  <body>
+    <div id="root"><!-- Static skeleton: paints before the JS arrives; React replaces it. -->
+      <div style="min-height:100dvh;background:var(--background,#faf6ef);color:var(--on-surface,#231914);font-family:system-ui,sans-serif">
+        <div style="height:64px;border-bottom:1px solid var(--outline-variant,#ddd0be);display:flex;align-items:center;padding:0 16px;font-weight:700">Seerah Explorer</div>
+        <p style="padding:24px 16px;margin:0;max-width:60ch">A digital museum of the life of the Prophet Muhammad ﷺ — loading…</p>
+      </div>
+    </div>
+    <noscript>Seerah Explorer needs JavaScript.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

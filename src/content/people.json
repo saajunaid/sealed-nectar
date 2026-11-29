@@ -1,0 +1,3934 @@
+[
+ {
+  "id": "khadijah",
+  "name": "Khadijah bint Khuwaylid",
+  "arabic": "خديجة بنت خويلد",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "First wife of the Prophet ﷺ and the first person to believe in his message",
+  "dates": "Married c. 595 CE · d. Ramadan, 10th year of Prophethood (c. 619 CE)",
+  "traits": [
+   "Steadfast",
+   "Generous",
+   "Wise",
+   "First believer"
+  ],
+  "relationships": [
+   {
+    "type": "child",
+    "personId": "al-qasim"
+   },
+   {
+    "type": "child",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "child",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "child",
+    "personId": "umm-kulthum"
+   },
+   {
+    "type": "child",
+    "personId": "fatimah"
+   },
+   {
+    "type": "child",
+    "personId": "abdullah-ibn-muhammad"
+   },
+   {
+    "type": "cousin",
+    "personId": "waraqah"
+   }
+  ],
+  "eventIds": [
+   "youth-and-marriage",
+   "first-revelation",
+   "secret-dawah",
+   "boycott",
+   "year-of-grief"
+  ],
+  "kids": [
+   "Khadijah (RA) was a respected businesswoman in Makkah. She paid honest men to take her goods to Syria and sell them. When she heard how truthful and kind Muhammad ﷺ was, she trusted him with her trade, and he came back with a fine profit. Later she let him know she wished to marry him. He was 25 and she was 40.",
+   "When the first revelation came in the Cave of Hira, he hurried home shaking. Khadijah wrapped him up, calmed him and believed him. She was the very first Muslim. For 25 years she shared everything she had with him, and he never stopped loving her."
+  ],
+  "deep": {
+   "who": [
+    "Khadijah bint Khuwaylid (RA) was a noblewoman of Quraysh, admired for her lineage, wealth and judgement. She ran a trading business, sending men with her goods in the caravans and giving them a share of what they earned. Many leading men of Makkah had asked to marry her, and she had refused them all."
+   ],
+   "story": [
+    "Hearing of Muhammad's ﷺ honesty, she hired him to trade for her in Syria at a better rate than she usually paid, and sent her servant Maysarah with him. The journey brought unusual profit, and Maysarah spoke warmly of his character. Through her friend Nafisah bint Munyah she let him know she would like to marry him. His uncles approached her family, and the marriage was witnessed by Banu Hashim and leaders of Mudar; the dowry was twenty camels. The book gives his age as 25 and hers as 40.",
+    "She bore all of his children except Ibrahim: al-Qasim, Zainab, Ruqayyah, Umm Kulthum, Fatimah and 'Abdullah. He took no other wife while she lived. When he came down from Hira after meeting Jibril (AS), trembling, she covered him, comforted him and reminded him that he kept family ties, helped the poor, honoured guests and stood by people in hardship, so Allah would never disgrace him. She took him to her cousin Waraqah. She was the first to accept Islam, and she shared the years of persecution and the boycott in Shi'b Abi Talib, where her nephew Hakim ibn Hizam once tried to bring her wheat."
+   ],
+   "remembered": [
+    "The Prophet ﷺ mourned her deeply. The book records that he later spoke of her with great emotion: she had believed in him when others did not, accepted Islam when people rejected him, supported him with her wealth when no one else would, and given him his children. A report in Sahih al-Bukhari, cited by the book, tells how Jibril (AS) brought her a greeting of peace from her Lord and good news of a home of jewels in Paradise, free of noise and weariness."
+   ],
+   "passing": [
+    "Khadijah (RA) died in Ramadan of the tenth year of Prophethood, about two months after Abu Talib. The book gives her age as sixty-five; she had shared some twenty-five years of life with him. The two losses so close together gave that year its name, the Year of Grief. She was buried in Makkah, in the cemetery known today as Jannat al-Mu'alla."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print pp. 62–63, 66",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–126",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "General Social Boycott",
+    "pages": "print pp. 117–118",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "sawdah",
+  "name": "Sawdah bint Zam'ah",
+  "arabic": "سودة بنت زمعة",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Wife of the Prophet ﷺ after Khadijah (RA); an early Muslim who emigrated to Abyssinia",
+  "dates": "Married Shawwal, 10th year of Prophethood (c. 620 CE) · d. in Madinah (reports differ on the year)",
+  "traits": [
+   "Early believer",
+   "Patient",
+   "Selfless"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "abyssinia",
+   "year-of-grief",
+   "hijrah"
+  ],
+  "kids": [
+   "Sawdah (RA) was one of the very first Muslims in Makkah, and she encouraged her husband, as-Sakran, to accept Islam too. To escape the cruelty in Makkah, they travelled all the way to Abyssinia. On the way back, her husband died, and she was left alone with very little.",
+   "After Khadijah (RA) passed away, the Prophet ﷺ was lonely, and Sawdah was suggested as a wife for him. They married. When the family moved to Madinah, she travelled there with his daughters. Later she kindly gave her day with him to 'A'ishah (RA). She is one of the Mothers of the Believers."
+  ],
+  "deep": {
+   "who": [
+    "Sawdah bint Zam'ah (RA) was a woman of Quraysh and one of the earliest converts in Makkah. The book notes that her first husband, as-Sakran ibn 'Amr, who was her paternal cousin, accepted Islam because she persuaded him. The couple suffered for their faith and joined the emigrants to Abyssinia; the book places them in the second migration."
+   ],
+   "story": [
+    "When they came back to Makkah, as-Sakran died, leaving Sawdah in real hardship. Khadijah (RA) had died a short time before, and the Prophet ﷺ was alone with his daughters. Sawdah's name was put forward and he agreed. The book dates the marriage to Shawwal of the tenth year of Prophethood, only days after Khadijah's death, which made her the first woman he married after Khadijah. Until 'A'ishah (RA) joined the household in Madinah, she was the only wife living with him.",
+    "When the Prophet ﷺ migrated, his family followed him soon after. The book names Sawdah first among those who arrived in Madinah a few days after him, together with his daughters Fatimah (RA) and Umm Kulthum (RA), Umm Ayman (RA), Usamah ibn Zaid (RA), and the family of Abu Bakr (RA), including 'A'ishah."
+   ],
+   "remembered": [
+    "She is remembered as a Mother of the Believers who gave up comfort early for Islam and endured exile and widowhood for it. The book also records that in later years she gave her turn with the Prophet ﷺ to 'A'ishah (RA), a generous act that the sources often mention. The Qur'an calls the wives of the Prophet ﷺ mothers of the believers (Surah al-Ahzab 33:6), and Sawdah was the first to hold that place after Khadijah (RA)."
+   ],
+   "passing": [
+    "The book does not give the date of her death. Historians differ: some place it late in the caliphate of 'Umar (RA), while others give 54 AH. She died in Madinah."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–126",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 177",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "aishah",
+  "name": "'A'ishah bint Abi Bakr",
+  "arabic": "عائشة بنت أبي بكر",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Wife of the Prophet ﷺ, daughter of Abu Bakr (RA), and one of the greatest teachers of the Sunnah",
+  "dates": "Marriage contract Shawwal, 11th year of Prophethood (Makkah) · joined his household Shawwal 1 AH (Madinah) · d. 57 or 58 AH (c. 678 CE)",
+  "traits": [
+   "Learned",
+   "Truthful",
+   "Patient",
+   "Quick-minded"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abu-bakr"
+   },
+   {
+    "type": "sibling",
+    "personId": "asma-bint-abi-bakr"
+   }
+  ],
+  "eventIds": [
+   "hijrah",
+   "building-madinah",
+   "his-passing"
+  ],
+  "kids": [
+   "'A'ishah (RA) was the daughter of Abu Bakr (RA), the Prophet's closest friend. Her marriage to the Prophet ﷺ was agreed in Makkah, and after the Hijrah she moved into his home in Madinah, a small room next to the mosque.",
+   "She was very clever and loved asking questions. She learned so much from the Prophet ﷺ that, after he was gone, people came to her to find out how he prayed, lived and behaved. Many hadith we read today come from her. In his last illness he chose to stay in her room, and he passed away there."
+  ],
+  "deep": {
+   "who": [
+    "'A'ishah bint Abi Bakr (RA) was the daughter of Abu Bakr as-Siddiq (RA) and grew up in one of the first households to accept Islam. Her elder sister was Asma' (RA), who helped the Prophet ﷺ and Abu Bakr during the Hijrah."
+   ],
+   "story": [
+    "The book states that the marriage contract was made in Makkah in Shawwal of the eleventh year of Prophethood, about a year after his marriage to Sawdah (RA). It records her age then as six, and says that she joined his household in Madinah in Shawwal of 1 AH, seven months after the Hijrah, when she was nine. She had reached Madinah with her family a few days after the Prophet ﷺ. The book notes that she was the only one of his wives who had not been married before, and that she was dearly loved by him.",
+    "In 6 AH, by the book's dating, on the way home from the campaign against Banu al-Mustaliq, she went to look for a borrowed necklace she had dropped and returned to find the army gone. Safwan ibn al-Mu'attal (RA) found her and brought her to Madinah on his camel, walking ahead on foot. The hypocrites spread a false accusation, and for about a month she lay ill without knowing of it. When she learned of it she was deeply hurt and chose patience, recalling the words of Ya'qub (AS). Then verses of Surah an-Nur were revealed declaring her innocence."
+   ],
+   "remembered": [
+    "She is remembered above all for knowledge. The book calls her the most learned woman in jurisprudence and notes that she passed on a great number of his words and deeds. For decades after him, Companions and students brought their questions to her. In his final illness the Prophet ﷺ asked to stay in her room, where he spent his last week. She recited the last two surahs of the Qur'an and the prayers he had taught her over him, and he passed away resting against her. He was buried there, in her room."
+   ],
+   "passing": [
+    "She lived in Madinah for more than forty-five years after him. The commonly cited reports place her death in 57 or 58 AH; she was buried in al-Baqi' cemetery."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Marriage of the Prophet ﷺ to 'Aishah",
+    "pages": "print p. 146",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 177",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Slander Affair",
+    "pages": "print pp. 334–335",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime Companion",
+    "pages": "print pp. 472–480",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Burial and Farewell Preparations",
+    "pages": "print pp. 481–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "al-qasim",
+  "name": "Al-Qasim ibn Muhammad",
+  "arabic": "القاسم بن محمد",
+  "category": "children",
+  "honorific": "none",
+  "roleLine": "Eldest son of the Prophet ﷺ and Khadijah (RA), who died in early childhood",
+  "dates": "Died in early childhood in Makkah, before the Prophethood (most reports)",
+  "traits": [
+   "Firstborn",
+   "Deeply loved"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "khadijah"
+   },
+   {
+    "type": "sibling",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "sibling",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "sibling",
+    "personId": "umm-kulthum"
+   },
+   {
+    "type": "sibling",
+    "personId": "fatimah"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-muhammad"
+   }
+  ],
+  "eventIds": [
+   "youth-and-marriage"
+  ],
+  "kids": [
+   "Al-Qasim was the first child of the Prophet ﷺ and Khadijah (RA). Because of him, people called the Prophet ﷺ \"Abu al-Qasim\", which means \"father of al-Qasim\". Arabs showed respect to a man by naming him after his eldest son.",
+   "Al-Qasim died in Makkah while he was still very small, and his parents were very sad. We do not know many details about his short life. But his name lives on whenever people speak of the Prophet ﷺ as Abu al-Qasim."
+  ],
+  "deep": {
+   "who": [
+    "Al-Qasim was the eldest child of the Prophet ﷺ and Khadijah bint Khuwaylid (RA), born in Makkah in the years after their marriage. The book lists him first among the children Khadijah bore, and states plainly that all of the Prophet's sons died while they were children."
+   ],
+   "story": [
+    "Arabs customarily called a man by a kunya taken from his first son, and so the Prophet ﷺ became known as Abu al-Qasim. The name stayed with him all his life: the book records Quraysh addressing him as Abu al-Qasim even in a moment of open hostility, and Muslims still use it for him today.",
+    "Beyond this, very little is recorded. Most historians say that al-Qasim died in Makkah before the first revelation. A weaker report says he lived until he was old enough to ride a mount. His exact age at death is not known, and the sources agree only that his life was short."
+   ],
+   "remembered": [
+    "He is remembered chiefly through his father's kunya, and as the first of the household's children. His loss was the first of several sorrows that the Prophet ﷺ and Khadijah (RA) bore together. Of their children, only the daughters reached adulthood, and only Fatimah (RA) outlived her father.",
+    "His short life also carries a quiet lesson. The Prophet ﷺ lost children, parents and those dearest to him, yet he met each loss with patience and trust in Allah. Muslim parents who lose a young child have long found comfort in his example and hope in Allah's mercy."
+   ],
+   "passing": [
+    "The date of his death is not recorded with certainty, and the book gives no details of his burial. Most reports place his death in Makkah before the Prophethood, when he was a small child."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 63",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Tyrants' Decision to kill the Prophet ﷺ",
+    "pages": "print p. 108",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abdullah-ibn-muhammad",
+  "name": "'Abdullah ibn Muhammad",
+  "arabic": "عبد الله بن محمد",
+  "category": "children",
+  "honorific": "none",
+  "roleLine": "Son of the Prophet ﷺ and Khadijah (RA), also called at-Tayyib and at-Tahir, who died in infancy",
+  "dates": "Died in infancy in Makkah (reports differ on whether before or after the first revelation)",
+  "traits": [
+   "Pure",
+   "Deeply loved"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "khadijah"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-qasim"
+   },
+   {
+    "type": "sibling",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "sibling",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "sibling",
+    "personId": "umm-kulthum"
+   },
+   {
+    "type": "sibling",
+    "personId": "fatimah"
+   }
+  ],
+  "eventIds": [
+   "youth-and-marriage",
+   "open-dawah"
+  ],
+  "kids": [
+   "'Abdullah was a son of the Prophet ﷺ and Khadijah (RA). He was also given two lovely titles: at-Tayyib, \"the good one\", and at-Tahir, \"the pure one\".",
+   "He passed away as a tiny baby, and it was a time of great sadness for his parents. Some unkind people in Makkah even mocked the Prophet ﷺ, saying he had no son left to carry on his name. But Allah comforted His Messenger ﷺ with Surah al-Kawthar, and his name and message have never been forgotten."
+  ],
+  "deep": {
+   "who": [
+    "'Abdullah was one of the sons born to the Prophet ﷺ and Khadijah (RA) in Makkah. The book names him as 'Abdullah, who was also called at-Tayyib (the good) and at-Tahir (the pure). Some genealogists counted these as the names of separate sons, but the book treats them as titles of 'Abdullah himself."
+   ],
+   "story": [
+    "Almost nothing is recorded of his life except that it was very short. Some reports say he was born after the Prophethood began, which is given as the reason for his titles; others place both his birth and his death before it. Either way, he died in infancy, and his death was a deep grief to his parents.",
+    "The book records that among the many ways Abu Lahab harmed his nephew was to gloat when his second son died, calling him a man cut off from descendants. Other reports name al-'As ibn Wa'il as one who used the same taunt. In a society where a man's honour was tied to his sons, such words were meant to wound and to suggest that his mission would die with him. Commentators widely link Surah al-Kawthar (108) to these taunts: it promises the Prophet ﷺ abundant good and declares that it is the one who hates him who is truly cut off."
+   ],
+   "remembered": [
+    "He is remembered as one of the children through whom the Prophet ﷺ tasted the grief of losing a child. His story reminds believers that loss is not a sign of Allah's displeasure: the Messenger of Allah ﷺ himself buried his little sons. The Qur'an's answer to the mockery also shows that a true legacy is measured by faith and the good left behind, not by sons. His father's message spread across the world, while the taunt is remembered only as a warning."
+   ],
+   "passing": [
+    "The date of his death is uncertain; he died in Makkah while still an infant, and the book gives no further details."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 63",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecution",
+    "pages": "print pp. 92–94",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "zainab-bint-muhammad",
+  "name": "Zainab bint Muhammad",
+  "arabic": "زينب بنت محمد",
+  "category": "children",
+  "honorific": "ra",
+  "roleLine": "Eldest daughter of the Prophet ﷺ and Khadijah (RA)",
+  "dates": "d. 8 AH (c. 629 CE) in Madinah (commonly reported)",
+  "traits": [
+   "Loyal",
+   "Patient",
+   "Brave"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "khadijah"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-qasim"
+   },
+   {
+    "type": "sibling",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "sibling",
+    "personId": "umm-kulthum"
+   },
+   {
+    "type": "sibling",
+    "personId": "fatimah"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-muhammad"
+   }
+  ],
+  "eventIds": [
+   "youth-and-marriage",
+   "hijrah",
+   "badr"
+  ],
+  "kids": [
+   "Zainab (RA) was the eldest daughter of the Prophet ﷺ and Khadijah (RA). She married her cousin Abu al-'As. Zainab became Muslim, but her husband did not, so when her family moved to Madinah she had to stay behind in Makkah.",
+   "After the Battle of Badr, Abu al-'As was taken prisoner. Zainab sent a necklace to pay for his freedom; reports say it had been her mother's. The Muslims set him free and gave the necklace back, and he let Zainab go to Madinah. Years later he became Muslim, and the family was together again."
+  ],
+  "deep": {
+   "who": [
+    "Zainab bint Muhammad (RA) was the eldest daughter of the Prophet ﷺ and Khadijah (RA). Before the Hijrah she married Abu al-'As ibn ar-Rabi', her cousin on her mother's side. She accepted Islam with her mother and sisters, while her husband held back."
+   ],
+   "story": [
+    "When the Muslims emigrated, she stayed with her husband in Makkah; the book notes that she could not emigrate until after Badr. Abu al-'As fought with Quraysh at Badr and was taken captive. When the Makkans sent ransoms for their prisoners, Zainab sent a necklace for him, which reports say her mother had given her. Out of regard for the Prophet ﷺ, the Muslims freed Abu al-'As without payment and returned the necklace, on condition that he let Zainab go to Madinah, and he kept his word.",
+    "In 6 AH a Muslim patrol under Zaid ibn Harithah (RA) seized a Quraysh caravan led by Abu al-'As. He escaped to Madinah, came to Zainab for protection and asked her help to recover the goods. The Prophet ﷺ encouraged the Muslims, without forcing them, to return his property, and they gave all of it back. Abu al-'As went to Makkah, returned every trust to its owner, accepted Islam and emigrated, and the Prophet ﷺ reunited him with Zainab."
+   ],
+   "remembered": [
+    "She is remembered for loyalty and quiet courage: true to Islam while living among its opponents, and true to her husband while hoping for his guidance. Her story shows both the tenderness of the Prophet ﷺ and his fairness towards a son-in-law who had fought against him. Her daughter Umamah is the granddaughter whom, according to Sahih al-Bukhari, he carried while leading the prayer."
+   ],
+   "passing": [
+    "Zainab (RA) died in Madinah in 8 AH, according to the commonly cited reports, during her father's lifetime. The book notes that every one of his daughters except Fatimah (RA) died before him."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 63",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 177",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle Of Badr",
+    "pages": "print p. 231",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "ruqayyah",
+  "name": "Ruqayyah bint Muhammad",
+  "arabic": "رقية بنت محمد",
+  "category": "children",
+  "honorific": "ra",
+  "roleLine": "Daughter of the Prophet ﷺ, wife of 'Uthman (RA), and among the first emigrants to Abyssinia",
+  "dates": "d. Ramadan 2 AH (c. 624 CE) in Madinah, during the Battle of Badr",
+  "traits": [
+   "Patient",
+   "Emigrant for Allah",
+   "Faithful"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "khadijah"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-qasim"
+   },
+   {
+    "type": "sibling",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "sibling",
+    "personId": "umm-kulthum"
+   },
+   {
+    "type": "sibling",
+    "personId": "fatimah"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-muhammad"
+   },
+   {
+    "type": "spouse",
+    "personId": "uthman"
+   }
+  ],
+  "eventIds": [
+   "youth-and-marriage",
+   "open-dawah",
+   "abyssinia",
+   "badr"
+  ],
+  "kids": [
+   "Ruqayyah (RA) was a daughter of the Prophet ﷺ and Khadijah (RA). When the Prophet ﷺ began calling people to Islam openly, his uncle Abu Lahab made his son break off his marriage to her, just to hurt the Prophet ﷺ. Then she married 'Uthman ibn 'Affan (RA).",
+   "Ruqayyah and 'Uthman were among the very first Muslims to travel to Abyssinia to be safe. Later they lived in Madinah. When she became very ill, 'Uthman stayed home to look after her instead of going to Badr. She passed away just as the news of the victory arrived."
+  ],
+  "deep": {
+   "who": [
+    "Ruqayyah bint Muhammad (RA) was the daughter of the Prophet ﷺ and Khadijah (RA), born in Makkah before the Prophethood. She was first married to a son of Abu Lahab (some reports say only betrothed), while her sister Umm Kulthum was matched with another of his sons."
+   ],
+   "story": [
+    "When the open call to Islam began and Abu Lahab turned against his nephew, the book records that one of his hostile acts was to force both his sons to divorce the Prophet's daughters. Ruqayyah then married 'Uthman ibn 'Affan (RA).",
+    "In the fifth year of Prophethood, in the month of Rajab, when persecution had become unbearable for the weaker Muslims, twelve men and four women slipped out of Makkah by night, reached the coast and sailed for Abyssinia, whose king an-Najashi was known to be just. 'Uthman and Ruqayyah were among them. The book reports that the Prophet ﷺ described the couple as the first to emigrate for Allah's sake since Ibrahim (AS) and Lut (AS). They later came back, and in time they settled in Madinah.",
+    "In 2 AH, as the Muslims set out for Badr, Ruqayyah was gravely ill. The Prophet ﷺ asked 'Uthman to stay in Madinah and care for her, and he was still counted among the people of Badr."
+   ],
+   "remembered": [
+    "She is remembered as one of the first emigrants for Allah, who left her home twice for her faith, and as a patient daughter of the Prophet ﷺ. Her marriage to 'Uthman (RA), followed later by her sister's, is the reason he was called Dhun-Nurayn, the one with two lights."
+   ],
+   "passing": [
+    "Ruqayyah (RA) died in Madinah in Ramadan, 2 AH. The book relates from Usamah ibn Zaid (RA) that the good news of Badr reached Madinah just after she had been buried. Her father, away on the campaign, came home to find his daughter gone; even a day of victory was mixed with personal grief."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecution",
+    "pages": "print pp. 92–94",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–100",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Madinah receives the News of Victory",
+    "pages": "print p. 228",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "umm-kulthum",
+  "name": "Umm Kulthum bint Muhammad",
+  "arabic": "أم كلثوم بنت محمد",
+  "category": "children",
+  "honorific": "ra",
+  "roleLine": "Daughter of the Prophet ﷺ who married 'Uthman (RA) after her sister Ruqayyah's death",
+  "dates": "d. 9 AH (c. 630 CE) in Madinah",
+  "traits": [
+   "Patient",
+   "Steadfast",
+   "Loyal"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "khadijah"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-qasim"
+   },
+   {
+    "type": "sibling",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "sibling",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "sibling",
+    "personId": "fatimah"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-muhammad"
+   },
+   {
+    "type": "spouse",
+    "personId": "uthman"
+   }
+  ],
+  "eventIds": [
+   "youth-and-marriage",
+   "open-dawah",
+   "hijrah",
+   "tabuk"
+  ],
+  "kids": [
+   "Umm Kulthum (RA) was a daughter of the Prophet ﷺ and Khadijah (RA). Like her sister Ruqayyah, she was sent away by a son of Abu Lahab when he turned against Islam.",
+   "She stayed close to her father through the hard years in Makkah. After the Hijrah, she travelled to Madinah with her sister Fatimah (RA). After Ruqayyah died, Umm Kulthum married 'Uthman (RA). She passed away a few years later. The Prophet ﷺ was very sad, and he told 'Uthman that if he had another daughter, he would gladly let him marry her too."
+  ],
+  "deep": {
+   "who": [
+    "Umm Kulthum bint Muhammad (RA) was a daughter of the Prophet ﷺ and Khadijah (RA), born in Makkah. She is known in the sources by her kunya, Umm Kulthum, and reports do not agree on her given name."
+   ],
+   "story": [
+    "Like Ruqayyah, she had been matched with a son of Abu Lahab, and the book records that he made both sons divorce the Prophet's daughters as part of his campaign against his nephew. She remained in her father's home through the years of persecution and boycott and the loss of her mother.",
+    "After the Hijrah, the book records, she reached Madinah a few days after the Prophet ﷺ, together with her sister Fatimah (RA), Sawdah (RA), Umm Ayman (RA) and others of the household. After Ruqayyah died in 2 AH, 'Uthman ibn 'Affan (RA) married Umm Kulthum; the marriage is commonly dated to 3 AH. The book counts this as one of the marriages that tied the Prophet ﷺ closely to the men who carried Islam after him."
+   ],
+   "remembered": [
+    "She is remembered as a steadfast daughter who lived through the Makkan trials beside her father, and as the second daughter of the Prophet ﷺ to marry 'Uthman, which is why he became known as Dhun-Nurayn, the one with two lights. The book places her death among the notable events of 9 AH, the year of the Tabuk expedition, and mentions the Prophet's great sadness at losing her."
+   ],
+   "passing": [
+    "Umm Kulthum (RA) died in Madinah in 9 AH, after the return from Tabuk. The book reports that the Prophet ﷺ grieved deeply and told 'Uthman that, had he a third daughter, he would have given her to him in marriage as well, a sign of the love and trust between them. Of all his children, only Fatimah (RA) now remained."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecution",
+    "pages": "print pp. 92–94",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 177",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk",
+    "pages": "print p. 435",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "fatimah",
+  "name": "Fatimah bint Muhammad",
+  "arabic": "فاطمة بنت محمد",
+  "category": "children",
+  "honorific": "ra",
+  "roleLine": "Youngest daughter of the Prophet ﷺ, wife of 'Ali (RA) and mother of al-Hasan and al-Husain",
+  "dates": "d. 11 AH (c. 632 CE), six months after her father ﷺ",
+  "traits": [
+   "Devoted",
+   "Patient",
+   "Dignified",
+   "Truthful"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "khadijah"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-qasim"
+   },
+   {
+    "type": "sibling",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "sibling",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "sibling",
+    "personId": "umm-kulthum"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-muhammad"
+   },
+   {
+    "type": "spouse",
+    "personId": "ali"
+   },
+   {
+    "type": "in-law",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "grandparent",
+    "personId": "aminah"
+   },
+   {
+    "type": "grandparent",
+    "personId": "abdullah-ibn-abdul-muttalib"
+   }
+  ],
+  "eventIds": [
+   "youth-and-marriage",
+   "open-dawah",
+   "hijrah",
+   "uhud",
+   "his-passing"
+  ],
+  "kids": [
+   "Fatimah (RA) was the youngest daughter of the Prophet ﷺ and Khadijah (RA), and she loved her father dearly. Once, while he was praying at the Ka'bah, some bullies dumped dirty animal remains on his back. Young Fatimah ran to him and cleaned it away.",
+   "In Madinah she married 'Ali (RA). Their children included al-Hasan and al-Husain, whom the Prophet ﷺ loved very much. At the Battle of Uhud she gently washed her father's wound. She was the only one of his children still alive when he died, and she passed away just six months after him."
+  ],
+  "deep": {
+   "who": [
+    "Fatimah bint Muhammad (RA) was the youngest daughter of the Prophet ﷺ and Khadijah (RA), born in Makkah. She grew up as her father's mission began, and saw at close hand how Quraysh treated him."
+   ],
+   "story": [
+    "When the verse commanding him to warn his nearest kin was revealed, the Prophet ﷺ called on the clans of Quraysh one after another. As reported in Sahih Muslim and cited in the book, he named his own daughter too, telling her to save herself from the Fire, because he could not protect her from Allah. Faith, he taught, is each person's own responsibility, even within his family.",
+    "The book records that once, as he bowed down in prayer at the Ka'bah, 'Uqbah ibn Abi Mu'ayt, urged on by Abu Jahl, laid the waste of a slaughtered camel on his back while others laughed. Fatimah, still a girl, came and removed it.",
+    "She emigrated to Madinah soon after her father, with her sister Umm Kulthum (RA). The book dates her marriage to 'Ali ibn Abi Talib (RA) to the period between Badr and Uhud; they had two sons, al-Hasan and al-Husain, and two daughters, Zainab and Umm Kulthum. At Uhud, when the Prophet ﷺ was wounded, she washed his face while 'Ali poured the water, and when the bleeding would not stop she burned a piece of straw mat and pressed it to the wound."
+   ],
+   "remembered": [
+    "She is remembered for her devotion to her father and her dignified patience. In his last illness he whispered to her and she wept, then whispered again and she smiled. After his death she explained that he had first told her he would not recover, and then that, of all his family, she would be the first to follow him. The book adds that he gave her the good news that she would be the foremost of the women of the world."
+   ],
+   "passing": [
+    "Fatimah (RA) died in Madinah in 11 AH, six months after her father ﷺ, as he had told her. The book notes that she was the only one of his children alive at his death. Through her sons, al-Hasan and al-Husain, the family of the Prophet ﷺ continued."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Open Preaching (Calling the Closest Kinspeople; On Mount As-Safa)",
+    "pages": "print pp. 81–83",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecution",
+    "pages": "print pp. 92–94",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 177",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 280–281",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime Companion",
+    "pages": "print pp. 472–480",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–486",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 63",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abdul-muttalib",
+  "name": "'Abdul-Muttalib ibn Hashim",
+  "arabic": "عبد المطلب بن هاشم",
+  "category": "hashim",
+  "honorific": "none",
+  "roleLine": "Grandfather of the Prophet ﷺ, a leading chief of Makkah who restored Zamzam and raised his orphaned grandson",
+  "dates": "d. in Makkah when the Prophet ﷺ was eight (c. 579 CE)",
+  "traits": [
+   "Honoured chief",
+   "Generous",
+   "Protective"
+  ],
+  "relationships": [
+   {
+    "type": "child",
+    "personId": "abdullah-ibn-abdul-muttalib"
+   },
+   {
+    "type": "child",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "child",
+    "personId": "hamzah"
+   },
+   {
+    "type": "child",
+    "personId": "al-abbas"
+   },
+   {
+    "type": "child",
+    "personId": "abu-lahab"
+   },
+   {
+    "type": "in-law",
+    "personId": "aminah"
+   },
+   {
+    "type": "grandchild",
+    "personId": "ali"
+   },
+   {
+    "type": "grandchild",
+    "personId": "jafar"
+   }
+  ],
+  "eventIds": [
+   "pre-islamic-arabia",
+   "year-of-the-elephant",
+   "birth-and-early-years"
+  ],
+  "kids": [
+   "'Abdul-Muttalib was the grandfather of the Prophet ﷺ and one of the most respected leaders in Makkah. He looked after the pilgrims, giving them food and water. After a dream, he dug up the lost well of Zamzam and made it flow again.",
+   "When his grandson was born, he carried the baby to the Ka'bah, thanked Allah and chose the name Muhammad. After the boy's mother died, 'Abdul-Muttalib took him in and loved him even more than his own children. He let him sit on his special mat in the shade of the Ka'bah. He died when his grandson was eight."
+  ],
+  "deep": {
+   "who": [
+    "'Abdul-Muttalib was the son of Hashim, after whom Banu Hashim is named, and of Salma from Banu an-Najjar in Madinah. His given name was Shaybah. His father died in Gaza before he was born, and he grew up with his mother's family until his uncle al-Muttalib came to bring him to Makkah. When people saw the boy riding in with al-Muttalib, they took him for his servant, which is the usual explanation of the name 'Abdul-Muttalib."
+   ],
+   "story": [
+    "He later took over his uncle's duty of feeding and watering the pilgrims and earned the deep respect of Makkah. When his uncle Nawfal seized his rights, his mother's kin from Banu an-Najjar rode to Makkah and made Nawfal give them back. Two great events marked his life: guided by a dream, he re-dug the long-buried well of Zamzam, and he was the senior man of Makkah when Abraha marched on the Ka'bah with his elephants. He had also vowed to sacrifice one son if he were given ten; when the lot fell on 'Abdullah, the people persuaded him to seek another way, and a hundred camels were offered in his son's place.",
+    "When his grandson was born, he took him to the Ka'bah, praised Allah and named him Muhammad, a name rarely used by the Arabs then. After Aminah's death he raised the six-year-old boy with special tenderness, seating him on his own mat in the shade of the Ka'bah, where even his sons did not sit, and saying that this boy would one day hold a great position."
+   ],
+   "remembered": [
+    "He is remembered as a dignified leader of pre-Islamic Makkah, the restorer of Zamzam, and the loving guardian of the orphaned Muhammad ﷺ. The book also notes that the alliance between Banu Hashim and the tribe of Khuza'ah, formed in his time, later played a part in the events that led to the Conquest of Makkah."
+   ],
+   "passing": [
+    "According to the book, he died in Makkah when his grandson was aged eight years, two months and ten days. He died before the Prophethood, upon the religion of his people. The care of the boy then passed to his son Abu Talib, the brother of the Prophet's father 'Abdullah."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad (The Prophetic Family)",
+    "pages": "print pp. 50–55",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print pp. 56, 59–60",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abu-talib",
+  "name": "Abu Talib ibn 'Abdul-Muttalib",
+  "arabic": "أبو طالب بن عبد المطلب",
+  "category": "hashim",
+  "honorific": "none",
+  "roleLine": "Uncle and guardian of the Prophet ﷺ, who protected him for decades but did not accept Islam",
+  "dates": "d. 10th year of Prophethood (c. 619 CE; Rajab or Ramadan, reports differ)",
+  "traits": [
+   "Loyal protector",
+   "Noble",
+   "Courageous"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "hamzah"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-abbas"
+   },
+   {
+    "type": "sibling",
+    "personId": "abu-lahab"
+   },
+   {
+    "type": "child",
+    "personId": "ali"
+   },
+   {
+    "type": "child",
+    "personId": "jafar"
+   },
+   {
+    "type": "in-law",
+    "personId": "fatimah"
+   }
+  ],
+  "eventIds": [
+   "birth-and-early-years",
+   "youth-and-marriage",
+   "open-dawah",
+   "boycott",
+   "year-of-grief"
+  ],
+  "kids": [
+   "Abu Talib was the uncle who raised the Prophet ﷺ after his grandfather died, when he was eight. He loved him like his own son and took him along on a trading trip to Syria.",
+   "When the Prophet ﷺ began to preach, the leaders of Makkah came to Abu Talib again and again, asking him to stop his nephew. Abu Talib refused and promised to protect him as long as he lived. He stayed beside him through the hard years of the boycott. Sadly, Abu Talib never accepted Islam. When he died, the Prophet ﷺ was very sad."
+  ],
+  "deep": {
+   "who": [
+    "Abu Talib was a son of 'Abdul-Muttalib and a brother of the Prophet's father, 'Abdullah. He was the father of 'Ali (RA) and Ja'far (RA), and a respected elder of Banu Hashim."
+   ],
+   "story": [
+    "When 'Abdul-Muttalib died, the eight-year-old Muhammad ﷺ passed into Abu Talib's care. The book describes how he honoured the boy and put him ahead of his own children. When his nephew was twelve, Abu Talib took him on a trading journey to Syria; at Busra the monk Bahira urged him to take the boy home for his safety, and he did.",
+    "When the open call began, Abu Talib told his clan that he would defend his nephew, though he would not leave the religion of 'Abdul-Muttalib. The leaders of Quraysh came to him again and again, first with complaints, then with threats. Once, under heavy pressure, he asked his nephew not to burden him beyond his strength. The Prophet ﷺ answered that he would never give up his mission, and Abu Talib then told him to carry on and promised never to hand him over. He also refused a cruel offer to exchange his nephew for another young man. When Quraysh plotted to kill the Prophet ﷺ, Abu Talib gathered Banu Hashim and Banu al-Muttalib, believers and non-believers alike, to protect him; only Abu Lahab refused. During the three-year boycott he led the clan into the valley named after him, Shi'b Abi Talib."
+   ],
+   "remembered": [
+    "He is remembered for some forty years of loyal protection, which the book calls noble and unselfish, given that he never accepted his nephew's message. His shelter allowed the call to Islam to continue in Makkah through its hardest years."
+   ],
+   "passing": [
+    "He fell ill and died in the tenth year of Prophethood, six months after the boycott ended. The book gives Rajab, and mentions another report placing his death in Ramadan, shortly before Khadijah (RA). The Prophet ﷺ sat with him at the end and urged him to declare that there is no god but Allah, while Abu Jahl and 'Abdullah ibn Abi Umayyah pressed him to keep to the religion of his fathers. He died without accepting Islam. The book notes the Qur'anic verses revealed then, among them the reminder that guidance belongs to Allah alone (Surah al-Qasas 28:56). His death left the Prophet ﷺ without his strongest protector, and it was the first of the two losses of the Year of Grief."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 60",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Open Preaching (Calling the Closest Kinspeople; On Mount As-Safa)",
+    "pages": "print pp. 81–83",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Once more Quraish approaches Abu Talib",
+    "pages": "print pp. 104–105",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Talib assembles Bani Hashim",
+    "pages": "print p. 116",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "General Social Boycott",
+    "pages": "print pp. 117–118",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "hamzah",
+  "name": "Hamzah ibn 'Abdul-Muttalib",
+  "arabic": "حمزة بن عبد المطلب",
+  "category": "hashim",
+  "honorific": "ra",
+  "roleLine": "Uncle and foster-brother of the Prophet ﷺ, the Lion of Allah, martyred at Uhud",
+  "dates": "Accepted Islam Dhul-Hijjah, 6th year of Prophethood · martyred Shawwal 3 AH (c. 625 CE) at Uhud",
+  "traits": [
+   "Brave",
+   "Protective",
+   "Strong-willed",
+   "Loyal"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-abbas"
+   },
+   {
+    "type": "sibling",
+    "personId": "abu-lahab"
+   },
+   {
+    "type": "foster",
+    "personId": "halimah"
+   }
+  ],
+  "eventIds": [
+   "open-dawah",
+   "badr",
+   "uhud"
+  ],
+  "kids": [
+   "Hamzah (RA) was an uncle of the Prophet ﷺ, and as babies they had even been nursed by the same women. He was strong, brave and loved hunting. One day, coming home from a hunt, he heard that Abu Jahl had insulted and hurt his nephew. Hamzah marched straight to Abu Jahl and told everyone that he too followed Muhammad's religion.",
+   "After that, Quraysh were more careful. Hamzah stood bravely at Badr. At the Battle of Uhud he was killed, and the Prophet ﷺ wept for him more than anyone had ever seen. He is remembered as the \"Lion of Allah\"."
+  ],
+  "deep": {
+   "who": [
+    "Hamzah ibn 'Abdul-Muttalib (RA) was an uncle of the Prophet ﷺ and also his foster-brother: the book notes that both were nursed by Thuwaybah and by Halimah as-Sa'diyyah. He was known in Makkah for his strength and his love of hunting, and his kunya was Abu 'Umarah."
+   ],
+   "story": [
+    "In Dhul-Hijjah of the sixth year of Prophethood, Abu Jahl abused the Prophet ﷺ near Safa and struck his head with a stone, and the Prophet ﷺ made no reply. Hamzah, returning from a hunt with his bow over his shoulder, heard of it from a servant woman who had seen everything. He went straight to the Ka'bah, struck Abu Jahl with his bow and announced before Quraysh that he too followed his nephew's religion. Abu Jahl held back his own clan, admitting he had gone too far. The book observes that Hamzah's first step came from family pride, but that Allah then made his faith firm, and he became a great source of strength to the Muslims. Three days later 'Umar (RA) also accepted Islam.",
+    "Hamzah emigrated to Madinah. At Badr, in the single combats that opened the battle, he overcame Shaybah ibn Rabi'ah and then helped against 'Utbah, and with 'Ali (RA) he carried the wounded 'Ubaydah ibn al-Harith (RA) back to the Muslim lines."
+   ],
+   "remembered": [
+    "He is remembered as Asadullah, the Lion of Allah, whose conversion gave the weak Muslims of Makkah fresh courage, and whose bravery stood out at Badr and Uhud."
+   ],
+   "passing": [
+    "At Uhud, in Shawwal 3 AH, Hamzah was killed by Wahshi ibn Harb, an enslaved man who had been promised his freedom for it. After the battle his body was found mistreated, and the Prophet ﷺ was overcome with grief; Ibn Mas'ud (RA) said they had never seen him weep as he wept for Hamzah. His sister Safiyyah (RA) came and met the loss with patience. There was not enough cloth to cover him fully, so his feet were covered with idhkhir grass. He was buried at Uhud with his nephew 'Abdullah ibn Jahsh (RA). Wahshi later accepted Islam."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conversion of Hamzah bin 'Abdul-Muttalib",
+    "pages": "print pp. 108–109",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 57",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle Of Badr",
+    "pages": "print p. 219",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 261, 284–285",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "al-abbas",
+  "name": "Al-'Abbas ibn 'Abdul-Muttalib",
+  "arabic": "العباس بن عبد المطلب",
+  "category": "hashim",
+  "honorific": "ra",
+  "roleLine": "Uncle of the Prophet ﷺ who stood by him at the second 'Aqabah pledge and joined him before the Conquest of Makkah",
+  "dates": "d. in Madinah, commonly dated 32 AH (c. 653 CE)",
+  "traits": [
+   "Wise",
+   "Generous",
+   "Protective"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "hamzah"
+   },
+   {
+    "type": "sibling",
+    "personId": "abu-lahab"
+   }
+  ],
+  "eventIds": [
+   "aqabah-pledges",
+   "badr",
+   "conquest-of-makkah",
+   "hunayn",
+   "his-passing"
+  ],
+  "kids": [
+   "Al-'Abbas (RA) was an uncle of the Prophet ﷺ, and they were close in age. When the people of Madinah met the Prophet ﷺ secretly at night to promise to protect him, al-'Abbas went with him. He was not yet Muslim, but he wanted to be sure they would really keep his nephew safe.",
+   "Later he joined the Muslims. At the Battle of Hunayn, when many people ran in confusion, the Prophet ﷺ asked al-'Abbas, who had a very loud voice, to call them back, and they came back."
+  ],
+  "deep": {
+   "who": [
+    "Al-'Abbas ibn 'Abdul-Muttalib (RA) was one of the younger sons of 'Abdul-Muttalib, an uncle of the Prophet ﷺ who was close to him in age. As young men, the two carried stones together when Quraysh rebuilt the Ka'bah. He was a man of standing and means in Makkah; the book notes that he had lent money at interest before Islam, and at the Farewell Hajj the Prophet ﷺ cancelled all such interest, beginning with his uncle's."
+   ],
+   "story": [
+    "At the second pledge of 'Aqabah, though not yet a Muslim, he came with the Prophet ﷺ to the secret night meeting and was the first to speak. He told the men from Madinah that his nephew was honoured and protected among his own people, and that they should take him only if they were truly ready to defend him.",
+    "At Badr he was among the men of Banu Hashim who had marched with Quraysh, many unwillingly, and the Prophet ﷺ told the Muslims to capture rather than kill him. He was taken prisoner. Reports differ on when he accepted Islam: some say soon after Badr, kept private, others shortly before the Conquest. In 8 AH, as the Muslim army marched on Makkah, he and his family met them at al-Juhfah and joined them, and he then brought Abu Sufyan to the Prophet ﷺ, which helped Makkah surrender without a battle. At Hunayn, when the army scattered, he stayed by the Prophet's mule and, at his command, called the Companions back."
+   ],
+   "remembered": [
+    "He is remembered as the protective uncle whose words carried weight at 'Aqabah and as an honoured elder of the Muslim community. When the Prophet ﷺ died, al-'Abbas and his sons al-Fadl and Qutham were among the family members who washed his body. His son 'Abdullah ibn 'Abbas (RA) became one of the great scholars of the Qur'an."
+   ],
+   "passing": [
+    "He lived long after the Prophet ﷺ and died in Madinah, commonly dated to 32 AH, during the caliphate of 'Uthman (RA)."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second 'Aqabah Pledge",
+    "pages": "print pp. 157–158",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle Of Badr",
+    "pages": "print pp. 222, 224",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 391–393",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print p. 406",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print p. 463",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Burial and Farewell Preparations",
+    "pages": "print pp. 481–482",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 64",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abu-lahab",
+  "name": "Abu Lahab",
+  "arabic": "أبو لهب",
+  "category": "opponents",
+  "honorific": "none",
+  "roleLine": "Uncle of the Prophet ﷺ who became one of his fiercest opponents",
+  "dates": "d. 2 AH (c. 624 CE) in Makkah, days after the Battle of Badr",
+  "traits": [
+   "Fierce opponent",
+   "Proud"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "sibling",
+    "personId": "abdullah-ibn-abdul-muttalib"
+   },
+   {
+    "type": "sibling",
+    "personId": "hamzah"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-abbas"
+   },
+   {
+    "type": "in-law",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "in-law",
+    "personId": "umm-kulthum"
+   }
+  ],
+  "eventIds": [
+   "open-dawah",
+   "boycott",
+   "badr"
+  ],
+  "kids": [
+   "Abu Lahab was one of the Prophet's uncles, and he lived right next door. But when the Prophet ﷺ began calling people to worship Allah alone, Abu Lahab turned against him. On Mount Safa, when the Prophet ﷺ warned the people, Abu Lahab spoke rudely to him in front of everyone, and Allah revealed a surah about him.",
+   "He made his sons separate from the Prophet's daughters, and he followed the Prophet ﷺ around to tell visitors not to listen. When the family promised to protect the Prophet ﷺ, he refused to join them. He died soon after the Battle of Badr."
+  ],
+  "deep": {
+   "who": [
+    "Abu Lahab, whose given name was 'Abd al-'Uzza, was a son of 'Abdul-Muttalib and therefore an uncle of the Prophet ﷺ. The book notes that the two lived in neighbouring houses. His wife, Umm Jamil bint Harb, was the sister of Abu Sufyan."
+   ],
+   "story": [
+    "When the Prophet ﷺ first gathered his relatives of Banu Hashim, Abu Lahab spoke before he could, warning him not to bring the hostility of all the Arabs on his family, and later urged Abu Talib to stop him. When the Prophet ﷺ called the clans of Quraysh from Safa and warned them, Abu Lahab cursed him in front of the crowd, and Surah al-Masad (111) was revealed about him and his wife.",
+    "The book lists his many acts of hostility: throwing stones, forcing his two sons to divorce the Prophet's daughters Ruqayyah and Umm Kulthum, gloating when his nephew's son died, and following him through the markets and pilgrim gatherings to tell visiting tribes not to believe him. His wife joined in, scattering thorns where he would walk. When Abu Talib gathered Banu Hashim and Banu al-Muttalib to protect the Prophet ﷺ, Abu Lahab alone sided with Quraysh."
+   ],
+   "remembered": [
+    "He is remembered in the Qur'an itself, the only opponent of the Prophet ﷺ named there, as a lesson that close kinship brings no benefit without faith. His story also shows that the hardest opposition can come from the nearest relatives, and that the Prophet ﷺ continued his mission with patience even then."
+   ],
+   "passing": [
+    "He did not go to Badr himself, sending a man who owed him money in his place. When news of the defeat reached Makkah, he lost his temper and struck Abu Rafi', a Muslim who kept his faith quiet, and Umm al-Fadl, the wife of al-'Abbas, struck him back. About seven days later he died of a disease that made people afraid to come near. His body lay for three days before his sons buried it, keeping their distance."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "May the hands of Abū Lahab be ruined, and ruined is he.",
+    "speaker": "Qur'an",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 111:1 (Sahih International translation)",
+     "surah": 111,
+     "ayah": "1",
+     "url": "https://quran.com/111/1",
+     "refChecked": true
+    }
+   }
+  ],
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Open Preaching (Calling the Closest Kinspeople; On Mount As-Safa)",
+    "pages": "print pp. 81–83",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecution",
+    "pages": "print pp. 92–94",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Talib assembles Bani Hashim",
+    "pages": "print p. 116",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Reaction in Makkah",
+    "pages": "print p. 227",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle Of Badr",
+    "pages": "print p. 211",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad (The Prophetic Family)",
+    "pages": "print pp. 50–55",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "aminah",
+  "name": "Aminah bint Wahb",
+  "arabic": "آمنة بنت وهب",
+  "category": "hashim",
+  "honorific": "none",
+  "roleLine": "Mother of the Prophet ﷺ",
+  "dates": "d. c. 577 CE at al-Abwa', when her son was six",
+  "traits": [
+   "Loving mother",
+   "Noble",
+   "Faithful wife"
+  ],
+  "relationships": [
+   {
+    "type": "spouse",
+    "personId": "abdullah-ibn-abdul-muttalib"
+   },
+   {
+    "type": "in-law",
+    "personId": "abdul-muttalib"
+   },
+   {
+    "type": "grandchild",
+    "personId": "al-qasim"
+   },
+   {
+    "type": "grandchild",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "grandchild",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "grandchild",
+    "personId": "umm-kulthum"
+   },
+   {
+    "type": "grandchild",
+    "personId": "fatimah"
+   },
+   {
+    "type": "grandchild",
+    "personId": "abdullah-ibn-muhammad"
+   }
+  ],
+  "eventIds": [
+   "pre-islamic-arabia",
+   "year-of-the-elephant",
+   "birth-and-early-years"
+  ],
+  "kids": [
+   "Aminah was the mother of the Prophet ﷺ. She came from a noble family in Makkah. Her husband 'Abdullah died before their baby was born, so she raised her son without his father.",
+   "Like other Makkan families, she sent baby Muhammad ﷺ to the desert to be nursed by Halimah. When he came home, they had a few precious years together. When he was six, she took him to Madinah to visit his father's grave. On the way home she fell ill and died at a place called al-Abwa'. His grandfather and Umm Ayman brought the little boy home."
+  ],
+  "deep": {
+   "who": [
+    "Aminah bint Wahb was the daughter of Wahb ibn 'Abd Manaf, chief of Banu Zuhrah of Quraysh, and the book stresses the nobility of her descent. 'Abdul-Muttalib chose her as a bride for his son 'Abdullah, and they were married in Makkah."
+   ],
+   "story": [
+    "Soon after the wedding 'Abdullah travelled and died in Madinah; most historians, the book notes, place his death two months before his son's birth. Aminah gave birth to Muhammad ﷺ in Makkah in the Year of the Elephant and sent word at once to 'Abdul-Muttalib. Tradition holds, in a report the book cites from Ibn Sa'd, that she saw a light at his birth that shone as far as the palaces of Syria.",
+    "Following the custom of town families, the baby was given to Halimah as-Sa'diyyah to be nursed in the desert. Halimah brought him back at two but asked to keep him longer, and he finally returned to his mother at four or five, staying with her until he was six.",
+    "Then, to honour her late husband, Aminah set out to visit his grave in Yathrib, a journey the book puts at about 500 kilometres, with her son, Umm Ayman and 'Abdul-Muttalib. They stayed a month. On the way back she became gravely ill and died at al-Abwa', between Makkah and Madinah."
+   ],
+   "remembered": [
+    "The book records that when news of her husband's death reached her, she mourned him in moving verse. She is remembered as the mother who bore the Prophet ﷺ and cared for him in his first years. Her early death left him without either parent at six, and the Qur'an later reminded him that Allah had found him an orphan and given him shelter (Surah ad-Duha 93:6)."
+   ],
+   "passing": [
+    "She died at al-Abwa' around 577 CE, before Islam, and was buried there. A report in Sahih Muslim relates that years later the Prophet ﷺ visited his mother's grave and wept."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad (The Prophetic Family)",
+    "pages": "print pp. 50–55",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print pp. 56–59",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abdullah-ibn-abdul-muttalib",
+  "name": "'Abdullah ibn 'Abdul-Muttalib",
+  "arabic": "عبد الله بن عبد المطلب",
+  "category": "hashim",
+  "honorific": "none",
+  "roleLine": "Father of the Prophet ﷺ, who died before his son was born",
+  "dates": "d. c. 570–571 CE in Madinah, aged 25 (before his son's birth, most reports)",
+  "traits": [
+   "Chaste",
+   "Beloved son",
+   "Noble"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abdul-muttalib"
+   },
+   {
+    "type": "spouse",
+    "personId": "aminah"
+   },
+   {
+    "type": "sibling",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "sibling",
+    "personId": "hamzah"
+   },
+   {
+    "type": "sibling",
+    "personId": "al-abbas"
+   },
+   {
+    "type": "sibling",
+    "personId": "abu-lahab"
+   },
+   {
+    "type": "grandchild",
+    "personId": "al-qasim"
+   },
+   {
+    "type": "grandchild",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "grandchild",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "grandchild",
+    "personId": "umm-kulthum"
+   },
+   {
+    "type": "grandchild",
+    "personId": "fatimah"
+   },
+   {
+    "type": "grandchild",
+    "personId": "abdullah-ibn-muhammad"
+   }
+  ],
+  "eventIds": [
+   "pre-islamic-arabia",
+   "birth-and-early-years"
+  ],
+  "kids": [
+   "'Abdullah was the father of the Prophet ﷺ. He was a gentle, well-loved young man and the favourite son of 'Abdul-Muttalib.",
+   "His father had once promised to sacrifice one of his sons, and the lot fell on 'Abdullah. But the people of Makkah begged him not to, and a hundred camels were given instead. 'Abdullah married Aminah. Soon after, he went on a journey and died in Madinah, before his son was born. He left very little: five camels, some goats and a servant called Umm Ayman."
+  ],
+  "deep": {
+   "who": [
+    "'Abdullah was the son of 'Abdul-Muttalib and Fatimah bint 'Amr of the Makhzum clan, and a full brother of Abu Talib. The book describes him as the most intelligent, the most chaste and the best loved of 'Abdul-Muttalib's sons."
+   ],
+   "story": [
+    "'Abdul-Muttalib had vowed that if he were given ten sons who grew to manhood, he would sacrifice one at the Ka'bah. When the time came, lots were drawn with arrows before the idol Hubal, and the arrow named 'Abdullah. His father led him towards the Ka'bah, but Quraysh, his Makhzumi uncles and his brother Abu Talib begged him to look for another way. A female soothsayer advised drawing lots between 'Abdullah and ten camels, adding ten more each time his name came out. Only at one hundred did the lot fall on the camels, and they were slaughtered in his place. The book notes that this raised the usual blood-money in Arabia from ten camels to a hundred, a figure Islam later kept. A weaker report, mentioned in the book, has the Prophet ﷺ describing himself as the son of the two who were to be sacrificed, meaning Isma'il (AS) and 'Abdullah.",
+    "'Abdul-Muttalib then chose Aminah bint Wahb of Banu Zuhrah as his wife. Shortly after the wedding 'Abdullah was sent to buy dates in Madinah, or, in another version, was on his way home from trading in Syria, when he died in Madinah. His grave was in the house of an-Nabighah al-Ju'di."
+   ],
+   "remembered": [
+    "He is remembered as the father the Prophet ﷺ never knew. The book records that he left only five camels, a few goats and a servant woman, Barakah, known as Umm Ayman (RA), who would later care for his son. The Prophet ﷺ therefore grew up an orphan, as the Qur'an recalls (Surah ad-Duha 93:6)."
+   ],
+   "passing": [
+    "He died in Madinah at the age of twenty-five, before Islam. Most historians place his death two months before the Prophet's birth ﷺ; a minority place it two months after."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad (The Prophetic Family)",
+    "pages": "print pp. 50–55",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "halimah",
+  "name": "Halimah as-Sa'diyyah",
+  "arabic": "حليمة السعدية",
+  "category": "hashim",
+  "honorific": "none",
+  "roleLine": "Foster mother who nursed the Prophet ﷺ in the desert of Banu Sa'd",
+  "dates": "Cared for him c. 571–576 CE · date of death unknown",
+  "traits": [
+   "Caring",
+   "Kind-hearted",
+   "Devoted"
+  ],
+  "relationships": [
+   {
+    "type": "foster",
+    "personId": "hamzah"
+   }
+  ],
+  "eventIds": [
+   "birth-and-early-years"
+  ],
+  "kids": [
+   "Halimah looked after the Prophet ﷺ when he was a baby. Families in Makkah used to send their babies to the desert, where the air was fresh and the Arabic was pure. Halimah was poor, and at first nobody wanted to take a baby whose father had died. But she chose to take him.",
+   "Tradition holds that from that day her home was full of blessing: there was enough milk, and her tired animals grew strong. She loved him so much that she asked to keep him longer, and he lived with her until he was about four or five."
+  ],
+  "deep": {
+   "who": [
+    "Halimah bint Abi Dhu'ayb belonged to Banu Sa'd ibn Bakr, a tribe of the open desert. Her husband was al-Harith ibn 'Abd al-'Uzza of the same tribe. Their children, among them 'Abdullah, Unaysah and Hudhafah, known as ash-Shayma', became the Prophet's foster brothers and sisters, and ash-Shayma' helped to look after him. The book notes that Halimah also nursed Hamzah (RA)."
+   ],
+   "story": [
+    "Town families in Makkah sent their infants to Bedouin nurses so they would grow strong and learn pure Arabic. In Ibn Ishaq's account, given in the book, Halimah came to Makkah in a year of drought with other women of her clan, poor and with little milk even for her own baby. The women passed over the orphan Muhammad ﷺ, expecting little reward from a child without a father. When all the others had found babies, Halimah did not want to return empty-handed, and with her husband's agreement she took him.",
+    "Tradition holds that blessing came at once: she had milk for both babies, their old camel gave milk, her weak donkey outpaced the others, and their land and flocks did well while he lived with them. At weaning, after two years, she brought him to Aminah but asked to keep him longer, partly for fear of an illness in Makkah, and he stayed until he was four or five. The book then records the event, reported in Sahih Muslim from Anas (RA), in which Jibril (AS) opened the boy's chest and washed his heart. Worried after this, Halimah returned him to his mother."
+   ],
+   "remembered": [
+    "She is remembered as the foster mother whose care shaped the Prophet's earliest years in the desert, and her story is a picture of blessing coming to those who are kind to an orphan."
+   ],
+   "passing": [
+    "The book does not record when or where she died. Later scholars differ over whether she met the Prophet ﷺ after his mission began and accepted Islam: some list her among the Companions, while others regard the reports as unproven."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print pp. 57–59",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "umm-ayman",
+  "name": "Umm Ayman (Barakah)",
+  "arabic": "أم أيمن (بركة)",
+  "category": "hashim",
+  "honorific": "ra",
+  "roleLine": "Nurse of the Prophet ﷺ from his infancy, who cared for him like a mother",
+  "dates": "d. after the Prophet's passing ﷺ (reports differ on the year)",
+  "traits": [
+   "Devoted",
+   "Brave",
+   "Loyal",
+   "Motherly"
+  ],
+  "relationships": [
+   {
+    "type": "spouse",
+    "personId": "zaid-ibn-harithah"
+   }
+  ],
+  "eventIds": [
+   "birth-and-early-years",
+   "hijrah",
+   "uhud"
+  ],
+  "kids": [
+   "Umm Ayman (RA), whose real name was Barakah, helped look after the Prophet ﷺ from the time he was a baby. She had worked for his father 'Abdullah. She was with the Prophet ﷺ and his mother on the journey when his mother died.",
+   "She cared for him all through his life, and he loved and honoured her. She became Muslim and later moved to Madinah. At the Battle of Uhud she bravely brought water to wounded fighters. Her son Usamah (RA) grew up to be one of the Prophet's most loved young Companions."
+  ],
+  "deep": {
+   "who": [
+    "Umm Ayman (RA), whose name was Barakah, was an Abyssinian woman who had belonged to 'Abdullah, the Prophet's father. The book lists her among the few things 'Abdullah left when he died, and notes that she later became the Prophet's nursemaid."
+   ],
+   "story": [
+    "She travelled with Aminah and the six-year-old boy to Yathrib to visit 'Abdullah's grave, and was with them when Aminah died at al-Abwa'. She remained part of his household through his childhood and youth. Biographical reports say that the Prophet ﷺ freed her when he married Khadijah (RA), and that he would speak of her as his mother after his own mother. She first married 'Ubayd ibn Zayd and had a son, Ayman, from whom her kunya comes; later she married Zaid ibn Harithah (RA), and their son was Usamah ibn Zaid (RA).",
+    "She accepted Islam early. After the Hijrah, the book lists her among the members of the Prophet's household who reached Madinah a few days after him, with Sawdah (RA), Fatimah (RA) and Umm Kulthum (RA). At Uhud, the book reports, she rebuked men who were retreating into Madinah and then hurried to the battlefield to give water to the wounded. When an enemy archer shot at her, the Prophet ﷺ was upset, and Sa'd ibn Abi Waqqas (RA) answered with an arrow of his own."
+   ],
+   "remembered": [
+    "She is remembered as someone who knew the Prophet ﷺ from his first days to his last, a woman of humble background whom he treated with deep respect and affection. Her life shows that Islam honours people for their faith and character, not for their birth or status."
+   ],
+   "passing": [
+    "She outlived the Prophet ﷺ. Reports differ on when she died: some place it about five or six months after him, others early in the caliphate of 'Uthman (RA)."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad (The Prophetic Family)",
+    "pages": "print pp. 50–55",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Birth and Forty years prior Prophethood",
+    "pages": "print p. 59",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print p. 177",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud (Mutilation of the Martyrs)",
+    "pages": "print p. 280",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abu-bakr",
+  "name": "Abu Bakr as-Siddiq (RA)",
+  "arabic": "أَبُو بَكْرٍ الصِّدِّيق",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Closest friend of the Prophet ﷺ, his companion in the Hijrah and the first caliph",
+  "dates": "b. c. 573 CE – d. 13 AH (634 CE)",
+  "traits": [
+   "Truthful",
+   "Generous",
+   "Gentle",
+   "Loyal"
+  ],
+  "relationships": [
+   {
+    "type": "child",
+    "personId": "aishah"
+   },
+   {
+    "type": "child",
+    "personId": "asma-bint-abi-bakr"
+   }
+  ],
+  "eventIds": [
+   "secret-dawah",
+   "open-dawah",
+   "isra-and-miraj",
+   "hijrah",
+   "badr",
+   "uhud",
+   "hudaybiyah",
+   "tabuk",
+   "his-passing"
+  ],
+  "kids": [
+   "Abu Bakr (RA) was the best friend of the Prophet ﷺ. He was a kind and honest merchant in Makkah. When the Prophet ﷺ told him about Islam, he believed straight away, and he invited his friends to believe too.",
+   "He spent his money freeing enslaved Muslims who were being hurt for their faith, like Bilal (RA). When people laughed at the news of the Night Journey, Abu Bakr (RA) said he believed it, so he was called as-Siddiq, the one who confirms the truth. He travelled with the Prophet ﷺ on the Hijrah and hid with him in the Cave of Thawr. Later he became the first caliph, the leader of all the Muslims."
+  ],
+  "deep": {
+   "who": [
+    "Abu Bakr (RA), whose name was 'Abdullah ibn 'Uthman (his father was known as Abu Quhafah), came from the clan of Taym in Quraysh. He was a successful trader, and people in Makkah liked to visit him for his knowledge, his easy company and his fair dealing. He had been a close friend of the Prophet ﷺ for years before the revelation came. The Sealed Nectar names him, with Khadijah (RA), Zaid ibn Harithah (RA) and 'Ali (RA), among those who accepted Islam on the first day the call began."
+   ],
+   "story": [
+    "He began inviting others at once. Through him several men who became leading companions entered Islam, among them 'Uthman ibn 'Affan (RA), az-Zubayr ibn al-'Awwam (RA), 'Abdur-Rahman ibn 'Awf (RA), Sa'd ibn Abi Waqqas (RA) and Talhah ibn 'Ubaydullah (RA). When enslaved Muslims were tortured, he paid for their freedom, including Bilal (RA) and 'Amir ibn Fuhayrah (RA). After the Night Journey, when Quraysh came to him expecting doubt, he said he confirmed it; the book says this is how he earned the title as-Siddiq.",
+    "In the Hijrah he was the chosen companion. He had camels ready, hired a guide, and stayed with the Prophet ﷺ for three nights in the cave on Mount Thawr while his son 'Abdullah brought news and 'Amir ibn Fuhayrah (RA) brought milk from the flock. The Qur'an itself mentions the two in the cave (9:40). In Madinah he was at Badr, Uhud and the later campaigns, and for Tabuk the book records that he gave all he owned. In 9 AH he led the pilgrimage, and in the Prophet's ﷺ last illness he was asked to lead the people in prayer."
+   ],
+   "remembered": [
+    "He is remembered as the companion whose trust never wavered. When the Prophet ﷺ died and many, 'Umar (RA) among them, could not accept it, Abu Bakr (RA) calmly told the people that whoever worshipped Allah should know that Allah is Ever-Living, and recited Qur'an 3:144, which steadied the whole community. He was then chosen as the first caliph in the hall of Banu Sa'idah."
+   ],
+   "passing": [
+    "He led the Muslims for a little over two years, holding the community together when many tribes broke away. He died in Madinah in 13 AH (634 CE) and was buried beside the Prophet ﷺ in the room of his daughter 'A'ishah (RA)."
+   ]
+  },
+  "quotes": [
+   {
+    "text": "…as one of two, when they were in the cave and he said to his companion, “Do not grieve; indeed Allāh is with us.”",
+    "speaker": "Allah (the Qur'an), describing the Prophet ﷺ and Abu Bakr (RA) in the cave",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 9:40 (Sahih International translation)",
+     "surah": 9,
+     "ayah": "40",
+     "url": "https://quran.com/9/40",
+     "refChecked": true
+    }
+   }
+  ],
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Early Converts",
+    "pages": "print pp. 77–78",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Isra' and Al-Mi'raj",
+    "pages": "print pp. 147–151",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk",
+    "pages": "print pp. 426–427",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Bakr's Attitude",
+    "pages": "print pp. 476–481",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "umar",
+  "name": "'Umar ibn al-Khattab (RA)",
+  "arabic": "عُمَرُ بْنُ الْخَطَّاب",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Fierce opponent turned pillar of Islam; al-Faruq and the second caliph",
+  "dates": "b. c. 584 CE – d. 23 AH (644 CE)",
+  "traits": [
+   "Strong",
+   "Just",
+   "Plain-living",
+   "Outspoken"
+  ],
+  "relationships": [
+   {
+    "type": "child",
+    "personId": "hafsah"
+   }
+  ],
+  "eventIds": [
+   "open-dawah",
+   "badr",
+   "uhud",
+   "hudaybiyah",
+   "tabuk",
+   "his-passing"
+  ],
+  "kids": [
+   "'Umar ibn al-Khattab (RA) was a strong and brave man of Makkah. At first he was angry with the Muslims and wanted to stop them. One day, at his sister's house, he read some verses of the Qur'an, and his heart changed. He went straight to the Prophet ﷺ and became a Muslim, and the Muslims praised Allah with joy.",
+   "After that, the Muslims felt brave enough to pray openly at the Ka'bah. 'Umar (RA) was given the name al-Faruq, the one who tells truth from falsehood. Later he became the second caliph and was famous for being fair and living simply."
+  ],
+  "deep": {
+   "who": [
+    "'Umar ibn al-Khattab (RA) belonged to the clan of 'Adi in Quraysh. Forceful and fearless, he was respected and feared in Makkah, and in the early years he was a bitter opponent of the new faith; the book notes that before his Islam he was among those who harmed Muslim women converts. Yet, the book suggests, he was torn inside, attached to his people's ways but impressed by how steadfast the believers were."
+   ],
+   "story": [
+    "The book reports that the Prophet ﷺ had asked Allah to strengthen Islam through one of two men, 'Umar or Abu Jahl. One account says 'Umar heard the Prophet ﷺ reciting Surah al-Haqqah at the Ka'bah and was struck by it, though pride held him back. Later he set out in fury and learned on the way that his own sister Fatimah and her husband were Muslims. At their house he struck them both; then, seeing his sister bleeding, he softened, asked for the page they had been reading and read the opening of Surah Ta-Ha. He went to the house near Safa where the Muslims met and accepted Islam, in Dhul-Hijjah of the sixth year of Prophethood, a few days after Hamzah (RA).",
+    "The effect was immediate. The Muslims, who had worshipped in hiding, went out in two lines led by Hamzah (RA) and 'Umar (RA) and prayed openly at the Ka'bah. In Madinah he fought at Badr and Uhud, was present at al-Hudaybiyah, and for Tabuk gave half of his wealth."
+   ],
+   "remembered": [
+    "He is remembered as al-Faruq, a title the book says the Prophet ﷺ gave him on the day the Muslims came out in the open. When the Prophet ﷺ died, his grief made him refuse the news until Abu Bakr (RA) recited the Qur'an to the people. As the second caliph from 13 AH, he was known for justice, for living very simply and for organising the growing state; the Hijri calendar was adopted in his time."
+   ],
+   "passing": [
+    "In 23 AH (644 CE) he was attacked while leading the dawn prayer in Madinah and died a few days later. He was buried beside the Prophet ﷺ and Abu Bakr (RA)."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conversion of 'Umar bin Al-Khattab",
+    "pages": "print pp. 109–114",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk",
+    "pages": "print pp. 426–427",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Bakr's Attitude",
+    "pages": "print pp. 476–481",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "uthman",
+  "name": "'Uthman ibn 'Affan (RA)",
+  "arabic": "عُثْمَانُ بْنُ عَفَّان",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Generous early Muslim, husband of two of the Prophet's ﷺ daughters and the third caliph",
+  "dates": "b. c. 576 CE – d. 35 AH (656 CE)",
+  "traits": [
+   "Generous",
+   "Modest",
+   "Gentle",
+   "Devoted"
+  ],
+  "relationships": [
+   {
+    "type": "spouse",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "spouse",
+    "personId": "umm-kulthum"
+   }
+  ],
+  "eventIds": [
+   "secret-dawah",
+   "abyssinia",
+   "badr",
+   "hudaybiyah",
+   "tabuk"
+  ],
+  "kids": [
+   "'Uthman ibn 'Affan (RA) was a gentle, shy and generous man from a rich family in Makkah. He became Muslim when his friend Abu Bakr (RA) told him about Islam. He married Ruqayyah (RA), the daughter of the Prophet ﷺ, and they travelled together to Abyssinia to be safe.",
+   "After Ruqayyah (RA) passed away, he married her sister Umm Kulthum (RA), so people called him Dhun-Nurayn, the owner of two lights. 'Uthman (RA) gave huge amounts of his wealth to help the Muslims, especially for the journey to Tabuk. Later he became the third caliph."
+  ],
+  "deep": {
+   "who": [
+    "'Uthman ibn 'Affan (RA) came from the clan of Umayyah, one of the most powerful families of Quraysh. A wealthy merchant, he was known for modesty and open-handedness. He accepted Islam through the invitation of Abu Bakr (RA), and the book notes that his own uncle treated him very harshly to turn him back."
+   ],
+   "story": [
+    "He married Ruqayyah (RA), and the couple were in the first small group of Muslims who sailed for Abyssinia in Rajab of Prophethood's fifth year. When the Muslims set out for Badr, Ruqayyah (RA) was gravely ill, and the Prophet ﷺ asked 'Uthman (RA) to remain behind in Madinah to nurse her; she was buried just as news of the victory arrived. He then married her sister Umm Kulthum (RA), who died in 9 AH.",
+    "At al-Hudaybiyah the Prophet ﷺ sent him into Makkah as his envoy, since his family there could shield him. Quraysh offered to let him perform tawaf on his own, but he would not while the Prophet ﷺ was kept out. When his return was delayed and it was feared he had been killed, the Muslims made the Pledge of Ridwan, and the Prophet ﷺ pledged on 'Uthman's behalf with his own hand. For the Tabuk expedition the book lists his gifts as 900 camels and 100 horses, along with 1,000 dinars."
+   ],
+   "remembered": [
+    "He is remembered as Dhun-Nurayn and for his generosity; he is also widely reported to have bought the well of Rumah in Madinah so that everyone could draw water from it. As the third caliph from 23 AH, he had standard copies of the Qur'an written and sent to the main cities."
+   ],
+   "passing": [
+    "His last years were troubled by unrest. In 35 AH (656 CE) rebels besieged his house in Madinah and he was killed there, having refused to let others shed blood in his defence. He was buried in al-Baqi'."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Early Converts",
+    "pages": "print pp. 77–78",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–102",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Madinah receives the News of Victory",
+    "pages": "print pp. 228–229",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty",
+    "pages": "print pp. 341–342",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk",
+    "pages": "print pp. 426–427",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "ali",
+  "name": "'Ali ibn Abi Talib (RA)",
+  "arabic": "عَلِيُّ بْنُ أَبِي طَالِب",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "The Prophet's ﷺ cousin, raised in his home, husband of Fatimah (RA) and the fourth caliph",
+  "dates": "b. c. 600 CE – d. 40 AH (661 CE)",
+  "traits": [
+   "Brave",
+   "Knowledgeable",
+   "Wise",
+   "Devoted"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "spouse",
+    "personId": "fatimah"
+   },
+   {
+    "type": "sibling",
+    "personId": "jafar"
+   },
+   {
+    "type": "uncle",
+    "personId": "hamzah"
+   },
+   {
+    "type": "uncle",
+    "personId": "al-abbas"
+   }
+  ],
+  "eventIds": [
+   "secret-dawah",
+   "hijrah",
+   "badr",
+   "uhud",
+   "khaybar",
+   "tabuk"
+  ],
+  "kids": [
+   "'Ali ibn Abi Talib (RA) was the young cousin of the Prophet ﷺ. He grew up in the Prophet's ﷺ home and was one of the very first people to accept Islam, while he was still a boy.",
+   "On the night of the Hijrah, 'Ali (RA) bravely lay down in the Prophet's ﷺ bed, so the men waiting outside would not notice that he had gone. Later 'Ali (RA) married Fatimah (RA), the daughter of the Prophet ﷺ. He was known for his courage, his knowledge and his wise judgement, and he became the fourth caliph."
+  ],
+  "deep": {
+   "who": [
+    "'Ali ibn Abi Talib (RA) was the son of Abu Talib, the uncle who raised and protected the Prophet ﷺ, and the younger brother of Ja'far (RA). The book notes that he had lived with the Prophet ﷺ since early childhood and lists him among those who accepted Islam on the very first day, while still young."
+   ],
+   "story": [
+    "On the night Quraysh surrounded the house, the Prophet ﷺ asked 'Ali (RA) to sleep in his bed wrapped in his green cloak and assured him that no harm would reach him. At dawn the watchers found 'Ali instead. Quraysh beat him and held him for a time to make him reveal where the Prophet ﷺ had gone, but he told them nothing, and later he followed to Madinah.",
+    "At Badr he was one of the three Muslims who answered the Makkan challenge to single combat. At Uhud, when Mus'ab ibn 'Umayr (RA) fell, the Prophet ﷺ handed him the standard. Between Badr and Uhud he married Fatimah (RA); their children included al-Hasan and al-Husayn. At Khaybar the Prophet ﷺ announced that the banner would go to a man who loved Allah and His Messenger and was loved by them, then called for 'Ali, whose eyes were sore, and told him to invite the people to Islam before anything else. During Tabuk he was left to care for the Prophet's ﷺ family; when hypocrites belittled him, the Prophet ﷺ comforted him by likening their bond to that of Harun (AS) with Musa (AS), adding that no prophet would come after him."
+   ],
+   "remembered": [
+    "He is remembered for his bravery, his deep knowledge of the Qur'an and of judgement, and his closeness to the Prophet ﷺ as cousin, son-in-law and companion from boyhood. He became the fourth caliph in 35 AH, in a time of painful division among the Muslims."
+   ],
+   "passing": [
+    "In 40 AH (661 CE) he was struck by an attacker as he went to the dawn prayer in Kufa, and he died a short time later."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Early Converts",
+    "pages": "print pp. 77–78",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–227",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 271–274",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar",
+    "pages": "print pp. 369–373",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk",
+    "pages": "print pp. 426–427",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "musab",
+  "name": "Mus'ab ibn 'Umayr (RA)",
+  "arabic": "مُصْعَبُ بْنُ عُمَيْر",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Young Makkan who gave up luxury for Islam; first Muslim envoy and teacher in Madinah",
+  "dates": "d. Shawwal 3 AH (625 CE), at Uhud",
+  "traits": [
+   "Patient",
+   "Gentle-mannered",
+   "Self-sacrificing",
+   "Brave"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "secret-dawah",
+   "aqabah-pledges",
+   "badr",
+   "uhud"
+  ],
+  "kids": [
+   "Mus'ab ibn 'Umayr (RA) grew up in a rich family in Makkah. He wore the finest clothes and lived an easy life. When he became Muslim, his mother was very angry. She stopped giving him food and sent him out of her house. Mus'ab (RA) chose his faith over his comfort.",
+   "The Prophet ﷺ sent him to Madinah to teach Islam. He spoke so kindly and patiently that many families there became Muslim. He carried the Muslims' flag at Badr and at Uhud, where he was martyred protecting the Prophet ﷺ."
+  ],
+  "deep": {
+   "who": [
+    "Mus'ab ibn 'Umayr (RA) of the clan of 'Abd ad-Dar in Quraysh grew up in comfort and was known for fine clothing and an easy life. When his mother learned he had become Muslim, the book says, she kept food from him and then drove him from her home. The hardship that followed left him thin and worn."
+   ],
+   "story": [
+    "After the first pledge of 'Aqabah, the Prophet ﷺ sent Mus'ab (RA) to Yathrib as the first Muslim envoy, to teach the new believers and invite others. He stayed with As'ad ibn Zurarah (RA). The book tells how Usayd ibn Hudayr (RA) came at the two men angrily with a spear, and Mus'ab calmly asked him to sit and listen, leaving him free to turn away if he disliked what he heard. Usayd accepted Islam, and then Sa'd ibn Mu'adh (RA), whose whole clan followed him before the day was out. By the pilgrimage season of the thirteenth year of Prophethood, Mus'ab returned to Makkah with good news: there were Muslims in nearly every household of the Ansar.",
+    "At Badr he carried the main standard. Afterwards, seeing his own brother among the prisoners, he made clear that the bond of faith came before ties of blood."
+   ],
+   "remembered": [
+    "He is remembered as the first teacher of Islam in Madinah, whose patience and courtesy opened hearts, and as a young man who left wealth and ease behind for his faith."
+   ],
+   "passing": [
+    "At Uhud, in Shawwal 3 AH (625 CE), he held the standard and defended the Prophet ﷺ until he was killed. Because he looked like the Prophet ﷺ, his killer shouted that Muhammad ﷺ had been slain, a false rumour that shook the Muslims. The standard then passed to 'Ali (RA)."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Muslim Envoy in Madinah",
+    "pages": "print pp. 154–156",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–227",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Some Significant Instances of Devotion",
+    "pages": "print pp. 224–226",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 271–274",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "bilal",
+  "name": "Bilal ibn Rabah (RA)",
+  "arabic": "بِلَالُ بْنُ رَبَاح",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Formerly enslaved early Muslim, steadfast under torture; the Prophet's ﷺ caller to prayer",
+  "dates": "d. c. 20 AH (c. 640 CE), in Syria; reports differ on the year",
+  "traits": [
+   "Steadfast",
+   "Faithful",
+   "Humble",
+   "Strong-voiced"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "secret-dawah",
+   "open-dawah",
+   "building-madinah",
+   "badr",
+   "conquest-of-makkah"
+  ],
+  "kids": [
+   "Bilal ibn Rabah (RA) was an enslaved man in Makkah. When he became Muslim, his master Umayyah ibn Khalaf was furious. Bilal (RA) was treated very cruelly and even made to lie in the burning sun, but he would not give up his belief that Allah is One.",
+   "Abu Bakr (RA) bought him and set him free. In Madinah, Bilal (RA) became the one who called the adhan, the call to prayer, with his strong voice. When the Muslims entered Makkah years later, Bilal (RA) climbed onto the Ka'bah and called the adhan from there for everyone to hear."
+  ],
+  "deep": {
+   "who": [
+    "Bilal ibn Rabah (RA), of Abyssinian descent, was enslaved in Makkah to Umayyah ibn Khalaf of the clan of Jumah. The book lists him among the earliest Muslims."
+   ],
+   "story": [
+    "When his master learned of his Islam, the book records, Bilal (RA) was beaten, led through the streets with a rope around his neck, kept without food and water, and pinned down on the hot sand under heavy stones, all to force him to give up his faith. He held firm to the Oneness of Allah. Abu Bakr (RA) came upon him during one of these ordeals, bought him and set him free.",
+    "After the Hijrah he fell ill with fever in Madinah and, the book notes, longed for Makkah, until the Prophet ﷺ asked Allah to make Madinah as dear to the Muslims as Makkah or dearer. Once the adhan was established, he became the Prophet's ﷺ caller to prayer. At Badr he recognised his former master Umayyah among the captives and called out; other Muslims joined him, and Umayyah was killed. On the day of the Conquest of Makkah, when the time for prayer came, he climbed onto the Ka'bah and gave the call."
+   ],
+   "remembered": [
+    "He is remembered as the first mu'adhdhin of Islam and as a lasting picture of steadfastness. His story shows that in Islam a person is honoured for faith and character, not for colour, wealth or tribe."
+   ],
+   "passing": [
+    "After the Prophet's ﷺ death he went to Syria with the Muslim armies. He died there, most often said to be in Damascus, around 20 AH (c. 640 CE), though reports on the year differ."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Early Converts",
+    "pages": "print pp. 77–78",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Some Significant Instances of Devotion",
+    "pages": "print pp. 224–226",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 396",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "zaid-ibn-harithah",
+  "name": "Zaid ibn Harithah (RA)",
+  "arabic": "زَيْدُ بْنُ حَارِثَة",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Freed and beloved member of the Prophet's ﷺ household; the only companion named in the Qur'an",
+  "dates": "d. Jumada al-Ula 8 AH (629 CE), at Mu'tah",
+  "traits": [
+   "Loyal",
+   "Brave",
+   "Trusted",
+   "Devoted"
+  ],
+  "relationships": [
+   {
+    "type": "spouse",
+    "personId": "umm-ayman"
+   },
+   {
+    "type": "spouse",
+    "personId": "zainab-bint-jahsh"
+   }
+  ],
+  "eventIds": [
+   "secret-dawah",
+   "taif",
+   "badr",
+   "mutah"
+  ],
+  "kids": [
+   "Zaid ibn Harithah (RA) lived in the Prophet's ﷺ household from the time he was young. The Prophet ﷺ set him free and loved him so much that people called Zaid (RA) his son. Zaid (RA) was one of the very first Muslims.",
+   "He went with the Prophet ﷺ to Ta'if and tried to protect him when people threw stones. Zaid (RA) is the only companion whose name appears in the Qur'an. Later he led the Muslim army at Mu'tah, where he was martyred."
+  ],
+  "deep": {
+   "who": [
+    "Zaid ibn Harithah (RA), of the tribe of Kalb, had been enslaved as a boy and came into the household of the Prophet ﷺ, who freed him. Tradition holds that when his father and uncle later found him and offered to take him home, he chose to stay with the Prophet ﷺ, who then declared him his son. Following Arab custom he was called Zaid ibn Muhammad until the Qur'an ended the practice of treating adopted sons as birth sons (33:4–5). The book names him among the first to accept Islam, right after Khadijah (RA)."
+   ],
+   "story": [
+    "In the tenth year of Prophethood he went with the Prophet ﷺ to Ta'if. When the people there drove them out with stones, Zaid (RA) tried to shield him and was wounded in the head. After Badr he was one of two messengers sent ahead to Madinah with news of the victory, riding the Prophet's ﷺ camel al-Qaswa'. Through the Madinan years he led a number of expeditions.",
+    "He married Umm Ayman (RA), mother of his son Usamah (RA), and later Zainab bint Jahsh (RA). When that marriage ended, the Qur'an named him in 33:37, the passage about the Prophet's ﷺ marriage to Zainab (RA), which the book explains was meant to end the old custom about adopted sons."
+   ],
+   "remembered": [
+    "The book calls him the one closest to the Prophet's ﷺ heart. He is remembered for loyalty, for choosing the Prophet ﷺ over his own family, and for being given command over men of far higher tribal rank."
+   ],
+   "passing": [
+    "In Jumada al-Ula 8 AH (629 CE) the Prophet ﷺ put him in charge of the army of three thousand sent to Mu'tah, naming Ja'far (RA) and then 'Abdullah ibn Rawahah (RA) to take over if he fell. He carried the banner and fought until he was killed, the first of the three commanders to be martyred."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Early Converts",
+    "pages": "print pp. 77–78",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–137",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Madinah receives the News of Victory",
+    "pages": "print pp. 228–229",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–385",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "jafar",
+  "name": "Ja'far ibn Abi Talib (RA)",
+  "arabic": "جَعْفَرُ بْنُ أَبِي طَالِب",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Cousin of the Prophet ﷺ, spokesman of the emigrants in Abyssinia, martyr of Mu'tah",
+  "dates": "d. Jumada al-Ula 8 AH (629 CE), at Mu'tah",
+  "traits": [
+   "Eloquent",
+   "Brave",
+   "Kind to the poor",
+   "Steadfast"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abu-talib"
+   },
+   {
+    "type": "sibling",
+    "personId": "ali"
+   },
+   {
+    "type": "uncle",
+    "personId": "hamzah"
+   }
+  ],
+  "eventIds": [
+   "abyssinia",
+   "khaybar",
+   "mutah"
+  ],
+  "kids": [
+   "Ja'far ibn Abi Talib (RA) was a cousin of the Prophet ﷺ and the older brother of 'Ali (RA). When the Muslims in Makkah were being hurt, Ja'far (RA) went with others to Abyssinia, where a fair king ruled. Quraysh sent men with gifts to bring them back.",
+   "Ja'far (RA) stood before the king, explained Islam clearly and recited verses from Surah Maryam. The king wept and kept the Muslims safe. Years later Ja'far (RA) was martyred at Mu'tah, and he is remembered as Ja'far of the two wings."
+  ],
+  "deep": {
+   "who": [
+    "Ja'far ibn Abi Talib (RA) was a son of Abu Talib, a cousin of the Prophet ﷺ and an elder brother of 'Ali (RA). He was among the early Muslims, and a report in Sahih al-Bukhari says the Prophet ﷺ told him he resembled him in looks and in character."
+   ],
+   "story": [
+    "When persecution in Makkah grew worse, he went with the second, larger group of emigrants to Abyssinia. Quraysh sent 'Amr ibn al-'As and 'Abdullah ibn Abi Rabi'ah, still pagans then, with gifts to ask an-Najashi to hand the Muslims over. Called before the king, the Muslims chose Ja'far (RA) to speak. He described their old life of idols and injustice, and how a man they knew to be honest had called them to worship Allah alone, to speak truthfully, keep trusts and treat relatives and neighbours well. He then recited the opening of Surah Maryam, and the king and his bishops wept.",
+    "The next day the envoys claimed the Muslims spoke ill of 'Isa (AS). Ja'far (RA) answered that they believed him to be Allah's servant and messenger, His word given to Maryam. The king agreed and refused to give the Muslims up. Ja'far stayed in Abyssinia for many years and came back with the last emigrants in 7 AH, reaching the Prophet ﷺ just as Khaybar was taken."
+   ],
+   "remembered": [
+    "He is remembered as the eloquent voice of the emigrants at the Abyssinian court and for his kindness to the poor. After his death he was known as Ja'far at-Tayyar, the flier, or Ja'far of the two wings, because, as the book explains, Allah gave him two wings in Paradise in place of the arms he lost."
+   ],
+   "passing": [
+    "At Mu'tah in Jumada al-Ula 8 AH (629 CE) he took the banner after Zaid ibn Harithah (RA) fell and held on to it until he too was martyred. The book cites al-Bukhari's report that his body bore some fifty wounds, none of them in his back."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Machination against the Emigrants",
+    "pages": "print pp. 102–104",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar",
+    "pages": "print pp. 369–373",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–385",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abu-ubaydah",
+  "name": "Abu 'Ubaydah ibn al-Jarrah (RA)",
+  "arabic": "أَبُو عُبَيْدَةَ بْنُ الْجَرَّاح",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Early Muslim called the trustworthy one of this Ummah; later commander in Syria",
+  "dates": "d. 18 AH (639 CE), in the plague of 'Amwas",
+  "traits": [
+   "Trustworthy",
+   "Humble",
+   "Gentle",
+   "Brave"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "secret-dawah",
+   "badr",
+   "uhud",
+   "year-of-delegations"
+  ],
+  "kids": [
+   "Abu 'Ubaydah ibn al-Jarrah (RA) was one of the first people to accept Islam. He was gentle, humble and very honest. At the Battle of Uhud the Prophet ﷺ was hurt, and two rings from his metal helmet were stuck in his cheek.",
+   "Abu 'Ubaydah (RA) pulled them out very slowly and carefully with his teeth, so it would not hurt, and he lost his front teeth doing it. The Prophet ﷺ trusted him so much that he sent him on important jobs as the trustworthy one of the Muslims."
+  ],
+  "deep": {
+   "who": [
+    "Abu 'Ubaydah (RA), whose name was 'Amir ibn 'Abdullah ibn al-Jarrah, belonged to the clan of al-Harith ibn Fihr in Quraysh. The book lists him among the earliest Muslims and gives him the title for which he is best known: the most trustworthy of the Muslim nation."
+   ],
+   "story": [
+    "At Uhud, Abu Bakr (RA) recalled, Abu 'Ubaydah (RA) came running to the wounded Prophet ﷺ and begged to be the one to remove the two helmet rings that had pierced his cheek. He drew them out gently with his teeth so as not to hurt him, losing front teeth as he did so.",
+    "He later led expeditions. On one, known as the army of al-Khabt, his three hundred men ran so short of food that they almost starved, until the sea threw up a huge whale that fed them for about half a month; the Prophet ﷺ called it provision from Allah. He also brought reinforcements to 'Amr ibn al-'As (RA) at Dhat as-Salasil, where leadership of the prayer stayed with 'Amr and the two kept the Prophet's ﷺ instruction to work in harmony. When the Christians of Najran asked for a trustworthy man to collect what they had agreed to pay, the Prophet ﷺ sent Abu 'Ubaydah (RA)."
+   ],
+   "remembered": [
+    "He is remembered as Amin al-Ummah, the trustworthy one of this community, and for his humility and integrity. He is counted among the ten companions given the good news of Paradise, and under 'Umar (RA) he became chief commander of the Muslim armies in Syria."
+   ],
+   "passing": [
+    "He died in Syria in the plague of 'Amwas in 18 AH (639 CE), having chosen to stay with his troops rather than leave them."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Early Converts",
+    "pages": "print pp. 77–78",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 271–274",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print pp. 328–329",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 451–452",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "asma-bint-abi-bakr",
+  "name": "Asma' bint Abi Bakr (RA)",
+  "arabic": "أَسْمَاءُ بِنْتُ أَبِي بَكْر",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Daughter of Abu Bakr (RA) who supplied the Hijrah travellers: she of the two waistbands",
+  "dates": "d. 73 AH (692 CE), in Makkah, aged about 100",
+  "traits": [
+   "Brave",
+   "Resourceful",
+   "Loyal",
+   "Patient"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "abu-bakr"
+   },
+   {
+    "type": "sibling",
+    "personId": "aishah"
+   }
+  ],
+  "eventIds": [
+   "hijrah"
+  ],
+  "kids": [
+   "Asma' bint Abi Bakr (RA) was the daughter of Abu Bakr (RA) and the older sister of 'A'ishah (RA). When the Prophet ﷺ and her father were hiding in the Cave of Thawr, Asma' (RA) helped bring food for their journey.",
+   "She had nothing to tie the food bag with, so she tore her waistband into two pieces and used one. That is why she is called Dhat an-Nitaqayn, she of the two waistbands. She was brave too: when Abu Jahl came asking where her father was, she would not tell him."
+  ],
+  "deep": {
+   "who": [
+    "Asma' bint Abi Bakr (RA) was the daughter of Abu Bakr (RA) and the half-sister of 'A'ishah (RA). She accepted Islam early in Makkah and married az-Zubayr ibn al-'Awwam (RA)."
+   ],
+   "story": [
+    "Her whole family carried risks during the Hijrah. While the Prophet ﷺ and her father hid in the cave, her brother 'Abdullah went to them each night with news. When the time came to set off, Asma' (RA) brought the provisions and, needing something to tie them, tore her waistband in two; from this, the book explains, she earned her famous name.",
+    "When Quraysh came to the house searching for her father, Abu Jahl struck her so hard that her earring broke, but she gave nothing away. Later, when verses praising the travellers' stop at the tent of Umm Ma'bad spread through Makkah, she understood from them that they were heading for Madinah. She too emigrated to Madinah, and her son 'Abdullah ibn az-Zubayr is widely reported to have been the first child born to the emigrants there."
+   ],
+   "remembered": [
+    "She is remembered for courage, loyalty and quick thinking at the most dangerous moment of the Hijrah, and for a long life of faith and patience."
+   ],
+   "passing": [
+    "She lived to a great age, reported as about a hundred years, and died in Makkah in 73 AH (692 CE), shortly after the death of her son 'Abdullah."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "sumayyah",
+  "name": "Sumayyah bint Khayyat (RA)",
+  "arabic": "سُمَيَّةُ بِنْتُ خَيَّاط",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Early Muslim of the family of Yasir; remembered as the first martyr in Islam",
+  "dates": "d. in Makkah during the early persecution, before the Hijrah (c. 614–615 CE)",
+  "traits": [
+   "Steadfast",
+   "Patient",
+   "Courageous",
+   "Faithful"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "open-dawah"
+  ],
+  "kids": [
+   "Sumayyah bint Khayyat (RA) was one of the first Muslims in Makkah. She, her husband Yasir (RA) and their son 'Ammar (RA) believed in Allah together. They had no powerful family to protect them, so the enemies of Islam treated them very cruelly.",
+   "The Prophet ﷺ comforted the family and told them to be patient, because Paradise was waiting for them. Sumayyah (RA) never gave up her faith, even when it cost her life. She is remembered as the first martyr in Islam."
+  ],
+  "deep": {
+   "who": [
+    "Sumayyah bint Khayyat (RA) was the wife of Yasir (RA) and the mother of 'Ammar ibn Yasir (RA). The family were attached to the clan of Makhzum but had no tribe of their own in Makkah to defend them. All three accepted Islam in its earliest phase."
+   ],
+   "story": [
+    "When Quraysh turned on the weaker Muslims, the family of Yasir became one of their main targets. The book describes them being forced onto the burning sand and beaten over and over. The Prophet ﷺ was deeply grieved by what they suffered. He comforted them, prayed for them, and told them to be patient, giving them the good news of a home in Paradise.",
+    "Yasir (RA) died from the treatment he endured. Sumayyah (RA) was killed by Abu Jahl himself because she would not abandon her faith."
+   ],
+   "remembered": [
+    "She is remembered as the first martyr in Islam; The Sealed Nectar calls her the first woman martyr. Her steadfastness, and her family's, became a lasting example of faith under pressure. Her son 'Ammar (RA) survived; when he was forced under torture to say words against Islam, the Qur'an (16:106) made clear that someone forced in this way, whose heart stays firm in faith, is not to blame."
+   ],
+   "passing": [
+    "She died in Makkah during the persecution of the early Muslims, before the Hijrah. The book gives no year for her death; it places the worst of the persecution from late in the fourth year of Prophethood into the fifth (c. 614–615 CE)."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "najashi",
+  "name": "Ashamah an-Najashi (RA)",
+  "arabic": "أَصْحَمَةُ النَّجَاشِيّ",
+  "category": "allies",
+  "honorific": "ra",
+  "roleLine": "Just Christian king of Abyssinia who sheltered the Muslim emigrants and later accepted Islam",
+  "dates": "d. Rajab 9 AH (630 CE), in Abyssinia",
+  "traits": [
+   "Just",
+   "Fair-minded",
+   "Protective",
+   "Sincere"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "abyssinia",
+   "khaybar"
+  ],
+  "kids": [
+   "An-Najashi (RA) was the king of Abyssinia, across the Red Sea from Arabia. His name was Ashamah. The Prophet ﷺ knew he was a fair king who did not let anyone be wronged, so he allowed some Muslims to go there for safety.",
+   "When Quraysh sent men with gifts to bring the Muslims back, the king listened to both sides. He heard verses about Maryam and 'Isa (AS) and wept. He protected the Muslims, and later he became a Muslim himself."
+  ],
+  "deep": {
+   "who": [
+    "Ashamah ibn al-Abjar, known by the royal title an-Najashi (the Negus), was the Christian king of Abyssinia. The book says the Prophet ﷺ knew him to be a just ruler who allowed no one under him to be wronged, and for that reason let the persecuted Muslims seek refuge in his land, the first group leaving in Rajab of Prophethood's fifth year."
+   ],
+   "story": [
+    "When Quraysh sent 'Amr ibn al-'As and 'Abdullah ibn Abi Rabi'ah with gifts to demand the refugees, an-Najashi would not hand them over without hearing them. Ja'far ibn Abi Talib (RA) explained Islam and recited from Surah Maryam, and the king and his bishops wept; he remarked that this and what had come to 'Isa (AS) seemed to shine from one source. When the envoys came back claiming the Muslims spoke ill of 'Isa (AS), he heard Ja'far's answer, agreed with it, sent back the envoys' gifts and promised the Muslims safety. They lived under his protection for years.",
+    "Later the Prophet ﷺ wrote to him through 'Amr ibn Umayyah ad-Damri, inviting him to Islam; the book notes that scholars differ over when this letter was sent. It records his reply affirming his faith. At the Prophet's ﷺ request he sent Ja'far (RA) and the remaining emigrants home, and they arrived as Khaybar fell in 7 AH. The book also mentions that he arranged the Prophet's ﷺ marriage to Umm Habibah (RA), who was then living in Abyssinia."
+   ],
+   "remembered": [
+    "He is remembered as the just king who gave the first Muslim refugees a safe home, and as a ruler who accepted the truth when he recognised it. He is counted among those who believed in the Prophet ﷺ without ever meeting him."
+   ],
+   "passing": [
+    "According to the book he died in Rajab 9 AH (630 CE), shortly after the Tabuk expedition. The Prophet ﷺ told the Muslims in Madinah of his death and led the funeral prayer for him in his absence."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–102",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Machination against the Emigrants",
+    "pages": "print pp. 102–104",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Deputation to Abyssinia (Ethiopia)",
+    "pages": "print pp. 350–352",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar",
+    "pages": "print pp. 369–373",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Some Important Events that featured that Year",
+    "pages": "print p. 435",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "bahira",
+  "name": "Bahira the Monk",
+  "arabic": "بَحِيرَى الرَّاهِب",
+  "category": "allies",
+  "honorific": "none",
+  "roleLine": "Christian monk of Busra who recognised signs of prophethood in the young Muhammad ﷺ",
+  "dates": "Met the Prophet ﷺ when he was about 12 (c. 582–583 CE); birth and death unknown",
+  "traits": [
+   "Learned",
+   "Hospitable",
+   "Perceptive"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "youth-and-marriage"
+  ],
+  "kids": [
+   "Bahira was a Christian monk who lived near Busra in Syria. When the Prophet ﷺ was about twelve years old, he travelled there with his uncle Abu Talib in a trade caravan.",
+   "Bahira had studied the old holy books. He noticed signs in the boy that matched what he had read about a prophet who was to come. He welcomed the travellers with a meal and told Abu Talib to take the boy back home and keep him safe. Abu Talib listened and sent him back to Makkah."
+  ],
+  "deep": {
+   "who": [
+    "Bahira was a Christian monk at Busra, a town in the Hawran region of Syria, then under Roman rule. The book adds that his real name was Georges (Jirjis). He was learned in the earlier scriptures."
+   ],
+   "story": [
+    "When the Prophet ﷺ was twelve, he travelled to Syria in his uncle Abu Talib's trading caravan. At Busra the monk, who had never before hosted these merchants, invited the caravan and served them generously. In the account the book gives, he took the boy by the hand and told Abu Talib that Allah would send him with a message of mercy for all people. Asked how he knew, he said that stones and trees had bowed as the caravan approached, and that he recognised the seal of Prophethood below the boy's shoulder, as described in their books.",
+    "He then urged Abu Talib not to take the boy further into Syria, warning that some who knew the old scriptures might wish him harm. Abu Talib did as he advised and sent his nephew home to Makkah in the care of some of his men."
+   ],
+   "remembered": [
+    "Bahira is remembered as one of the people of earlier scripture who recognised signs of the coming prophet. The meeting is reported by at-Tirmidhi and in the Seerah works, but scholars have questioned the soundness of some details in the narrations, so the story is best told with care."
+   ],
+   "passing": [
+    "Nothing reliable is recorded about his later life or his death."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bahira, the Monk",
+    "pages": "print pp. 59–60",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "addas",
+  "name": "'Addas of Ta'if",
+  "arabic": "عَدَّاس",
+  "category": "allies",
+  "honorific": "none",
+  "roleLine": "Christian servant from Nineveh who brought grapes to the Prophet ﷺ after Ta'if and honoured him",
+  "dates": "Met the Prophet ﷺ in Shawwal of the 10th year of Prophethood (619 CE); later life unknown",
+  "traits": [
+   "Kind",
+   "Curious",
+   "Respectful"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "taif"
+  ],
+  "kids": [
+   "'Addas was a Christian servant from Nineveh, an old city in Iraq. When the people of Ta'if chased the Prophet ﷺ away, he rested, hurt and tired, in a garden. The owners sent 'Addas to him with a plate of grapes.",
+   "The Prophet ﷺ began eating with the name of Allah, and 'Addas was surprised, because people there did not say that. When 'Addas found that the Prophet ﷺ knew about the prophet Yunus (AS), who came from his own city, he was so moved that he kissed the Prophet's ﷺ hands."
+  ],
+  "deep": {
+   "who": [
+    "'Addas was a Christian from Nineveh, in what is now northern Iraq. He worked as a servant for 'Utbah and Shaybah, the sons of Rabi'ah, wealthy men of Quraysh who owned an orchard outside Ta'if."
+   ],
+   "story": [
+    "In Shawwal of the tenth year of Prophethood, after the people of Ta'if had rejected the Prophet ﷺ and driven him out with stones, he sheltered, worn out and wounded, by the wall of a vineyard. Moved by kinship and pity, its owners sent 'Addas to him with a tray of grapes. The Prophet ﷺ began by mentioning the name of Allah, and 'Addas remarked that the people of that land did not speak this way.",
+    "The Prophet ﷺ asked where he came from and, on hearing Nineveh, spoke of it as the town of the righteous Yunus (AS), son of Matta, calling Yunus (AS) his brother, a prophet as he himself was. 'Addas bent over him and kissed his hands. When his masters scolded him, he replied that no one on earth was better than this man, who had told him something only a prophet could know. They warned him not to leave the religion of his fathers."
+   ],
+   "remembered": [
+    "He is remembered for a moment of warmth on one of the hardest days of the Prophet's ﷺ mission. Some scholars count 'Addas among those who believed; the book shows his respect and acceptance but says nothing about his later life. A small mosque in Ta'if bears his name."
+   ],
+   "passing": [
+    "His later life and death are not recorded in the book."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–137",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "waraqah",
+  "name": "Waraqah ibn Nawfal",
+  "arabic": "وَرَقَةُ بْنُ نَوْفَل",
+  "category": "allies",
+  "honorific": "none",
+  "roleLine": "Khadijah's (RA) learned Christian cousin who confirmed the first revelation",
+  "dates": "d. c. 610 CE, days after the first revelation",
+  "traits": [
+   "Learned",
+   "Sincere",
+   "Truth-seeking"
+  ],
+  "relationships": [
+   {
+    "type": "cousin",
+    "personId": "khadijah"
+   }
+  ],
+  "eventIds": [
+   "first-revelation"
+  ],
+  "kids": [
+   "Waraqah ibn Nawfal was a cousin of Khadijah (RA). He was an old, blind man who had become a Christian and had studied the earlier holy books. After the first revelation in the Cave of Hira, Khadijah (RA) took the Prophet ﷺ to see him.",
+   "Waraqah listened carefully and explained that this was the same angel who had come to Musa (AS). He also warned that the Prophet's ﷺ people would one day turn against him, and he wished he could live long enough to help. He died only a few days later."
+  ],
+  "deep": {
+   "who": [
+    "Waraqah ibn Nawfal ibn Asad ibn 'Abd al-'Uzza was a cousin of Khadijah (RA). Before Islam he had left idol worship and become a Christian, and the book says he used to write out the scripture in Hebrew. By the time of the first revelation he was very old and had lost his sight."
+   ],
+   "story": [
+    "When the Prophet ﷺ came home from the Cave of Hira, shaken by the first revelation, Khadijah (RA) comforted him and then took him to Waraqah. Once he had heard what happened, Waraqah told him this was the Namus, the angel entrusted with revelation, whom Allah had sent to Musa (AS). He wished he were young and could still be alive when the Prophet's ﷺ people would force him out.",
+    "Surprised, the Prophet ﷺ asked whether they really would. Waraqah explained that everyone who had brought a message like his had been met with hostility, and promised to support him with all his strength if he lived to see that day. The account in Sahih al-Bukhari says he died a few days later."
+   ],
+   "remembered": [
+    "He is remembered as the first person outside the Prophet's ﷺ home to confirm that the revelation was true, and his words prepared the Prophet ﷺ for the opposition ahead. Whether Waraqah should be counted as a believer and a companion is debated among scholars: some include him because he affirmed the message, while others note that he died before the call to Islam had begun."
+   ],
+   "passing": [
+    "He died within days of the first revelation, around 610 CE."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In the Cave of Hira'",
+    "pages": "print pp. 67–70",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "suraqah",
+  "name": "Suraqah ibn Malik (RA)",
+  "arabic": "سُرَاقَةُ بْنُ مَالِك",
+  "category": "allies",
+  "honorific": "ra",
+  "roleLine": "Horseman who chased the Prophet ﷺ during the Hijrah for a reward, then turned back the searchers",
+  "dates": "d. c. 24 AH (c. 645 CE)",
+  "traits": [
+   "Skilled rider",
+   "Quick to change",
+   "Honest"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "hijrah",
+   "hunayn"
+  ],
+  "kids": [
+   "Suraqah ibn Malik (RA) was a skilled horseman. During the Hijrah, Quraysh offered a reward of one hundred camels to anyone who caught the Prophet ﷺ or Abu Bakr (RA). Suraqah (RA) chased them on his fast horse.",
+   "But each time he came close, his horse stumbled and he fell to the ground. He realised that Allah was protecting the travellers. He asked them to forgive him and promised to send the other searchers away, and he kept his promise. Later in life he became a Muslim."
+  ],
+  "deep": {
+   "who": [
+    "Suraqah ibn Malik ibn Ju'sham (RA) was from the tribe of Mudlij, part of Kinanah, whose lands lay along the coastal road between Makkah and Madinah. He was known as a capable rider and tracker."
+   ],
+   "story": [
+    "After the Prophet ﷺ and Abu Bakr (RA) left the cave of Thawr, Quraysh had promised a hundred camels for each of them. Hearing that a small party had been seen on the coast road, Suraqah set out alone so the reward would be his. His horse stumbled and threw him. He drew divining arrows, as the Arabs used to, and they told him to stop, but he rode on, and the same thing happened again. In the fuller account in Sahih al-Bukhari, the horse's forelegs sank into the ground as he came near. All the while Abu Bakr (RA) kept looking back anxiously, but the Prophet ﷺ stayed calm and went on reciting the Qur'an.",
+    "Realising he was being warned, Suraqah asked for safety and forgiveness. He told them about the reward and offered them supplies, which they declined; they asked only that he keep their route hidden. At his request 'Amir ibn Fuhayrah (RA) wrote him a note of safety. He went back and steered other searchers away."
+   ],
+   "remembered": [
+    "Tradition holds that the Prophet ﷺ told Suraqah he would one day wear the bracelets of Kisra, the Persian emperor, and that this came true when Persian treasures reached Madinah in the time of 'Umar (RA). He is remembered as a pursuer who became a protector, a reminder of how quickly a heart can change."
+   ],
+   "passing": [
+    "The book presents him as a believer from that day. Other well-known reports say he formally accepted Islam later, after Hunayn, when he met the Prophet ﷺ at al-Ji'ranah and showed his note of safety. He is generally said to have died around 24 AH (c. 645 CE)."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abu-jahl",
+  "name": "Abu Jahl ('Amr ibn Hisham)",
+  "arabic": "أَبُو جَهْل (عَمْرُو بْنُ هِشَام)",
+  "category": "opponents",
+  "honorific": "none",
+  "roleLine": "Leading chief of Makhzum and the fiercest opponent of Islam in Makkah; killed at Badr",
+  "dates": "d. 17 Ramadan 2 AH (624 CE), at Badr",
+  "traits": [
+   "Proud",
+   "Hostile",
+   "Influential"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "open-dawah",
+   "boycott",
+   "hijrah",
+   "badr"
+  ],
+  "kids": [
+   "Abu Jahl was one of the strongest enemies of Islam in Makkah. His real name was 'Amr ibn Hisham. He was proud and would not listen to the message. He made fun of people who became Muslim and treated the weakest believers very harshly.",
+   "He tried many times to harm the Prophet ﷺ and to stop people from listening to him. Before the Battle of Badr, he pushed Quraysh to fight even when others wanted to go home, and he was killed in that battle."
+  ],
+  "deep": {
+   "who": [
+    "Abu Jahl was 'Amr ibn Hisham of the clan of Makhzum, one of the most powerful leaders of Quraysh. His own people called him Abu al-Hakam; the Muslims came to call him Abu Jahl, father of ignorance, because of how he met the message. The book calls him the great enemy of Islam."
+   ],
+   "story": [
+    "The book describes his treatment of new Muslims: a convert of high standing he would mock and threaten with ruin in trade, while a weak convert he would have beaten. He was behind the cruel treatment of the family of Yasir and, according to the book, killed Sumayyah (RA) himself. He urged that the entrails of a slaughtered camel be put on the Prophet's ﷺ back as he prostrated at the Ka'bah, threatened him in the Sanctuary, and once turned back in fear when he went to harm him. When others moved to end the boycott of Banu Hashim, he argued to keep it. He was among the chiefs who planned to kill the Prophet ﷺ before the Hijrah, and he struck Asma' bint Abi Bakr (RA) when she would not say where her father was.",
+    "The book also reports that the Prophet ﷺ had asked Allah to strengthen Islam through one of two men, 'Umar ibn al-Khattab or Abu Jahl; it was 'Umar (RA) who came. Before Badr, when Abu Sufyan's caravan had escaped and many Makkans wanted to go home, Abu Jahl insisted on marching on and worked against those, such as 'Utbah ibn Rabi'ah, who argued against fighting."
+   ],
+   "remembered": [
+    "He is remembered as the leading opponent of the Prophet ﷺ in Makkah; the book notes that the Prophet ﷺ described him as the Pharaoh of this nation. His son 'Ikrimah later accepted Islam and became a companion."
+   ],
+   "passing": [
+    "At Badr on 17 Ramadan 2 AH (624 CE), as the Makkan lines broke, he was brought down by two young men of the Ansar, Mu'adh ibn 'Amr ibn al-Jamuh (RA) and Mu'awwidh ibn 'Afra' (RA), and died on the battlefield."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conversion of 'Umar bin Al-Khattab",
+    "pages": "print pp. 109–114",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "General Social Boycott",
+    "pages": "print pp. 117–119",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–227",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "utbah-and-shaybah",
+  "name": "'Utbah and Shaybah, sons of Rabi'ah",
+  "arabic": "عُتْبَةُ وَشَيْبَةُ ابْنَا رَبِيعَة",
+  "category": "opponents",
+  "honorific": "none",
+  "roleLine": "Two senior chiefs of Quraysh; 'Utbah negotiated with the Prophet ﷺ and urged restraint, yet both fell at Badr",
+  "dates": "Both d. 17 Ramadan 2 AH (624 CE), at Badr",
+  "traits": [
+   "Senior",
+   "Wealthy",
+   "Cautious ('Utbah)"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "open-dawah",
+   "taif",
+   "badr"
+  ],
+  "kids": [
+   "'Utbah and Shaybah were two brothers, sons of Rabi'ah, and important leaders in Makkah. Once 'Utbah was sent to offer the Prophet ﷺ money and power if he would stop preaching. Instead, the Prophet ﷺ recited the Qur'an to him.",
+   "'Utbah was amazed and told Quraysh to leave the Prophet ﷺ alone, but they would not listen. The brothers also sent grapes to the Prophet ﷺ in Ta'if. Sadly, they never accepted Islam, and both died at the Battle of Badr."
+  ],
+  "deep": {
+   "who": [
+    "'Utbah and Shaybah were sons of Rabi'ah ibn 'Abd Shams, wealthy senior men of Quraysh. 'Utbah, known as Abu al-Walid, was respected for his age and judgement. Both were among the notables who went to Abu Talib to press him over his nephew, and the book names them among the leaders the Prophet ﷺ prayed against after camel entrails were put on his back at the Ka'bah."
+   ],
+   "story": [
+    "After Hamzah (RA) and 'Umar (RA) became Muslim, 'Utbah offered to go to the Prophet ﷺ for Quraysh. He set out the offers: wealth, leadership, even kingship, or healers if he were unwell. The Prophet ﷺ heard him out, then recited the opening of Surah Fussilat. 'Utbah went back looking changed. He told Quraysh the words were not poetry, magic or fortune-telling, and advised them to leave the Prophet ﷺ to the other Arabs. They mocked him, saying he had been bewitched.",
+    "Years later, when the Prophet ﷺ was driven from Ta'if, he rested in an orchard belonging to the two brothers, and out of kinship and pity they sent their servant 'Addas with grapes. Before Badr, the book records, 'Utbah was among those who argued against fighting, partly because of family ties with the Muslims, but Abu Jahl overrode him."
+   ],
+   "remembered": [
+    "They are remembered as leading men of Quraysh who sensed the force of the message but did not accept it. 'Utbah's son Abu Hudhayfah (RA) was a Muslim and fought on the Muslim side at Badr."
+   ],
+   "passing": [
+    "At the start of Badr on 17 Ramadan 2 AH (624 CE), 'Utbah came forward with Shaybah and his son al-Walid to call for single combat. Hamzah (RA), 'Ali (RA) and 'Ubaydah ibn al-Harith (RA) went out to meet them, and all three Makkans were killed; reports differ over who faced whom. Afterwards Abu Hudhayfah (RA) was saddened to see his father among the dead and said he had hoped his father would be guided, and the Prophet ﷺ comforted him."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Representative negotiates with the Messenger ﷺ",
+    "pages": "print pp. 114–115",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–137",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–227",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "uqbah",
+  "name": "'Uqbah ibn Abi Mu'ayt",
+  "arabic": "عُقْبَةُ بْنُ أَبِي مُعَيْط",
+  "category": "opponents",
+  "honorific": "none",
+  "roleLine": "Makkan chief who openly insulted and attacked the Prophet ﷺ; captured at Badr and executed",
+  "dates": "d. Ramadan 2 AH (624 CE), after Badr",
+  "traits": [
+   "Hostile",
+   "Easily swayed",
+   "Aggressive"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "open-dawah",
+   "hijrah",
+   "badr"
+  ],
+  "kids": [
+   "'Uqbah ibn Abi Mu'ayt was a leader in Makkah who treated the Prophet ﷺ very badly. Once, while the Prophet ﷺ was praying at the Ka'bah, 'Uqbah put something dirty on his back, and the Prophet's ﷺ daughter Fatimah (RA) came and removed it.",
+   "Another time he tried to choke the Prophet ﷺ with a cloth, until Abu Bakr (RA) stepped in. 'Uqbah fought against the Muslims at Badr and was taken prisoner. Because of the great harm he had done, he was put to death on the way back to Madinah."
+  ],
+  "deep": {
+   "who": [
+    "'Uqbah ibn Abi Mu'ayt was from the clan of 'Abd Shams in Quraysh and was among the most openly hostile of the Prophet's ﷺ opponents in Makkah."
+   ],
+   "story": [
+    "The book records several of his acts. When Abu Jahl called for the entrails of a slaughtered camel to be put on the Prophet's ﷺ back as he prostrated at the Ka'bah, it was 'Uqbah who did it, while others laughed, until Fatimah (RA) came and cleared it away. Once, after he had sat and listened to the Prophet ﷺ, his friend Ubayy ibn Khalaf rebuked him and urged him to insult the Prophet ﷺ, and he spat at him. On another occasion he twisted his cloak around the Prophet's ﷺ neck, and Abu Bakr (RA) stepped in to free him.",
+    "He was also among the men chosen to carry out the plan to kill the Prophet ﷺ on the night of the Hijrah."
+   ],
+   "remembered": [
+    "He is remembered as one of the chief persecutors in Makkah. His story is often told to show how the pressure of companions and pride can turn a person away from truth he has already heard."
+   ],
+   "passing": [
+    "He was captured at Badr in Ramadan 2 AH (624 CE). On the march back to Madinah, at as-Safra', the Prophet ﷺ ordered that he and an-Nadr ibn al-Harith be executed because of their persecution of the Muslims; the book names 'Ali (RA) as the one who carried it out. Other reports give a different place on the road and name a different companion."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Madinah receives the News of Victory",
+    "pages": "print p. 229",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "umayyah-ibn-khalaf",
+  "name": "Umayyah ibn Khalaf",
+  "arabic": "أُمَيَّةُ بْنُ خَلَف",
+  "category": "opponents",
+  "honorific": "none",
+  "roleLine": "Chief of Jumah and the master who tortured Bilal (RA); killed at Badr",
+  "dates": "d. 17 Ramadan 2 AH (624 CE), at Badr",
+  "traits": [
+   "Wealthy",
+   "Harsh",
+   "Hostile"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "open-dawah",
+   "hijrah",
+   "badr"
+  ],
+  "kids": [
+   "Umayyah ibn Khalaf was a rich leader in Makkah and the master of Bilal (RA). When Bilal (RA) became Muslim, Umayyah punished him very harshly to make him give up his faith, but Bilal (RA) stayed firm. Abu Bakr (RA) then bought Bilal (RA) and set him free.",
+   "Umayyah also spoke badly about the Prophet ﷺ behind his back. He fought against the Muslims at Badr. There, Bilal (RA) recognised him and called out, other Muslims came, and Umayyah was killed."
+  ],
+  "deep": {
+   "who": [
+    "Umayyah ibn Khalaf was a chief of the clan of Jumah in Quraysh, a wealthy man and the master of Bilal ibn Rabah (RA). His brother Ubayy ibn Khalaf was also a bitter opponent of the Prophet ﷺ."
+   ],
+   "story": [
+    "When Bilal (RA) accepted Islam, Umayyah had him beaten, dragged about by a rope, kept from food and drink, and held down on the hot sand under heavy stones to make him give up his faith. Bilal (RA) did not give way, and in the end Abu Bakr (RA) bought and freed him.",
+    "The book also singles Umayyah out for slander and backbiting against the Prophet ﷺ, mentioning Surah al-Humazah (104:1) in this context. He was among the notables who pressed Abu Talib to restrain his nephew, and among the men chosen for the plot on the night of the Hijrah."
+   ],
+   "remembered": [
+    "He is remembered mainly through the story of Bilal (RA): a powerful master who could not break the faith of the man he held in slavery."
+   ],
+   "passing": [
+    "At Badr in Ramadan 2 AH (624 CE), he and his son were taken captive by 'Abdur-Rahman ibn 'Awf (RA), an old friend from before Islam. Bilal (RA) recognised him and called out, and other Muslims joined in. 'Abdur-Rahman (RA) tried to protect his former friend, but Umayyah and his son were killed."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–174",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Some Significant Instances of Devotion",
+    "pages": "print pp. 224–226",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "hafsah",
+  "name": "Hafsah bint 'Umar (RA)",
+  "arabic": "حفصة بنت عمر",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Mother of the Believers; daughter of 'Umar ibn al-Khattab (RA)",
+  "dates": "Married 3 AH (625 CE)",
+  "traits": [
+   "Devotion",
+   "Learning",
+   "Trustworthiness"
+  ],
+  "relationships": [
+   {
+    "type": "parent",
+    "personId": "umar"
+   }
+  ],
+  "eventIds": [],
+  "kids": [
+   "Hafsah (RA) was the daughter of 'Umar (RA). Her first husband died, and in the third year after the Hijrah she married the Prophet ﷺ. She loved to pray and fast, and she could read and write. Later, the written pages of the Qur'an were kept safe in her care. Her marriage brought the Prophet ﷺ and his close friend 'Umar (RA) even closer."
+  ],
+  "deep": {
+   "who": [
+    "Hafsah (RA) was a daughter of 'Umar ibn al-Khattab (RA) of Quraysh. She had been married to Khunays ibn Hudhafah as-Sahmi (RA), an early Muslim, and was left a widow in the period between Badr and Uhud. She was known for her worship and was among the few women of her time who could read and write."
+   ],
+   "story": [
+    "The Prophet ﷺ married Hafsah (RA) in the third year after the Hijrah. The book explains that his marriages to the daughters of Abu Bakr (RA) and 'Umar (RA), and the marriages of his own daughters to 'Uthman (RA) and 'Ali (RA), bound together four men whose service to Islam was unmatched. Hafsah (RA) lived in one of the rooms beside the mosque in Madinah."
+   ],
+   "remembered": [
+    "She is remembered as a Mother of the Believers who related hadith and as the keeper of the written copy of the Qur'an gathered in the time of Abu Bakr (RA); it passed to 'Umar (RA) and then to her, and 'Uthman (RA) later borrowed it when the standard copies were made."
+   ],
+   "passing": [
+    "She lived for many years after the Prophet ﷺ and was buried in al-Baqi' in Madinah. Reports differ on the year of her death. She outlived her father 'Umar (RA) and saw the caliphate of 'Uthman (RA), whose standard copies of the Qur'an were made from the pages in her keeping."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "zainab-bint-khuzaymah",
+  "name": "Zainab bint Khuzaymah (RA)",
+  "arabic": "زينب بنت خزيمة",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Mother of the Believers, known as Umm al-Masakin, 'mother of the poor'",
+  "dates": "Married 4 AH (625–626 CE); died a few months later",
+  "traits": [
+   "Generosity",
+   "Compassion for the poor"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "uhud"
+  ],
+  "kids": [
+   "Zainab bint Khuzaymah (RA) was so kind to poor people that everyone called her 'mother of the poor'. Her husband was martyred at Uhud. Afterwards she married the Prophet ﷺ. Sadly, she lived only two or three months after the wedding. She was one of only two of his wives who passed away during his lifetime."
+  ],
+  "deep": {
+   "who": [
+    "Zainab bint Khuzaymah (RA) came from Banu Hilal ibn 'Amir ibn Sa'sa'ah. Long known for her care of the needy, she was called Umm al-Masakin, the mother of the poor. The book names her earlier husband as 'Abdullah ibn Jahsh (RA), who was martyred at Uhud."
+   ],
+   "story": [
+    "After she was widowed, the Prophet ﷺ married her in the fourth year after the Hijrah, according to the book. Their marriage was short: she died two or three months later. Together with Khadijah (RA), she is one of the two wives who passed away before him."
+   ],
+   "remembered": [
+    "Her title says what she is remembered for. Her life with the Prophet ﷺ was brief, yet her reputation for feeding and caring for the poor has lasted for centuries. The book lists her among the eleven women he married and lived with, and as one of only two who died before him."
+   ],
+   "passing": [
+    "She died in Madinah two or three months after her marriage, during the Prophet's lifetime, and was buried in al-Baqi'. Because her marriage was so short, little more is recorded about her, but Muslims have always honoured her as a Mother of the Believers."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "umm-salamah",
+  "name": "Umm Salamah, Hind bint Abi Umayyah (RA)",
+  "arabic": "أم سلمة هند بنت أبي أمية",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Mother of the Believers; early emigrant whose advice helped at al-Hudaybiyah",
+  "dates": "Married Shawwal 4 AH (626 CE)",
+  "traits": [
+   "Wisdom",
+   "Patience",
+   "Courage"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "hudaybiyah"
+  ],
+  "kids": [
+   "Umm Salamah (RA) was one of the very first Muslims to leave Makkah for Madinah. Her family kept her and her little son apart from her husband for a whole year, but she never gave up. Later she married the Prophet ﷺ. At al-Hudaybiyah, when the companions were too upset to act, her wise advice helped everyone follow the Prophet ﷺ."
+  ],
+  "deep": {
+   "who": [
+    "Umm Salamah (RA), whose name was Hind, was from Banu Makhzum of Quraysh. She and her husband Abu Salamah (RA) were early Muslims. When Abu Salamah (RA) migrated to Madinah, her relatives held her back and took her son from her; after about a year she was allowed to go and made the long journey with her child, helped on the way by 'Uthman ibn Talhah (RA), who was not yet Muslim."
+   ],
+   "story": [
+    "Abu Salamah (RA) died in Jumada al-Akhirah 4 AH, and the Prophet ﷺ married her in Shawwal of that year. She travelled with him to al-Hudaybiyah. When the companions, heartbroken by the treaty, did not respond to his order to sacrifice, she suggested that he sacrifice his own animal and shave his head without speaking to anyone. He did so, and they all followed."
+   ],
+   "remembered": [
+    "She is remembered for wisdom and calm judgement, and the book notes that her marriage, linking the Prophet ﷺ with the clan of Makhzum, helped soften its hostility. She related many hadith. Her account of the year-long separation from her husband and son is one of the most moving stories of the Hijrah."
+   ],
+   "passing": [
+    "She was among the last of the Mothers of the Believers to pass away, many years after the Prophet ﷺ, and was buried in al-Baqi'. Reports differ on the year of her death. She lived to see a new generation of Muslims, who learned from her what she had seen and heard in his household."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qu'dah 6 A.H.)",
+    "pages": "print pp. 339–348",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Vanguard of Migration",
+    "pages": "print pp. 163–164",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "zainab-bint-jahsh",
+  "name": "Zainab bint Jahsh (RA)",
+  "arabic": "زينب بنت جحش",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Mother of the Believers; the Prophet's cousin",
+  "dates": "Married Dhul-Qa'dah 5 AH (627 CE)",
+  "traits": [
+   "Generosity",
+   "Hard work",
+   "Devotion"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "trench"
+  ],
+  "kids": [
+   "Zainab bint Jahsh (RA) was the Prophet's cousin. She had been married to Zaid ibn Harithah (RA), but they divorced. Then Allah told the Prophet ﷺ to marry her, which showed that an adopted son is not the same as a real son. Zainab (RA) worked with her hands and gave away what she earned to people in need."
+  ],
+  "deep": {
+   "who": [
+    "Zainab bint Jahsh (RA) was from Banu Asad ibn Khuzaymah and was the Prophet's cousin on his father's side. She was first married to Zaid ibn Harithah (RA), who had been freed by the Prophet ﷺ and was at that time known as his son. The marriage was unhappy and ended in divorce."
+   ],
+   "story": [
+    "The book explains that Allah commanded the Prophet ﷺ to marry her in order to end the pre-Islamic custom of treating an adopted son exactly like a son by birth, which affected marriage and inheritance. The verses of Surah al-Ahzab (33:37) address this. The marriage took place in Dhul-Qa'dah 5 AH, and opponents used it to spread malicious talk."
+   ],
+   "remembered": [
+    "She is remembered for her devotion and her open-handed charity: she worked with her hands and gave the proceeds away. She was a Mother of the Believers held in high respect by the other wives. Her marriage is the one the Qur'an itself describes, in Surah al-Ahzab (33:37), as arranged by Allah."
+   ],
+   "passing": [
+    "She was the first of his wives to die after the Prophet ﷺ, in the caliphate of 'Umar (RA), and was buried in al-Baqi' in Madinah. According to the usual reports this was about ten years after his death, in 20 AH."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Slander Affair",
+    "pages": "print pp. 332–336",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "juwayriyah",
+  "name": "Juwayriyah bint al-Harith (RA)",
+  "arabic": "جويرية بنت الحارث",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Mother of the Believers; daughter of the chief of Banu al-Mustaliq",
+  "dates": "Married Sha'ban 6 AH (627–628 CE)",
+  "traits": [
+   "Grace",
+   "Devotion",
+   "Blessing to her people"
+  ],
+  "relationships": [],
+  "eventIds": [],
+  "kids": [
+   "Juwayriyah (RA) was the daughter of a tribal chief, captured after a battle with her tribe. The Prophet ﷺ paid for her freedom and married her. When the companions heard, they said her family were now the Prophet's in-laws, and they released a hundred families of her tribe. Her marriage was a great blessing for her whole tribe."
+  ],
+  "deep": {
+   "who": [
+    "Juwayriyah (RA) was the daughter of al-Harith ibn Dirar, chief of Banu al-Mustaliq, a branch of Khuza'ah. When al-Harith gathered men to attack Madinah, the Muslims met them at the well of al-Muraysi' in Sha'ban; the book dates this to 6 AH. Juwayriyah was among the captives and fell to the share of Thabit ibn Qays (RA)."
+   ],
+   "story": [
+    "She agreed with Thabit (RA) to buy her freedom. The Prophet ﷺ settled the agreed sum and married her. On hearing this, the companions released a hundred families of Banu al-Mustaliq, saying they could not keep the Prophet's in-laws as captives."
+   ],
+   "remembered": [
+    "She is remembered as the woman whose marriage freed her people, and the book counts her among the greatest blessings to her tribe. She was known for long remembrance of Allah. 'A'ishah (RA) is reported to have said that she knew of no woman who brought greater blessing to her people."
+   ],
+   "passing": [
+    "She lived for many years after the Prophet ﷺ and was buried in al-Baqi'. Reports differ on the year of her death. Through the time of the first caliphs and beyond she continued to relate what she had learned in his household."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani Al-Mustaliq (Muraisi') Ghazwah",
+    "pages": "print pp. 330–336",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "umm-habibah",
+  "name": "Umm Habibah, Ramlah bint Abi Sufyan (RA)",
+  "arabic": "أم حبيبة رملة بنت أبي سفيان",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Mother of the Believers; daughter of Abu Sufyan who stayed firm in Abyssinia",
+  "dates": "Married Muharram 7 AH (628 CE)",
+  "traits": [
+   "Firm faith",
+   "Dignity",
+   "Loyalty"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "conquest-of-makkah"
+  ],
+  "kids": [
+   "Umm Habibah (RA) was the daughter of Abu Sufyan, a leader of Quraysh who was then against Islam. She moved to Abyssinia with her husband. There her husband left Islam, but she stayed firm. The Prophet ﷺ sent a letter to the king an-Najashi asking to marry her, and the king arranged it. Later she sent her father away from the Prophet's mat."
+  ],
+  "deep": {
+   "who": [
+    "Umm Habibah (RA), named Ramlah, was a daughter of Abu Sufyan ibn Harb. She accepted Islam early and emigrated to Abyssinia with her husband 'Ubaydullah ibn Jahsh. There he left Islam and became a Christian; she held to her faith. He died in Abyssinia."
+   ],
+   "story": [
+    "In Muharram 7 AH the Prophet ﷺ sent 'Amr ibn Umayyah ad-Damri (RA) with a letter to an-Najashi asking for her hand. The king agreed and sent her to Madinah with Shurahbil ibn Hasanah (RA). Before the conquest of Makkah, Abu Sufyan visited her to seek a renewed truce; she folded the Prophet's mat so that he, still an idol-worshipper, would not sit on it."
+   ],
+   "remembered": [
+    "She is remembered for steadfastness far from home and for putting faith above family pride. The book notes that after this marriage Abu Sufyan no longer confronted the Prophet ﷺ with hostility. Her loyalty in Abyssinia, after her husband abandoned Islam, made her one of the clearest examples of steadfastness among the emigrants."
+   ],
+   "passing": [
+    "She lived in Madinah after the Prophet ﷺ and was buried in al-Baqi'. She lived through the years when her brother Mu'awiyah rose to prominence, and related hadith from the Prophet ﷺ. Reports usually place her death in the forties AH, though they differ."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "safiyyah",
+  "name": "Safiyyah bint Huyayy (RA)",
+  "arabic": "صفية بنت حيي",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Mother of the Believers; daughter of a chief of Banu an-Nadir",
+  "dates": "Married 7 AH (628 CE), after Khaybar",
+  "traits": [
+   "Patience",
+   "Dignity",
+   "Gentleness"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "khaybar"
+  ],
+  "kids": [
+   "Safiyyah (RA) came from a Jewish family descended from the Children of Israel, and her father was a leader. After Khaybar she was among the captives. The Prophet ﷺ invited her to Islam, freed her and married her. Their wedding meal was simple: dates and butter. She is honoured as one of the Mothers of the Believers."
+  ],
+  "deep": {
+   "who": [
+    "Safiyyah (RA) was the daughter of Huyayy ibn Akhtab, a chief of Banu an-Nadir, from the Children of Israel. As a child she was her father's favourite. Her husband, Kinanah ibn Abi al-Huqayq, was killed at Khaybar for breaking an agreement, and she was taken captive."
+   ],
+   "story": [
+    "According to the book, companions advised that a daughter of the chiefs of an-Nadir and Qurayzah should be married to the Prophet ﷺ. He invited her to Islam; she accepted, and he freed her and married her. The simple wedding meal of dates and fat was held on the way back to Madinah at Sadd as-Sahba'."
+   ],
+   "remembered": [
+    "She is remembered for dignity and patience in a new life far from her people. The book notes that her marriage, like Juwayriyah's (RA), helped end hostility from her tribe. Reports tell that when others reminded her of her origins, the Prophet ﷺ comforted her by reminding her that she was descended from Harun (AS) and married to a prophet."
+   ],
+   "passing": [
+    "She lived for many years after the Prophet ﷺ and was buried in al-Baqi'. Reports differ on the year of her death. She related hadith in Madinah and is honoured as one of the Mothers of the Believers; most reports place her death around 50 AH."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 366–375",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Status Quo in Madinah",
+    "pages": "print pp. 185–186",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "maymunah",
+  "name": "Maymunah bint al-Harith (RA)",
+  "arabic": "ميمونة بنت الحارث",
+  "category": "wives",
+  "honorific": "ra",
+  "roleLine": "Mother of the Believers; the last woman the Prophet ﷺ married",
+  "dates": "Married Dhul-Qa'dah 7 AH (629 CE)",
+  "traits": [
+   "Piety",
+   "Family ties"
+  ],
+  "relationships": [
+   {
+    "type": "in-law",
+    "personId": "al-abbas"
+   }
+  ],
+  "eventIds": [
+   "hudaybiyah"
+  ],
+  "kids": [
+   "Maymunah (RA) was the sister of Umm al-Fadl, the wife of the Prophet's uncle al-'Abbas (RA). When the Muslims came to Makkah for the 'Umrah promised at al-Hudaybiyah, al-'Abbas (RA) suggested the marriage. The wedding took place at Sarif, just outside Makkah. She was the last woman the Prophet ﷺ married."
+  ],
+  "deep": {
+   "who": [
+    "Maymunah (RA), daughter of al-Harith, had a sister, Umm al-Fadl Lubabah, who was married to al-'Abbas (RA). She was related through her sisters to several leading families of Makkah. She was a widow when the marriage was proposed, and her family connections reached into several leading clans of Quraysh."
+   ],
+   "story": [
+    "In Dhul-Qa'dah 7 AH the Prophet ﷺ came to Makkah with about two thousand companions for the 'Umrah agreed in the Treaty of al-Hudaybiyah. During that visit al-'Abbas (RA) offered her hand, and the Prophet ﷺ accepted, seeing it as a way to strengthen ties with influential Makkans. When the three agreed days ended, he left Makkah, and the wedding was held at Sarif."
+   ],
+   "remembered": [
+    "She is remembered as the last of the Mothers of the Believers he married and as a link of kinship between Madinah and the families of Makkah. She related hadith about his worship at home. Her nephew 'Abdullah ibn 'Abbas (RA) stayed in her house as a boy and later described the Prophet's night prayer there."
+   ],
+   "passing": [
+    "Many years after the Prophet ﷺ she died and was buried at Sarif, the same place where her wedding had been held. Reports differ on the year of her death, but her burial at Sarif, on the road north of Makkah, is well known."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print pp. 380–381",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "ibrahim-ibn-muhammad",
+  "name": "Ibrahim ibn Muhammad",
+  "arabic": "إبراهيم بن محمد",
+  "category": "children",
+  "honorific": "none",
+  "roleLine": "The Prophet's youngest son, born in Madinah to Mariyah al-Qibtiyyah",
+  "dates": "Born 8 AH; died Shawwal 10 AH (January 632 CE)",
+  "traits": [
+   "Beloved son"
+  ],
+  "relationships": [
+   {
+    "type": "sibling",
+    "personId": "fatimah"
+   },
+   {
+    "type": "sibling",
+    "personId": "zainab-bint-muhammad"
+   },
+   {
+    "type": "sibling",
+    "personId": "ruqayyah"
+   },
+   {
+    "type": "sibling",
+    "personId": "umm-kulthum"
+   }
+  ],
+  "eventIds": [],
+  "kids": [
+   "Ibrahim was the Prophet's baby son, born in Madinah. His mother was Mariyah, who had come from Egypt. The Prophet ﷺ loved him very much. Ibrahim died while still a little child. The Prophet ﷺ cried, and taught that tears from a loving heart are a mercy, while we still say only what pleases Allah."
+  ],
+  "deep": {
+   "who": [
+    "Ibrahim was the son of the Prophet ﷺ and Mariyah al-Qibtiyyah, an Egyptian woman sent as a gift by al-Muqawqis, ruler of Egypt. He was born in Madinah. All the Prophet's other sons had been born to Khadijah (RA) and died young in Makkah."
+   ],
+   "story": [
+    "The Prophet ﷺ showed him great tenderness. When Ibrahim was dying, the Prophet ﷺ wept, and when asked about it he explained that the eyes shed tears and the heart grieves, but we say only what pleases our Lord. A solar eclipse happened on the day he died; when people linked it to his death, the Prophet ﷺ told them that the sun and moon do not eclipse for anyone's death or life."
+   ],
+   "remembered": [
+    "He is remembered as a sign of the Prophet's gentleness as a father, and through the lesson about the eclipse, which turned people away from superstition even at a moment of personal grief. His short life also reminds us that the Prophet ﷺ lost every one of his sons in childhood, and met each loss with patience."
+   ],
+   "passing": [
+    "The book dates his death to the 28th or 29th of Shawwal 10 AH (27 January 632 CE), in Madinah, while he was still a small child. He was buried in al-Baqi'. The Prophet ﷺ grieved openly but with patience, and in doing so taught the Muslims how to mourn."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophetic Household",
+    "pages": "print pp. 483–488",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1303",
+    "collection": "Sahih al-Bukhari",
+    "number": "1303",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1043",
+    "collection": "Sahih al-Bukhari",
+    "number": "1043",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "khalid-ibn-al-walid",
+  "name": "Khalid ibn al-Walid (RA)",
+  "arabic": "خالد بن الوليد",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Makkan cavalry commander who became the great general of Islam",
+  "dates": "Accepted Islam early 7 AH (628 CE)",
+  "traits": [
+   "Courage",
+   "Military skill",
+   "Leadership"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "uhud",
+   "hudaybiyah",
+   "mutah",
+   "conquest-of-makkah",
+   "tabuk"
+  ],
+  "kids": [
+   "Khalid ibn al-Walid (RA) was a brilliant horseman from Makkah. At first he fought against the Muslims, and at Uhud he led the horsemen who came round behind them. After al-Hudaybiyah he became a Muslim. At Mu'tah he saved the Muslim army by leading it home safely. He was later known as one of the greatest commanders in history."
+  ],
+  "deep": {
+   "who": [
+    "Khalid (RA) was from Banu Makhzum of Quraysh. Before Islam he was one of Makkah's best cavalry leaders: at Uhud he commanded a wing of the Makkan army, and at al-Hudaybiyah he led two hundred horsemen sent to block the Muslims."
+   ],
+   "story": [
+    "Early in 7 AH he came to Madinah with 'Amr ibn al-'As (RA) and 'Uthman ibn Talhah (RA) and accepted Islam. At Mu'tah, after the three appointed commanders were martyred, the Muslims chose him; he rearranged the ranks to suggest fresh troops and withdrew in good order. At the conquest of Makkah he led the right wing, and from Tabuk he was sent to Dumat al-Jandal."
+   ],
+   "remembered": [
+    "He is remembered as Islam's great general. Commanders after the Prophet ﷺ relied on him in the campaigns in Iraq and Syria. When, on a mission in 8 AH, his men wrongly killed people who had not clearly been understood, the Prophet ﷺ declared himself innocent of it and sent 'Ali (RA) to pay compensation: skill never placed anyone above justice."
+   ],
+   "passing": [
+    "He died in his bed many years later, in Syria, in the caliphate of 'Umar (RA); reports usually place this in Hims. Reports differ on the year, usually 21 or 22 AH. After the Prophet ﷺ he fought in Iraq and Syria until 'Umar (RA) relieved him of overall command."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–386",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qu'dah 6 A.H.)",
+    "pages": "print pp. 339–348",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print pp. 422–435",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print pp. 399–400",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "salman-al-farsi",
+  "name": "Salman al-Farsi (RA)",
+  "arabic": "سلمان الفارسي",
+  "category": "companions",
+  "honorific": "ra",
+  "roleLine": "Companion from Persia who proposed the trench",
+  "dates": "Accepted Islam in Madinah, after the Hijrah",
+  "traits": [
+   "Wisdom",
+   "Perseverance",
+   "Seeking the truth"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "trench"
+  ],
+  "kids": [
+   "Salman (RA) came from Persia, far away. He travelled for years looking for the true religion and finally met the Prophet ﷺ in Madinah. When a huge army came to attack Madinah, Salman (RA) remembered how people in Persia dug trenches. He shared his idea, and the Muslims dug a trench that kept the city safe."
+  ],
+  "deep": {
+   "who": [
+    "Salman (RA) was a Persian. According to his own well-known account, preserved in the hadith collections rather than in this book, he left his home in search of true religion, served several Christian teachers, was later sold into slavery and brought to Madinah, where he met the Prophet ﷺ and accepted Islam. The companions helped him earn his freedom."
+   ],
+   "story": [
+    "When the coalition marched on Madinah in 5 AH, the Prophet ﷺ held a council on how to defend the city. Salman (RA) explained that in Persia, when besieged, they would dig a trench. The idea was new to the Arabs; the Prophet ﷺ adopted it at once, and the trench across the open north of Madinah held the attackers off for over a month."
+   ],
+   "remembered": [
+    "He is remembered as the companion whose search for truth crossed empires, and as the man behind the trench. His story shows that Islam welcomed people of every nation, and that good counsel was valued from anyone. His long journey shows how one person's sincere search for the truth can cross languages, religions and empires."
+   ],
+   "passing": [
+    "He lived on after the Prophet ﷺ and is reported to have died at al-Mada'in in Iraq; the year is given differently in the sources. He is reported to have served as governor of al-Mada'in in the time of 'Umar (RA), living very simply."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "khuzaah",
+  "name": "Banu Khuza'ah",
+  "arabic": "بنو خزاعة",
+  "category": "allies",
+  "honorific": "none",
+  "roleLine": "Tribe near Makkah allied to the Prophet ﷺ under the Treaty of al-Hudaybiyah",
+  "dates": "Allied from 6 AH (628 CE)",
+  "traits": [
+   "Loyalty to the treaty",
+   "Long ties with Banu Hashim"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "hudaybiyah",
+   "conquest-of-makkah"
+  ],
+  "kids": [
+   "Khuza'ah was a tribe living near Makkah. They had long been friends with the Prophet's family. In the Treaty of al-Hudaybiyah they chose to be allies of the Muslims. When another tribe, helped by some of Quraysh, attacked them, the treaty was broken. The Prophet ﷺ came to help his allies, and this led to the opening of Makkah."
+  ],
+  "deep": {
+   "who": [
+    "Khuza'ah was an Arab tribe settled around Makkah, with old ties of alliance with the clan of Banu Hashim. During the Hudaybiyah negotiations, Budayl ibn Warqa' al-Khuza'i came to the Prophet ﷺ, and the book describes Khuza'ah as people he trusted. The clan of Banu al-Mustaliq, Juwayriyah's (RA) people, was also part of Khuza'ah."
+   ],
+   "story": [
+    "The treaty allowed tribes to join either side; Khuza'ah joined the Muslims and Banu Bakr joined Quraysh. In Sha'ban 8 AH, Banu Bakr, with men and weapons from Quraysh, attacked Khuza'ah at al-Watir and pursued them into the sacred area. Khuza'ah sent 'Amr ibn Salim al-Khuza'i to Madinah to ask for help, and the Prophet ﷺ prepared the march on Makkah."
+   ],
+   "remembered": [
+    "Khuza'ah is remembered as the ally whose wrongful treatment set the conquest in motion, and as an example of the Prophet ﷺ standing by those who had trusted his word. Their appeal for help, carried to Madinah by 'Amr ibn Salim al-Khuza'i, is recorded in the book as the immediate cause of the march on Makkah."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qu'dah 6 A.H.)",
+    "pages": "print pp. 339–348",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "abdullah-ibn-ubayy",
+  "name": "'Abdullah ibn Ubayy ibn Salul",
+  "arabic": "عبد الله بن أبي بن سلول",
+  "category": "opponents",
+  "honorific": "none",
+  "roleLine": "Khazraj leader in Madinah who headed the hypocrites",
+  "dates": "Died after Tabuk, 9 AH (630–631 CE)",
+  "traits": [
+   "Resentment",
+   "Two-facedness"
+  ],
+  "relationships": [],
+  "eventIds": [
+   "building-madinah",
+   "uhud",
+   "trench",
+   "tabuk"
+  ],
+  "kids": [
+   "'Abdullah ibn Ubayy was an important man in Madinah. Before the Prophet ﷺ came, people planned to make him their leader. After the Prophet ﷺ arrived, he pretended to be a Muslim but often worked against the Muslims. Before Uhud he turned back with many men. The Prophet ﷺ was patient with him, and even prayed at his funeral."
+  ],
+  "deep": {
+   "who": [
+    "'Abdullah ibn Ubayy was a chief of al-Khazraj. After the war of Bu'ath between the Aws and Khazraj, he was close to being made leader over both tribes. The arrival of the Prophet ﷺ ended that plan. He outwardly accepted Islam, the book says after Badr, but remained hostile, and he led the group the Qur'an calls the hypocrites."
+   ],
+   "story": [
+    "He pleaded for Banu Qaynuqa', his old allies. Before Uhud he withdrew with about three hundred men, a third of the army. He spread the slander against 'A'ishah (RA). The Prophet ﷺ did not punish him; he told 'Umar (RA) that killing him would have stirred his people, whereas his own people had now turned against him."
+   ],
+   "remembered": [
+    "He is remembered as the leader of the hypocrites of Madinah. The Prophet's handling of him is remembered as an example of patience, judging people by what they show outwardly, and avoiding steps that would split the community. Commentators understand verses of Surah al-Munafiqun and Surah at-Tawbah to refer to his words and actions."
+   ],
+   "passing": [
+    "He died after the return from Tabuk in 9 AH. The Prophet ﷺ asked forgiveness for him and prayed at his funeral, though 'Umar (RA) objected; a verse was later revealed supporting 'Umar's view. According to reports, the Prophet ﷺ also gave his own shirt to be used in the shroud."
+   ]
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Status Quo in Madinah",
+    "pages": "print pp. 183–184",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Rebellion of 'Abdullah bin Ubai",
+    "pages": "print pp. 250–251",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani Al-Mustaliq (Muraisi') Ghazwah",
+    "pages": "print pp. 330–336",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Some Important Events that featured that Year",
+    "pages": "print p. 435",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ }
+]

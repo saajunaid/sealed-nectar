@@ -1,0 +1,76 @@
+{
+ "book": {
+  "title": "The Sealed Nectar",
+  "arabicTitle": "الرحيق المختوم (Ar-Raheeq al-Makhtum)",
+  "author": "Safi-ur-Rahman al-Mubarakpuri",
+  "note": "Our factual guide for the Seerah. All text in this app is written in our own words; no passages from the book are reproduced. Please read the book itself."
+ },
+ "data": [
+  {
+   "name": "OpenStreetMap contributors",
+   "licence": "ODbL 1.0",
+   "url": "https://www.openstreetmap.org/copyright",
+   "note": "Map data, via a Protomaps basemap extract hosted with this app."
+  },
+  {
+   "name": "Protomaps basemap",
+   "licence": "BSD-3-Clause (styles) / ODbL (data)",
+   "url": "https://protomaps.com",
+   "note": "Map styles, glyphs and sprites (basemaps-assets), self-hosted."
+  },
+  {
+   "name": "Wikimedia Commons photographers",
+   "licence": "Per photo (see each credit)",
+   "url": "https://commons.wikimedia.org",
+   "note": "Every photo shows its author and licence; the full list is on this page."
+  },
+  {
+   "name": "Quran.com",
+   "licence": "Links only",
+   "url": "https://quran.com",
+   "note": "Qur'an references link to quran.com."
+  }
+ ],
+ "software": [
+  {
+   "name": "React",
+   "licence": "MIT",
+   "url": "https://react.dev"
+  },
+  {
+   "name": "MapLibre GL JS",
+   "licence": "BSD-3-Clause",
+   "url": "https://maplibre.org"
+  },
+  {
+   "name": "PMTiles",
+   "licence": "BSD-3-Clause",
+   "url": "https://github.com/protomaps/PMTiles"
+  },
+  {
+   "name": "TanStack Router",
+   "licence": "MIT",
+   "url": "https://tanstack.com/router"
+  },
+  {
+   "name": "Tailwind CSS",
+   "licence": "MIT",
+   "url": "https://tailwindcss.com"
+  },
+  {
+   "name": "Workbox",
+   "licence": "MIT",
+   "url": "https://developer.chrome.com/docs/workbox"
+  },
+  {
+   "name": "Lucide icons",
+   "licence": "ISC",
+   "url": "https://lucide.dev"
+  },
+  {
+   "name": "Fontsource: Inter, Plus Jakarta Sans, JetBrains Mono, Amiri",
+   "licence": "SIL OFL 1.1",
+   "url": "https://fontsource.org"
+  }
+ ]
+}

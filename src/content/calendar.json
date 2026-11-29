@@ -1,0 +1,278 @@
+{
+ "panels": [
+  {
+   "id": "lunar-months-and-nasi",
+   "title": "Pre-Islamic months and an-Nasi'",
+   "kids": [
+    "Long before Islam, the Arabs counted time by the moon. Each new crescent began a new month, and twelve months made a year.",
+    "Four months were sacred. In them, fighting was not allowed, so people could travel safely to the Ka'bah and to markets.",
+    "But some leaders played tricks with the calendar. When they wanted to fight in a sacred month, they announced that the sacred month would come later. This was called an-Nasi', which means 'postponing'. Allah told the Muslims in the Qur'an that this was wrong, and it was stopped."
+   ],
+   "deep": [
+    "The Arabs of the Hijaz used twelve lunar months, each starting with the sighting of the new crescent. A lunar year is about 354 days, roughly eleven days shorter than a solar year, so the months slowly move through the seasons.",
+    "Four months were treated as sacred: Muharram, Rajab, Dhu al-Qa'dah and Dhu al-Hijjah. During them tribes were expected to stop raiding, which made the pilgrimage and the great markets possible.",
+    "An-Nasi' was the practice of shifting a sacred month. A man from the tribe of Kinanah, who held this role, would announce at the pilgrimage season that a sacred month was being moved, so that fighting could continue in it and the prohibition was placed on a later month. Historians still discuss whether the practice also involved adding an extra month to keep the year in step with the seasons; the Qur'an's wording speaks of postponing, and reports differ on the details.",
+    "The Qur'an (9:36–37) states that the number of months with Allah is twelve, four of them sacred, and calls the postponing an increase in disbelief. At the Farewell Hajj in 10 AH the Prophet ﷺ announced that time had returned to its original form, and from then on the months were counted purely by the moon with no postponing."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "quran",
+     "label": "Qur'an 9:36–37",
+     "surah": 9,
+     "ayah": "36-37",
+     "url": "https://quran.com/9/36-37",
+     "refChecked": false
+    },
+    {
+     "kind": "book",
+     "label": "The Sealed Nectar",
+     "chapter": "Religions of the Arabs",
+     "pages": "print pp. 34–42",
+     "refChecked": false
+    }
+   ]
+  },
+  {
+   "id": "dating-by-events",
+   "title": "Naming years by events: the Year of the Elephant",
+   "kids": [
+    "The Arabs of Makkah did not number their years. Instead they gave a year the name of something big that happened in it.",
+    "The most famous is the Year of the Elephant, when an army with an elephant came to destroy the Ka'bah and was stopped by Allah. The Prophet ﷺ was born in that same year, so Muslims often say he was born in the Year of the Elephant."
+   ],
+   "deep": [
+    "Without a common numbered era, people in Makkah dated things relative to memorable events: a war, a famine, the rebuilding of the Ka'bah, or the death of a leader. Events were remembered as happening so many years after such a landmark.",
+    "The attack of Abraha's army on Makkah became the best-known landmark. According to The Sealed Nectar, the attack came in Muharram, some 50–55 days ahead of the Prophet's birth ﷺ — around late February or early March 571 CE.",
+    "The book gives his birth ﷺ as Monday 9 Rabi' al-Awwal of the Year of the Elephant, which it equates with 20 or 22 April 571 CE following the calculations of Muhammad Sulaiman al-Mansurpuri and Mahmud Pasha. The 12th of Rabi' al-Awwal is the date most widely commemorated. Converting such early dates is approximate, because the months were set by sighting the moon and, before the Farewell Hajj, could be shifted by an-Nasi'."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "book",
+     "label": "The Sealed Nectar",
+     "chapter": "His Birth",
+     "pages": "print pp. 53–56",
+     "refChecked": false
+    }
+   ]
+  },
+  {
+   "id": "neighbours-calendars",
+   "title": "How Arabia's neighbours counted years",
+   "kids": [
+    "People around Arabia had their own ways of counting years. The Romans of Byzantium counted in 15-year cycles and by the years of their emperor. In Syria many people used an era that started with a Greek king. In Yemen, inscriptions used a local era of their own.",
+    "The 'AD' system that many countries use today had been invented, but almost nobody used it yet. It became common in Europe only a few hundred years later."
+   ],
+   "deep": [
+    "The Byzantine (Eastern Roman) Empire dated official documents by the indiction, a repeating 15-year tax cycle, together with the emperor's regnal year; a law of Justinian in 537 made the regnal year compulsory in documents. Chroniclers also counted years from the creation of the world (Anno Mundi), with several competing starting points.",
+    "In Syria and much of the Levant, Christians and others widely used the Seleucid era (the 'years of the Greeks'), which counts from 312/311 BCE, the founding of the Seleucid kingdom.",
+    "In South Arabia, including Himyar and the Najran region, inscriptions were dated in a local Himyarite era. Abraha's own inscription at the Marib dam is dated this way. In Persia, years were counted by the reign of the Sasanian king, and the Aksumite kingdom of Abyssinia dated by royal reigns.",
+    "The Anno Domini system was proposed by the monk Dionysius Exiguus in 525 CE for calculating Easter, but it was not in general use in the 6th or 7th century. It spread in Western Europe after the English scholar Bede used it in the 8th century. So it is anachronistic to say that Abyssinia, Byzantium or Najran used 'AD' dates in the Prophet's time; modern books simply convert their dates into CE for us."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "Wikipedia: Indiction",
+     "url": "https://en.wikipedia.org/wiki/Indiction",
+     "refChecked": false
+    },
+    {
+     "kind": "web",
+     "label": "Wikipedia: Seleucid era",
+     "url": "https://en.wikipedia.org/wiki/Seleucid_era",
+     "refChecked": false
+    },
+    {
+     "kind": "web",
+     "label": "Wikipedia: Anno Domini",
+     "url": "https://en.wikipedia.org/wiki/Anno_Domini",
+     "refChecked": false
+    },
+    {
+     "kind": "web",
+     "label": "Wikipedia: Byzantine calendar",
+     "url": "https://en.wikipedia.org/wiki/Byzantine_calendar",
+     "refChecked": false
+    }
+   ]
+  },
+  {
+   "id": "umar-and-the-hijri-era",
+   "title": "'Umar (RA) and the Hijri era",
+   "kids": [
+    "As the Muslim state grew, letters went back and forth between cities. Some letters had a month but no year, which was confusing!",
+    "So 'Umar ibn al-Khattab (RA) gathered the companions to choose a starting point. They chose the year of the Hijrah, when the Prophet ﷺ moved from Makkah to Madinah. The year begins with the month of Muharram. That is why Muslim years are written 'AH', after the Hijrah."
+   ],
+   "deep": [
+    "Historical reports place the decision in about 17 AH (638 CE), during the caliphate of 'Umar (RA). A commonly cited trigger is a complaint from Abu Musa al-Ash'ari (RA), a governor, that official letters arrived dated only by month, so it was unclear which year was meant.",
+    "Several starting points were discussed, including the Prophet's birth ﷺ, the beginning of revelation and his passing. The Hijrah was chosen because it marked the founding of the Muslim community in Madinah and the separation between the two periods of the mission. Muharram was kept as the first month because it is when the pilgrims returned from Hajj, even though the Hijrah journey itself took place in Rabi' al-Awwal.",
+    "So year 1 AH began on 1 Muharram, which by the tabular calendar fell on 16 July 622 CE (Julian), about two months before the Prophet ﷺ arrived at Quba. Dates before that point are counted backwards in lunar years as 'BH' (before the Hijrah)."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "Wikipedia: Islamic calendar — history",
+     "url": "https://en.wikipedia.org/wiki/Islamic_calendar",
+     "refChecked": false
+    },
+    {
+     "kind": "book",
+     "label": "The Sealed Nectar",
+     "chapter": "Migration of the Prophet ﷺ",
+     "pages": "print pp. 168–175",
+     "refChecked": false
+    }
+   ]
+  },
+  {
+   "id": "converting-dates",
+   "title": "Why converting dates is tricky",
+   "kids": [
+    "A lunar year is about 11 days shorter than a solar year. So the gap between Hijri years and CE years keeps changing. In 622 CE it was 1 AH. In 2024 CE it was 1445–1446 AH, not 1403!",
+    "Use the slider below to see which Hijri years overlap each CE year."
+   ],
+   "deep": [
+    "A simple subtraction (CE minus 621) only works near 622. Because 33 lunar years are roughly 32 solar years, the difference grows by about one year every 33 years.",
+    "This app converts using the standard tabular Islamic calendar (30-year cycle of 11 leap years) and, for dates before 1582, the Julian calendar that historians use for this period. Real early dates depended on sighting the crescent, so a converted date can be a day or two out; every converted date here is approximate.",
+    "Most CE years overlap two Hijri years, so we show a range."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "Wikipedia: Tabular Islamic calendar",
+     "url": "https://en.wikipedia.org/wiki/Tabular_Islamic_calendar",
+     "refChecked": false
+    }
+   ]
+  }
+ ],
+ "months": [
+  {
+   "n": 1,
+   "name": "Muharram",
+   "arabic": "مُحَرَّم",
+   "meaning": "Often explained as 'forbidden' — a sacred month",
+   "sacred": true
+  },
+  {
+   "n": 2,
+   "name": "Safar",
+   "arabic": "صَفَر",
+   "meaning": "Often linked to 'empty' — homes emptied as people travelled",
+   "sacred": false
+  },
+  {
+   "n": 3,
+   "name": "Rabi' al-Awwal",
+   "arabic": "رَبِيع الأَوَّل",
+   "meaning": "'The first spring'",
+   "sacred": false
+  },
+  {
+   "n": 4,
+   "name": "Rabi' al-Akhir",
+   "arabic": "رَبِيع الآخِر",
+   "meaning": "'The second spring'",
+   "sacred": false
+  },
+  {
+   "n": 5,
+   "name": "Jumada al-Ula",
+   "arabic": "جُمَادَى الأُولَى",
+   "meaning": "Often linked to dry or frozen land",
+   "sacred": false
+  },
+  {
+   "n": 6,
+   "name": "Jumada al-Akhirah",
+   "arabic": "جُمَادَى الآخِرَة",
+   "meaning": "The second of the Jumada months",
+   "sacred": false
+  },
+  {
+   "n": 7,
+   "name": "Rajab",
+   "arabic": "رَجَب",
+   "meaning": "Often explained as 'to respect' — a sacred month",
+   "sacred": true
+  },
+  {
+   "n": 8,
+   "name": "Sha'ban",
+   "arabic": "شَعْبَان",
+   "meaning": "Often linked to tribes 'spreading out'",
+   "sacred": false
+  },
+  {
+   "n": 9,
+   "name": "Ramadan",
+   "arabic": "رَمَضَان",
+   "meaning": "Often linked to scorching heat — the month of fasting",
+   "sacred": false
+  },
+  {
+   "n": 10,
+   "name": "Shawwal",
+   "arabic": "شَوَّال",
+   "meaning": "Often linked to camels raising their tails",
+   "sacred": false
+  },
+  {
+   "n": 11,
+   "name": "Dhu al-Qa'dah",
+   "arabic": "ذُو القَعْدَة",
+   "meaning": "'The month of sitting' — no fighting; a sacred month",
+   "sacred": true
+  },
+  {
+   "n": 12,
+   "name": "Dhu al-Hijjah",
+   "arabic": "ذُو الحِجَّة",
+   "meaning": "'The month of pilgrimage' — a sacred month",
+   "sacred": true
+  }
+ ],
+ "comparison": [
+  {
+   "system": "Hijri (AH)",
+   "usedBy": "Muslims, from about 17 AH / 638 CE",
+   "basis": "Purely lunar; 12 months of 29–30 days; counted from the year of the Hijrah",
+   "note": "Year 1 began 1 Muharram ≈ 16 July 622 CE (Julian)"
+  },
+  {
+   "system": "Pre-Islamic Arab reckoning",
+   "usedBy": "Makkah and the Hijaz",
+   "basis": "Lunar months; years named after events (e.g. the Year of the Elephant)",
+   "note": "Sacred months could be shifted by an-Nasi' until the Farewell Hajj"
+  },
+  {
+   "system": "Indiction + regnal year",
+   "usedBy": "Byzantine (Eastern Roman) Empire",
+   "basis": "15-year tax cycle plus the emperor's year of reign; chroniclers also used Anno Mundi",
+   "note": "Regnal dating made compulsory by Justinian in 537 CE"
+  },
+  {
+   "system": "Seleucid era",
+   "usedBy": "Syria and the Levant",
+   "basis": "Solar years counted from 312/311 BCE",
+   "note": "Also called the 'years of the Greeks'"
+  },
+  {
+   "system": "Himyarite era",
+   "usedBy": "Yemen and South Arabia (incl. Najran)",
+   "basis": "Solar years from a local epoch",
+   "note": "Used in South Arabian inscriptions, including Abraha's at Marib"
+  },
+  {
+   "system": "Regnal years",
+   "usedBy": "Sasanian Persia; Aksum (Abyssinia)",
+   "basis": "Years of the reigning king",
+   "note": "No continuous era in daily use"
+  },
+  {
+   "system": "Anno Domini (AD/CE)",
+   "usedBy": "Not in common use in the 6th–7th century",
+   "basis": "Proposed by Dionysius Exiguus in 525 CE",
+   "note": "Spread in Western Europe from the 8th century"
+  }
+ ],
+ "reviewStatus": "draft"
+}

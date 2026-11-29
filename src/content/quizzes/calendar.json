@@ -1,0 +1,169 @@
+[
+ {
+  "id": "q-calendar-1",
+  "set": "calendar",
+  "level": "kids",
+  "q": "How many months are there in the Islamic year?",
+  "options": [
+   "10",
+   "12",
+   "13",
+   "15"
+  ],
+  "answer": 1,
+  "explanation": "There are twelve lunar months, four of which are sacred (Qur'an 9:36).",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:36",
+    "surah": 9,
+    "ayah": "36",
+    "url": "https://quran.com/9/36",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-calendar-2",
+  "set": "calendar",
+  "level": "kids",
+  "q": "Which of these is one of the four sacred months?",
+  "options": [
+   "Ramadan",
+   "Safar",
+   "Rajab",
+   "Shawwal"
+  ],
+  "answer": 2,
+  "explanation": "The sacred months are Muharram, Rajab, Dhu al-Qa'dah and Dhu al-Hijjah. Ramadan is the month of fasting but is not one of the four.",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:36",
+    "surah": 9,
+    "ayah": "36",
+    "url": "https://quran.com/9/36",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-calendar-3",
+  "set": "calendar",
+  "level": "kids",
+  "q": "What do Muslim years like '1446 AH' count from?",
+  "options": [
+   "The Prophet's birth ﷺ",
+   "The first revelation",
+   "The Hijrah to Madinah",
+   "The conquest of Makkah"
+  ],
+  "answer": 2,
+  "explanation": "AH means 'after the Hijrah'. 'Umar (RA) and the companions chose the year of the Hijrah as year one.",
+  "sourceRefs": [
+   {
+    "kind": "web",
+    "label": "Wikipedia: Islamic calendar",
+    "url": "https://en.wikipedia.org/wiki/Islamic_calendar",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-calendar-4",
+  "set": "calendar",
+  "level": "deep",
+  "q": "What was an-Nasi'?",
+  "options": [
+   "A market held during Hajj",
+   "Postponing a sacred month so fighting could continue",
+   "The first month of the year",
+   "A tax paid at the Ka'bah"
+  ],
+  "answer": 1,
+  "explanation": "An-Nasi' shifted the sacred months; the Qur'an (9:37) condemned it and it ended at the Farewell Hajj.",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:37",
+    "surah": 9,
+    "ayah": "37",
+    "url": "https://quran.com/9/37",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-calendar-5",
+  "set": "calendar",
+  "level": "deep",
+  "q": "In roughly which year did 'Umar (RA) adopt the Hijri era?",
+  "options": [
+   "1 AH",
+   "10 AH",
+   "17 AH",
+   "30 AH"
+  ],
+  "answer": 2,
+  "explanation": "Reports place the decision in about 17 AH (638 CE).",
+  "sourceRefs": [
+   {
+    "kind": "web",
+    "label": "Wikipedia: Islamic calendar",
+    "url": "https://en.wikipedia.org/wiki/Islamic_calendar",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-calendar-6",
+  "set": "calendar",
+  "level": "deep",
+  "q": "How did the Byzantine Empire date its official documents in the Prophet's time?",
+  "options": [
+   "By AD years",
+   "By the indiction cycle and the emperor's regnal year",
+   "By the Hijri calendar",
+   "By the Seleucid era only"
+  ],
+  "answer": 1,
+  "explanation": "Byzantine documents used the 15-year indiction plus the emperor's year of reign; AD dating was not yet in common use.",
+  "sourceRefs": [
+   {
+    "kind": "web",
+    "label": "Wikipedia: Indiction",
+    "url": "https://en.wikipedia.org/wiki/Indiction",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-calendar-7",
+  "set": "calendar",
+  "level": "deep",
+  "q": "Why is 'CE minus 621' a poor way to convert to Hijri years?",
+  "options": [
+   "Because lunar years are about 11 days shorter, so the gap grows over time",
+   "Because the Hijri calendar starts in January",
+   "Because there was a year zero",
+   "Because Hijri years are longer"
+  ],
+  "answer": 0,
+  "explanation": "Lunar years are shorter, so the difference grows by about a year every 33 years: 2024 CE is 1445–1446 AH, not 1403.",
+  "sourceRefs": [
+   {
+    "kind": "web",
+    "label": "Wikipedia: Tabular Islamic calendar",
+    "url": "https://en.wikipedia.org/wiki/Tabular_Islamic_calendar",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ }
+]

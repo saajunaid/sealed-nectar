@@ -1,0 +1,74 @@
+[
+ {
+  "id": "q-overview-1",
+  "set": "overview",
+  "level": "kids",
+  "q": "How many years did the Prophet's mission ﷺ last in total?",
+  "options": [
+   "10 years",
+   "13 years",
+   "23 years",
+   "40 years"
+  ],
+  "answer": 2,
+  "explanation": "About 13 years in Makkah and 10 in Madinah — 23 years in all.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Phases and stages of the call",
+    "pages": "print p. 76",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-overview-2",
+  "set": "overview",
+  "level": "kids",
+  "q": "How old was the Prophet ﷺ when the first revelation came?",
+  "options": [
+   "25",
+   "35",
+   "40",
+   "53"
+  ],
+  "answer": 2,
+  "explanation": "He was forty when Jibril (AS) came to him in the Cave of Hira.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In the Cave of Hira'",
+    "pages": "print pp. 67–69",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-overview-3",
+  "set": "overview",
+  "level": "deep",
+  "q": "Roughly how old was the Prophet ﷺ when he passed away, counting in lunar years?",
+  "options": [
+   "53",
+   "60",
+   "63",
+   "70"
+  ],
+  "answer": 2,
+  "explanation": "He passed away in Rabi' al-Awwal 11 AH at the age of sixty-three (lunar years).",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet breathes his Last",
+    "pages": "print p. 479",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ }
+]
