@@ -1,7 +1,9 @@
 [
  {
   "photoIds": [
-   "masjid-al-haram-1"
+   "masjid-al-haram-1",
+   "masjid-al-haram-2",
+   "masjid-al-haram-3"
   ],
   "reviewStatus": "draft",
   "id": "masjid-al-haram",
@@ -133,7 +135,8 @@
  },
  {
   "photoIds": [
-   "zamzam-1"
+   "zamzam-1",
+   "zamzam-2"
   ],
   "reviewStatus": "draft",
   "id": "zamzam",
@@ -249,7 +252,9 @@
  },
  {
   "photoIds": [
-   "safa-and-marwah-1"
+   "safa-and-marwah-1",
+   "safa-and-marwah-2",
+   "safa-and-marwah-3"
   ],
   "reviewStatus": "draft",
   "id": "safa-and-marwah",
@@ -367,7 +372,9 @@
  {
   "photoIds": [
    "jabal-an-nour-1",
-   "jabal-an-nour-2"
+   "jabal-an-nour-2",
+   "jabal-an-nour-3",
+   "jabal-an-nour-4"
   ],
   "reviewStatus": "draft",
   "id": "jabal-an-nour",
@@ -685,7 +692,9 @@
   ]
  },
  {
-  "photoIds": [],
+  "photoIds": [
+   "masjid-al-bayah-1"
+  ],
   "reviewStatus": "draft",
   "id": "masjid-al-bayah",
   "kind": "mosque",
@@ -765,7 +774,8 @@
  },
  {
   "photoIds": [
-   "jannat-al-mualla-1"
+   "jannat-al-mualla-1",
+   "jannat-al-mualla-2"
   ],
   "reviewStatus": "draft",
   "id": "jannat-al-mualla",
@@ -850,7 +860,10 @@
   ]
  },
  {
-  "photoIds": [],
+  "photoIds": [
+   "taif-1",
+   "taif-2"
+  ],
   "reviewStatus": "draft",
   "id": "taif",
   "kind": "site",
@@ -1061,7 +1074,9 @@
   ]
  },
  {
-  "photoIds": [],
+  "photoIds": [
+   "masjid-al-jumuah-1"
+  ],
   "reviewStatus": "draft",
   "id": "masjid-al-jumuah",
   "kind": "mosque",
@@ -1142,7 +1157,9 @@
  {
   "photoIds": [
    "masjid-an-nabawi-1",
-   "masjid-an-nabawi-2"
+   "masjid-an-nabawi-2",
+   "masjid-an-nabawi-3",
+   "masjid-an-nabawi-4"
   ],
   "reviewStatus": "draft",
   "id": "masjid-an-nabawi",

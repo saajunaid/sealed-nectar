@@ -45,7 +45,7 @@ const LICENCES: [RegExp, (m: RegExpMatchArray) => { licence: string; licenceUrl?
   [/cc-by-sa-(\d\.\d)/i, (m) => ({ licence: `CC BY-SA ${m[1]}`, licenceUrl: `https://creativecommons.org/licenses/by-sa/${m[1]}/` })],
   [/cc-by-(\d\.\d)/i, (m) => ({ licence: `CC BY ${m[1]}`, licenceUrl: `https://creativecommons.org/licenses/by/${m[1]}/` })],
   [/cc-zero|cc0/i, () => ({ licence: 'CC0 1.0', licenceUrl: 'https://creativecommons.org/publicdomain/zero/1.0/' })],
-  [/\{\{\s*PD-self/i, () => ({ licence: 'Public domain' })],
+  [/\{\{\s*PD-(self|user)/i, () => ({ licence: 'Public domain' })],
   [/\{\{\s*GFDL/i, () => ({ licence: 'GFDL 1.2', licenceUrl: 'https://www.gnu.org/licenses/old-licenses/fdl-1.2.html' })],
 ]
 export function parseLicence(wt: string) {

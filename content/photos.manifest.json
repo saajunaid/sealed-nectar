@@ -5,6 +5,18 @@
    "alt": "Aerial view of Masjid al-Haram in Makkah with the Ka'bah in the central courtyard and the mountains beyond",
    "verified": true,
    "note": "Viewed by Claude 2026-11-29: aerial view of the Haram with the Ka'bah at the centre; crowds only distant."
+  },
+  {
+   "file": "File:Masjidul-HaramAerialView_(cropped).jpg",
+   "alt": "Masjid al-Haram at night seen from above, with the lit courtyard around the Ka'bah",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: night aerial of the Haram; the Ka'bah and mataf visible; crowds only as distant specks."
+  },
+  {
+   "file": "File:Mecca,_Saudi_Arabic_from_Abraj_Al-Bait.jpg",
+   "alt": "Masjid al-Haram and the city of Makkah seen from the clock tower, with construction cranes in front",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: view from Abraj al-Bait over the Haram (Ka'bah visible) and the city; no people as subject."
   }
  ],
  "zamzam": [
@@ -13,6 +25,12 @@
    "alt": "The historic mouthpiece of the Zamzam well with its old pulley and brass bucket, on display in a museum",
    "verified": true,
    "note": "Viewed by Claude 2026-11-29: decorated round wellhead with an iron cover in a museum hall; the Commons description identifies it as the historic Zamzam well mouthpiece, pulley and bucket."
+  },
+  {
+   "file": "File:Zamzamwell2.JPG",
+   "alt": "Decorated archway in Masjid al-Haram with an Arabic sign about Zamzam water, at the entrance to a drinking area",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: arched entrance with Arabic signage about Zamzam water and a women's entrance sign; no people. (Corrected 2026-11-29: an earlier mapping pointed at a rejected file showing a person; the output sheet check caught it.)"
   }
  ],
  "safa-and-marwah": [
@@ -21,6 +39,18 @@
    "alt": "The exposed rock of Mount Safa inside the gallery of Masjid al-Haram, with the walkway beside it",
    "verified": true,
    "note": "Viewed by Claude 2026-11-29: the bare rock of Safa under the mas'a arches; pilgrims small and in the background."
+  },
+  {
+   "file": "File:Bukit_Shafa.jpg",
+   "alt": "The rock of Safa behind a glass barrier inside the gallery of Masjid al-Haram",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: Safa rock in its enclosure; two or three people far off."
+  },
+  {
+   "file": "File:Mas'aa2.jpg",
+   "alt": "The long marble gallery of the Mas'a, where pilgrims walk between Safa and Marwah",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: empty-looking mas'a gallery; people small and distant."
   }
  ],
  "jabal-an-nour": [
@@ -35,6 +65,18 @@
    "alt": "The pointed peak of Jabal an-Nour rising behind a white mosque with two minarets",
    "verified": true,
    "note": "Viewed by Claude 2026-11-29: same peak profile as photo 1; mosque in the foreground."
+  },
+  {
+   "file": "File:Jabal_Nur.JPG",
+   "alt": "Jabal an-Nour rising above houses in Makkah",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: flat-topped rocky peak above houses; matches the other Jabal an-Nour photos."
+  },
+  {
+   "file": "File:Jabal_al-Nur,_Mecca,_Saudi_Arabia_(2).jpg",
+   "alt": "The pointed rocky summit of Jabal an-Nour against a pale sky",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: close view of the summit; no people."
   }
  ],
  "jannat-al-mualla": [
@@ -43,6 +85,12 @@
    "alt": "The plain graves of Jannat al-Mu'alla cemetery in Makkah, marked by small stones under a shade roof",
    "verified": true,
    "note": "Viewed by Claude 2026-11-29: cemetery with simple stone markers and pigeons; no people."
+  },
+  {
+   "file": "File:Mecca-51.jpg",
+   "alt": "Terraces of Jannat al-Mu'alla cemetery in Makkah with simple stone grave markers below a rocky hillside",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: terraced cemetery, small stone markers, no people. (Rejected another candidate whose embedded caption names al-Baqi' in Madinah.)"
   }
  ],
  "masjid-quba": [
@@ -86,6 +134,18 @@
    "author": "Muhammad Mahdi Karim / www.micro2macro.net",
    "licence": "Free Art License 1.3",
    "licenceUrl": "https://artlibre.org/licence/lal/en/"
+  },
+  {
+   "file": "File:Al-Masjid_an_Nabawi.jpg",
+   "alt": "The Prophet's Mosque in Madinah seen from a distance across palm trees, with its minarets and the Green Dome",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: distant view over palms; minarets and Green Dome visible; no people."
+  },
+  {
+   "file": "File:Masjid_Nabawi_(Umroh_Ramadhan_2023)-1.jpg",
+   "alt": "The outer walls, arches and minarets of the Prophet's Mosque with its marble courtyard",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: courtyard, arcade and minarets; visitors small and not the subject."
   }
  ],
  "masjid-al-qiblatayn": [
@@ -146,6 +206,48 @@
    "alt": "Masjid al-Jinn in Makkah: a small mosque with a square minaret among tall hotel buildings",
    "verified": true,
    "note": "Viewed by Claude 2026-11-29: small mosque among hotels; identity per Commons title and the Wikipedia article."
+  }
+ ],
+ "masjid-al-bayah": [
+  {
+   "file": "File:Bay'ah_Mosque1.jpg",
+   "alt": "The old arches of Masjid al-Bay'ah in Mina, painted pale yellow",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: arched prayer hall of an old crenellated mosque; consistent with photos 2 and 3."
+  },
+  {
+   "file": "File:مسجد_البيعة_-_مكة_المكرمة.png",
+   "alt": "Masjid al-Bay'ah in Mina: a small yellow stone mosque with crenellated walls behind a fence, with rocky hills behind",
+   "verified": false,
+   "note": "Viewed by Claude 2026-11-29: exterior with fence and the Mina hills; identity per the Arabic Wikipedia article. NOT USED: licence rests on a 'licence proof' Google Drive link from the Sabq newspaper, not a Commons VRT permission (spec 3.4 needs a clear licence)."
+  },
+  {
+   "file": "File:داخل_مسجد_البيعة_-_مكة_المكرمة.png",
+   "alt": "Inside Masjid al-Bay'ah: an open-air courtyard facing arched niches, with prayer mats on the ground",
+   "verified": false,
+   "note": "Viewed by Claude 2026-11-29: open courtyard and arched niches; no people. NOT USED: licence rests on a 'licence proof' Google Drive link from the Sabq newspaper, not a Commons VRT permission (spec 3.4 needs a clear licence)."
+  }
+ ],
+ "taif": [
+  {
+   "file": "File:مسجـد_عداس.jpg",
+   "alt": "Masjid 'Addas in Ta'if: a small white mosque with crenellated walls and a short minaret (older photo)",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: small old mosque; identity per file title and the Arabic Wikipedia article; the link of this spot to 'Addas is by tradition."
+  },
+  {
+   "file": "File:مسجد_الصحابي_عداس.jpg",
+   "alt": "The front of Masjid 'Addas in Ta'if, a small white building with arched windows",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: same mosque in a more recent photo; identity per file title."
+  }
+ ],
+ "masjid-al-jumuah": [
+  {
+   "file": "File:Masjid_Jum'ah.jpg",
+   "alt": "Masjid al-Jumu'ah in Madinah: a white mosque with a large dome and one tall minaret",
+   "verified": true,
+   "note": "Viewed by Claude 2026-11-29: white domed mosque with a single minaret, matching the 1991 rebuild."
   }
  ]
 }
