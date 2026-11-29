@@ -4,6 +4,8 @@ import * as maplibregl from 'maplibre-gl'
 import type { Map as MLMap, StyleSpecification } from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import { Protocol } from 'pmtiles'
+// MapLibre 6 loads its worker relative to its own module URL, which bundling breaks: let Vite bundle the worker.
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url'
 import { layers, namedFlavor } from '@protomaps/basemaps'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { eventById, photosForPlace, placeById, places } from '../../content'
@@ -13,13 +15,15 @@ import { BATTLES } from './battles'
 import { WhereGame } from './WhereGame'
 
 const BASE = import.meta.env.BASE_URL
-const abs = (p: string) => new URL(`${BASE}${p}`, window.location.href).href
+// String concatenation on purpose: new URL() would percent-encode the {fontstack}/{range} placeholders.
+const abs = (p: string) => `${window.location.origin}${BASE}${p}`
 export const PMTILES_URL = abs('map/hijaz.pmtiles')
 export const PMTILES_CACHE = 'map-pmtiles'
 
 let protocolAdded = false
 function ensureProtocol() {
   if (protocolAdded) return
+  maplibregl.setWorkerUrl(workerUrl)
   maplibregl.addProtocol('pmtiles', new Protocol().tile)
   protocolAdded = true
 }
@@ -127,7 +131,8 @@ export function MapPage() {
         <button type="button" className="pill" aria-pressed={mode === 'game'} onClick={() => setMode('game')}><Gamepad2 size={16} aria-hidden /> Where in Arabia?</button>
       </div>
       <div className="relative card overflow-hidden" style={{ height: 'min(70dvh, 640px)' }}>
-        <div ref={box} className="absolute inset-0" role="region" aria-label="Map of the Hijaz" />
+        {/* inline position: maplibre-gl.css sets .maplibregl-map { position: relative }, which would beat a Tailwind class */}
+        <div ref={box} style={{ position: 'absolute', inset: 0 }} role="region" aria-label="Map of the Hijaz" />
         {!ready && <div className="absolute inset-0 grid place-items-center text-ink-soft">Loading map…</div>}
       </div>
       {mode === 'explore' && (

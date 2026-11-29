@@ -103,7 +103,7 @@ function Header({ title, onMenu, onSearch }: { title: string; onMenu: () => void
     <header className="app-header">
       <div className="flex items-center gap-2 px-3 sm:px-6 min-h-[64px]">
         <button type="button" className="btn btn-icon sm:hidden" onClick={onMenu} aria-label="Open menu"><Menu aria-hidden /></button>
-        <h2 className="m-0 font-headline font-bold text-base sm:text-lg truncate flex-1">{title}</h2>
+        <p className="m-0 font-headline font-bold text-base sm:text-lg truncate flex-1" aria-hidden="true">{title}</p>
         <button type="button" className="btn btn-icon" onClick={onSearch} aria-label="Search people, events and places"><Search size={20} aria-hidden /></button>
         <Link to="/saved" className="btn hidden sm:inline-flex" aria-label={`Saved items: ${saved.length}`}>Saved <span className="tag">{saved.length}</span></Link>
         <div role="group" aria-label="Reading level" className="flex rounded-lg border border-line overflow-hidden">

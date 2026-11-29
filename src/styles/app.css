@@ -130,6 +130,7 @@
   --radius-arch: var(--rounded-arch);
 }
 
+@layer base {
 *, *::before, *::after { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; overflow-x: clip; }
 body {
@@ -147,6 +148,9 @@ button { font: inherit; color: inherit; }
 .skip-link { position: absolute; left: -9999px; top: 8px; z-index: 100; background: var(--primary); color: var(--on-primary); padding: 8px 16px; border-radius: var(--rounded); }
 .skip-link:focus { left: 8px; }
 
+}
+
+@layer components {
 /* Typography helpers */
 .h-display { font-family: var(--font-headline); font-size: var(--display-size); font-weight: 800; letter-spacing: -0.025em; line-height: 1.1; margin: 0; }
 .h-section { font-family: var(--font-headline); font-size: var(--headline-size); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; margin: 0; }
@@ -196,6 +200,8 @@ button { font: inherit; color: inherit; }
 .quiz-option:hover:not(:disabled) { border-color: var(--primary); }
 .quiz-option.is-correct { border-color: var(--positive); background: var(--tertiary-container); color: var(--on-tertiary-container); }
 .quiz-option.is-wrong { border-color: var(--error); background: color-mix(in srgb, var(--error) 12%, var(--surface-elevated)); }
+
+}
 
 /* Shell */
 .app-shell { display: grid; grid-template-columns: var(--sidebar-width) minmax(0, 1fr); min-height: 100dvh; transition: grid-template-columns 240ms var(--ease-out); }

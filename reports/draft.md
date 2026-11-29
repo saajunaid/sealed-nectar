@@ -1,0 +1,158 @@
+# Draft report (spec §2.3)
+
+Nothing goes public as "reviewed" without a knowledgeable human check. **107 of 107** core items are `draft` (+ quiz questions: 279 draft).
+
+## Hadith references not yet checked on sunnah.com (44)
+- ibrahim-ibn-muhammad: Sahih al-Bukhari 1303 — Sahih al-Bukhari 1303
+- ibrahim-ibn-muhammad: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043
+- taif: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231 ('A'ishah (RA): the angel of the mountains)
+- taif: Sahih Muslim 1795 — Sahih Muslim 1795 ('A'ishah (RA): the angel of the mountains)
+- his-passing: Sahih al-Bukhari 198 — Sahih al-Bukhari 198
+- safa-and-marwah: Sahih al-Bukhari 3364 — Sahih al-Bukhari 3364 (Ibn 'Abbas on Hajar and Isma'il)
+- taif: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231 ('A'ishah (RA): the angel of the mountains)
+- masjid-quba: Sahih al-Bukhari 1193 — Sahih al-Bukhari 1193 (Ibn 'Umar: visiting Quba walking or riding)
+- masjid-quba: Sunan Ibn Majah 1412 — Sunan Ibn Majah 1412 (prayer in Quba like 'Umrah)
+- masjid-al-ghamamah: Sahih al-Bukhari 956 — Sahih al-Bukhari 956
+- masjid-al-ghamamah: Sahih al-Bukhari 1012 — Sahih al-Bukhari 1012
+- jabal-uhud: Sahih al-Bukhari 4083 — Sahih al-Bukhari 4083
+- jabal-ar-rahmah: Sahih Muslim 1218 — Sahih Muslim 1218
+- bir-rumah: Jami' at-Tirmidhi 3703 — Jami' at-Tirmidhi 3703
+- bir-aris: Sahih al-Bukhari 3674 — Sahih al-Bukhari 3674
+- bir-ghars: Sahih al-Bukhari 198 — Sahih al-Bukhari 198
+- bir-ghars: Sunan Ibn Majah 1468 (da'if (weak)) — Sunan Ibn Majah 1468
+- bir-ha: Sahih al-Bukhari 1461 — Sahih al-Bukhari 1461
+- bir-budaah: Sunan Abi Dawud 66 — Sunan Abi Dawud 66
+- his-appearance: Sahih al-Bukhari 3551 — Sahih al-Bukhari 3551 (al-Bara' ibn 'Azib (RA) on his build and hair)
+- his-appearance: Sahih al-Bukhari 3561 — Sahih al-Bukhari 3561 (Anas (RA): softer than silk, sweeter than any scent)
+- his-appearance: Sahih al-Bukhari 3551 — Sahih al-Bukhari 3551 (al-Bara' ibn 'Azib (RA) on his build and hair)
+- his-appearance: Sahih al-Bukhari 3552 — Sahih al-Bukhari 3552 (al-Bara' (RA): his face was like the moon)
+- his-appearance: Sahih al-Bukhari 3547 — Sahih al-Bukhari 3547 (Anas (RA) on his height, colour and hair)
+- his-appearance: Sahih al-Bukhari 3561 — Sahih al-Bukhari 3561 (Anas (RA): softer than silk, sweeter than any scent)
+- speech-and-smile: Sahih al-Bukhari 3567 — Sahih al-Bukhari 3567 ('A'ishah (RA): his words could be counted)
+- speech-and-smile: Sahih al-Bukhari 95 — Sahih al-Bukhari 95 (Anas (RA): he repeated important words three times)
+- speech-and-smile: Sahih al-Bukhari 6092 — Sahih al-Bukhari 6092 ('A'ishah (RA): his laughter was a smile)
+- speech-and-smile: Sahih al-Bukhari 3035 — Sahih al-Bukhari 3035 (Jarir (RA): he always met him with a smile)
+- simplicity-and-home-life: Sahih al-Bukhari 676 — Sahih al-Bukhari 676 ('A'ishah (RA): he served his household)
+- honesty-al-amin: Sahih al-Bukhari 7 — Sahih al-Bukhari 7 (Abu Sufyan before Heraclius)
+- honesty-al-amin: Sahih al-Bukhari 4770 — Sahih al-Bukhari 4770 (Ibn 'Abbas (RA): the call on Mount Safa)
+- mercy-to-children: Sahih al-Bukhari 6038 — Sahih al-Bukhari 6038 (Anas (RA): ten years of service)
+- mercy-to-children: Sahih al-Bukhari 6247 — Sahih al-Bukhari 6247 (greeting children)
+- mercy-to-children: Sahih al-Bukhari 6129 — Sahih al-Bukhari 6129 (Abu 'Umayr and his little bird)
+- mercy-to-children: Sahih al-Bukhari 516 — Sahih al-Bukhari 516 (carrying Umamah in prayer)
+- mercy-to-children: Sahih al-Bukhari 707 — Sahih al-Bukhari 707 (shortening prayer when a baby cried)
+- mercy-to-children: Sahih al-Bukhari 5997 — Sahih al-Bukhari 5997 (kissing al-Hasan; mercy to children)
+- kindness-to-animals: Sahih al-Bukhari 2363 — Sahih al-Bukhari 2363 (the man who gave water to a thirsty dog)
+- kindness-to-animals: Sahih al-Bukhari 2365 — Sahih al-Bukhari 2365 (the woman and the cat)
+- kindness-to-animals: Sunan Abi Dawud 2549 — Sunan Abi Dawud 2549 (the camel in the Ansari's garden)
+- neighbours-guests-enemies: Sahih al-Bukhari 6014 — Sahih al-Bukhari 6014 ('A'ishah (RA): Jibril's advice about neighbours)
+- neighbours-guests-enemies: Sahih al-Bukhari 6018 — Sahih al-Bukhari 6018 (Abu Hurairah (RA): honouring the neighbour and guest)
+- neighbours-guests-enemies: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231 ('A'ishah (RA): the day of Ta'if and the angel of the mountains)
+
+## Draft items
+- event `pre-islamic-arabia` — Arabia before Islam & the Prophet's lineage
+- event `year-of-the-elephant` — The Year of the Elephant
+- event `birth-and-early-years` — Birth, Halimah's care and the loss of his mother and grandfather
+- event `youth-and-marriage` — Youth, trade, Hilf al-Fudul and marriage to Khadijah (incl. Black Stone arbitration)
+- event `first-revelation` — The first revelation in the Cave of Hira
+- event `secret-dawah` — Three years of quiet invitation (Dar al-Arqam, early Muslims)
+- event `open-dawah` — The call on Mount Safa and open preaching (persecution)
+- event `abyssinia` — The migrations to Abyssinia
+- event `boycott` — The boycott in Shi'b Abi Talib
+- event `year-of-grief` — The Year of Grief
+- event `taif` — The journey to Ta'if
+- event `isra-and-miraj` — Al-Isra' and al-Mi'raj
+- event `aqabah-pledges` — The pledges of 'Aqabah
+- event `hijrah` — The Hijrah to Madinah
+- event `building-madinah` — Settling in Madinah: the mosque and brotherhood
+- event `badr` — The Battle of Badr
+- event `uhud` — The Battle of Uhud
+- event `trench` — The Battle of the Trench (al-Ahzab)
+- event `hudaybiyah` — The Treaty of al-Hudaybiyah
+- event `khaybar` — Khaybar
+- event `mutah` — The Battle of Mu'tah
+- event `conquest-of-makkah` — The Conquest of Makkah
+- event `hunayn` — The Battle of Hunayn
+- event `tabuk` — The Expedition of Tabuk
+- event `year-of-delegations` — The Year of Delegations
+- event `farewell-hajj` — The Farewell Hajj
+- event `his-passing` — His passing ﷺ
+- person `khadijah` — Khadijah bint Khuwaylid
+- person `sawdah` — Sawdah bint Zam'ah
+- person `aishah` — 'A'ishah bint Abi Bakr
+- person `al-qasim` — Al-Qasim ibn Muhammad
+- person `abdullah-ibn-muhammad` — 'Abdullah ibn Muhammad
+- person `zainab-bint-muhammad` — Zainab bint Muhammad
+- person `ruqayyah` — Ruqayyah bint Muhammad
+- person `umm-kulthum` — Umm Kulthum bint Muhammad
+- person `fatimah` — Fatimah bint Muhammad
+- person `abdul-muttalib` — 'Abdul-Muttalib ibn Hashim
+- person `abu-talib` — Abu Talib ibn 'Abdul-Muttalib
+- person `hamzah` — Hamzah ibn 'Abdul-Muttalib
+- person `al-abbas` — Al-'Abbas ibn 'Abdul-Muttalib
+- person `abu-lahab` — Abu Lahab
+- person `aminah` — Aminah bint Wahb
+- person `abdullah-ibn-abdul-muttalib` — 'Abdullah ibn 'Abdul-Muttalib
+- person `halimah` — Halimah as-Sa'diyyah
+- person `umm-ayman` — Umm Ayman (Barakah)
+- person `abu-bakr` — Abu Bakr as-Siddiq (RA)
+- person `umar` — 'Umar ibn al-Khattab (RA)
+- person `uthman` — 'Uthman ibn 'Affan (RA)
+- person `ali` — 'Ali ibn Abi Talib (RA)
+- person `musab` — Mus'ab ibn 'Umayr (RA)
+- person `bilal` — Bilal ibn Rabah (RA)
+- person `zaid-ibn-harithah` — Zaid ibn Harithah (RA)
+- person `jafar` — Ja'far ibn Abi Talib (RA)
+- person `abu-ubaydah` — Abu 'Ubaydah ibn al-Jarrah (RA)
+- person `asma-bint-abi-bakr` — Asma' bint Abi Bakr (RA)
+- person `sumayyah` — Sumayyah bint Khayyat (RA)
+- person `najashi` — Ashamah an-Najashi (RA)
+- person `bahira` — Bahira the Monk
+- person `addas` — 'Addas of Ta'if
+- person `waraqah` — Waraqah ibn Nawfal
+- person `suraqah` — Suraqah ibn Malik (RA)
+- person `abu-jahl` — Abu Jahl ('Amr ibn Hisham)
+- person `utbah-and-shaybah` — 'Utbah and Shaybah, sons of Rabi'ah
+- person `uqbah` — 'Uqbah ibn Abi Mu'ayt
+- person `umayyah-ibn-khalaf` — Umayyah ibn Khalaf
+- person `hafsah` — Hafsah bint 'Umar (RA)
+- person `zainab-bint-khuzaymah` — Zainab bint Khuzaymah (RA)
+- person `umm-salamah` — Umm Salamah, Hind bint Abi Umayyah (RA)
+- person `zainab-bint-jahsh` — Zainab bint Jahsh (RA)
+- person `juwayriyah` — Juwayriyah bint al-Harith (RA)
+- person `umm-habibah` — Umm Habibah, Ramlah bint Abi Sufyan (RA)
+- person `safiyyah` — Safiyyah bint Huyayy (RA)
+- person `maymunah` — Maymunah bint al-Harith (RA)
+- person `ibrahim-ibn-muhammad` — Ibrahim ibn Muhammad
+- person `khalid-ibn-al-walid` — Khalid ibn al-Walid (RA)
+- person `salman-al-farsi` — Salman al-Farsi (RA)
+- person `khuzaah` — Banu Khuza'ah
+- person `abdullah-ibn-ubayy` — 'Abdullah ibn Ubayy ibn Salul
+- place `masjid-al-haram` — Masjid al-Haram
+- place `zamzam` — Well of Zamzam
+- place `safa-and-marwah` — As-Safa and Al-Marwah
+- place `jabal-an-nour` — Jabal an-Nour and the Cave of Hira'
+- place `jabal-thawr` — Jabal Thawr and the Cave of Thawr
+- place `masjid-al-jinn` — Masjid al-Jinn
+- place `masjid-al-bayah` — Masjid al-Bay'ah (Mina)
+- place `jannat-al-mualla` — Jannat al-Mu'alla
+- place `taif` — Ta'if and Masjid 'Addas
+- place `masjid-quba` — Masjid Quba
+- place `masjid-al-jumuah` — Masjid al-Jumu'ah
+- place `masjid-an-nabawi` — Masjid an-Nabawi (the Prophet's Mosque)
+- place `masjid-al-qiblatayn` — Masjid al-Qiblatayn
+- place `masjid-al-ghamamah` — Masjid al-Ghamamah
+- place `masjid-al-khayf` — Masjid al-Khayf
+- place `seven-mosques` — The Seven Mosques (al-Masajid as-Sab'ah)
+- place `jabal-uhud` — Mount Uhud and the Martyrs' Cemetery
+- place `jabal-ar-rumat` — Jabal ar-Rumat (the Archers' Hill)
+- place `jabal-al-malaikah` — Jabal al-Mala'ikah (Mount of the Angels)
+- place `jabal-ar-rahmah` — Jabal al-Rahmah ('Arafah)
+- place `bir-rumah` — Bi'r Rumah (the Well of 'Uthman)
+- place `bir-aris` — Bi'r Aris (the Well of the Ring)
+- place `bir-ghars` — Bi'r Ghars
+- place `bir-ha` — Bi'r Ha' (Bayruha', the garden of Abu Talhah)
+- place `wells-of-badr` — The Wells of Badr
+- place `bir-as-suqya` — Bi'r as-Suqya
+- place `bir-budaah` — Bi'r Buda'ah
+- place `badr-battlefield` — Badr Battlefield and Masjid al-'Arish
+- place `hudaybiyah` — Al-Hudaybiyah (al-Shumaysi)

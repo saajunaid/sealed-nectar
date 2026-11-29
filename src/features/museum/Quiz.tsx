@@ -25,7 +25,7 @@ export function Quiz() {
   const [i, setI] = useState(0)
   const [answers, setAnswers] = useState<Record<string, number>>({})
 
-  const target = search.event ? { k: 'eventId', v: search.event } : search.person ? { k: 'personId', v: search.person } : search.place ? { k: 'placeId', v: search.place } : null
+  const target = useMemo(() => (search.event ? { k: 'eventId', v: search.event } : search.person ? { k: 'personId', v: search.person } : search.place ? { k: 'placeId', v: search.place } : null), [search.event, search.person, search.place])
   const pool = useMemo(() => quizzes.filter((q) => (target ? (q as Record<string, unknown>)[target.k] === target.v : (set === 'all' || q.set === set) && q.level === level)), [set, level, target])
   const dueCount = pool.filter((q) => cards[q.id] && cards[q.id].due <= session).length
   const start = () => { setRound(buildRound(pool, cards, session, ROUND)); setI(0); setAnswers({}) }
