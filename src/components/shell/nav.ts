@@ -1,0 +1,26 @@
+import { BookOpen, Bookmark, CalendarDays, Compass, Heart, Info, Landmark, Map, Mountain, ScrollText, Sparkles, Trophy, Users } from 'lucide-react'
+
+export const NAV = [
+  { to: '/', label: 'Overview', icon: Sparkles, title: 'Overview' },
+  { to: '/people', label: 'People', icon: Users, title: 'People & relationships' },
+  { to: '/timeline', label: 'Timeline', icon: ScrollText, title: 'Timeline & events' },
+  { to: '/character', label: 'Character', icon: Heart, title: 'His character (Shama\'il)' },
+  { to: '/mosques', label: 'Mosques', icon: Landmark, title: 'Historic mosques' },
+  { to: '/places', label: 'Mountains & wells', icon: Mountain, title: 'Mountains & wells' },
+  { to: '/map', label: 'Map', icon: Map, title: 'Interactive map' },
+  { to: '/calendar', label: 'Calendar', icon: CalendarDays, title: 'Calendar origins' },
+  { to: '/guide', label: "Visitor's guide", icon: Compass, title: "Visitor's guide" },
+  { to: '/quiz', label: 'Quiz', icon: Trophy, title: 'Quiz' },
+  { to: '/saved', label: 'Saved', icon: Bookmark, title: 'Saved' },
+  { to: '/about', label: 'About & sources', icon: Info, title: 'About & sources' },
+] as const
+
+export const TABS = [
+  { to: '/', label: 'Home', icon: Sparkles },
+  { to: '/timeline', label: 'Timeline', icon: ScrollText },
+  { to: '/people', label: 'People', icon: Users },
+  { to: '/map', label: 'Map', icon: Map },
+  { to: '/quiz', label: 'Quiz', icon: Trophy },
+] as const
+
+export { BookOpen }
