@@ -1,0 +1,11 @@
+{
+ "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-bukhari/1549.json": "hadith-bukhari-1549.json",
+ "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-muslim/1652.json": "hadith-muslim-1652.json",
+ "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-bukhari/1613.json": "hadith-bukhari-1613.json",
+ "https://api.quran.com/api/v4/verses/by_key/2:201?fields=text_uthmani": "quran-2-201.json",
+ "https://api.quran.com/api/v4/verses/by_key/2:158?fields=text_uthmani": "quran-2-158.json",
+ "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-muslim/2951.json": "hadith-muslim-2951.json",
+ "https://api.quran.com/api/v4/verses/by_key/2:125?fields=text_uthmani": "quran-2-125.json",
+ "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-ibnmajah/3062.json": "hadith-ibnmajah-3062.json",
+ "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-muslim/3275.json": "hadith-muslim-3275.json"
+}

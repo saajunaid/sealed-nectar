@@ -1,12 +1,9 @@
 import { Link, useNavigate, useSearch } from '@tanstack/react-router'
 import { Download, Gamepad2, Pause, Play, Route, SkipBack, SkipForward, Trash2 } from 'lucide-react'
 import * as maplibregl from 'maplibre-gl'
-import type { Map as MLMap, StyleSpecification } from 'maplibre-gl'
+import type { Map as MLMap } from 'maplibre-gl'
+import { BASE, PMTILES_CACHE, PMTILES_URL, ensureProtocol, mapStyle } from './mapCore'
 import 'maplibre-gl/dist/maplibre-gl.css'
-import { Protocol } from 'pmtiles'
-// MapLibre 6 loads its worker relative to its own module URL, which bundling breaks: let Vite bundle the worker.
-import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url'
-import { layers, namedFlavor } from '@protomaps/basemaps'
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { eventById } from '../../content/events'
 import { placeById, places } from '../../content/places'
@@ -16,20 +13,6 @@ import { HIJRAH_STOPS, pointsPerStop, routeLine } from './hijrah'
 import { BATTLES } from './battles'
 import { WhereGame } from './WhereGame'
 
-const BASE = import.meta.env.BASE_URL
-// String concatenation on purpose: new URL() would percent-encode the {fontstack}/{range} placeholders.
-const abs = (p: string) => `${window.location.origin}${BASE}${p}`
-export const PMTILES_URL = abs('map/hijaz.pmtiles')
-export const PMTILES_CACHE = 'map-pmtiles'
-
-let protocolAdded = false
-function ensureProtocol() {
-  if (protocolAdded) return
-  maplibregl.setWorkerUrl(workerUrl)
-  maplibregl.addProtocol('pmtiles', new Protocol().tile)
-  protocolAdded = true
-}
-
 export const LAYER_META = {
   mosques: { label: 'Mosques', color: '#1d6356' },
   mountains: { label: 'Mountains', color: '#8e5a2b' },
@@ -38,18 +21,6 @@ export const LAYER_META = {
   visitor: { label: 'Visitor sites', color: '#7a5a10' },
 } as const
 type LayerId = keyof typeof LAYER_META
-
-function style(dark: boolean): StyleSpecification {
-  return {
-    version: 8,
-    glyphs: abs('map/style/fonts/{fontstack}/{range}.pbf'),
-    sprite: abs(`map/style/sprites/${dark ? 'dark' : 'light'}`),
-    sources: {
-      protomaps: { type: 'vector', url: `pmtiles://${PMTILES_URL}`, attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · Protomaps' },
-    },
-    layers: layers('protomaps', namedFlavor(dark ? 'dark' : 'light'), { lang: 'en' }),
-  }
-}
 
 export function MapPage() {
   const search = useSearch({ from: '/map' })
@@ -67,7 +38,7 @@ export function MapPage() {
     ensureProtocol()
     const m = new maplibregl.Map({
       container: box.current!,
-      style: style(dark),
+      style: mapStyle(dark),
       center: [39.3, 22.9],
       zoom: 5.6,
       maxBounds: [[35.3, 19.8], [42.0, 29.7]],
