@@ -56,7 +56,7 @@ export const MapView = z.object({ lng: z.number(), lat: z.number(), zoom: z.numb
 
 export const Coords = z.object({
   lat: z.number().min(15).max(32),
-  lng: z.number().min(34).max(45),
+  lng: z.number().min(34).max(50), // up to al-Ahsa (Jawatha)
   approx: z.literal(true),
   /** URLs of the references the coordinate was checked against (spec §7.6). */
   checkedAgainst: z.array(z.string().url()).min(1),

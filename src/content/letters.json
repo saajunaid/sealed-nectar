@@ -1,1 +1,466 @@
-[]
+[
+ {
+  "id": "letter-negus",
+  "recipient": "Ashamah ibn al-Abjar, an-Najashi (the Negus)",
+  "recipientId": "najashi",
+  "realm": "King of Abyssinia (Aksum)",
+  "capital": "Aksum",
+  "envoyName": "'Amr ibn Umayyah ad-Damri (RA)",
+  "hijriDisplay": "Late 6 AH or early 7 AH (at-Tabari)",
+  "ceDisplay": "c. 628 CE",
+  "approx": true,
+  "kids": [
+   "The king of Abyssinia, an-Najashi (RA), already knew the Muslims well. Years before, he had let Ja'far (RA) and other Muslims live safely in his land. Now the Prophet ﷺ sent him a letter with 'Amr ibn Umayyah (RA), inviting him to Islam. The king lifted the letter to his eye and stepped down from his throne to sit on the floor. He wrote back that he believed. Later he sent Ja'far (RA) and his friends home to the Prophet ﷺ."
+  ],
+  "deep": {
+   "theLetter": [
+    "The book gives two versions of a letter to an-Najashi (RA). Both greet whoever follows guidance and invite the king to worship Allah alone. One speaks of 'Isa (AS) as a word and a spirit from Allah, born to the pure virgin Maryam, created as Adam (AS) was created; the other closes with the verse that calls the People of the Book to a word common to them and the Muslims (Qur'an 3:64).",
+    "Reports differ on which letter this was. The book points out that one version asks the king to treat Ja'far (RA) and the Muslims with him generously. That fits the Makkan years, when they first arrived in Abyssinia, better than the period after al-Hudaybiyah, so the book accepts the text as genuine but doubts its date."
+   ],
+   "howItWasReceived": [
+    "When 'Amr ibn Umayyah ad-Damri (RA) handed over the letter, the king placed it on his eye, came down from his throne and declared his faith. In his reply, as the book records it, he said that 'Isa (AS) was no more than the letter described, that he had welcomed the Prophet's cousin and companions, and that he bore witness that Muhammad ﷺ is the Messenger of Allah."
+   ],
+   "outcome": [
+    "At the request of the Prophet ﷺ, the king sent Ja'far (RA) and the remaining emigrants back; they reached him at Khaybar in 7 AH. An-Najashi (RA) died in Rajab 9 AH, shortly after Tabuk. The Prophet ﷺ told the Muslims of his death and led the funeral prayer for him in his absence. Another letter went to the king who followed him, but the book says it is not known whether that king accepted Islam."
+   ]
+  },
+  "mapTo": {
+   "lng": 38.728,
+   "lat": 14.121
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (an-Najashi)",
+    "pages": "print pp. 350–352",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 3:64 (Sahih International translation)",
+    "surah": 3,
+    "ayah": "64",
+    "url": "https://quran.com/3/64",
+    "refChecked": true
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Axum (coordinates of the map point)",
+    "url": "https://en.wikipedia.org/wiki/Axum",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "letter-muqawqis",
+  "recipient": "Juraij ibn Matta, known as al-Muqawqis",
+  "realm": "Ruler of Egypt and Alexandria (under the Byzantines)",
+  "capital": "Alexandria",
+  "envoyName": "Hatib ibn Abi Balta'ah (RA)",
+  "hijriDisplay": "Muharram 7 AH (sent with the other envoys)",
+  "ceDisplay": "c. May–June 628 CE",
+  "approx": true,
+  "kids": [
+   "The ruler of Egypt was called al-Muqawqis. Hatib ibn Abi Balta'ah (RA) carried the Prophet's letter to him and spoke to him wisely and politely. Al-Muqawqis said this Prophet ﷺ did not call people to anything bad. He kept the letter safe in a box made of ivory and wrote a kind reply. He did not become Muslim, but he sent gifts: clothes, a riding animal and two young women. One of them, Mariyah (RA), later became the mother of the Prophet's son Ibrahim."
+  ],
+  "deep": {
+   "theLetter": [
+    "The letter came from Muhammad ﷺ, the servant and Messenger of Allah, to the ruler of Egypt. It invited him to accept Islam and promised that if he did, Allah would reward him twice; if he turned away, he would carry the burden of his Coptic subjects as well. It ended with the verse calling the People of the Book to a common word (Qur'an 3:64).",
+    "Sources differ on the ruler's personal name: the book follows Juraij ibn Matta, while Dr Hamidullah gives Binyamin."
+   ],
+   "howItWasReceived": [
+    "Before presenting the letter, Hatib ibn Abi Balta'ah (RA) reminded the ruler of an earlier king who had claimed to be the highest lord and was punished for it, and urged him to take a lesson from that. Al-Muqawqis answered that he would leave his religion only for a better one. Hatib (RA) replied that Islam was not asking him to abandon the message of 'Isa (AS) but to follow it through, just as Christians had once invited the followers of the Torah to accept the Gospel.",
+    "After thinking it over, al-Muqawqis said he found nothing evil in what this Prophet ﷺ called to, and that he was neither a sorcerer nor a liar. He had the letter placed in an ivory casket and dictated a courteous reply in Arabic, saying he knew a prophet was still to come but had expected him to appear in Syria."
+   ],
+   "outcome": [
+    "He did not accept Islam. With his reply he sent clothing, a riding animal and two young women of Coptic families. Mariyah (RA) stayed in the Prophet's household and became the mother of his son Ibrahim. Sirin, the second, went to the poet Hassan ibn Thabit (RA)."
+   ]
+  },
+  "mapTo": {
+   "lng": 29.893,
+   "lat": 31.198
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (al-Muqawqis)",
+    "pages": "print pp. 353–354",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 3:64 (Sahih International translation)",
+    "surah": 3,
+    "ayah": "64",
+    "url": "https://quran.com/3/64",
+    "refChecked": true
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Alexandria (coordinates of the map point)",
+    "url": "https://en.wikipedia.org/wiki/Alexandria",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "letter-chosroes",
+  "recipient": "Khusraw II Parviz (Chosroes)",
+  "realm": "Emperor of Persia (Sasanian Empire)",
+  "capital": "Ctesiphon (al-Mada'in)",
+  "envoyName": "'Abdullah ibn Hudhafah as-Sahmi (RA)",
+  "hijriDisplay": "Muharram 7 AH (sent with the other envoys)",
+  "ceDisplay": "c. May–June 628 CE",
+  "approx": true,
+  "kids": [
+   "The Prophet ﷺ also wrote to Chosroes, the emperor of Persia. When the letter was read, the emperor was angry that the Prophet's name was written before his own. He tore the letter to pieces and told his governor in Yemen to send men to arrest the Prophet ﷺ. When the two men reached Madinah, the Prophet ﷺ told them that Allah had let him know the emperor had been killed by his own son. The news was true, and the governor of Yemen became a Muslim."
+  ],
+  "deep": {
+   "theLetter": [
+    "The letter greeted all who follow guidance, have faith in Allah and His Messenger, and testify that there is no god but Allah. It invited Chosroes to the religion of Allah, explaining that Muhammad ﷺ had been sent as a Messenger to all people, to warn everyone who is alive. It asked him to accept Islam so that he would be safe, and said that otherwise he would carry the responsibility for the Magians, the Zoroastrian people of his empire."
+   ],
+   "howItWasReceived": [
+    "'Abdullah ibn Hudhafah as-Sahmi (RA) carried the letter first to the ruler of Bahrain. The book says it is not known whether 'Abdullah then took it on himself or the ruler of Bahrain sent it with one of his own men.",
+    "Chosroes was enraged that the Prophet's name stood above his own at the head of the letter. He ripped it apart and ordered Badhan, his governor in Yemen, to send two men to bring the Prophet ﷺ to him."
+   ],
+   "outcome": [
+    "When Badhan's men arrived in Madinah, the Prophet ﷺ told them that Allah had revealed to him that Chosroes had been killed by his son, Shirawayh. He asked them to tell their master that Islam would reach far beyond the lands of Chosroes. They hurried back to Yemen, and soon a letter from the new king confirmed the death and told Badhan to take no further action. Badhan and the Persians living in Yemen then accepted Islam.",
+    "Dates for these letters differ between sources. The book places the sending of the envoys in Muharram 7 AH, while modern historians usually date the death of Khusraw II a little earlier, to early 628 CE."
+   ]
+  },
+  "mapTo": {
+   "lng": 44.581,
+   "lat": 33.094
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (Chosroes)",
+    "pages": "print pp. 354–355",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Ctesiphon (coordinates of the map point)",
+    "url": "https://en.wikipedia.org/wiki/Ctesiphon",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "letter-caesar",
+  "recipient": "Heraclius (Caesar)",
+  "realm": "Emperor of Rome (Byzantium)",
+  "capital": "Constantinople; he was at Jerusalem (Iliya'), and later Hims, at the time",
+  "envoyName": "Dihyah ibn Khalifah al-Kalbi (RA)",
+  "hijriDisplay": "Muharram 7 AH (sent); received during the truce of al-Hudaybiyah",
+  "ceDisplay": "c. 628 CE",
+  "approx": true,
+  "kids": [
+   "The Prophet ﷺ sent Dihyah al-Kalbi (RA) with a letter for Heraclius, the emperor of the Romans. It passed through the governor of Busra to the emperor. Heraclius wanted to know more, so he called for Arab traders who were visiting his land. One of them was Abu Sufyan, who at that time was still an enemy of the Prophet ﷺ. Heraclius asked him many questions. Even Abu Sufyan had to admit that Muhammad ﷺ never lied and never broke a promise. Heraclius was amazed, but he did not become Muslim."
+  ],
+  "deep": {
+   "theLetter": [
+    "Sahih al-Bukhari preserves the text of this letter, and its opening is given below. It began with the name of Allah and came from Muhammad ﷺ, describing himself as Allah's servant and Messenger, to Heraclius, the great one of the Romans. It invited him to accept Islam so that he would be safe and receive his reward twice over, warned that if he turned away he would bear the sin of his subjects, and closed with the verse calling the People of the Book to a common word (Qur'an 3:64)."
+   ],
+   "howItWasReceived": [
+    "Dihyah ibn Khalifah al-Kalbi (RA) was told to give the letter to the governor of Busra, who passed it to the emperor. Heraclius, then in Jerusalem, sent for a group of Quraysh merchants trading in Syria during the truce, among them Abu Sufyan ibn Harb (RA), who was not yet a Muslim. Through an interpreter he asked about the Prophet's family, his followers, his honesty and his teaching, and seated Abu Sufyan's companions behind him so they could contradict him if he lied. Abu Sufyan later said that only the fear of being called a liar kept him from twisting the truth.",
+    "From the answers Heraclius concluded that these were the signs of a true prophet, and said that if he could reach him he would wash his feet. When the letter was read aloud the court grew tense and loud, and the visitors were sent out."
+   ],
+   "outcome": [
+    "Heraclius did not accept Islam, but he sent the envoy back with courteous words. Abu Sufyan (RA) later said that from that day he was sure the Prophet ﷺ would prevail, until Allah guided him to Islam. On the road home Dihyah (RA) was robbed by men of the Judham tribe at Hisma, which led to the expedition of Zaid ibn Harithah (RA) to that area."
+   ]
+  },
+  "mapTo": {
+   "lng": 35.226,
+   "lat": 31.779
+  },
+  "quotes": [
+   {
+    "text": "In the name of Allah, the Most Gracious, the Most Merciful. From Muhammad, the servant of Allah and His Messenger, to Heraclius, the great one of the Romans. Peace be upon whoever follows the guidance. To proceed: I invite you with the invitation of Islam. Accept Islam and you will be safe, and Allah will give you your reward twice.",
+    "arabic": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ‏.‏ مِنْ مُحَمَّدٍ عَبْدِ اللَّهِ وَرَسُولِهِ إِلَى هِرَقْلَ عَظِيمِ الرُّومِ‏.‏ سَلاَمٌ عَلَى مَنِ اتَّبَعَ الْهُدَى، أَمَّا بَعْدُ فَإِنِّي أَدْعُوكَ بِدِعَايَةِ الإِسْلاَمِ، أَسْلِمْ تَسْلَمْ، يُؤْتِكَ اللَّهُ أَجْرَكَ مَرَّتَيْنِ",
+    "speaker": "Muhammad ﷺ, in his letter to Heraclius",
+    "source": {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 7",
+     "collection": "Sahih al-Bukhari",
+     "number": "7",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:7",
+     "refChecked": false
+    }
+   }
+  ],
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (Caesar)",
+    "pages": "print pp. 355–358",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "url": "https://sunnah.com/bukhari:7",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 3:64 (Sahih International translation)",
+    "surah": 3,
+    "ayah": "64",
+    "url": "https://quran.com/3/64",
+    "refChecked": true
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Jerusalem (coordinates of the map point)",
+    "url": "https://en.wikipedia.org/wiki/Jerusalem",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "letter-mundhir-bin-sawa",
+  "recipient": "Al-Mundhir ibn Sawa",
+  "realm": "Governor of Bahrain (the eastern coast of Arabia)",
+  "capital": "Hajar, in today's al-Ahsa (approximate)",
+  "envoyName": "Al-'Ala' ibn al-Hadrami (RA)",
+  "hijriDisplay": "Not dated in the book (probably with the envoys of Muharram 7 AH)",
+  "ceDisplay": "c. 628 CE",
+  "approx": true,
+  "kids": [
+   "In those days 'Bahrain' meant the whole eastern coast of Arabia, not only the island. Its governor, al-Mundhir ibn Sawa, received a letter from the Prophet ﷺ, carried by al-'Ala' al-Hadrami (RA). Al-Mundhir wrote back politely. Some of his people had become Muslim and some had not, and he asked how to treat the Jews and Zoroastrians living there. The Prophet ﷺ praised him, let him keep his post and asked him to be forgiving."
+  ],
+  "deep": {
+   "theLetter": [
+    "Al-'Ala' ibn al-Hadrami (RA) brought a letter inviting the governor to Islam. The book does not give its wording, but al-Mundhir's reply shows that he had also read an earlier letter in which the Prophet ﷺ invited the people of Bahrain as a whole."
+   ],
+   "howItWasReceived": [
+    "Al-Mundhir wrote back that Islam had appealed to some of his people, who had entered it, while others were not drawn to it. He explained that Magians (Zoroastrians) and Jews lived in his land and asked how they should be treated."
+   ],
+   "outcome": [
+    "The Prophet ﷺ answered with a second letter, which the book quotes. In it he praised Allah, bore witness to his own messengership and reminded al-Mundhir of Allah, saying that whoever takes advice does so for his own good and whoever follows his envoys has followed his advice. He said his envoys had praised the governor's conduct and that he would stay in office. He asked him to give the new Muslims full freedom to practise and spread their faith, accepted his advice about the people of Bahrain, pardoned those who had done wrong and asked al-Mundhir to forgive them too.",
+    "Jews and Magians who wished to keep their religion were to pay the jizyah, a tax paid by non-Muslims living under Muslim protection. The book implies, but does not state outright, that al-Mundhir himself accepted Islam."
+   ]
+  },
+  "mapTo": {
+   "lng": 49.583,
+   "lat": 25.383
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (al-Mundhir ibn Sawa)",
+    "pages": "print pp. 358–359",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Hofuf (coordinates of the map point)",
+    "url": "https://en.wikipedia.org/wiki/Hofuf",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "letter-haudha-bin-ali",
+  "recipient": "Hawdhah ibn 'Ali",
+  "realm": "Ruler of al-Yamamah (central Arabia)",
+  "capital": "Al-Yamamah, in south-eastern Najd (approximate)",
+  "envoyName": "Salit ibn 'Amr al-'Amiri (RA)",
+  "hijriDisplay": "Not dated in the book (probably with the envoys of Muharram 7 AH)",
+  "ceDisplay": "c. 628 CE",
+  "approx": true,
+  "kids": [
+   "Hawdhah ibn 'Ali was a famous poet and leader in al-Yamamah, in the middle of Arabia. The Prophet ﷺ invited him to Islam and promised that he could keep the lands he ruled. Hawdhah replied that Islam was good, but he wanted a share in ruling as his price. The Prophet ﷺ refused, because the earth belongs to Allah, who gives it to whom He wills. Faith is not something to bargain over. Hawdhah died soon afterwards."
+  ],
+  "deep": {
+   "theLetter": [
+    "The letter greeted whoever follows guidance and told Hawdhah that this religion would spread as far as people could travel. It invited him to accept Islam and promised that whatever was under his rule would stay in his hands."
+   ],
+   "howItWasReceived": [
+    "Salit ibn 'Amr al-'Amiri (RA) delivered the letter and brought back the reply. Hawdhah praised the faith he was invited to, but described himself as a celebrated orator and poet whom the Arabs held in honour, and said he would follow the Prophet ﷺ if he were given a share of authority. He rewarded Salit (RA) and gave him garments of cloth from Hajar; Salit handed all of these over to the Prophet ﷺ."
+   ],
+   "outcome": [
+    "The Prophet ﷺ refused the condition. As the book explains, he did not accept terms of that kind and would say that the whole matter rests with Allah, who grants His land to whomever He wills. Jibril (AS) later brought the news that Hawdhah had died. Commenting on it, the Prophet ﷺ foretold that a liar would rise in al-Yamamah claiming prophethood and would be killed, and when asked who would kill him, he said it would be one of the Muslims.",
+    "The book's chapter on the delegations later tells how Musaylimah, from al-Yamamah, made exactly that claim."
+   ]
+  },
+  "mapTo": {
+   "lng": 47.305,
+   "lat": 24.148
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (Hawdhah ibn 'Ali)",
+    "pages": "print pp. 359–360",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations (Banu Hanifah)",
+    "pages": "print pp. 452–453",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Al-Yamama (coordinates of the map point)",
+    "url": "https://en.wikipedia.org/wiki/Al-Yamama",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "letter-harith-ghassani",
+  "recipient": "Al-Harith ibn Abi Shamir al-Ghassani",
+  "realm": "Ghassanid king (ally of Byzantium), whom the book calls King of Damascus",
+  "capital": "Damascus",
+  "envoyName": "Shuja' ibn Wahb (RA)",
+  "hijriDisplay": "Not dated in the book (probably with the envoys of Muharram 7 AH)",
+  "ceDisplay": "c. 628 CE",
+  "approx": true,
+  "kids": [
+   "The Ghassanids were an Arab people living in Syria under the Romans. Their king, al-Harith, received a letter from the Prophet ﷺ, brought by Shuja' ibn Wahb (RA). It invited him to believe in Allah alone and promised he could keep his kingdom. When it was read out in his court, al-Harith became furious. He boasted that nobody would take his land from him and threatened to fight. He refused Islam."
+  ],
+  "deep": {
+   "theLetter": [
+    "The letter greeted whoever follows guidance, believes in it and accepts it as true. It invited al-Harith to believe in Allah alone, with no partner, and told him that if he did, his kingdom would remain his. As in the letters to Hawdhah and to the kings of Oman, the offer was that a ruler who accepted Islam would keep his position.",
+    "The Ghassanids were Arab Christians who held the desert borderlands of Syria for the Byzantine emperor, so a letter to their king was also a message to one of Byzantium's closest allies."
+   ],
+   "howItWasReceived": [
+    "Shuja' ibn Wahb (RA) took the letter to al-Harith, and it was read aloud in his presence. The book records that he flew into a rage, demanded to know who would dare take his country from him and declared that he would march against the Prophet ﷺ. He turned the invitation down proudly and angrily. The book mentions no written reply from him, only this spoken threat."
+   ],
+   "outcome": [
+    "Al-Harith did not accept Islam. His answer showed that the Ghassanid rulers on the Syrian frontier were openly hostile. Tension with them and with the Byzantines grew over the following years: an envoy on his way to Busra was killed by a Ghassanid governor before Mu'tah, and reports of Byzantine and Ghassanid preparations for war led to the march to Tabuk."
+   ]
+  },
+  "mapTo": {
+   "lng": 36.309,
+   "lat": 33.513
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (al-Harith al-Ghassani)",
+    "pages": "print p. 360",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Damascus (coordinates of the map point)",
+    "url": "https://en.wikipedia.org/wiki/Damascus",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "letter-oman",
+  "recipient": "Jayfar and 'Abd, sons of al-Julanda",
+  "realm": "Kings of Oman",
+  "capital": "Oman (map point: Sohar, an ancient capital; their seat is not stated in the book)",
+  "envoyName": "'Amr ibn al-'As (RA)",
+  "hijriDisplay": "Probably after the Conquest of Makkah, 8 AH (the book's inference)",
+  "ceDisplay": "c. 630 CE",
+  "approx": true,
+  "kids": [
+   "Two brothers, Jayfar and 'Abd, ruled Oman together. 'Amr ibn al-'As (RA) brought them the Prophet's letter. 'Abd, the gentler brother, asked him many questions about the new faith and what the Prophet ﷺ taught. 'Amr (RA) explained: worship Allah alone, be kind to your relatives, and keep away from lying, cruelty and idols. Jayfar was harder to win over and kept 'Amr waiting for days. In the end the brothers talked privately, and both became Muslims."
+  ],
+  "deep": {
+   "theLetter": [
+    "The letter, from Muhammad ibn 'Abdullah ﷺ to the two brothers, greeted whoever follows guidance and invited them both to Islam. It explained that Allah had sent him to all people as a Prophet, to warn those who disobey so that no one denying Allah would be left with an excuse. It promised that if they accepted they would keep their rule, and warned that otherwise their power would pass and his message would prevail over their kingship."
+   ],
+   "howItWasReceived": [
+    "'Amr ibn al-'As (RA) told the story himself. He went first to 'Abd, the milder brother, who said the letter must go to Jayfar, his elder and the senior king, but questioned 'Amr closely: about his father's view of Islam, about when 'Amr had become Muslim (at an-Najashi's court, he answered), about how the Abyssinians and their clergy had responded, and about what the Prophet ﷺ commanded. 'Amr (RA) described obedience to Allah, kindness to relatives and the avoidance of oppression, adultery, wine and idols, and explained zakah as wealth taken from the rich and given to the poor. 'Abd found this fair but feared his brother was too attached to power.",
+    "After some days Jayfar received 'Amr (RA), read the letter and asked how Quraysh had responded. The next day he was reluctant to see him and spoke harshly, but 'Abd interceded."
+   ],
+   "outcome": [
+    "After a private talk between the brothers, both accepted Islam and stayed true to it. Because 'Amr's account says Quraysh had already accepted Islam, the book concludes that this letter went out later than the rest, probably once Makkah had been conquered."
+   ]
+  },
+  "mapTo": {
+   "lng": 56.73,
+   "lat": 24.342
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (the kings of Oman)",
+    "pages": "print pp. 360–363",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Sohar (coordinates of the map point)",
+    "url": "https://en.wikipedia.org/wiki/Sohar",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "letter-busra-harith-bin-umair",
+  "recipient": "The ruler of Busra",
+  "realm": "Busra (Bosra), in Byzantine Syria",
+  "capital": "Busra",
+  "envoyName": "Al-Harith ibn 'Umair al-Azdi (RA)",
+  "hijriDisplay": "Before Jumada al-Ula 8 AH",
+  "ceDisplay": "c. 629 CE",
+  "approx": true,
+  "kids": [
+   "Not every letter arrived. The Prophet ﷺ sent al-Harith ibn 'Umair (RA) with a letter for the ruler of Busra, a town in Syria. On the way he was stopped by Shurahbil, a local governor allied with the Romans, who had him tied up and killed. Envoys were supposed to be safe everywhere, and harming one was seen as a declaration of war. So the Prophet ﷺ sent an army north, and this led to the Battle of Mu'tah."
+  ],
+  "deep": {
+   "theLetter": [
+    "The book records only that the Prophet ﷺ sent al-Harith ibn 'Umair al-Azdi (RA) with a letter to the ruler of Busra, the chief town of the Hawran in southern Syria, then under Byzantine rule. Its wording is not preserved in the book, so none is given here."
+   ],
+   "howItWasReceived": [
+    "It never reached Busra. On the way, al-Harith (RA) was intercepted by Shurahbil ibn 'Amr al-Ghassani, the governor of al-Balqa' (in today's Jordan) and a close ally of the Byzantine emperor. Shurahbil had him bound and put to death."
+   ],
+   "outcome": [
+    "By the custom of the time, a messenger was protected; killing one was counted among the worst of crimes and amounted to a declaration of war. The Prophet ﷺ was deeply shaken by the news and ordered an army of 3,000 to be prepared, the largest Muslim force raised up to then apart from the one at the Battle of the Trench.",
+    "Zaid ibn Harithah (RA) was given command, with Ja'far ibn Abi Talib (RA) to take over if he fell, and then 'Abdullah ibn Rawahah (RA). The army was told to go to the place where al-Harith had been killed and to invite its people to Islam first, fighting only if they refused. That army met the Byzantine forces at Mu'tah in Jumada al-Ula 8 AH."
+   ]
+  },
+  "mapTo": {
+   "lng": 36.481,
+   "lat": 32.518
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print p. 383",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Bosra (coordinates of the map point)",
+    "url": "https://en.wikipedia.org/wiki/Bosra",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ }
+]

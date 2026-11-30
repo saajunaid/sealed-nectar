@@ -283,7 +283,7 @@ function OfflineMap() {
       <Download size={20} className="text-primary" aria-hidden />
       <div className="flex-1 min-w-[200px]">
         <strong>Offline map</strong>
-        <p className="text-sm text-ink-soft m-0">{state === 'ready' ? `Saved on this device${size ? ` (${(size / 1048576).toFixed(0)} MB)` : ''}. The map works without internet.` : state === 'downloading' ? `Downloading… ${pct}%` : state === 'error' ? 'Download failed or not supported in this browser. Try again on Wi-Fi.' : 'Download the whole map (about 24 MB) to use it without internet.'}</p>
+        <p className="text-sm text-ink-soft m-0">{state === 'ready' ? `Saved on this device${size ? ` (${(size / 1048576).toFixed(0)} MB)` : ''}. The map works without internet.` : state === 'downloading' ? `Downloading… ${pct}%` : state === 'error' ? 'Download failed or not supported in this browser. Try again on Wi-Fi.' : 'Download the whole map (about 25 MB) to use it without internet.'}</p>
         {state === 'downloading' && <div className="h-2 mt-2 rounded-full bg-surface-mid overflow-hidden" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label="Map download"><div className="h-full bg-primary" style={{ width: `${pct}%` }} /></div>}
       </div>
       {state === 'ready' ? <button type="button" className="btn" onClick={remove}><Trash2 size={16} aria-hidden /> Remove</button> : <button type="button" className="btn btn-primary" onClick={download} disabled={state === 'downloading'}>Download map for offline</button>}

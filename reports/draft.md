@@ -1,8 +1,8 @@
 # Draft report (spec §2.3)
 
-Nothing goes public as "reviewed" without a knowledgeable human check. **202 of 202** core items are `draft` (+ quiz questions: 495 draft).
+Nothing goes public as "reviewed" without a knowledgeable human check. **217 of 217** core items are `draft` (+ quiz questions: 543 draft).
 
-## Hadith references not yet checked on sunnah.com (72)
+## Hadith references not yet checked on sunnah.com (88)
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1303 — Sahih al-Bukhari 1303
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043
 - mariyah: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043 (the eclipse on the day Ibrahim died)
@@ -50,6 +50,22 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **202 of 
 - bir-ghars: Sunan Ibn Majah 1468 (da'if (weak)) — Sunan Ibn Majah 1468
 - bir-ha: Sahih al-Bukhari 1461 — Sahih al-Bukhari 1461
 - bir-budaah: Sunan Abi Dawud 66 — Sunan Abi Dawud 66
+- masjid-al-jiranah: Sahih al-Bukhari 1778 — Sahih al-Bukhari 1778
+- masjid-al-jiranah: Sahih al-Bukhari 3066 — Sahih al-Bukhari 3066
+- masjid-at-taneem: Sahih al-Bukhari 1518 — Sahih al-Bukhari 1518
+- masjid-at-taneem: Sahih al-Bukhari 1784 — Sahih al-Bukhari 1784
+- dhul-hulayfah: Sahih al-Bukhari 1524 — Sahih al-Bukhari 1524
+- masjid-namirah: Sahih Muslim 1218 — Sahih Muslim 1218
+- al-mashar-al-haram: Sahih Muslim 1218 — Sahih Muslim 1218
+- masjid-al-ijabah: Sahih Muslim 2890 — Sahih Muslim 2890
+- jabal-abu-qubays: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231
+- jabal-sal: Sahih al-Bukhari 4418 — Sahih al-Bukhari 4418
+- jabal-ayr: Sahih al-Bukhari 6755 — Sahih al-Bukhari 6755
+- jabal-ayr: Sahih al-Bukhari 1870 — Sahih al-Bukhari 1870
+- jabal-ayr: Sahih Muslim 1370 — Sahih Muslim 1370
+- jabal-quzah: Sunan Abi Dawud 1935 (Hasan Sahih (al-Albani); graders differ) — Sunan Abi Dawud 1935
+- jabal-quzah: Sahih Muslim 1218 — Sahih Muslim 1218
+- jawatha-mosque: Sahih al-Bukhari 892 — Sahih al-Bukhari 892
 - his-appearance: Sahih al-Bukhari 3551 — Sahih al-Bukhari 3551 (al-Bara' ibn 'Azib (RA) on his build and hair)
 - his-appearance: Sahih al-Bukhari 3561 — Sahih al-Bukhari 3561 (Anas (RA): softer than silk, sweeter than any scent)
 - his-appearance: Sahih al-Bukhari 3551 — Sahih al-Bukhari 3551 (al-Bara' ibn 'Azib (RA) on his build and hair)
@@ -279,3 +295,18 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **202 of 
 - place `bir-budaah` — Bi'r Buda'ah
 - place `badr-battlefield` — Badr Battlefield and Masjid al-'Arish
 - place `hudaybiyah` — Al-Hudaybiyah (al-Shumaysi)
+- place `masjid-al-jiranah` — Masjid al-Ji'ranah
+- place `masjid-at-taneem` — Masjid 'A'ishah (at-Tan'im)
+- place `dhul-hulayfah` — Dhul-Hulayfah (Masjid ash-Shajarah)
+- place `masjid-namirah` — Masjid Namirah
+- place `al-mashar-al-haram` — Masjid al-Mash'ar al-Haram (Muzdalifah)
+- place `masjid-al-ijabah` — Masjid al-Ijabah (Masjid Bani Mu'awiyah)
+- place `masjid-al-fath` — Masjid al-Fath (Jabal Sal')
+- place `masjid-bani-haram` — Masjid Bani Haram
+- place `masjid-al-mustarah` — Masjid al-Mustarah
+- place `masjid-as-suqya` — Masjid as-Suqya
+- place `jabal-abu-qubays` — Jabal Abu Qubays
+- place `jabal-sal` — Jabal Sal' (Sila')
+- place `jabal-ayr` — Jabal 'Ayr
+- place `jabal-quzah` — Jabal Quzah (Muzdalifah)
+- place `jawatha-mosque` — Jawatha Mosque

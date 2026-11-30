@@ -2512,5 +2512,1215 @@
    }
   ],
   "reviewStatus": "draft"
+ },
+ {
+  "id": "masjid-al-jiranah",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Masjid al-Ji'ranah",
+  "arabic": "مسجد الجعرانة",
+  "city": "Makkah",
+  "region": "Al-Ji'ranah, north-east of Makkah on the edge of the sacred area",
+  "era": "8 AH / 630 CE (after Hunayn and Ta'if)",
+  "coords": {
+   "lat": 21.568,
+   "lng": 39.951,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Al-Ji%27rana",
+    "https://www.openstreetmap.org/node/12014256399"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Al-Ji'ranah is a valley north-east of Makkah, just outside the sacred area, where the Prophet ﷺ divided the spoils of Hunayn in 8 AH. He entered ihram there for 'Umrah, and people staying in Makkah still go out to its mosque to begin 'Umrah.",
+  "kids": [
+   "After the Battle of Hunayn, the Muslim army camped at al-Ji'ranah, a valley outside Makkah. The Prophet ﷺ waited there for more than ten nights, hoping the tribe of Hawazin would come back and make peace. Then he shared out everything that had been won. Before leaving, he put on ihram, the simple clothes of a pilgrim, and went to Makkah to perform 'Umrah. People staying in Makkah still come to the mosque at al-Ji'ranah to put on ihram."
+  ],
+  "deep": {
+   "history": [
+    "Al-Ji'ranah lies on the boundary of the Haram, the sacred area around Makkah, on the road that leads towards Ta'if. Because it is just outside the sanctuary, a person already in Makkah who wants to perform 'Umrah can go out to it and enter ihram there, as people also do at at-Tan'im. Early historians such as al-Waqidi and al-Azraqi mention places of prayer at al-Ji'ranah; the mosque standing today is a modern building with facilities for pilgrims."
+   ],
+   "eventsHere": [
+    "After Hunayn and the siege of Ta'if in Shawwal 8 AH, the captives and spoils were gathered at al-Ji'ranah. The book says the Prophet ﷺ stayed there more than ten nights before dividing them, hoping a delegation of Hawazin would come in repentance and reclaim what they had lost. When none came, he began the distribution and gave the largest shares to leaders of Makkah who had only recently accepted Islam, to bring their hearts closer to the faith. Some of the Ansar were hurt by this until he spoke with them and they were content.",
+    "A Hawazin delegation arrived soon after, and the Prophet ﷺ and the Muslims returned their women and children to them. He then left al-Ji'ranah in ihram, performed 'Umrah in Makkah, appointed 'Attab ibn Usayd (RA) as its governor and reached Madinah late in Dhul-Qa'dah 8 AH. Anas (RA), in Sahih al-Bukhari, counts the 'Umrah from al-Ji'ranah as one of the Prophet's four."
+   ],
+   "today": [
+    "The mosque is used every day by people coming from Makkah to enter ihram, and has washrooms and space to change. It is further from Masjid al-Haram than at-Tan'im, so allow time for the drive; transport and opening arrangements change (check before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "Some reports say he set out from al-Ji'ranah for 'Umrah at night and was back in the camp by morning."
+  ],
+  "eventIds": [
+   "hunayn"
+  ],
+  "photoIds": [],
+  "scene": "arch",
+  "visiting": {
+   "tips": [
+    "Go by taxi or private car from Makkah; it is further than at-Tan'im (check before you go).",
+    "Bathe and change before you arrive if you can, as the washrooms are busy at peak times."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Distribution of the Booty at al-Ji'ranah",
+    "pages": "print pp. 411–412",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Lesser Pilgrimage ('Umrah) to Makkah",
+    "pages": "print p. 416",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1778",
+    "collection": "Sahih al-Bukhari",
+    "number": "1778",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3066",
+    "collection": "Sahih al-Bukhari",
+    "number": "3066",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Al-Ji'rana",
+    "url": "https://en.wikipedia.org/wiki/Al-Ji%27rana",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "masjid-at-taneem",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Masjid 'A'ishah (at-Tan'im)",
+  "arabic": "مسجد التنعيم",
+  "city": "Makkah",
+  "region": "At-Tan'im, north of Masjid al-Haram on the road to Madinah",
+  "era": "10 AH / 632 CE (Farewell Hajj)",
+  "coords": {
+   "lat": 21.468,
+   "lng": 39.801,
+   "approx": true,
+   "checkedAgainst": [
+    "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AA%D9%86%D8%B9%D9%8A%D9%85",
+    "https://www.openstreetmap.org/way/431611519"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Masjid 'A'ishah stands at at-Tan'im, on the edge of the sacred area north of Makkah. During the Farewell Hajj the Prophet ﷺ sent 'A'ishah (RA) here with her brother 'Abd ar-Rahman (RA) so that she could enter ihram for 'Umrah.",
+  "kids": [
+   "On the Prophet's last Hajj, 'A'ishah (RA) could not do her 'Umrah at the start, because she was unwell. Afterwards she felt sad that others had done both a Hajj and an 'Umrah. So the Prophet ﷺ asked her brother 'Abd ar-Rahman (RA) to take her to at-Tan'im, just outside the sacred area, to begin an 'Umrah from there. Today a large mosque with two tall minarets stands at at-Tan'im, and many people staying in Makkah go there to put on ihram."
+  ],
+  "deep": {
+   "history": [
+    "At-Tan'im lies on the boundary of the Haram, on the road leading north out of Makkah towards Madinah. A mosque was built at the place linked with 'A'ishah's ihram; Arabic Wikipedia gives its first building date as 240 AH. The present mosque, greatly enlarged in the Saudi period, has two minarets and, by the same source, room for about 15,000 worshippers."
+   ],
+   "eventsHere": [
+    "Sahih al-Bukhari records the episode. 'A'ishah (RA) had set out on the Farewell Hajj intending 'Umrah, but her monthly period began before she could perform it, and the Prophet ﷺ told her to carry on with the rites of Hajj instead. When the Hajj was over she said that the others were going home with both a Hajj and an 'Umrah while she had only a Hajj.",
+    "The Prophet ﷺ then told her brother, 'Abd ar-Rahman ibn Abi Bakr (RA), to take her out to at-Tan'im, riding behind him. She entered ihram there and returned to Makkah to complete her 'Umrah. Many scholars took from this that a person already inside the Haram who wants to perform 'Umrah should step outside it, to the hill country beyond the boundary, to begin."
+   ],
+   "today": [
+    "It is one of the most used places of ihram for people staying in Makkah, because it is close and well served by buses and taxis. The mosque has large washrooms and changing areas, and it is busy at all hours in Ramadan and in the 'Umrah season (check before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "Some reports say the name at-Tan'im comes from two nearby hills called Na'im and Nu'aym; this is a local explanation."
+  ],
+  "eventIds": [
+   "farewell-hajj"
+  ],
+  "photoIds": [],
+  "scene": "arch",
+  "visiting": {
+   "tier": "Famous",
+   "tips": [
+    "Buses and taxis run from near Masjid al-Haram; at busy times queues can be long (check before you go).",
+    "Bring your ihram clothes; washrooms are available but crowded in Ramadan."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context: the Farewell Hajj; the book does not mention at-Tan'im)",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–468",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1518",
+    "collection": "Sahih al-Bukhari",
+    "number": "1518",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1784",
+    "collection": "Sahih al-Bukhari",
+    "number": "1784",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Arabic Wikipedia: Masjid at-Tan'im",
+    "url": "https://ar.wikipedia.org/wiki/%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AA%D9%86%D8%B9%D9%8A%D9%85",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "dhul-hulayfah",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Dhul-Hulayfah (Masjid ash-Shajarah)",
+  "arabic": "مسجد ذي الحليفة",
+  "city": "Madinah",
+  "region": "Abyar 'Ali, about 7 km south-west of Masjid an-Nabawi, beside Wadi al-'Aqiq",
+  "era": "6 AH and 10 AH (ihram for al-Hudaybiyah and the Farewell Hajj)",
+  "coords": {
+   "lat": 24.414,
+   "lng": 39.542,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Miqat_Dhu_al-Hulayfah",
+    "https://www.openstreetmap.org/way/456361104"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Dhul-Hulayfah, now called Abyar 'Ali, is the miqat of the people of Madinah, about 7 km south-west of Masjid an-Nabawi. The Prophet ﷺ entered ihram here on the journey that ended at al-Hudaybiyah and again for the Farewell Hajj.",
+  "kids": [
+   "Pilgrims going to Makkah stop at special starting points called miqats to put on ihram. The Prophet ﷺ named Dhul-Hulayfah as the miqat for the people of Madinah. On his last Hajj he rode out here in the afternoon, prayed, and stayed the night. The next day he bathed, put on his ihram and began calling out to Allah as a pilgrim. Today a large white mosque, often called Masjid ash-Shajarah, 'the Mosque of the Tree', stands here."
+  ],
+  "deep": {
+   "history": [
+    "The site lies on the south-western side of Madinah near Wadi al-'Aqiq and Mount 'Ayr. Sahih al-Bukhari reports from Ibn 'Abbas (RA) that the Prophet ﷺ fixed Dhul-Hulayfah as the miqat for Madinah, al-Juhfah for Syria, Qarn al-Manazil for Najd and Yalamlam for Yemen, for their own people and for anyone passing through them on the way to Hajj or 'Umrah. Of all the miqats it is the furthest from Makkah.",
+    "According to Wikipedia, a mosque was first built here in the time of 'Umar ibn 'Abd al-'Aziz, governor of Madinah from 87 to 93 AH, and it has been rebuilt many times, most recently under King Fahd."
+   ],
+   "eventsHere": [
+    "In Dhul-Qa'dah 6 AH, heading for Makkah with about fifteen hundred Muslims who meant only to perform 'Umrah, the Prophet ﷺ had the sacrificial animals garlanded at Dhul-Hulayfah and the believers put on ihram. That journey ended in the Treaty of al-Hudaybiyah.",
+    "Four years later, at the start of the Farewell Hajj, he left Madinah in the afternoon of a Saturday near the end of Dhul-Qa'dah, reached Dhul-Hulayfah before 'Asr, prayed it as two rak'ahs and spent the night. Before setting out the next day he bathed for ihram, 'A'ishah (RA) applied perfume for him, he prayed Dhuhr and then declared his intention and began the talbiyah."
+   ],
+   "today": [
+    "The modern mosque, with its tall slender minaret, is one of the largest miqat mosques and has extensive washrooms and changing areas. Pilgrims leaving Madinah for Makkah by road usually stop here; if you travel another way, ask your group how to handle the miqat (check before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "It is commonly said that the name Masjid ash-Shajarah refers to a tree under which the Prophet ﷺ stopped here.",
+   "Tradition holds that the later name Abyar 'Ali, 'the wells of 'Ali', comes from wells dug by 'Ali (RA); this is not established."
+  ],
+  "eventIds": [
+   "hudaybiyah",
+   "farewell-hajj"
+  ],
+  "photoIds": [],
+  "scene": "arch",
+  "visiting": {
+   "tier": "Famous",
+   "tips": [
+    "Most Madinah–Makkah coaches stop here for ihram; it can be very busy before Hajj.",
+    "Bathe and wear ihram before reaching the miqat line, or change in the washrooms here (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+    "pages": "print p. 339",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–462",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1524",
+    "collection": "Sahih al-Bukhari",
+    "number": "1524",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Miqat Dhu al-Hulayfah",
+    "url": "https://en.wikipedia.org/wiki/Miqat_Dhu_al-Hulayfah",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "masjid-namirah",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Masjid Namirah",
+  "arabic": "مسجد نمرة",
+  "city": "Other",
+  "region": "Western edge of 'Arafah, by the valley of 'Uranah, south-east of Makkah",
+  "era": "10 AH / 632 CE (Farewell Hajj); mosque first built in the Abbasid period",
+  "coords": {
+   "lat": 21.353,
+   "lng": 39.967,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Masjid_al-Namirah",
+    "https://www.openstreetmap.org/way/112317307"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Masjid Namirah stands on the western edge of 'Arafah, beside the valley of 'Uranah. On the Day of 'Arafah in 10 AH the Prophet ﷺ rested in a tent at Namirah, then gave his sermon in the valley and led the noon and afternoon prayers.",
+  "kids": [
+   "On the Day of 'Arafah of his last Hajj, the Prophet ﷺ rested in a tent at a place called Namirah. When the sun had passed its highest point, he rode down into the valley. There he spoke to a huge crowd. He taught them that lives and property are sacred, and that wives must be treated kindly. Then he led the prayers. Today a huge mosque stands here. Every year a sermon is given in it on the Day of 'Arafah."
+  ],
+  "deep": {
+   "history": [
+    "Namirah is a place on the western side of 'Arafah. The valley of 'Uranah, which runs along that edge, is not part of the standing ground of 'Arafah, and part of the present mosque lies in the valley while part lies inside 'Arafah; signs inside mark the boundary. Wikipedia dates the first mosque here to the Abbasid period, in the 9th century CE, and it was greatly expanded under Saudi rule."
+   ],
+   "eventsHere": [
+    "Jabir's (RA) long account of the Farewell Hajj in Sahih Muslim, which the book follows, says that on 9 Dhul-Hijjah 10 AH the Prophet ﷺ left Mina after sunrise. Quraysh expected him to stop at al-Mash'ar al-Haram, as they had done before Islam, but he went on to 'Arafah and found a tent of hair already pitched for him at Namirah.",
+    "He stayed in it until the sun passed the meridian, then had his camel al-Qaswa' saddled, rode down into the valley and addressed the people. The book gives the crowd as 124,000 or 144,000. He spoke about the sanctity of life and property, the cancelling of the blood feuds and usury of the time before Islam, the rights of women, and holding fast to the Book of Allah. After the sermon he led the noon and afternoon prayers, one straight after the other, and then moved on to the place of standing near the rocks at the foot of Jabal ar-Rahmah."
+   ],
+   "today": [
+    "Masjid Namirah is one of the largest mosques in the Makkah region. Its main use is on the Day of 'Arafah, when the official sermon and the combined prayers are held there and broadcast; it fills many hours in advance. Outside Hajj it may be closed (check before you go)."
+   ]
+  },
+  "eventIds": [
+   "farewell-hajj"
+  ],
+  "photoIds": [],
+  "scene": "arch",
+  "visiting": {
+   "tips": [
+    "On the Day of 'Arafah, check with your group whether your camp is inside the boundary of 'Arafah; signs mark it.",
+    "Outside Hajj the mosque and the area may be closed or hard to reach (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 463–464",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Masjid al-Namirah",
+    "url": "https://en.wikipedia.org/wiki/Masjid_al-Namirah",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "al-mashar-al-haram",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Masjid al-Mash'ar al-Haram (Muzdalifah)",
+  "arabic": "مسجد المشعر الحرام",
+  "city": "Makkah",
+  "region": "Muzdalifah, between Mina and 'Arafah",
+  "era": "10 AH / 632 CE (Farewell Hajj); mosque first built in the 3rd century AH",
+  "coords": {
+   "lat": 21.386,
+   "lng": 39.912,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Al-Mash%27ar_al-Haram_Mosque",
+    "https://www.openstreetmap.org/way/457318293"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Al-Mash'ar al-Haram is the sacred landmark of Muzdalifah, named in the Qur'an, where pilgrims remember Allah after leaving 'Arafah. The Prophet ﷺ stood here in supplication at dawn on 10 Dhul-Hijjah 10 AH, and a mosque now stands at the place.",
+  "kids": [
+   "After sunset on the Day of 'Arafah, pilgrims travel to Muzdalifah. The Prophet ﷺ did the same on his last Hajj. There he prayed Maghrib and 'Isha' together and rested until dawn. After the Fajr prayer he rode to al-Mash'ar al-Haram, faced the qiblah and praised Allah until the sky was bright. Then he left for Mina before the sun rose. The Qur'an tells pilgrims to remember Allah at this very landmark."
+  ],
+  "deep": {
+   "history": [
+    "Muzdalifah is the open valley between Mina and 'Arafah, inside the sacred area of Makkah. The Qur'an (2:198) tells pilgrims who depart from 'Arafat to remember Allah at al-Mash'ar al-Haram, 'the sacred landmark'. Scholars have used the name both for the whole of Muzdalifah and, more narrowly, for the small hill of Quzah there. According to Wikipedia, citing al-Azraqi, a mosque was first built here in the 3rd century AH; it has since been rebuilt and enlarged."
+   ],
+   "eventsHere": [
+    "Jabir's (RA) account in Sahih Muslim, which the book follows, describes the Prophet ﷺ reaching Muzdalifah after sunset on 9 Dhul-Hijjah and combining Maghrib and 'Isha' with one adhan and two iqamahs, praying nothing between them. He lay down until dawn and prayed Fajr as soon as it was clear.",
+    "He then rode al-Qaswa' to al-Mash'ar al-Haram, faced the qiblah and called on Allah, declaring His greatness and His oneness, until the daylight was full. He left for Mina before sunrise. Another report in Sahih Muslim has him say that he stood at this place, but that the whole of Muzdalifah is a place of standing, so pilgrims do not need to crowd onto one spot."
+   ],
+   "today": [
+    "The mosque stands beside one of the main roads through Muzdalifah. On the night of 10 Dhul-Hijjah the whole valley fills with pilgrims sleeping in the open, and many pick up pebbles here for the stoning at Mina, though they may be gathered elsewhere too. Outside Hajj it is quiet and access may be limited (check before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "It is commonly said that the mosque stands on or beside the hill of Quzah, which many scholars identify as al-Mash'ar al-Haram in the narrow sense."
+  ],
+  "eventIds": [
+   "farewell-hajj"
+  ],
+  "photoIds": [],
+  "scene": "arch",
+  "visiting": {
+   "tips": [
+    "During Hajj, stay with your group; the whole of Muzdalifah counts, so there is no need to reach the mosque itself.",
+    "Outside Hajj the area is quiet and access may be restricted (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 465–466",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 2:198 (Sahih International translation)",
+    "surah": 2,
+    "ayah": "198",
+    "url": "https://quran.com/2/198",
+    "refChecked": true
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Al-Mash'ar al-Haram Mosque",
+    "url": "https://en.wikipedia.org/wiki/Al-Mash%27ar_al-Haram_Mosque",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "masjid-al-ijabah",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Masjid al-Ijabah (Masjid Bani Mu'awiyah)",
+  "arabic": "مسجد الإجابة",
+  "city": "Madinah",
+  "region": "North of al-Baqi', about 580 m from Masjid an-Nabawi",
+  "era": "Prophetic era site",
+  "coords": {
+   "lat": 24.472,
+   "lng": 39.618,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Al-Ijabah_Mosque",
+    "https://www.openstreetmap.org/way/346500332"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Masjid al-Ijabah, 'the Mosque of the Answer', stands just north of al-Baqi' in the old quarter of the Banu Mu'awiyah. Sahih Muslim reports that the Prophet ﷺ prayed here and made a long supplication, asking Allah for three things for his community.",
+  "kids": [
+   "One day the Prophet ﷺ was coming back from the higher part of Madinah. He passed the mosque of a clan called the Banu Mu'awiyah, went in and prayed two rak'ahs with his companions. Then he made a long du'a. Afterwards he told them he had asked Allah for three things for his community, and Allah had granted two of them. That is why it is called the Mosque of the Answer. It is a short walk from al-Baqi'."
+  ],
+  "deep": {
+   "history": [
+    "The mosque takes its older name from the Banu Mu'awiyah, a clan of the Ansar on whose land it stood. Its other name, al-Ijabah, 'the answer', comes from the hadith below. Wikipedia places it about 385 m north of al-Baqi' cemetery and roughly 580 m from Masjid an-Nabawi, on what is now as-Sittin Street. It has been rebuilt several times and is still used for daily prayers."
+   ],
+   "eventsHere": [
+    "Sa'd ibn Abi Waqqas (RA) reported, in a hadith in Sahih Muslim transmitted by his son 'Amir, that the Prophet ﷺ came one day from al-'Aliyah, the higher ground of Madinah, and passed the mosque of the Banu Mu'awiyah. He went in and prayed two rak'ahs, his companions praying with him, and then made a long supplication to his Lord.",
+    "Turning to them, he said he had asked his Lord for three things: that his community would not be destroyed by famine, that it would not be destroyed by drowning, and that its people would not fight among themselves. The first two were granted and the third was withheld. Scholars have long read this as a reminder that keeping Muslims united is a duty the community itself must carry."
+   ],
+   "today": [
+    "The mosque is a few minutes' walk from al-Baqi' and the eastern side of Masjid an-Nabawi and is open for daily prayers. Visitors often combine it with a visit to al-Baqi' (check opening times before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "Some reports also call it Masjid al-Mubahalah and link it with the Christians of Najran; this link is not established."
+  ],
+  "eventIds": [],
+  "photoIds": [],
+  "scene": "dome",
+  "visiting": {
+   "tier": "Hidden gem",
+   "tips": [
+    "Walk north from al-Baqi' along as-Sittin Street; it is close to the eastern courtyards of Masjid an-Nabawi.",
+    "It is a working neighbourhood mosque; visit around prayer times and keep voices low (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 2890",
+    "collection": "Sahih Muslim",
+    "number": "2890",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Al-Ijabah Mosque",
+    "url": "https://en.wikipedia.org/wiki/Al-Ijabah_Mosque",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context only: Madinah in the Prophet's time; the book does not mention this mosque)",
+    "chapter": "A New Society being built",
+    "pages": "print pp. 187–189",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "masjid-al-fath",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Masjid al-Fath (Jabal Sal')",
+  "arabic": "مسجد الفتح",
+  "city": "Madinah",
+  "region": "Western slope of Jabal Sal', among the Seven Mosques, north-west Madinah",
+  "era": "5 AH / 627 CE (Battle of the Trench)",
+  "coords": {
+   "lat": 24.478,
+   "lng": 39.596,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/The_Seven_Mosques",
+    "https://www.openstreetmap.org/way/1536783060"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Masjid al-Fath, 'the Mosque of Victory', is the best known of the small historic mosques on the slope of Jabal Sal', the hill the Muslims had behind them during the Battle of the Trench. Tradition holds that the Prophet ﷺ made supplication here for the defeat of the confederates.",
+  "kids": [
+   "In 5 AH a huge army came to attack Madinah, and the Muslims dug a long trench to keep it out. They camped with the hill of Sal' behind them. During those cold, hungry weeks the Prophet ﷺ prayed to Allah for help. In the end a fierce, cold wind blew through the enemy camp, and the attackers gave up and went home. A little mosque on the hillside is called Masjid al-Fath, the Mosque of Victory. Many people believe it marks where he prayed."
+  ],
+  "deep": {
+   "history": [
+    "The mosque sits on a rise at the western foot of Jabal Sal' and is the best known of the group called the Seven Mosques, which also carry the names of Salman al-Farsi, Abu Bakr, 'Umar, 'Ali and Fatimah (RA). It is a small building that has been restored many times. A large modern mosque, often called Masjid al-Khandaq, has been built nearby to serve the many visitors."
+   ],
+   "eventsHere": [
+    "During the siege of al-Ahzab in 5 AH, the book describes the Muslim army of about 3,000 camped with Sal' at their backs and the trench before them. The weeks of siege brought hunger, cold and fear; the Qur'an speaks of eyes shifting in terror and hearts rising to the throats (33:10). The Prophet ﷺ supplicated against the confederates, and the siege ended when Allah sent a wind and unseen forces against their camp, as Surat al-Ahzab describes (33:9), and the coalition broke up and left.",
+    "The book does not tie his supplication to this hillside. The link between that prayer and the spot where the mosque stands comes from later reports, labelled below."
+   ],
+   "today": [
+    "The small mosques can be seen in one short walk, but over the years some have been closed, rebuilt or joined to the newer complex. Steps lead up to Masjid al-Fath; nothing of the trench itself survives (check before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "Some reports, in a hadith of Jabir (RA) that scholars grade differently, say the Prophet ﷺ supplicated in Masjid al-Fath on a Monday, Tuesday and Wednesday and was answered on the Wednesday between the noon and afternoon prayers.",
+   "Tradition holds that the mosque marks the place of his tent or watch-post during the siege."
+  ],
+  "eventIds": [
+   "trench"
+  ],
+  "photoIds": [],
+  "scene": "seven",
+  "visiting": {
+   "tips": [
+    "Visit together with the other small mosques at the foot of Jabal Sal'; most tours of Madinah's sites stop here.",
+    "Some of the old mosques may be closed or rebuilt (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–314",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 33:9 (Sahih International translation)",
+    "surah": 33,
+    "ayah": "9",
+    "url": "https://quran.com/33/9",
+    "refChecked": true
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: The Seven Mosques",
+    "url": "https://en.wikipedia.org/wiki/The_Seven_Mosques",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "masjid-bani-haram",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Masjid Bani Haram",
+  "arabic": "مسجد بني حرام",
+  "city": "Madinah",
+  "region": "Western side of Jabal Sal', near the Seven Mosques",
+  "era": "5 AH / 627 CE (Battle of the Trench)",
+  "coords": {
+   "lat": 24.473,
+   "lng": 39.597,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Mosque_of_Bani_Haram",
+    "https://www.openstreetmap.org/way/66104067"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Masjid Bani Haram stands on the western side of Jabal Sal', in the old quarter of the Banu Haram, the family of Jabir ibn 'Abdullah (RA). It is linked with the days when the trench was dug in 5 AH.",
+  "kids": [
+   "While the Muslims were digging the trench, everyone was very hungry. Jabir ibn 'Abdullah (RA) noticed that the Prophet ﷺ was hungry too. He cooked a small meal at home and quietly invited him. But the Prophet ﷺ invited all the diggers! They ate until they were full, and the food did not run out. Jabir's family lived in this area, and a small mosque named after his family, the Banu Haram, stands here today."
+  ],
+  "deep": {
+   "history": [
+    "The Banu Haram were a family of the Banu Salimah, a clan of the Khazraj, whose lands lay on the western side of Jabal Sal'. Jabir ibn 'Abdullah (RA), one of the companions who narrated the most hadith, belonged to this family. The mosque named after them is small, has been rebuilt in modern times and stands close to the Seven Mosques."
+   ],
+   "eventsHere": [
+    "Among the signs that appeared while the trench was being dug, the book recounts that Jabir (RA) saw the Prophet ﷺ was suffering from hunger, and prepared a sheep and some barley for him and a few companions. The Prophet ﷺ instead called all the diggers, about a thousand of them, and they ate their fill while the meat and the dough remained as they had been.",
+    "The book does not name the neighbourhood where this happened. Later reports connect the meal with Jabir's house in the quarter of the Banu Haram and say that the mosque stands near it. Wikipedia also describes the area as having served as a camp for the defenders during the siege."
+   ],
+   "today": [
+    "The mosque is a short drive or walk from the Seven Mosques. It is a neighbourhood mosque and may be locked outside prayer times (check before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "Tradition holds that the mosque stands near the site of the house of Jabir (RA) where the meal of the trench was prepared.",
+   "Some reports describe a small cave on the slope of Sal' nearby, the cave of the Banu Haram, where the Prophet ﷺ is said to have prayed and spent nights during the siege; these reports are weak."
+  ],
+  "eventIds": [
+   "trench"
+  ],
+  "photoIds": [],
+  "scene": "dome",
+  "visiting": {
+   "tier": "Hidden gem",
+   "tips": [
+    "Combine it with a visit to the Seven Mosques on the same side of Jabal Sal'.",
+    "It may be closed between prayers (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print p. 312",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Mosque of Bani Haram",
+    "url": "https://en.wikipedia.org/wiki/Mosque_of_Bani_Haram",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "masjid-al-mustarah",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Masjid al-Mustarah",
+  "arabic": "مسجد المستراح",
+  "city": "Madinah",
+  "region": "On Sayyid ash-Shuhada' Road, between Masjid an-Nabawi and Mount Uhud",
+  "era": "3 AH / 625 CE (Battle of Uhud)",
+  "coords": {
+   "lat": 24.492,
+   "lng": 39.61,
+   "approx": true,
+   "checkedAgainst": [
+    "https://www.openstreetmap.org/way/460386543"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Masjid al-Mustarah, 'the Mosque of Resting', stands on the road between Masjid an-Nabawi and Mount Uhud. Tradition holds that the Prophet ﷺ rested here on the way back from the Battle of Uhud.",
+  "kids": [
+   "The Battle of Uhud was a very hard day. Many Muslims were hurt or killed, and the Prophet ﷺ himself was wounded. After the martyrs were buried, he led the Muslims back home to Madinah that same evening. People say he stopped here on the way to rest for a while. That is how this mosque got its name, al-Mustarah, which means 'the resting place'. It stands beside the busy road that runs from the city to Mount Uhud."
+  ],
+  "deep": {
+   "history": [
+    "The mosque lies beside the old route north from the city towards Uhud, now Sayyid ash-Shuhada' Road. It is a neighbourhood mosque that has been rebuilt in modern times, and it appears in Wikipedia's list of the historic mosques of Madinah."
+   ],
+   "eventsHere": [
+    "Uhud was fought in Shawwal 3 AH. The book describes the heavy losses, the wounds the Prophet ﷺ received, and the burial of the martyrs at the foot of the mountain, some in shared graves, with those who knew the most Qur'an placed first. It records that he reached Madinah on the evening of Saturday 7 Shawwal, and that the Muslims spent that night on guard in case the Makkan army returned; the next day he led those who had fought at Uhud out to Hamra' al-Asad.",
+    "Neither the book nor authentic hadith name this place as a stop on the way home. Its link with the Prophet ﷺ comes from local tradition, labelled below, and the mosque is best seen as a reminder of that long, sad walk back from Uhud."
+   ],
+   "today": [
+    "The mosque is easy to spot on the right-hand side of the road on the way to Uhud and is used for daily prayers. Most visitors pass it on the way to Jabal Uhud and the martyrs' cemetery (check before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "Tradition holds that the Prophet ﷺ sat to rest at this spot on his return from Uhud, which gave the mosque its name."
+  ],
+  "eventIds": [
+   "uhud"
+  ],
+  "photoIds": [],
+  "scene": "dome",
+  "visiting": {
+   "tips": [
+    "Combine it with a visit to Jabal Uhud and the martyrs' cemetery, a few kilometres further north.",
+    "It is a working neighbourhood mosque; visit around prayer times (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Burial of the Martyrs",
+    "pages": "print pp. 284–288",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "OpenStreetMap: Masjid al-Mustarah",
+    "url": "https://www.openstreetmap.org/way/460386543",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: List of mosques in Medina",
+    "url": "https://en.wikipedia.org/wiki/List_of_mosques_in_Medina",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "masjid-as-suqya",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Masjid as-Suqya",
+  "arabic": "مسجد السقيا",
+  "city": "Madinah",
+  "region": "Inside the old Hejaz Railway station grounds, al-'Anbariyyah, west of Masjid an-Nabawi",
+  "era": "2 AH / 624 CE (before Badr)",
+  "coords": {
+   "lat": 24.461,
+   "lng": 39.6,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Mosque_of_As-Saqiya",
+    "https://www.openstreetmap.org/way/161521149"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Masjid as-Suqya is a small three-domed mosque inside the grounds of the old Hejaz Railway station in Madinah, near the site of the well of as-Suqya. Reports link it with the place where the Prophet ﷺ camped and reviewed the army before Badr.",
+  "kids": [
+   "In Ramadan 2 AH a small Muslim army set out from Madinah towards Badr. People say they gathered first near a well called as-Suqya, on the western edge of town. Reports say the Prophet ﷺ checked the army there, sent home boys who were too young to fight, drank from the well and prayed for blessing on Madinah. Today a tiny old mosque with three little domes stands close to the old railway station."
+  ],
+  "deep": {
+   "history": [
+    "The mosque is a small stone building with three domes. Wikipedia notes features of early Islamic architecture and a restoration in the reign of King Fahd. It takes its name from the nearby well of as-Suqya; reports differ over who owned the well, some naming Sa'd ibn Abi Waqqas (RA). When the Hejaz Railway reached Madinah in the late Ottoman period, its station was built close by, and the mosque now sits within the station grounds."
+   ],
+   "eventsHere": [
+    "The army of Badr, a little over three hundred men, left Madinah in Ramadan 2 AH along the road that ran past this western edge of the city. Historians of Madinah collected reports that the Prophet ﷺ camped at as-Suqya, made wudu' from its well, inspected the army and sent back those too young to fight, and prayed for Madinah to be blessed as Ibrahim (AS) had prayed for Makkah.",
+    "The book's account of Badr describes the march and the review of the army but does not name this place, so these details are labelled as reports below. The site of the well itself is described on the Bi'r as-Suqya card."
+   ],
+   "today": [
+    "The mosque is inside the restored Hejaz Railway station and museum area in al-'Anbariyyah. Whether you can reach it depends on whether the grounds are open (check before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "Some reports say the Prophet ﷺ camped at as-Suqya before Badr, made wudu' from its well, reviewed the army and prayed for blessing on Madinah.",
+   "Some reports say a verse of Surat al-Anfal was revealed here; this is not established."
+  ],
+  "eventIds": [
+   "badr"
+  ],
+  "photoIds": [],
+  "scene": "dome",
+  "visiting": {
+   "tier": "Hidden gem",
+   "tips": [
+    "Look for it inside the old Hejaz Railway station area in al-'Anbariyyah.",
+    "Access depends on the station grounds being open (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context: the march to Badr; the book does not name as-Suqya)",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Mosque of As-Saqiya",
+    "url": "https://en.wikipedia.org/wiki/Mosque_of_As-Saqiya",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "jabal-abu-qubays",
+  "kind": "mountain",
+  "sections": [
+   "geography"
+  ],
+  "mapLayer": "mountains",
+  "name": "Jabal Abu Qubays",
+  "arabic": "جبل أبي قبيس",
+  "city": "Makkah",
+  "region": "Immediately east of Masjid al-Haram, above as-Safa",
+  "era": "Pre-Islamic and Prophetic era",
+  "coords": {
+   "lat": 21.423,
+   "lng": 39.829,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Abu_Qubays_(mountain)"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Jabal Abu Qubays is the mountain rising directly east of Masjid al-Haram, above as-Safa. With Qu'ayqi'an opposite it, it forms the pair of mountains called al-Akhshabayn that enclose the old valley of Makkah.",
+  "kids": [
+   "Old Makkah lies in a valley between mountains. The one right next to the Ka'bah, on the side of as-Safa, is called Abu Qubays. After the Prophet ﷺ was treated badly at Ta'if, an angel offered to bring Makkah's two great mountains down on the people who had rejected him. He said no. He hoped that their children would one day worship Allah alone. Abu Qubays was one of those two mountains."
+  ],
+  "deep": {
+   "history": [
+    "Abu Qubays overlooks the Haram from the east, with as-Safa at its foot; the mountain on the other side of the valley is Qu'ayqi'an. Together the two are known as al-Akhshabayn, 'the two rugged mountains'. Large parts of Abu Qubays have been cut back and built on as the area around the Haram has been developed, so its old shape is hard to see today."
+   ],
+   "eventsHere": [
+    "After the Prophet ﷺ was turned away from Ta'if in the tenth year of prophethood, Jibril (AS) came to him with the angel of the mountains, who offered to crush the people of Makkah between al-Akhshabayn. The book names these as Abu Qubays and Qu'ayqi'an. 'A'ishah (RA) narrated the account, which is in Sahih al-Bukhari: the Prophet ﷺ refused, saying he hoped Allah would bring from their descendants people who would worship Him alone with no partner.",
+    "Abu Qubays also stands over as-Safa, the low rise at the start of the Mas'a, where the Prophet ﷺ first called the clans of Quraysh openly to Islam."
+   ],
+   "today": [
+    "The mountain is not a separate place to visit or climb. It can be seen from the eastern side of the Haram near the Safa end of the Mas'a, with buildings covering its slopes (check before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "Tradition holds that the splitting of the moon was seen over Abu Qubays; authentic reports of the miracle do not name this mountain.",
+   "Tradition holds that the mountain was once called al-Amin; the reason given in these stories is not established."
+  ],
+  "eventIds": [
+   "taif",
+   "open-dawah"
+  ],
+  "photoIds": [],
+  "scene": "mountain",
+  "visiting": {
+   "tips": [
+    "View it from the eastern side of Masjid al-Haram near as-Safa; there is no public path up the mountain.",
+    "Development around the Haram changes the view often (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–138",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3231",
+    "collection": "Sahih al-Bukhari",
+    "number": "3231",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Abu Qubays (mountain)",
+    "url": "https://en.wikipedia.org/wiki/Abu_Qubays_(mountain)",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "jabal-sal",
+  "kind": "mountain",
+  "sections": [
+   "geography"
+  ],
+  "mapLayer": "mountains",
+  "name": "Jabal Sal' (Sila')",
+  "arabic": "جبل سلع",
+  "city": "Madinah",
+  "region": "North-west of Masjid an-Nabawi, above the Seven Mosques",
+  "era": "5 AH / 627 CE (Battle of the Trench)",
+  "coords": {
+   "lat": 24.475,
+   "lng": 39.599,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Sela_(Saudi_Arabia)",
+    "https://www.openstreetmap.org/node/5953997157"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Jabal Sal' is the long rocky hill north-west of Masjid an-Nabawi. During the Battle of the Trench in 5 AH the Muslims camped with Sal' at their backs and the trench in front of them.",
+  "kids": [
+   "When a huge army came to attack Madinah in 5 AH, the Muslims dug a trench across the open northern side of the city. About 3,000 Muslims camped between the trench and this hill, Jabal Sal', so the hill guarded their backs. Once, a few enemy horsemen found a narrow spot and jumped across the trench, but they were driven back. Today the hill rises above busy roads, and the Seven Mosques sit at its foot."
+  ],
+  "deep": {
+   "history": [
+    "Sal' is a ridge of dark rock; Wikipedia explains its name as 'split', because it looks cut by clefts. In the Prophet's time it stood just outside the town, and it is now surrounded by the city. The Seven Mosques, including Masjid al-Fath, lie along its western foot, and the quarter of the Banu Haram lay on its western side."
+   ],
+   "eventsHere": [
+    "The book places the 3,000 defenders at Sal' with the trench as a barrier between them and the confederate army. At one point a group of horsemen led by 'Amr ibn 'Abd Wudd, 'Ikrimah ibn Abi Jahl and Dirar ibn al-Khattab found a narrow place, crossed the trench and reached marshy ground between it and Sal'. 'Ali (RA) answered 'Amr's challenge to single combat and overcame him, and the others withdrew in confusion. Later attempts to cross also failed.",
+    "Sal' appears in other hadith too. In Sahih al-Bukhari, Ka'b ibn Malik (RA) tells how, after weeks of waiting following his failure to join Tabuk, he heard a man who had climbed Sal' calling out to him with the good news that Allah had accepted his repentance."
+   ],
+   "today": [
+    "The hill can be seen from the Seven Mosques area and from many parts of the city. Its slopes are rocky and steep, and climbing it is not a rite or a recommended visit (check before you go)."
+   ]
+  },
+  "traditionNotes": [
+   "Tradition holds that the Prophet ﷺ had a small tent or shelter on the slope of Sal' during the siege, near today's Masjid al-Fath."
+  ],
+  "eventIds": [
+   "trench",
+   "tabuk"
+  ],
+  "photoIds": [],
+  "scene": "mountain",
+  "visiting": {
+   "tips": [
+    "See it from the Seven Mosques at its western foot; there is no need to climb.",
+    "Roads around the hill are busy; visit with a driver or tour (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 313–314",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4418",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Sela (Saudi Arabia)",
+    "url": "https://en.wikipedia.org/wiki/Sela_(Saudi_Arabia)",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "jabal-ayr",
+  "kind": "mountain",
+  "sections": [
+   "geography"
+  ],
+  "mapLayer": "mountains",
+  "name": "Jabal 'Ayr",
+  "arabic": "جبل عير",
+  "city": "Madinah",
+  "region": "Southern Madinah, east of Wadi al-'Aqiq near Dhul-Hulayfah",
+  "era": "Boundary of the sanctuary of Madinah set by the Prophet ﷺ",
+  "coords": {
+   "lat": 24.374,
+   "lng": 39.582,
+   "approx": true,
+   "checkedAgainst": [
+    "https://www.openstreetmap.org/node/1236691857",
+    "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B9%D9%8A%D8%B1"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Jabal 'Ayr is a long, flat-topped dark mountain on the south side of Madinah, near Dhul-Hulayfah. The Prophet ﷺ named it as one limit of Madinah's sanctuary, which runs from 'Ayr to Thawr.",
+  "kids": [
+   "Makkah has a sacred area where hunting animals and cutting trees are not allowed. The Prophet ﷺ made Madinah a sacred area too. He named its edges, and on the south side the edge is this long, flat mountain called 'Ayr. Its name comes from an Arabic word for a wild donkey, because its long, level top looks like a donkey's back. You can see it on the way to the miqat at Dhul-Hulayfah."
+  ],
+  "deep": {
+   "history": [
+    "'Ayr is among the largest mountains of Madinah. Arabic Wikipedia describes it as about 2 km long and roughly 700 m wide, rising to about 955 m above sea level, some 7 to 8 km from Masjid an-Nabawi, with a level ridge and no clear peak. In 1336–1337 AH, during the siege of Madinah at the end of Ottoman rule, the commander Fakhri Pasha built stone gun positions on it."
+   ],
+   "eventsHere": [
+    "'Ali (RA) kept a written sheet from the Prophet ﷺ and described its contents in a hadith found in both Sahih al-Bukhari and Sahih Muslim. Among them was the ruling that Madinah is a sanctuary from 'Ayr to Thawr, with a strong warning against anyone who brings wrongdoing into it or shelters a person who does.",
+    "The Thawr in this hadith is usually explained as a small hill behind Uhud on Madinah's northern side, not the Mount Thawr of the Hijrah near Makkah. Other authentic hadith describe the sanctuary of Madinah, where its trees are not to be cut and its game not to be disturbed, and the Prophet ﷺ prayed for blessing on the city as Ibrahim (AS) had prayed for Makkah."
+   ],
+   "today": [
+    "The mountain is clearly visible from the road to Dhul-Hulayfah and from much of southern Madinah. There is no visiting site on it (check before you go)."
+   ]
+  },
+  "eventIds": [],
+  "photoIds": [],
+  "scene": "mountain",
+  "visiting": {
+   "tips": [
+    "Look south-east from the road to the Dhul-Hulayfah miqat for its long, flat ridge.",
+    "There is no public site to visit on the mountain itself (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 6755",
+    "collection": "Sahih al-Bukhari",
+    "number": "6755",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1870",
+    "collection": "Sahih al-Bukhari",
+    "number": "1870",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1370",
+    "collection": "Sahih Muslim",
+    "number": "1370",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "OpenStreetMap: Jabal 'Ayr (peak)",
+    "url": "https://www.openstreetmap.org/node/1236691857",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Arabic Wikipedia: Jabal 'Ayr",
+    "url": "https://ar.wikipedia.org/wiki/%D8%AC%D8%A8%D9%84_%D8%B9%D9%8A%D8%B1",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context: Dhul-Hulayfah at the foot of 'Ayr; the book does not name 'Ayr)",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print p. 461",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "jabal-quzah",
+  "kind": "mountain",
+  "sections": [
+   "geography"
+  ],
+  "mapLayer": "mountains",
+  "name": "Jabal Quzah (Muzdalifah)",
+  "arabic": "جبل قزح",
+  "city": "Makkah",
+  "region": "Muzdalifah, by Masjid al-Mash'ar al-Haram",
+  "era": "10 AH / 632 CE (Farewell Hajj)",
+  "coords": {
+   "lat": 21.386,
+   "lng": 39.912,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Al-Mash%27ar_al-Haram_Mosque",
+    "https://www.openstreetmap.org/way/457318293"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Quzah is a low hill in Muzdalifah which many scholars identify as al-Mash'ar al-Haram in the narrow sense. A report in Sunan Abi Dawud says the Prophet ﷺ stood at Quzah on the morning after 'Arafah and taught that all of Muzdalifah is a place of standing.",
+  "kids": [
+   "In Muzdalifah there is a low hill called Quzah. On his last Hajj, the Prophet ﷺ stood near it at dawn, praising Allah. A report says he also told the people that they did not all need to stand at that hill, because the whole of Muzdalifah is a place for standing. That made things easier for the huge crowd of pilgrims. Today the mosque of al-Mash'ar al-Haram stands in this area."
+  ],
+  "deep": {
+   "history": [
+    "Before Islam, Quraysh did not go on to 'Arafah with the other pilgrims but stopped at al-Mash'ar al-Haram in Muzdalifah, as Jabir's (RA) report in Sahih Muslim mentions. According to Wikipedia, Quzah was also the name of an old Arabian weather god honoured by the people of Muzdalifah, from which the Arabic word for the rainbow, qaws Quzah, comes. Islam kept Muzdalifah as a place for remembering Allah alone. Scholars differ on whether al-Mash'ar al-Haram means the hill of Quzah itself or the whole of Muzdalifah."
+   ],
+   "eventsHere": [
+    "On the morning of 10 Dhul-Hijjah 10 AH, after praying Fajr at Muzdalifah, the Prophet ﷺ rode to al-Mash'ar al-Haram and stood facing the qiblah in supplication until the sky was very bright, then left for Mina before sunrise.",
+    "A report from 'Ali (RA) in Sunan Abi Dawud names the place: he stood at Quzah and said that this was Quzah and a place of standing, and that the whole of Muzdalifah is a place of standing, just as all of 'Arafah is a place of standing and all of Mina a place of sacrifice. Scholars grade this report differently; al-Albani graded it hasan sahih. The same teaching about Muzdalifah is found in Sahih Muslim."
+   ],
+   "today": [
+    "The area is part of the Muzdalifah valley, full of pilgrims on the night of 10 Dhul-Hijjah and quiet for the rest of the year. The hill is no longer easy to pick out; Masjid al-Mash'ar al-Haram stands here, and its card has visiting notes."
+   ]
+  },
+  "traditionNotes": [
+   "It is commonly said that Masjid al-Mash'ar al-Haram is built on or beside the hill of Quzah."
+  ],
+  "eventIds": [
+   "farewell-hajj"
+  ],
+  "photoIds": [],
+  "scene": "mountain",
+  "visiting": {
+   "tips": [
+    "During Hajj there is no need to reach the hill: the whole of Muzdalifah is a place of standing.",
+    "Outside Hajj the area may be closed to visitors (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print p. 466",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sunan Abi Dawud 1935",
+    "collection": "Sunan Abi Dawud",
+    "number": "1935",
+    "refChecked": false,
+    "grading": "Hasan Sahih (al-Albani); graders differ"
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Al-Mash'ar al-Haram Mosque",
+    "url": "https://en.wikipedia.org/wiki/Al-Mash%27ar_al-Haram_Mosque",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Quzah",
+    "url": "https://en.wikipedia.org/wiki/Quzah",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "jawatha-mosque",
+  "kind": "mosque",
+  "sections": [
+   "mosques"
+  ],
+  "mapLayer": "mosques",
+  "name": "Jawatha Mosque",
+  "arabic": "مسجد جواثا",
+  "city": "Other",
+  "region": "Al-Ahsa, about 12 km north-east of Hofuf, Eastern Province",
+  "era": "Built by 'Abd al-Qays (sources say 7 AH or 16 AH)",
+  "coords": {
+   "lat": 25.47,
+   "lng": 49.679,
+   "approx": true,
+   "checkedAgainst": [
+    "https://en.wikipedia.org/wiki/Jawatha_Mosque"
+   ],
+   "checkedOn": "2026-11-29"
+  },
+  "summary": "Jawatha Mosque, in the oasis of al-Ahsa in eastern Arabia, stands where the tribe of 'Abd al-Qays built one of the first mosques outside the Hijaz. Sahih al-Bukhari reports that the first Jumu'ah prayed after the Jumu'ah in the Prophet's Mosque in Madinah was held in their mosque at Jawatha.",
+  "kids": [
+   "Far away on the east side of Arabia lived a tribe called 'Abd al-Qays. A trader from the tribe met the Prophet ﷺ in Madinah, became a Muslim and took Islam home with him. Soon a group from the tribe travelled to Madinah to learn more. Back home they built a mosque at Jawatha. After the Prophet's own mosque in Madinah, it was the first place where the Friday prayer was held. Today you can visit a rebuilt clay mosque there."
+  ],
+  "deep": {
+   "history": [
+    "Jawatha was a village of the 'Abd al-Qays tribe in the region then called Bahrain, the eastern coast of Arabia, whose governor al-Mundhir ibn Sawa received a letter from the Prophet ﷺ. Wikipedia notes that sources give the first building of the mosque as either 7 AH or 16 AH. Most of the original structure fell into ruin over the centuries, and it was restored in 2007 in a traditional clay style."
+   ],
+   "eventsHere": [
+    "The book describes two visits of 'Abd al-Qays to Madinah. The first, in 5 AH or earlier, followed the conversion of Munqidh ibn Hayyan (RA), a trader of the tribe who had met the Prophet ﷺ in Madinah. Thirteen or fourteen of them came in one of the sacred months and asked about the faith and about which drinks were allowed, and the Prophet ﷺ praised their leader, al-Ashajj (RA), for two qualities that Allah loves: forbearance and deliberation. The second visit came in the Year of Delegations, with forty men.",
+    "Ibn 'Abbas (RA) reported, in Sahih al-Bukhari, that the first Jumu'ah held after the Jumu'ah in the Prophet's Mosque was in the mosque of 'Abd al-Qays at Jawatha in Bahrain."
+   ],
+   "today": [
+    "The restored mosque stands in an open heritage site in farmland north-east of Hofuf and is a popular stop for visitors to al-Ahsa, which is a UNESCO World Heritage oasis. Opening hours vary (check before you go)."
+   ]
+  },
+  "eventIds": [
+   "year-of-delegations"
+  ],
+  "photoIds": [],
+  "scene": "arch",
+  "visiting": {
+   "tier": "Hidden gem",
+   "tips": [
+    "It is a short drive from Hofuf; combine it with other al-Ahsa heritage sites.",
+    "Opening hours and access to the heritage site vary (check before you go)."
+   ],
+   "lastChecked": "2026-11-29"
+  },
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 443",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 892",
+    "collection": "Sahih al-Bukhari",
+    "number": "892",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Jawatha Mosque",
+    "url": "https://en.wikipedia.org/wiki/Jawatha_Mosque",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
  }
 ]
