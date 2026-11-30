@@ -5,7 +5,7 @@
   "arabicSourceUrl": "https://sunnah.com/bukhari:1549",
   "datasetRef": "https://raw.githubusercontent.com/fawazahmed0/hadith-api/1/editions/ara-bukhari/1549.json",
   "transliteration": "Labbayk Allahumma labbayk. Labbayk, la sharika laka, labbayk. Innal-hamda wan-ni'mata laka wal-mulk. La sharika lak.",
-  "translation": "Here I am, O Allah, here I am. Here I am, You have no partner, here I am. All praise and every blessing are Yours, and all power too. You have no partner.",
+  "translation": "At Your service, O Allah, at Your service. At Your service, You have no partner, at Your service. All praise and every blessing are Yours, and all power too. You have no partner.",
   "when": "After making the intention for Umrah at the miqat, and often on the way to Makkah (men aloud, women quietly). Stop when you begin tawaf.",
   "source": {
    "kind": "hadith",
@@ -61,7 +61,7 @@
    "refChecked": false
   },
   "grading": "sahih",
-  "umrahStep": "entering",
+  "umrahStep": "leaving",
   "reviewStatus": "draft",
   "title": "Leaving the mosque"
  },
@@ -95,7 +95,7 @@
   "datasetRef": "https://api.quran.com/api/v4/verses/by_key/2:201?fields=text_uthmani",
   "transliteration": "Rabbana atina fid-dunya hasanah, wa fil-akhirati hasanah, wa qina 'adhaban-nar.",
   "translation": "Our Lord, give us good in this life and good in the life to come, and keep us safe from the punishment of the Fire.",
-  "when": "In each round of tawaf, on the stretch between the Yemeni Corner and the Black Stone.",
+  "when": "In each round of tawaf, on the stretch from the Yemeni Corner to the Black Stone.",
   "source": {
    "kind": "hadith",
    "label": "Sunan Abi Dawud 1892",
@@ -108,7 +108,7 @@
   "grading": "hasan",
   "umrahStep": "tawaf",
   "reviewStatus": "draft",
-  "title": "Rabbana atina — between the Yemeni Corner and the Black Stone",
+  "title": "Rabbana atina — from the Yemeni Corner to the Black Stone",
   "gradingNote": "The words are Qur'an 2:201; saying them in this place is reported in Abu Dawud 1892, graded hasan by al-Albani."
  },
  {
@@ -221,7 +221,7 @@
   "reviewStatus": "draft",
   "title": "Drinking Zamzam",
   "why": "This is a saying about Zamzam, not a set dua: when you drink it, ask Allah for anything good, in your own words.",
-  "gradingNote": "Graded sahih by al-Albani; some other scholars graded it weak. See islamqa.info/en/answers/6383."
+  "gradingNote": "Graded sahih by al-Albani (cited in islamqa.info/en/answers/34744); islamqa.info/en/answers/6383 quotes an early scholar who judged one chain hasan. The hadith dataset also records a weak grading from Shu'ayb al-Arna'ut and Zubair Ali Za'i."
  },
  {
   "id": "dua-for-a-journey",

@@ -90,6 +90,12 @@
     },
     {
      "kind": "web",
+     "label": "IslamQA 31822: Description of Hajj",
+     "url": "https://islamqa.info/en/answers/31822",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
      "label": "Ministry of Hajj and Umrah: Umrah permit application (Nusuk) (check before you go)",
      "url": "https://haj.gov.sa/en/E-Services/Umrah-Permit-Application",
      "refChecked": false
@@ -108,7 +114,7 @@
    "order": 2,
    "title": "The miqat: where ihram begins",
    "ruling": "wajib",
-   "ifMissed": "If you passed your miqat without ihram while intending Umrah, go back to it and enter ihram there; then nothing is owed. If you enter ihram later, after passing it, islamqa.info (following the well-known view of the scholars) says a sheep must be slaughtered in Makkah and its meat given to the poor there. Someone who passed it with no plan to do Umrah owes nothing.",
+   "ifMissed": "If you passed your miqat without ihram while intending Umrah, go back to it and enter ihram there; then nothing is owed. If you enter ihram later, after passing it, islamqa.info (following the well-known view of the scholars) says a sheep must be slaughtered in Makkah and its meat given to the poor there. Someone who passed it with no plan to do Umrah owes nothing. Ibn 'Uthaymin adds that a person who cannot afford the sheep is excused from it.",
    "whatToDo": [
     "Find your miqat: the one your route passes, or the point level with it if your route passes none.",
     "Do ghusl and put on ihram clothes before you get there, at home, at the airport or on board.",
@@ -126,7 +132,7 @@
     "The four original miqats are named in a hadith of Ibn 'Abbas (RA) in al-Bukhari: Dhu'l-Hulayfah for the people of Madinah, al-Juhfah for the people of al-Sham (Syria and the lands beyond it), Qarn al-Manazil for the people of Najd, and Yalamlam for the people of Yemen. The same hadith says each miqat also serves anyone who passes it on the way to Hajj or Umrah, that people living closer to Makkah begin from where they live, and that the people of Makkah begin from Makkah.",
     "The fifth, Dhat 'Irq, serves those coming from Iraq. A report in al-Bukhari says 'Umar (RA) set it as the point level with Qarn al-Manazil when the people of Basra and Kufa found Qarn out of their way; other reports attribute it to the Prophet ﷺ himself. Reports differ on who set it, but it is an accepted miqat either way.",
     "Some miqats now go by other names. islamqa.info notes that Dhu'l-Hulayfah is now called Abyar 'Ali and Qarn al-Manazil is called al-Sayl al-Kabir, near al-Ta'if. Al-Juhfah fell into ruin, so people use Rabigh in its place. The interactive map shows each miqat and the routes that use it.",
-    "Entering ihram from the miqat is an obligation (wajib), not a pillar. Air and sea travellers are treated like land travellers: when the plane is level with the miqat, ihram must begin. Because planes move fast, scholars advise starting a little before. Washing and changing can be done anywhere beforehand; the point is that nobody crosses the miqat without having made the intention and begun the talbiyah. Jeddah is not a miqat for someone whose route crosses a miqat first. It is the starting point only for its residents, and for people who came there for another reason and then decided to do Umrah. A route that passes no miqat uses the point level with the nearest one.",
+    "Entering ihram from the miqat is an obligation (wajib), not a pillar. Air and sea travellers are treated like land travellers: when the plane is level with the miqat, ihram must begin. Because planes move fast, scholars advise starting a little before. Washing and changing can be done anywhere beforehand; the point is that nobody crosses the miqat without having made the intention and begun the talbiyah. Jeddah is not a miqat for someone whose route crosses a miqat, or comes level with one, before reaching it. It is the starting point for its residents, for people who came there for another reason and only then decided on Umrah, and, in the fatwas of Ibn Baz and Ibn 'Uthaymin, for travellers (for example from Sudan) whose route reaches Jeddah before it comes level with any miqat.",
     "Someone already inside Makkah who wants to do Umrah goes outside the Haram boundary to enter ihram. Al-Tan'im is the nearest and most used point, but any place outside the boundary will do."
    ],
    "forWomen": [
@@ -238,14 +244,14 @@
     "If you forget and do one by mistake, don't panic. Stop as soon as you remember. Allah forgives mistakes."
    ],
    "deep": [
-    "Ihram is the intention to begin the rites, and it is a pillar of Umrah. The bath, perfume and special clothes are Sunnahs that prepare for it. Men may perfume the head and body before the intention, and traces that remain afterwards do not matter; the ihram garments themselves should not be perfumed. islamqa.info's view is that there is no prayer specific to ihram: one enters it after an obligatory prayer or after two rak'ahs prayed as the Sunnah of wudu. Many scholars in the four schools recommend two rak'ahs for ihram; either way, the prayer is not required.",
-    "Men may not wear clothing cut and sewn to fit the body or a limb, such as shirts, trousers and underwear in the majority view, nor anything on the head, as in the hadith of Ibn 'Umar (RA) in al-Bukhari. 'Sewn' refers to the shape, not the stitching: a seamless knitted top is forbidden, while a patched sheet is fine. Women wear what they normally wear, in any colour, provided it is modest; they may not wear a niqab or gloves, and they may lower part of the head-covering over the face when men who are not mahram are near.",
+    "Ihram is the intention to begin the rites, and it is a pillar of Umrah. The bath, perfume and special clothes are Sunnahs that prepare for it. Men may perfume the head and body before the intention, and traces that remain afterwards do not matter; the ihram garments themselves should not be perfumed. islamqa.info's view is that there is no prayer specific to ihram: one enters it after an obligatory prayer or after two rak'ahs prayed as the Sunnah of wudu. Ibn 'Uthaymin, following Ibn Taymiyah, adds that outside a prayer time a pilgrim may simply enter ihram without praying. On every view, no prayer is required for ihram.",
+    "Men may not wear clothing cut and sewn to fit the body or a limb, such as shirts, trousers and underwear in the majority view, nor anything on the head, as in the hadith of Ibn 'Umar (RA) in al-Bukhari. 'Sewn' refers to the shape, not the stitching: a seamless knitted top is forbidden, while a patched sheet is fine. Women wear what they normally wear, in any colour, provided it is modest; they may not wear a niqab or gloves, and in islamqa.info's view she should cover her face with her head-covering or another loose cloth (never a niqab) when men who are not mahram are near, even if the cloth rests on her face.",
     "Once ihram begins, the following become forbidden: removing hair and clipping nails; using perfume on the body, clothes or food; sexual intercourse and touching one's spouse with desire; making or proposing a marriage; and hunting land game. If a person is unsure of a case, they should ask before acting.",
     "What if a prohibition happens? Ibn 'Uthaymin's explanation, which islamqa.info follows, is that someone who acts out of forgetfulness, ignorance of the rule or compulsion owes nothing. They must stop as soon as they remember or learn: take off the shirt, uncover the head, wash off the perfume. Knowing something is forbidden but not knowing its penalty is no excuse, however. Someone who does a forbidden act deliberately, or out of need, such as wearing a jacket against harmful cold, owes fidyah. The choice is to fast three days, feed six poor people (half a sa' of food each, given as food rather than cash), or sacrifice a sheep, as Qur'an 2:196 and the hadith of Ka'b ibn 'Ujrah (RA) describe. Killing game has its own penalty (Qur'an 5:95). Intercourse before sa'i is finished spoils the Umrah: it must still be completed, then made up from the same miqat, with a sheep sacrificed. Intercourse after sa'i but before cutting the hair is covered by the fidyah above. Some scholars say only fidyah is due in both cases."
    ],
    "forWomen": [
     "Wear ordinary modest clothes in any colour, loose and not see-through; there is no special ihram colour for women.",
-    "Do not wear a niqab or gloves. You may draw your head-covering over your face when men who are not mahram are near.",
+    "Do not wear a niqab or gloves. islamqa.info's view is that you cover your face by drawing your scarf or a loose cloth over it when men who are not mahram are near; it is fine if it rests on your face.",
     "A woman on her period, or bleeding after childbirth, still does ghusl and enters ihram; she does not pray."
    ],
    "duaIds": [
@@ -595,7 +601,7 @@
    "order": 6,
    "title": "Tawaf: seven rounds of the Kaaba",
    "ruling": "rukn",
-   "ifMissed": "Without tawaf there is no Umrah. You stay in ihram until you do it, even if you have gone home: return in ihram, do tawaf, then sa'i, then cut your hair. A tawaf with even part of a round missing is incomplete and must be completed or repeated.",
+   "ifMissed": "Without tawaf there is no Umrah. You stay in ihram until you do it, even if you have gone home: return in ihram, do tawaf, then sa'i, then cut your hair. A tawaf with even part of a round missing is incomplete and must be completed or repeated. If something genuinely stops you from finishing, ask a scholar: a pilgrim who is prevented sacrifices an animal and then cuts the hair, unless the condition was made at ihram.",
    "whatToDo": [
     "Have wudu. Men: uncover your right shoulder (idtiba') for this tawaf only.",
     "Stop the talbiyah. Start level with the Black Stone, facing it.",
@@ -609,14 +615,14 @@
    "kids": [
     "Tawaf means walking round the Kaaba seven times, with the Kaaba on your left. We begin at the corner with the Black Stone.",
     "If it's not crowded, grown-ups may touch or kiss it. Usually it's very busy, so we just raise our right hand towards it and say \"Allahu akbar\". We do that every time we pass it.",
-    "At the next-to-last corner, the Yemeni Corner, there is a special dua: Rabbana atina. The rest of the time you can talk to Allah in your own words, in any language! Boys and men walk a bit faster in the first three rounds.",
+    "At the corner just before the Black Stone, the Yemeni Corner, there is a special dua: Rabbana atina. The rest of the time you can talk to Allah in your own words, in any language! Boys and men walk a bit faster in the first three rounds.",
     "Don't forget to count your rounds!"
    ],
    "deep": [
-    "Tawaf is a pillar of Umrah. For it to be valid, scholars list conditions: intention; covering the 'awrah; purity (wudu), which the majority require, while Ibn Taymiyah disagreed; seven complete rounds, each from the Black Stone back to it; keeping the Kaaba on the left; going around the Hijr, since most of it is part of the Kaaba; staying inside the mosque (the sa'i gallery is outside it); and keeping the rounds consecutive.",
+    "Tawaf is a pillar of Umrah. For it to be valid, scholars list conditions: intention; covering the 'awrah; purity (wudu), which the majority require, while Abu Hanifah and Ibn Taymiyah did not (Ibn 'Uthaymin leaned to their view but still urged everyone to start tawaf with wudu); seven complete rounds, each from the Black Stone back to it; keeping the Kaaba on the left; walking if able (being carried or pushed only when there is a need); going around the Hijr, since most of it is part of the Kaaba; staying inside the mosque (the sa'i gallery is outside it); and keeping the rounds consecutive.",
     "At the Black Stone the Sunnah has three levels: kiss it; or touch it and kiss the hand; or, if neither is easy, face it, point with the right hand and say Allahu akbar without kissing the hand. The takbir is repeated at every pass. Kissing is Sunnah, not a condition; pushing to reach it, or harming others, outweighs the reward. Of the whole Kaaba, only the Black Stone and the Yemeni Corner were touched by the Prophet ﷺ. The Yemeni Corner is touched if possible, with no kiss, no pointing and no takbir. Between it and the Black Stone the Sunnah is Rabbana atina (Qur'an 2:201, reported in Abu Dawud as hasan). There is no set dua for each round; islamqa.info warns against booklets that claim otherwise. Any dua, dhikr or Qur'an is fine, in any language.",
-    "Idtiba' (baring the right shoulder) and raml (brisk, short steps) are Sunnahs for men in the tawaf of Umrah and of arrival only. Idtiba' lasts all seven rounds; raml applies only to the first three. Women do neither. If crowds prevent raml, walk normally; nothing is lost.",
-    "Losing count: if the doubt arises during tawaf, go with what you think most likely; if you are evenly unsure, take the lower number. Doubts that come after finishing are ignored unless you are certain. If wudu breaks mid-tawaf, the majority say leave and make wudu; Hanafi and Shafi'i scholars then resume where they stopped, while Maliki and Hanbali scholars start again (Ibn 'Uthaymin advised starting again). Upper floors are fine as long as you stay within the mosque.",
+    "Idtiba' (baring the right shoulder) and raml (brisk, short steps) are Sunnahs for men in the tawaf of Umrah and of arrival only. Idtiba' lasts all seven rounds; raml applies only to the first three. Women do neither. If crowds prevent raml, walk normally; nothing is lost. A man walking with women, children or elderly relatives who could get lost may skip it to stay beside them.",
+    "Losing count: if the doubt arises during tawaf, go with what you think most likely; if you are evenly unsure, take the lower number. Doubts that come after finishing are ignored unless you are certain. If wudu breaks mid-tawaf, the majority say leave and make wudu; Hanafi and Shafi'i scholars then resume where they stopped, while Maliki and Hanbali scholars start again, and Ibn Baz also advised starting again. Ibn 'Uthaymin held that wudu is not strictly a condition: when it is easy, renew it and start again to be safe, but someone who loses wudu in a heavy crowd may finish. Upper floors are fine as long as you stay within the mosque.",
     "A parent carrying a young child can intend the tawaf for both, and one tawaf counts for both in the stronger view. A woman whose period starts before or during tawaf stops; tawaf waits until she is pure."
    ],
    "forWomen": [
@@ -786,7 +792,7 @@
     "After tawaf it is Sunnah to pray two rak'ahs, and recommended to pray them behind Maqam Ibrahim, following Allah's instruction to take the station of Ibrahim (AS) as a place of prayer (2:125). Ibn 'Umar (RA) described the Prophet ﷺ circling the House seven times, praying two rak'ahs behind the Maqam and then going out to Safa (reported by al-Bukhari and Muslim, as cited by islamqa.info). On the way, the pilgrim recites that verse; the dua card has it.",
     "The recommended recitation after al-Fatihah is Surat al-Kafirun in the first rak'ah and Surat al-Ikhlas in the second. Both are declarations of pure tawhid, a fitting close to tawaf. Any other recitation is still valid.",
     "Location is flexible. islamqa.info cites Ibn al-Mundhir: the scholars agree the prayer is valid wherever it is offered, although Malik disliked praying it inside the Hijr. 'Umar (RA) once prayed them at Dhu Tuwa, outside the mosque. Ibn Baz said these rak'ahs are Sunnah, not obligatory, and that it is wrong to push into the tawaf to reach the Maqam. Ibn 'Uthaymin was sharper still: those who insist on praying right behind the Maqam when the people doing tawaf need the space wrong themselves and others.",
-    "Some scholars hold these rak'ahs to be obligatory; islamqa.info follows Ibn Baz in calling them Sunnah. There is no specific dua to be said at the Maqam. Make your own dua if you wish, and then move on."
+    "Some scholars hold these rak'ahs to be obligatory; islamqa.info follows Ibn Baz in calling them Sunnah. There is no specific dua to be said at the Maqam. The Sunnah is to keep the two rak'ahs short and stand up right after the salam, so that others can use the place."
    ],
    "duaIds": [
     "maqam-ibrahim-verse"
@@ -935,7 +941,7 @@
    "order": 9,
    "title": "Sa'i between Safa and Marwah",
    "ruling": "rukn",
-   "ifMissed": "Without sa'i the Umrah is not complete; you remain in ihram until you do it, and then cut your hair. If you did sa'i before tawaf, islamqa.info, following Ibn 'Uthaymin, says it must be repeated after tawaf, because in Umrah the order matters.",
+   "ifMissed": "Without sa'i the Umrah is not complete; you remain in ihram until you do it, and then cut your hair. If you did sa'i before tawaf, repeat it after tawaf. Ibn 'Uthaymin held this to be required in Umrah; Ibn Baz thought the first sa'i could count but still advised repeating it to be safe. Hair cut too early does not count: cut it again after the new sa'i (nothing more is owed if you did not know).",
    "whatToDo": [
     "As you near Safa at the very start, recite the opening of Qur'an 2:158 once, then say \"We begin with what Allah began with\".",
     "Climb Safa until you can see the Kaaba. Face it, raise your hands, and say the dhikr three times, making your own dua in between.",
@@ -951,7 +957,7 @@
     "Between the green lights, boys and men jog. Girls and women keep walking. On each hill we face the Kaaba and make dua."
    ],
    "deep": [
-    "Sa'i is a pillar of Umrah in the view islamqa.info follows; Hanafi scholars class it as an obligation instead. Allah calls Safa and Marwah among His symbols (2:158). Scholars explain that sa'i recalls the mother of Isma'il (AS) running between the two hills in search of water, as Ibn 'Abbas (RA) narrated in al-Bukhari.",
+    "Sa'i is a pillar of Umrah in the classification islamqa.info follows. Allah calls Safa and Marwah among His symbols (2:158). Scholars explain that sa'i recalls the mother of Isma'il (AS) running between the two hills in search of water, as Ibn 'Abbas (RA) narrated in al-Bukhari.",
     "Sa'i comes after tawaf. On approaching Safa at the very start, the pilgrim recites the opening of 2:158 and says 'We begin with what Allah began with'. The verse is said only that once, not at every lap. Climbing Safa until the Kaaba is visible, facing it with raised hands and repeating the dhikr three times with dua in between is the Sunnah reported in the long hadith of Jabir (RA) in Muslim; the same is done on Marwah. The words are on the dua cards.",
     "Between the two green markers, which mark the old valley bed, men run if they can do so without harming anyone; the rest of the way is walked. Women walk the whole distance, and Ibn al-Mundhir reported agreement on this. Seven laps are counted with each one-way trip as a lap, so sa'i starts at Safa and ends at Marwah. Pilgrims who counted round trips and did fourteen laps out of ignorance still have a valid Umrah, according to islamqa.info; the extra laps simply do not count.",
     "Purity is not a condition of sa'i: all four imams held it valid without wudu, though it is better with wudu. So a woman whose period starts after she has finished tawaf carries on with sa'i and completes her Umrah. There is no voluntary sa'i outside Hajj and Umrah, and no set words for each lap. Make any dhikr or dua you like."
@@ -1083,7 +1089,7 @@
    "ifMissed": "If you took off your ihram before cutting your hair because you didn't know, there is no sin. Once you find out, take off your ordinary clothes, put the ihram back on, shave or shorten, and then come out of ihram. Until the hair is cut you are still in ihram, so do it as soon as you can, wherever you are.",
    "whatToDo": [
     "Men: shave the whole head (best), or cut the hair short from all over the head so the change is clearly visible.",
-    "Women: gather the hair, or each braid, and cut about a fingertip's length from the ends.",
+    "Women: gather the hair, or each braid, and cut about a fingertip's length (roughly 2 cm) from the ends.",
     "Do it after sa'i. It can be done in Makkah or elsewhere.",
     "Don't shave a patch or snip a few hairs from one side.",
     "Women: cut your hair where no man who is not mahram can see it.",
@@ -1095,8 +1101,8 @@
    ],
    "deep": [
     "Shaving or shortening the hair is an obligation of Umrah. Allah describes the believers entering the Sacred Mosque 'with heads shaved and hair shortened' (48:27). Ihram does not end without it.",
-    "For men, shaving is better. The Prophet ﷺ prayed three times for those who shaved and once for those who shortened (al-Bukhari, from Abu Hurayrah (RA); Muslim has similar reports), and the jurists agree that shaving the whole head is preferable. When shortening, islamqa.info follows the Maliki and Hanbali view that the hair must be cut from the whole head, in a way that is clearly visible. The schools differ on the minimum: Hanafi scholars accept a quarter of the head, and Shafi'i scholars accept three hairs. Families who follow those schools may do less, but cutting from the whole head satisfies every view.",
-    "Women do not shave, and on this there is agreement. A woman cuts from all of her hair: with braids, she snips the tip of every braid; with loose hair, she gathers it and trims the ends together. A fingertip's length is recommended, and less is acceptable, since no exact amount is fixed. Her hair is 'awrah, so she should not cut it where men who are not mahram can see. For a young child, shaving is preferable, but cutting is fine if cold or another reason makes it better.",
+    "For men, shaving is better. The Prophet ﷺ prayed three times for those who shaved and once for those who shortened (al-Bukhari, from Abu Hurayrah (RA); Muslim has similar reports), and the jurists agree that shaving the whole head is preferable. When shortening, islamqa.info follows the Maliki and Hanbali view that the hair must be cut from the whole head, in a way that is clearly visible. The schools differ on the minimum: Hanafi scholars accept a quarter of the head, and Shafi'i scholars accept three hairs. Someone who already cut less on a scholar's fatwa need not redo it, islamqa.info says, but next time should cover the whole head, which satisfies every view.",
+    "Women do not shave, and on this there is agreement. A woman cuts from all of her hair: with braids, she snips the tip of every braid; with loose hair, she gathers it and trims the ends together. A fingertip's length is recommended, and less is acceptable, since no exact amount is fixed. Her hair is 'awrah, so she should not cut it where men who are not mahram can see. For a young boy, shaving is preferable, but cutting is fine if cold or another reason makes it better.",
     "Common errors noted by scholars include shaving half the head and keeping the other half 'for the next Umrah', and snipping a few hairs from one side. Both go against the plain meaning of the verse. Someone who could not find a barber after sa'i stays in ihram until the hair is cut. Once it is done, all the ihram restrictions are lifted and the Umrah is complete."
    ],
    "forWomen": [
@@ -1108,7 +1114,8 @@
     "Cutting a few hairs from one side only.",
     "Shaving half the head and keeping the other half for another Umrah.",
     "Taking off ihram after sa'i and cutting the hair later at home.",
-    "Women cutting their hair in the open at the end of sa'i, in front of men."
+    "Women cutting their hair in the open at the end of sa'i, in front of men.",
+    "Women winding a lock round a finger and snipping it there, instead of trimming the ends of all the hair."
    ],
    "sourceRefs": [
     {
@@ -1337,7 +1344,7 @@
     "If a woman's period comes, she isn't left out! She can do almost everything; she just waits until it finishes before walking around the Kaaba."
    ],
    "deep": [
-    "Clothing: a woman enters ihram in her ordinary clothes, in any colour, as long as they are modest, loose and not see-through. Picking out green or white for women has no basis, according to islamqa.info. She may not wear a niqab or gloves. islamqa.info says she may lower part of her head-covering over her face when men who are not mahram are near, even if it touches the face. Face masks are treated like the niqab. She says the talbiyah so the person beside her can hear, and lowers her voice near men who are not mahram. She does not do raml in tawaf or run between the green markers, she keeps out of the crush of men around the two corners that are touched, and she cuts about a fingertip's length from her hair, out of the sight of men who are not mahram.",
+    "Clothing: a woman enters ihram in her ordinary clothes, in any colour, as long as they are modest, loose and not see-through. Picking out green or white for women has no basis, according to islamqa.info. She may not wear a niqab or gloves. islamqa.info's view is that she covers her face by lowering her head-covering or another cloth when men who are not mahram are near, even if it touches the face. Face masks are treated like the niqab. She says the talbiyah so the person beside her can hear, and lowers her voice near men who are not mahram. She does not do raml in tawaf or run between the green markers, she keeps out of the crush of men around the two corners that are touched, and she cuts about a fingertip's length from her hair, out of the sight of men who are not mahram.",
     "If her period starts before the miqat: she must not pass the miqat without ihram. She does ghusl, protects herself with a pad, makes the intention and says the talbiyah, but does not pray. Her ihram is valid. Asma' bint 'Umays (RA), who gave birth at Dhu'l-Hulayfah, was told to do exactly this.",
     "If it starts after ihram but before tawaf: she stays in ihram and waits. When she is pure she does ghusl, then tawaf and sa'i, then cuts her hair. No fidyah is owed for the delay. The basis is the instruction to 'A'ishah (RA), who got her period during Umrah, to do everything a pilgrim does except tawaf until she was pure.",
     "If it starts during tawaf: she stops, because tawaf needs purity in the majority view, and completes it after her period ends.",
@@ -1510,7 +1517,7 @@
      [
       "Obligations",
       "Two: ihram from the miqat; shaving or shortening",
-      "Seven, including Arafah until sunset, nights at Muzdalifah and Mina, stoning, shaving or shortening, and the farewell tawaf"
+      "Seven: ihram from the miqat, staying at Arafah until sunset, the nights at Muzdalifah and Mina, stoning, shaving or shortening, and the farewell tawaf"
      ],
      [
       "Talbiyah stops",
@@ -1637,7 +1644,7 @@
     },
     {
      "q": "I did something forbidden in ihram by mistake. Do I owe anything?",
-     "a": "Not if it was out of forgetfulness or not knowing the rule: just stop at once, for example take off the cap or wash off the perfume. Doing it deliberately means fidyah: fast three days, feed six poor people, or sacrifice a sheep.",
+     "a": "Not if it was out of forgetfulness or not knowing the rule: just stop at once, for example take off the cap or wash off the perfume. Doing it deliberately means fidyah: fast three days, feed six poor people, or sacrifice a sheep. Hunting and intercourse have their own rulings (see the ihram step).",
      "url": "https://islamqa.info/en/answers/36522"
     },
     {
@@ -1887,7 +1894,7 @@
    "deep": [
     "Visiting Madinah is separate from Umrah and Hajj: it is a Sunnah in its own right, not a rite, and leaving it out takes nothing away from a pilgrimage. Reports linking Hajj to a visit to the grave are judged fabricated or weak by scholars of hadith. Following the hadith that journeys for worship are made only to three mosques (al-Bukhari), the intention of the trip is to visit and pray in the Prophet's ﷺ Mosque.",
     "In the mosque: enter with the right foot, say the dua for entering a mosque, and pray. One prayer there outweighs a thousand in other mosques, Al-Masjid Al-Haram aside (al-Bukhari). The Rawdah is the strip between the Prophet's ﷺ house and his minbar, which he ﷺ described as a garden among the gardens of Paradise (al-Bukhari); and praying there is recommended, but never by pushing or stepping over people. Women may pray there when it is not mixed with crowds of men. At the time of writing, praying in the Rawdah needs a time slot booked through the Nusuk app, separate from the Umrah permit (check before you go).",
-    "Greeting at the grave: after praying, a man may walk to the Prophet's ﷺ grave and stand facing it calmly and respectfully. He gives the salam, says salawat on him, and may testify that he conveyed the message. Then he moves a little to the right to greet Abu Bakr (RA), and a little further to greet 'Umar (RA). He does not touch the grave or its walls, walk around it, or face it to make dua. For dua he turns towards the qiblah, anywhere in the mosque. islamqa.info's view, citing the Standing Committee, is that women do not visit graves; they send salam and salawat from wherever they are, because it reaches him ﷺ wherever it is said. Many scholars in other schools allow women occasional grave visits; ask a scholar you trust.",
+    "Greeting at the grave: after praying, a man may walk to the Prophet's ﷺ grave and stand facing it calmly and respectfully. He gives the salam, says salawat on him, and may testify that he conveyed the message. Then he moves a little to the right to greet Abu Bakr (RA), and a little further to greet 'Umar (RA). He does not touch the grave or its walls, walk around it, or face it to make dua. For dua he turns towards the qiblah, anywhere in the mosque. islamqa.info's view, citing the Standing Committee, is that women do not visit graves; they send salam and salawat from wherever they are, because it reaches him ﷺ wherever it is said. islamqa.info presents this as the stronger of two scholarly views; the other view permits women to visit graves, so ask a scholar you trust.",
     "Quba: it is Sunnah to go to Masjid Quba and pray there. The Prophet ﷺ used to go every Saturday, walking or riding (al-Bukhari), and a hadith graded sahih by al-Albani says that whoever purifies himself at home and then prays in Quba has a reward like Umrah (Ibn Majah). Men may also visit al-Baqi' cemetery and the graves of the Uhud martyrs, greeting them and praying for them. Ibn 'Uthaymin said there are no other places in Madinah that are prescribed to visit; touring other sites as acts of worship has no basis."
    ],
    "sourceRefs": [
