@@ -5,7 +5,7 @@
  */
 import { Link, useParams } from '@tanstack/react-router'
 import { Award, ChevronLeft, ChevronRight, Printer } from 'lucide-react'
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import type { z } from 'zod'
 import { ArtPanel } from '../../art/kit'
 import { episodeById, episodes } from '../../content/episodes'
@@ -13,6 +13,7 @@ import type { Episode, Panel as PanelT } from '../../schemas'
 import { useStore } from '../../lib/storage'
 import { Arabic, SectionHeader, SourceList, DraftBadge } from '../../components/ui'
 import { NotFound } from '../museum/NotFound'
+import { ARCH, BURST, ZIGZAG, ribbonShape, slotShape } from './shapes'
 
 type Ep = z.infer<typeof Episode>
 type P = z.infer<typeof PanelT>
@@ -42,32 +43,66 @@ export function StoryList() {
   )
 }
 
-function PanelView({ p, id, n }: { p: P; id: string; n: number }) {
+/** Ink outline + clip shape around a panel (see shapes.ts). */
+function Frame({ shape, slot, kind, children }: { shape: string; slot: number; kind: string; children: ReactNode }) {
+  return (
+    <div className={`comic-frame comic-frame-${kind}`} data-slot={slot} style={{ '--shape': shape } as CSSProperties}>
+      {children}
+    </div>
+  )
+}
+
+/** Small eight-pointed star (geometric ornament) shown in the arch of quote panels. */
+function Star() {
+  return (
+    <svg viewBox="-10 -10 20 20" className="comic-star" aria-hidden>
+      <rect x="-6" y="-6" width="12" height="12" fill="#c9a13b" />
+      <rect x="-6" y="-6" width="12" height="12" fill="#c9a13b" transform="rotate(45)" />
+      <circle r="3" fill="#fffaf0" />
+    </svg>
+  )
+}
+
+function PanelView({ p, id, n, slot }: { p: P; id: string; n: number; slot: number }) {
   if (p.type === 'scene')
     return (
-      <figure className="comic-panel">
-        <ArtPanel art={p.art} id={`${id}-${n}`} title={p.alt} />
-        <figcaption className="comic-caption">{p.caption}</figcaption>
-      </figure>
+      <Frame shape={slotShape(slot)} slot={slot} kind="scene">
+        <figure className="comic-panel">
+          <ArtPanel art={p.art} id={`${id}-${n}`} title={p.alt} />
+          <figcaption className="comic-caption">{p.caption}</figcaption>
+        </figure>
+      </Frame>
     )
   if (p.type === 'quote')
     return (
-      <figure className="comic-panel comic-quote">
-        {p.caption && <p className="comic-caption m-0">{p.caption}</p>}
-        <div className="p-4 flex flex-col gap-3">
-          {p.quote.arabic && <Arabic className="block text-2xl text-center leading-loose">{p.quote.arabic}</Arabic>}
-          <blockquote className="m-0 italic">“{p.quote.text}”</blockquote>
-          <cite className="text-sm not-italic">— {p.quote.source.url ? <a href={p.quote.source.url} target="_blank" rel="noopener noreferrer">{p.quote.source.label}</a> : p.quote.source.label}</cite>
-        </div>
-      </figure>
+      <Frame shape={ARCH} slot={slot} kind="quote">
+        <figure className="comic-panel comic-quote">
+          <Star />
+          {p.caption && <p className="comic-caption">{p.caption}</p>}
+          <div className="comic-quote-body">
+            {p.quote.arabic && <Arabic className="block text-2xl text-center leading-loose">{p.quote.arabic}</Arabic>}
+            <blockquote className="m-0 italic">“{p.quote.text}”</blockquote>
+            <cite className="text-sm not-italic">— {p.quote.source.url ? <a href={p.quote.source.url} target="_blank" rel="noopener noreferrer">{p.quote.source.label}</a> : p.quote.source.label}</cite>
+          </div>
+        </figure>
+      </Frame>
     )
   if (p.type === 'fact')
     return (
-      <figure className="comic-panel comic-fact">
-        <div className="p-5"><span className="comic-fact-title">{p.title}</span><p className="mt-2 mb-0 text-lg">{p.text}</p></div>
-      </figure>
+      <Frame shape={ZIGZAG} slot={slot} kind="fact">
+        <figure className="comic-panel comic-fact">
+          <div className="comic-fact-inner">
+            <span className="comic-burst-ink" style={{ clipPath: BURST }}><span className="comic-fact-title" style={{ clipPath: BURST }}>{p.title}</span></span>
+            <p className="mt-3 mb-0 text-lg">{p.text}</p>
+          </div>
+        </figure>
+      </Frame>
     )
-  return <figure className="comic-panel"><figcaption className="comic-caption">{'caption' in p ? p.caption : ''}</figcaption></figure>
+  return (
+    <Frame shape={slotShape(slot)} slot={slot} kind="scene">
+      <figure className="comic-panel"><figcaption className="comic-caption">{'caption' in p ? p.caption : ''}</figcaption></figure>
+    </Frame>
+  )
 }
 
 export function StoryReader() {
@@ -104,20 +139,24 @@ function Reader({ ep }: { ep: Ep }) {
       </header>
 
       {/* Cover (first printed page) */}
-      <section className="comic-cover comic-page">
-        <ArtPanel art={ep.cover} id={`cover-${ep.id}`} title={`Cover illustration for ${ep.title}`} />
-        <div className="text-center p-4">
-          <span className="label">Seerah Explorer · Episode {ep.number}</span>
-          <h1 className="comic-title">{ep.title}</h1>
-          <p className="m-0">{ep.subtitle}</p>
-        </div>
+      <section className="comic-page comic-cover-page">
+        <Frame shape={ARCH} slot={0} kind="cover">
+          <div className="comic-cover">
+            <ArtPanel art={ep.cover} id={`cover-${ep.id}`} title={`Cover illustration for ${ep.title}`} />
+            <div className="text-center p-4">
+              <span className="label">Seerah Explorer · Episode {ep.number}</span>
+              <div className="comic-ribbon-ink" style={{ clipPath: ribbonShape }}><h1 className="comic-title comic-ribbon" style={{ clipPath: ribbonShape }}>{ep.title}</h1></div>
+              <p className="m-0">{ep.subtitle}</p>
+            </div>
+          </div>
+        </Frame>
       </section>
 
       {/* Phone: one panel at a time */}
       <section className="comic-single no-print" aria-live="polite"
         onTouchStart={(e) => (touch.current = e.touches[0].clientX)}
         onTouchEnd={(e) => { if (touch.current != null) { const dx = e.changedTouches[0].clientX - touch.current; if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1) } touch.current = null }}>
-        <PanelView p={ep.panels[i]} id={ep.id} n={i} />
+        <PanelView p={ep.panels[i]} id={ep.id} n={i} slot={i % 4} />
         <div className="flex items-center gap-2 mt-3">
           <button type="button" className="btn btn-icon" onClick={() => go(-1)} disabled={i === 0} aria-label="Previous panel"><ChevronLeft aria-hidden /></button>
           <div className="flex-1 h-2 rounded-full bg-surface-mid overflow-hidden" role="progressbar" aria-valuemin={1} aria-valuemax={n} aria-valuenow={i + 1} aria-label="Panel"><div className="h-full bg-primary" style={{ width: `${((i + 1) / n) * 100}%` }} /></div>
@@ -130,7 +169,7 @@ function Reader({ ep }: { ep: Ep }) {
       <div className="comic-pages">
         {pages.map((pg, k) => (
           <section key={k} className="comic-page" aria-label={`Page ${k + 1}`}>
-            <div className="comic-grid">{pg.map((p, j) => <PanelView key={j} p={p} id={ep.id} n={k * 4 + j} />)}</div>
+            <div className="comic-grid">{pg.map((p, j) => <PanelView key={j} p={p} id={ep.id} n={k * 4 + j} slot={j} />)}</div>
             <footer className="comic-folio">{ep.title} · page {k + 1} of {pages.length}</footer>
           </section>
         ))}

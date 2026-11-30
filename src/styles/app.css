@@ -250,14 +250,41 @@ button { font: inherit; color: inherit; }
 }
 
 /* ---------- Story Mode comic ---------- */
-.comic-panel { margin: 0; background: #fffaf0; color: #2b1d14; border: 3px solid #2b1d14; border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; break-inside: avoid; }
-.comic-caption { background: #fff3c4; border-top: 3px solid #2b1d14; padding: 0.6rem 0.8rem; font-size: 1rem; line-height: 1.45; font-family: var(--font-body); }
-.comic-quote { background: #f5ecd7; }
-.comic-quote .comic-caption { border-top: none; border-bottom: 3px solid #2b1d14; }
+/* Shapes come from src/features/story/shapes.ts via --shape; lengths below keep text clear of the cut edges. */
+.comic { --ink: #2b1d14; --paper: #fffaf0; --sl: 16px; --arch: 3.6rem; --z: 7px; }
+.comic-frame { --frame: 3px; background: var(--ink); padding: var(--frame); clip-path: var(--shape); display: flex; flex-direction: column; break-inside: avoid; min-height: 0; }
+.comic-frame > * { clip-path: var(--shape); flex: 1; min-height: 0; }
+.comic-panel { margin: 0; background: var(--paper); color: var(--ink); overflow: hidden; display: flex; flex-direction: column; }
+.comic-panel > svg { flex: none; }
+
+/* Caption = the author's narration, on a rounded scroll label (not a speech bubble: no tail, no speaker). */
+.comic-caption { position: relative; margin: 0.7rem calc(var(--sl) + 0.9rem) calc(var(--sl) + 0.7rem); padding: 0.55rem 0.95rem; background: #fff3c4; border: 2.5px solid var(--ink); border-radius: 14px; font-size: 1rem; line-height: 1.45; font-family: var(--font-body); box-shadow: 3px 3px 0 rgb(43 29 20 / 0.18); rotate: -0.8deg; }
+.comic-caption::before, .comic-caption::after { content: ''; position: absolute; top: 14%; bottom: 14%; width: 11px; background: #ecd48e; border: 2.5px solid var(--ink); border-radius: 7px; }
+.comic-caption::before { left: -9px; }
+.comic-caption::after { right: -9px; }
+.comic-frame[data-slot='1'] .comic-caption, .comic-frame[data-slot='2'] .comic-caption { rotate: 0.8deg; }
+.comic-frame[data-slot='0'] .comic-caption, .comic-frame[data-slot='1'] .comic-caption { margin-bottom: calc(var(--sl) + 0.9rem); }
+
+/* Quote: mosque-window arch, sourced words only. */
+.comic-quote { background: #f5ecd7; padding-top: calc(var(--arch) * 0.45); }
+.comic-panel > svg.comic-star { width: 1.9rem; height: 1.9rem; margin: 0 auto 0.4rem; flex: none; }
+.comic-quote .comic-caption { margin: 0.2rem 1.1rem 0.4rem; rotate: 0deg; }
+.comic-quote-body { padding: 0.6rem 1.2rem 1.2rem; display: flex; flex-direction: column; gap: 0.75rem; }
+
+/* "Did you know?": stamp-edged panel with a starburst badge. */
 .comic-fact { background: #e1efe9; justify-content: center; }
-.comic-fact-title { display: inline-block; background: #1d6356; color: #fff; font-family: var(--font-headline); font-weight: 800; padding: 0.15rem 0.6rem; border-radius: 4px; transform: rotate(-2deg); }
-.comic-title { font-family: var(--font-headline); font-weight: 800; font-size: clamp(1.8rem, 1.2rem + 2vw, 2.6rem); margin: 0.3rem 0; }
-.comic-cover { margin-bottom: 1rem; border: 3px solid #2b1d14; border-radius: 8px; overflow: hidden; background: #fffaf0; color: #2b1d14; }
+.comic-fact-inner { padding: calc(var(--z) + 1.1rem) calc(var(--z) + 1.3rem); }
+.comic-burst-ink { display: inline-block; background: var(--ink); padding: 3px; rotate: -5deg; }
+.comic-fact-title { display: block; background: #f2b632; color: var(--ink); font-family: var(--font-headline); font-weight: 800; font-size: 1.05rem; padding: 1.25rem 1.7rem; white-space: nowrap; }
+
+/* Cover: arched frame and a notched title ribbon. */
+.comic-cover-page { margin-bottom: 1rem; }
+.comic-cover { background: var(--paper); color: var(--ink); --arch: 5rem; }
+.comic-frame-cover { --arch: 5rem; }
+.comic-ribbon-ink { display: inline-block; background: var(--ink); padding: 3px; margin: 0.4rem 0; }
+.comic-ribbon { background: #f2b632; color: var(--ink); padding: 0.2rem 2.2rem; margin: 0; }
+.comic-title { font-family: var(--font-headline); font-weight: 800; font-size: clamp(1.8rem, 1.2rem + 2vw, 2.6rem); }
+
 .comic-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .comic-folio { text-align: center; font-size: 0.75rem; color: var(--on-surface-variant); margin-top: 6px; }
 .comic-pages { display: none; }
@@ -274,16 +301,20 @@ button { font: inherit; color: inherit; }
   main { padding: 0 !important; max-width: none !important; }
   .comic-single { display: none !important; }
   .comic-pages { display: block !important; }
+  .comic { --sl: 4.5mm; --arch: 15mm; --z: 2mm; }
   .comic-page { break-after: page; page-break-after: always; height: 271mm; display: flex; flex-direction: column; }
-  .comic-cover { justify-content: center; }
-  .comic-cover svg { height: 205mm; width: 100%; }
-  .comic-grid { flex: 1; min-height: 0; gap: 5mm; grid-template-rows: repeat(2, minmax(0, 1fr)); }
-  .comic-panel { min-height: 0; }
+  .comic-cover-page { justify-content: center; }
+  .comic-cover-page > .comic-frame { flex: none; }
+  .comic-cover, .comic-frame-cover { --arch: 24mm; }
+  .comic-cover svg { height: 200mm; width: 100%; }
+  .comic-grid { flex: 1; min-height: 0; gap: 4mm; grid-template-rows: repeat(2, minmax(0, 1fr)); }
   .comic-quote [lang='ar'] { font-size: 14pt !important; line-height: 1.7 !important; }
   .comic-quote blockquote { font-size: 10pt; }
-  .comic-quote .p-4 { padding: 3mm !important; gap: 2mm !important; }
-  .comic-panel svg { height: 92mm; width: 100%; }
-  .comic-caption { font-size: 11.5pt; line-height: 1.4; flex: 1; }
+  .comic-quote-body { padding: 2mm 4mm 4mm; gap: 2mm; }
+  .comic-panel > svg.comic-star { width: 8mm; height: 8mm; margin-bottom: 1mm; }
+  .comic-panel > svg:not(.comic-star) { height: 84mm; width: 100%; }
+  .comic-caption { font-size: 11pt; line-height: 1.38; margin: 2.5mm calc(var(--sl) + 3mm) calc(var(--sl) + 2.5mm); padding: 2mm 3.2mm; box-shadow: none; }
+  .comic-frame[data-slot='0'] .comic-caption, .comic-frame[data-slot='1'] .comic-caption { margin-bottom: calc(var(--sl) + 3.5mm); }
   .comic-sources { height: auto; break-before: page; }
   .comic-sources details { display: block; } .comic-sources details > * { display: block; }
 }
