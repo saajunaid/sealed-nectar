@@ -1,0 +1,414 @@
+{
+ "id": "conquest-of-makkah",
+ "number": 22,
+ "eventId": "conquest-of-makkah",
+ "title": "Makkah Opens Its Gates",
+ "subtitle": "How the Prophet ﷺ returned to Makkah, cleared the Ka'bah and forgave his old enemies",
+ "cover": {
+  "bg": "makkah-valley",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "banners",
+    "x": 25,
+    "y": 58,
+    "scale": 0.9
+   },
+   {
+    "id": "light",
+    "x": 55,
+    "y": 28,
+    "scale": 1.2
+   }
+  ],
+  "label": "مُحَمَّد ﷺ"
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 50,
+      "y": 36,
+      "scale": 0.8
+     },
+     {
+      "id": "palm",
+      "x": 14,
+      "y": 68,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "The treaty of al-Hudaybiyah let each tribe choose a side. The tribe of Khuza'ah joined the Muslims, and Banu Bakr joined Quraysh. Both sides promised not to attack the other's friends.",
+   "alt": "The valley of Makkah in daylight, a treaty scroll drawn above it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "night",
+    "props": [
+     {
+      "id": "well",
+      "x": 60,
+      "y": 72,
+      "scale": 1
+     },
+     {
+      "id": "dust",
+      "x": 35,
+      "y": 80,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "But in Sha'ban 8 AH, Banu Bakr attacked Khuza'ah by night at a spring called al-Watir. Men and weapons from Quraysh helped them. The treaty was broken.",
+   "alt": "A desert spring at night with dust stirred up around the well"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 55,
+      "y": 62,
+      "scale": 1.2
+     },
+     {
+      "id": "camel",
+      "x": 18,
+      "y": 74,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Quraysh grew worried. Their leader Abu Sufyan (RA), not yet a Muslim, rode to Madinah to mend the treaty. But the Prophet ﷺ gave him no answer, and he went home with nothing.",
+   "alt": "The palm-roofed mosque of Madinah, a single camel waiting outside"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 30,
+      "y": 72,
+      "scale": 1.2
+     },
+     {
+      "id": "banners",
+      "x": 62,
+      "y": 62,
+      "scale": 1
+     },
+     {
+      "id": "dust",
+      "x": 80,
+      "y": 80,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ prepared quietly and kept the plan secret. On 10 Ramadan, an army of 10,000 left Madinah, heading south towards Makkah.",
+   "alt": "A long caravan of camels and banners on the road south, dust rising behind"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "night",
+    "props": [
+     {
+      "id": "campfires",
+      "x": 50,
+      "y": 76,
+      "scale": 1.6
+     },
+     {
+      "id": "tents",
+      "x": 20,
+      "y": 66,
+      "scale": 0.8
+     },
+     {
+      "id": "tents",
+      "x": 82,
+      "y": 66,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "At Marr az-Zahran, near Makkah, he told the army to light many fires. Quraysh would see how big the army was and would not throw their lives away in a hopeless fight.",
+   "alt": "Hundreds of campfires glowing across a dark valley, with tents on either side"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "house",
+      "x": 30,
+      "y": 70,
+      "scale": 1
+     },
+     {
+      "id": "lamp",
+      "x": 70,
+      "y": 40,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "Abu Sufyan (RA) came out to look, and al-'Abbas (RA) brought him to the Prophet ﷺ. Abu Sufyan accepted Islam. Then it was announced: anyone in Abu Sufyan's house, in their own home with the door shut, or in the Sacred Mosque would be safe.",
+   "alt": "A house with its door closed in the quiet valley of Makkah at night, a lamp glowing"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 30,
+      "y": 60,
+      "scale": 1
+     },
+     {
+      "id": "banners",
+      "x": 65,
+      "y": 58,
+      "scale": 1.1
+     },
+     {
+      "id": "camels",
+      "x": 50,
+      "y": 78,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "On Tuesday 17 Ramadan, the tribes marched past under their banners. When Sa'd ibn 'Ubadah (RA) called it a day of fighting, the Prophet ﷺ said instead that it was a day the Ka'bah would be honoured.",
+   "alt": "Rows of banners passing through a mountain pass, camels below"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 20,
+      "y": 55,
+      "scale": 0.8
+     },
+     {
+      "id": "banners",
+      "x": 80,
+      "y": 55,
+      "scale": 0.8
+     },
+     {
+      "id": "palm",
+      "x": 50,
+      "y": 72,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "The army entered Makkah from several sides, with orders to fight only if attacked. Only one group tried to fight, and that clash was soon over. The Prophet ﷺ rode in calmly and humbly, not proudly.",
+   "alt": "Banners coming down into the valley of Makkah from two sides, the streets quiet"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [
+     {
+      "id": "idols-broken",
+      "x": 30,
+      "y": 76,
+      "scale": 1.1
+     },
+     {
+      "id": "idols-broken",
+      "x": 72,
+      "y": 76,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "He went straight to the Ka'bah. Around it stood 360 idols. One by one, he knocked them down with his bow.",
+   "alt": "The Ka'bah close up, with broken stone idols lying on the ground around it"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "And say, \"Truth has come, and falsehood has departed. Indeed is falsehood, [by nature], ever bound to depart.\"",
+    "arabic": "وَقُلْ جَآءَ ٱلْحَقُّ وَزَهَقَ ٱلْبَـٰطِلُ ۚ إِنَّ ٱلْبَـٰطِلَ كَانَ زَهُوقًا",
+    "speaker": "The Qur'an, Surah al-Isra'",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 17:81 (Sahih International translation)",
+     "surah": 17,
+     "ayah": "81",
+     "url": "https://quran.com/17/81",
+     "refChecked": true
+    }
+   },
+   "caption": "As each idol fell, the Prophet ﷺ recited this verse from Surah al-Isra'."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 30,
+      "scale": 1.2
+     },
+     {
+      "id": "lamp",
+      "x": 18,
+      "y": 40,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "He had the images inside the Ka'bah removed and prayed within it. At its door he told Quraysh that all people come from Adam (AS), so no one is better because of their family or tribe.",
+   "alt": "The door of the Ka'bah glowing with soft light in the evening"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "kaaba",
+      "x": 50,
+      "y": 62,
+      "scale": 0.8
+     },
+     {
+      "id": "light",
+      "x": 50,
+      "y": 28,
+      "scale": 1.1
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "Quraysh had hurt him for twenty years. He asked what they expected from him, and they hoped for kindness. He answered with the words Yusuf (AS) said to his brothers in the Qur'an: no blame on you today. They were free.",
+   "alt": "The Ka'bah at the centre of the valley at dusk, a gentle light shining above it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [
+     {
+      "id": "cloud",
+      "x": 78,
+      "y": 18,
+      "scale": 0.8
+     }
+    ],
+    "label": "اللّٰهُ أَكْبَر"
+   },
+   "caption": "When it was time to pray, Bilal (RA), who had once suffered in Makkah for his faith, climbed onto the roof of the Ka'bah and called the adhan for all of Makkah to hear.",
+   "alt": "The Ka'bah under a bright sky with calligraphy above it"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "The Prophet ﷺ gave the key of the Ka'bah back to 'Uthman ibn Talhah (RA), its keeper. The book says it was to remain with his family for ever after."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "safa",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 40,
+      "y": 76,
+      "scale": 1
+     },
+     {
+      "id": "light",
+      "x": 60,
+      "y": 30,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Afterwards he went up Safa to pray. The Ansar, the Helpers of Madinah, feared he would now stay in his home town. He promised them he would live and die among them.",
+   "alt": "The rocky hill of Safa above Makkah in daylight, a soft glow over it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 14,
+      "y": 68,
+      "scale": 0.8
+     },
+     {
+      "id": "birds",
+      "x": 70,
+      "y": 24,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Many old enemies were forgiven that day, and later became Muslims. Soon people all over Arabia followed Makkah into Islam. Real strength is to forgive when you could punish.",
+   "alt": "The valley of Makkah in bright sunshine, birds flying over the Ka'bah"
+  }
+ ],
+ "badge": {
+  "name": "The Day of Forgiveness",
+  "description": "You read how the Prophet ﷺ entered Makkah peacefully and forgave the people who had hurt him."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Conquest of Makkah",
+   "pages": "print pp. 388–402",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 17:81 (Sahih International translation)",
+   "surah": 17,
+   "ayah": "81",
+   "url": "https://quran.com/17/81",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

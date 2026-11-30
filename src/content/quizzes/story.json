@@ -1100,5 +1100,2133 @@
    }
   ],
   "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-pre-islamic-arabia-1",
+  "set": "story",
+  "level": "kids",
+  "q": "What is the name of the spring Allah gave to Hajar and baby Isma'il (AS)?",
+  "options": [
+   "Zamzam",
+   "Safa",
+   "Hira",
+   "Badr"
+  ],
+  "answer": 0,
+  "explanation": "Allah made the spring of Zamzam rise out of the ground in the dry valley that became Makkah.",
+  "eventId": "pre-islamic-arabia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Location and Nature of Arab Tribes",
+    "pages": "print pp. 15–21",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-pre-islamic-arabia-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Who built the Ka'bah together?",
+  "options": [
+   "Hashim and 'Abd al-Muttalib",
+   "Ibrahim (AS) and his son Isma'il (AS)",
+   "The tribe of Jurhum",
+   "Qusayy and his sons"
+  ],
+  "answer": 1,
+  "explanation": "Ibrahim (AS) and Isma'il (AS) raised its walls together as a House for worshipping Allah alone (Qur'an 2:127).",
+  "eventId": "pre-islamic-arabia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Location and Nature of Arab Tribes",
+    "pages": "print pp. 15–21",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 2:127 (Sahih International translation)",
+    "surah": 2,
+    "ayah": "127",
+    "url": "https://quran.com/2/127",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-pre-islamic-arabia-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Which idol did 'Amr ibn Luhayy bring from Syria and set up at the Ka'bah?",
+  "options": [
+   "Al-Lat",
+   "Manat",
+   "Hubal",
+   "Al-'Uzza"
+  ],
+  "answer": 2,
+  "explanation": "The book names Hubal as the idol 'Amr ibn Luhayy brought back from Syria.",
+  "eventId": "pre-islamic-arabia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Religions of the Arabs",
+    "pages": "print pp. 34–42",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-pre-islamic-arabia-4",
+  "set": "story",
+  "level": "kids",
+  "q": "When did Quraysh's two great trading journeys take place?",
+  "options": [
+   "Spring and autumn",
+   "Only in Ramadan",
+   "Every Friday",
+   "Winter and summer"
+  ],
+  "answer": 3,
+  "explanation": "Quraysh had a winter caravan and a summer caravan, which Allah mentions in Surah Quraysh.",
+  "eventId": "pre-islamic-arabia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Lineage and Family of Muhammad ﷺ",
+    "pages": "print pp. 49–55",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 106:1–4 (Sahih International translation)",
+    "surah": 106,
+    "ayah": "1-4",
+    "url": "https://quran.com/106/1-4",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-pre-islamic-arabia-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What did much of the old Arab poetry praise?",
+  "options": [
+   "Being generous to guests",
+   "Building ships",
+   "Big cities",
+   "Farming"
+  ],
+  "answer": 0,
+  "explanation": "The book says almost half of their poetry was about hospitality to guests.",
+  "eventId": "pre-islamic-arabia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Aspects of Pre-Islamic Arabian Society",
+    "pages": "print pp. 43–47",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-pre-islamic-arabia-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Why were the four sacred months important for trade?",
+  "options": [
+   "Caravans were not allowed to travel",
+   "Fighting stopped, so people could travel safely to markets such as 'Ukaz",
+   "All the markets closed",
+   "Only the people of Makkah could trade"
+  ],
+  "answer": 1,
+  "explanation": "Fighting was set aside in the sacred months, so the Arabs could travel and hold markets such as 'Ukaz in peace.",
+  "eventId": "pre-islamic-arabia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Aspects of Pre-Islamic Arabian Society",
+    "pages": "print pp. 43–47",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-pre-islamic-arabia-7",
+  "set": "story",
+  "level": "deep",
+  "q": "How many idols stood around the Ka'bah by the time Makkah was opened to Islam?",
+  "options": [
+   "40",
+   "100",
+   "360",
+   "1,000"
+  ],
+  "answer": 2,
+  "explanation": "The book says 360 idols were found around the Ka'bah.",
+  "eventId": "pre-islamic-arabia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Religions of the Arabs",
+    "pages": "print pp. 34–42",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-birth-and-early-years-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Who named the baby Muhammad ﷺ?",
+  "options": [
+   "His uncle Abu Talib",
+   "His nurse Halimah",
+   "His grandfather 'Abd al-Muttalib",
+   "His mother's family in Madinah"
+  ],
+  "answer": 2,
+  "explanation": "'Abd al-Muttalib carried the baby to the Ka'bah, thanked Allah and named him Muhammad.",
+  "eventId": "birth-and-early-years",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "His Birth",
+    "pages": "print p. 56",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-birth-and-early-years-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Why did Makkan families send their babies to the desert?",
+  "options": [
+   "To learn to swim",
+   "To grow strong and learn pure Arabic",
+   "To hide from an army",
+   "To learn to trade"
+  ],
+  "answer": 1,
+  "explanation": "The open desert made children strong, and they learned clear, pure Arabic there.",
+  "eventId": "birth-and-early-years",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Babyhood",
+    "pages": "print pp. 57–59",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-birth-and-early-years-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What happened to Halimah's old she-camel after she took the baby?",
+  "options": [
+   "It ran away",
+   "It became full of milk",
+   "It was sold",
+   "It fell ill"
+  ],
+  "answer": 1,
+  "explanation": "The camel had been dry, but after Halimah took him it was full of milk, one of the blessings her family saw.",
+  "eventId": "birth-and-early-years",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Babyhood",
+    "pages": "print pp. 57–59",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-birth-and-early-years-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Where did his mother Aminah pass away?",
+  "options": [
+   "At al-Abwa', on the road home from Madinah",
+   "In the Cave of Hira",
+   "In Syria",
+   "In the desert of Banu Sa'd"
+  ],
+  "answer": 0,
+  "explanation": "Aminah fell ill on the way back from Madinah and died at al-Abwa'.",
+  "eventId": "birth-and-early-years",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Back to His Passionate Mother",
+    "pages": "print p. 59",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-birth-and-early-years-5",
+  "set": "story",
+  "level": "kids",
+  "q": "Who took care of him after his grandfather died?",
+  "options": [
+   "Halimah",
+   "Umm Ayman (RA)",
+   "His uncle Hamzah (RA)",
+   "His uncle Abu Talib"
+  ],
+  "answer": 3,
+  "explanation": "Abu Talib, his father's brother, took him in and treated him like his own son.",
+  "eventId": "birth-and-early-years",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "To His Compassionate Grandfather",
+    "pages": "print pp. 59–60",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-birth-and-early-years-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Why was Hamzah (RA) his foster brother as well as his uncle?",
+  "options": [
+   "They were born on the same day",
+   "They were nursed by the same women, Thuwaybah and Halimah",
+   "Hamzah (RA) was raised by Aminah",
+   "They grew up in Madinah together"
+  ],
+  "answer": 1,
+  "explanation": "Thuwaybah and Halimah nursed both of them, which made them foster brothers.",
+  "eventId": "birth-and-early-years",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "His Birth",
+    "pages": "print p. 56",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Babyhood",
+    "pages": "print pp. 57–59",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-youth-and-marriage-1",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the people of Makkah call him because of his honesty?",
+  "options": [
+   "Al-Amin, the Trustworthy",
+   "The Lion of Allah",
+   "The Poet",
+   "The Merchant King"
+  ],
+  "answer": 0,
+  "explanation": "He was so truthful that people called him al-Amin, the Trustworthy.",
+  "eventId": "youth-and-marriage",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Early Job",
+    "pages": "print p. 62",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Rebuilding Al-Ka'bah and the Arbitration Issue",
+    "pages": "print pp. 63–65",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-youth-and-marriage-2",
+  "set": "story",
+  "level": "kids",
+  "q": "What did he do during the Fijar war?",
+  "options": [
+   "He led the army",
+   "He gathered fallen arrows and handed them to his uncles",
+   "He stayed in Syria",
+   "He built a fort"
+  ],
+  "answer": 1,
+  "explanation": "He went with his uncles but did not fight; he only gathered arrows for them.",
+  "eventId": "youth-and-marriage",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Sacrilegious War",
+    "pages": "print p. 61",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-youth-and-marriage-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the clans promise in Hilf al-Fudul?",
+  "options": [
+   "To build a new market",
+   "To stop all trade",
+   "To stand by anyone treated unfairly in Makkah",
+   "To travel to Syria together"
+  ],
+  "answer": 2,
+  "explanation": "They promised to help anyone who was wronged, and made al-'As ibn Wa'il pay the trader from Zubayd.",
+  "eventId": "youth-and-marriage",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Fudoul Confederacy",
+    "pages": "print pp. 61–62",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-youth-and-marriage-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Whose goods did he take to Syria when he was twenty-five?",
+  "options": [
+   "Abu Talib's",
+   "Khadijah's (RA)",
+   "Bahira's",
+   "'Abdullah ibn Jud'an's"
+  ],
+  "answer": 1,
+  "explanation": "Khadijah (RA) asked him to trade for her, and sent her servant Maysarah with him.",
+  "eventId": "youth-and-marriage",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Muhammad's Early Job",
+    "pages": "print p. 62",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "His Marriage to Khadijah",
+    "pages": "print pp. 62–63",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-youth-and-marriage-5",
+  "set": "story",
+  "level": "kids",
+  "q": "How did he solve the quarrel over the Black Stone?",
+  "options": [
+   "He chose one clan by lot",
+   "He put it on a cloth, every clan lifted it, and he set it in place",
+   "He asked them to wait a year",
+   "He left the stone outside"
+  ],
+  "answer": 1,
+  "explanation": "Each clan held an edge of the cloth, so all shared the honour, and he placed the stone himself.",
+  "eventId": "youth-and-marriage",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Rebuilding Al-Ka'bah and the Arbitration Issue",
+    "pages": "print pp. 63–65",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-youth-and-marriage-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Why did Quraysh rebuild the Ka'bah when he was thirty-five?",
+  "options": [
+   "It had been burned in a war",
+   "A flood had badly damaged it, and it was low and roofless",
+   "They wanted to make it smaller",
+   "Abraha had knocked it down"
+  ],
+  "answer": 1,
+  "explanation": "The book says it was low, had no roof and was weakened by a great flood, so Quraysh rebuilt it with honestly earned money.",
+  "eventId": "youth-and-marriage",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Rebuilding Al-Ka'bah and the Arbitration Issue",
+    "pages": "print pp. 63–65",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-first-revelation-1",
+  "set": "story",
+  "level": "kids",
+  "q": "In which cave did the first revelation come?",
+  "options": [
+   "The Cave of Thawr",
+   "The Cave of Hira",
+   "A cave near Ta'if",
+   "A cave in Syria"
+  ],
+  "answer": 1,
+  "explanation": "He used to worship in the small Cave of Hira on Jabal an-Nour, and the first revelation came to him there.",
+  "eventId": "first-revelation",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In the Cave of Hira'",
+    "pages": "print p. 67",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-first-revelation-2",
+  "set": "story",
+  "level": "kids",
+  "q": "What was the first command in the first verses of the Qur'an?",
+  "options": [
+   "Pray",
+   "Fast",
+   "Read",
+   "Travel"
+  ],
+  "answer": 2,
+  "explanation": "The first verses, from Surah al-'Alaq, begin with the command to read (recite) in the name of Allah.",
+  "eventId": "first-revelation",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 96:1–5 (Sahih International translation)",
+    "surah": 96,
+    "ayah": "1-5",
+    "url": "https://quran.com/96/1-5",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-first-revelation-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Who did he go home to after the first revelation?",
+  "options": [
+   "His wife Khadijah (RA)",
+   "His uncle Abu Talib",
+   "His friend Abu Bakr (RA)",
+   "His grandfather"
+  ],
+  "answer": 0,
+  "explanation": "He hurried home to Khadijah (RA), who covered him and comforted him.",
+  "eventId": "first-revelation",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Gabriel brings down the Revelation",
+    "pages": "print pp. 67–70",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-first-revelation-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Which prophet did Waraqah say the same angel had come to?",
+  "options": [
+   "Nuh (AS)",
+   "Ibrahim (AS)",
+   "Yusuf (AS)",
+   "Musa (AS)"
+  ],
+  "answer": 3,
+  "explanation": "Waraqah said it was the same angel Allah had sent to Musa (AS).",
+  "eventId": "first-revelation",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Gabriel brings down the Revelation",
+    "pages": "print pp. 67–70",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-first-revelation-5",
+  "set": "story",
+  "level": "kids",
+  "q": "In which month did the first revelation come?",
+  "options": [
+   "Muharram",
+   "Ramadan",
+   "Rajab",
+   "Dhul-Hijjah"
+  ],
+  "answer": 1,
+  "explanation": "It came during Ramadan, when he was spending time in worship in the cave.",
+  "eventId": "first-revelation",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Gabriel brings down the Revelation",
+    "pages": "print pp. 67–70",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-first-revelation-6",
+  "set": "story",
+  "level": "deep",
+  "q": "According to the book, how long did the pause in revelation last?",
+  "options": [
+   "Three and a half years",
+   "Only a few days",
+   "Exactly one year",
+   "Forty days"
+  ],
+  "answer": 1,
+  "explanation": "The book prefers the report that the pause lasted only a few days, and rejects the claim of three and a half years.",
+  "eventId": "first-revelation",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Interruption of Revelation",
+    "pages": "print p. 70",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-secret-dawah-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Who was the very first person to believe in the Prophet ﷺ?",
+  "options": [
+   "Abu Bakr (RA)",
+   "'Ali (RA)",
+   "Khadijah (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 2,
+  "explanation": "The book names his wife Khadijah (RA) as the first to accept Islam.",
+  "eventId": "secret-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Early Converts",
+    "pages": "print pp. 77–78",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-secret-dawah-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Why did the Prophet ﷺ invite people quietly at first?",
+  "options": [
+   "Makkah was the centre of idol worship and its leaders guarded the idols",
+   "He was travelling",
+   "Nobody lived in Makkah",
+   "He had not yet received any revelation"
+  ],
+  "answer": 0,
+  "explanation": "Makkah guarded the idols of Arabia, so an open call at the start could have been crushed.",
+  "eventId": "secret-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Three Years of Secret Call",
+    "pages": "print p. 77",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-secret-dawah-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Whose friends became Muslim through his invitation, like 'Uthman (RA) and Talhah (RA)?",
+  "options": [
+   "Abu Talib's",
+   "Abu Bakr's (RA)",
+   "Waraqah's",
+   "Abu Lahab's"
+  ],
+  "answer": 1,
+  "explanation": "Abu Bakr (RA) quietly invited friends he trusted, and many of them accepted Islam.",
+  "eventId": "secret-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Early Converts",
+    "pages": "print pp. 77–78",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-secret-dawah-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Where did the early Muslims go to pray in secret?",
+  "options": [
+   "To the market",
+   "To the Ka'bah at noon",
+   "Into the mountain valleys",
+   "To Madinah"
+  ],
+  "answer": 2,
+  "explanation": "They slipped away into the valleys around Makkah to pray out of sight.",
+  "eventId": "secret-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "As-Salat (the Prayer)",
+    "pages": "print pp. 78–79",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-secret-dawah-5",
+  "set": "story",
+  "level": "kids",
+  "q": "In whose house did the Muslims later meet near the hill of Safa?",
+  "options": [
+   "Al-Arqam (RA)",
+   "Abu Jahl",
+   "Waraqah ibn Nawfal",
+   "Abu Lahab"
+  ],
+  "answer": 0,
+  "explanation": "The Prophet ﷺ used the house of al-Arqam (RA) near Safa as a safe place to teach.",
+  "eventId": "secret-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The House of Al-Arqam",
+    "pages": "print p. 98",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-secret-dawah-6",
+  "set": "story",
+  "level": "deep",
+  "q": "What did Abu Talib say when he found the Prophet ﷺ and 'Ali (RA) praying?",
+  "options": [
+   "He told them to stop",
+   "He told them to keep to it",
+   "He joined them in prayer",
+   "He told Quraysh about it"
+  ],
+  "answer": 1,
+  "explanation": "When he learned it was their prayer, he told them to keep to it, though he did not accept Islam himself.",
+  "eventId": "secret-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "As-Salat (the Prayer)",
+    "pages": "print pp. 78–79",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-open-dawah-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Whom did Allah first tell the Prophet ﷺ to warn?",
+  "options": [
+   "The people of Syria",
+   "His closest relatives",
+   "The tribes of Yemen",
+   "The people of Madinah"
+  ],
+  "answer": 1,
+  "explanation": "Allah commanded him to warn his closest kindred (Qur'an 26:214), so he gathered his clan first.",
+  "eventId": "open-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second Phase: Open Preaching",
+    "pages": "print pp. 81–85",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 26:214 (Sahih International translation)",
+    "surah": 26,
+    "ayah": "214",
+    "url": "https://quran.com/26/214",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-open-dawah-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Which hill did the Prophet ﷺ climb to call the people of Makkah?",
+  "options": [
+   "Uhud",
+   "Hira",
+   "Safa",
+   "Thawr"
+  ],
+  "answer": 2,
+  "explanation": "He climbed the hill of Safa, near the Ka'bah, and called the clans of Quraysh.",
+  "eventId": "open-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second Phase: Open Preaching",
+    "pages": "print pp. 81–85",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-open-dawah-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Why did the people say they would believe his warning?",
+  "options": [
+   "He was the richest",
+   "He was the oldest",
+   "They had never known him to lie",
+   "He was a famous poet"
+  ],
+  "answer": 2,
+  "explanation": "They told him they had never known him to tell a lie.",
+  "eventId": "open-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second Phase: Open Preaching",
+    "pages": "print pp. 81–85",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-open-dawah-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Which uncle promised to protect him, though he did not become Muslim?",
+  "options": [
+   "Abu Talib",
+   "Abu Lahab",
+   "Abu Jahl",
+   "Umayyah ibn Khalaf"
+  ],
+  "answer": 0,
+  "explanation": "Abu Talib swore to defend him as long as he lived.",
+  "eventId": "open-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second Phase: Open Preaching",
+    "pages": "print pp. 81–85",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-open-dawah-5",
+  "set": "story",
+  "level": "kids",
+  "q": "Who bought Bilal (RA) and set him free?",
+  "options": [
+   "'Umar (RA)",
+   "Abu Bakr (RA)",
+   "Abu Talib",
+   "Hamzah (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Abu Bakr (RA) bought Bilal (RA) from Umayyah ibn Khalaf and freed him.",
+  "eventId": "open-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-open-dawah-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Who is remembered as the first martyr of Islam?",
+  "options": [
+   "Khadijah (RA)",
+   "Sumayyah (RA)",
+   "Fatimah (RA)",
+   "Halimah"
+  ],
+  "answer": 1,
+  "explanation": "Sumayyah (RA), the mother of 'Ammar (RA), gave her life for her faith and is remembered as the first martyr of Islam.",
+  "eventId": "open-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Persecutions",
+    "pages": "print pp. 92–98",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-open-dawah-7",
+  "set": "story",
+  "level": "deep",
+  "q": "Which surah was revealed about Abu Lahab?",
+  "options": [
+   "Surah al-Fil",
+   "Surah Quraysh",
+   "Surah al-Masad",
+   "Surah al-'Alaq"
+  ],
+  "answer": 2,
+  "explanation": "Surah al-Masad (111) was revealed after Abu Lahab cursed the Prophet ﷺ at Safa.",
+  "eventId": "open-dawah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second Phase: Open Preaching",
+    "pages": "print pp. 81–85",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 111:1–2 (Sahih International translation)",
+    "surah": 111,
+    "ayah": "1-2",
+    "url": "https://quran.com/111/1-2",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-mutah-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Why did the Muslims march north to Mu'tah?",
+  "options": [
+   "To trade in Syria",
+   "To visit Jerusalem",
+   "Because their messenger al-Harith (RA) had been put to death",
+   "To find water"
+  ],
+  "answer": 2,
+  "explanation": "Al-Harith ibn 'Umayr (RA) carried a letter and was put to death by a governor serving the Byzantines. Killing a messenger was a very grave wrong.",
+  "eventId": "mutah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–386",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-mutah-2",
+  "set": "story",
+  "level": "kids",
+  "q": "How many Muslims marched to Mu'tah?",
+  "options": [
+   "3,000",
+   "300",
+   "1,000",
+   "30,000"
+  ],
+  "answer": 0,
+  "explanation": "An army of 3,000 set out under a white banner.",
+  "eventId": "mutah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–386",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-mutah-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Who were the three leaders the Prophet ﷺ chose, in order?",
+  "options": [
+   "Abu Bakr, 'Umar, 'Uthman (RA)",
+   "Khalid, 'Ali, Bilal (RA)",
+   "Hamzah, Mus'ab, Sa'd (RA)",
+   "Zaid, Ja'far, 'Abdullah ibn Rawahah (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Zaid ibn Harithah (RA) led first, then Ja'far ibn Abi Talib (RA), then 'Abdullah ibn Rawahah (RA).",
+  "eventId": "mutah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–386",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-mutah-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Which of these was one of the rules of mercy given to the army?",
+  "options": [
+   "Cut down all the trees",
+   "Do not harm children, women, old people or monks",
+   "Destroy every house",
+   "Break promises when it helps"
+  ],
+  "answer": 1,
+  "explanation": "They were told not to harm children, women, the old or monks, and not to cut down trees or destroy homes.",
+  "eventId": "mutah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–386",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-mutah-5",
+  "set": "story",
+  "level": "kids",
+  "q": "How did Khalid ibn al-Walid (RA) save the army?",
+  "options": [
+   "He swapped the wings and brought a group forward so the enemy thought new troops had come",
+   "He called for help from Makkah",
+   "He built a wall",
+   "He hid in a cave"
+  ],
+  "answer": 0,
+  "explanation": "The enemy believed reinforcements had arrived, and the Muslims drew back in good order.",
+  "eventId": "mutah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–386",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-mutah-6",
+  "set": "story",
+  "level": "deep",
+  "q": "What name was Ja'far ibn Abi Talib (RA) remembered by?",
+  "options": [
+   "Ja'far the trader",
+   "Ja'far the sword",
+   "Ja'far of the two wings",
+   "Ja'far the poet"
+  ],
+  "answer": 2,
+  "explanation": "It was said that Allah gave him two wings in Paradise, so he was called Ja'far of the two wings.",
+  "eventId": "mutah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–386",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-conquest-of-makkah-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Why was the treaty of al-Hudaybiyah broken?",
+  "options": [
+   "The Muslims attacked Makkah first",
+   "Banu Bakr, helped by men of Quraysh, attacked Khuza'ah",
+   "A flood destroyed the treaty",
+   "Abu Sufyan tore it up"
+  ],
+  "answer": 1,
+  "explanation": "Banu Bakr attacked Khuza'ah, the Muslims' allies, with help from Quraysh.",
+  "eventId": "conquest-of-makkah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-conquest-of-makkah-2",
+  "set": "story",
+  "level": "kids",
+  "q": "How many people marched with the Prophet ﷺ to Makkah?",
+  "options": [
+   "3,000",
+   "30,000",
+   "100,000",
+   "10,000"
+  ],
+  "answer": 3,
+  "explanation": "An army of 10,000 left Madinah on 10 Ramadan.",
+  "eventId": "conquest-of-makkah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-conquest-of-makkah-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Why did the army light many fires at Marr az-Zahran?",
+  "options": [
+   "To cook a feast",
+   "To keep wolves away",
+   "So Quraysh would see its size and not fight a hopeless battle",
+   "To signal to Madinah"
+  ],
+  "answer": 2,
+  "explanation": "Seeing the fires, Quraysh would understand they could not win and would not throw their lives away.",
+  "eventId": "conquest-of-makkah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-conquest-of-makkah-4",
+  "set": "story",
+  "level": "kids",
+  "q": "How many idols stood around the Ka'bah?",
+  "options": [
+   "360",
+   "36",
+   "100",
+   "1,000"
+  ],
+  "answer": 0,
+  "explanation": "There were 360 idols, and he knocked them down with his bow.",
+  "eventId": "conquest-of-makkah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-conquest-of-makkah-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ do with the people of Makkah who had hurt him?",
+  "options": [
+   "He punished them all",
+   "He sent them away from Makkah",
+   "He made them pay gold",
+   "He forgave them and told them they were free"
+  ],
+  "answer": 3,
+  "explanation": "He answered them with the words of Yusuf (AS) to his brothers: no blame on them that day.",
+  "eventId": "conquest-of-makkah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 17:81 (Sahih International translation)",
+    "surah": 17,
+    "ayah": "81",
+    "url": "https://quran.com/17/81",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-conquest-of-makkah-6",
+  "set": "story",
+  "level": "kids",
+  "q": "Who called the adhan from the roof of the Ka'bah?",
+  "options": [
+   "Abu Bakr (RA)",
+   "Bilal (RA)",
+   "'Ali (RA)",
+   "Khalid (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Bilal (RA) climbed onto the Ka'bah and called the adhan.",
+  "eventId": "conquest-of-makkah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-conquest-of-makkah-7",
+  "set": "story",
+  "level": "deep",
+  "q": "Which verse did the Prophet ﷺ recite as the idols fell?",
+  "options": [
+   "Truth has come, and falsehood has departed (17:81)",
+   "Say, He is Allah, One (112:1)",
+   "Read in the name of your Lord (96:1)",
+   "Have you not considered the companions of the elephant (105:1)"
+  ],
+  "answer": 0,
+  "explanation": "He recited Qur'an 17:81 from Surah al-Isra' as each idol fell.",
+  "eventId": "conquest-of-makkah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 17:81 (Sahih International translation)",
+    "surah": 17,
+    "ayah": "81",
+    "url": "https://quran.com/17/81",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hunayn-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Which two tribes gathered to fight the Muslims at Hunayn?",
+  "options": [
+   "Aws and Khazraj",
+   "Quraysh and Khuza'ah",
+   "Hawazin and Thaqif",
+   "Lakhm and Judham"
+  ],
+  "answer": 2,
+  "explanation": "Hawazin and Thaqif refused to accept the opening of Makkah and chose Malik ibn 'Awf as their commander.",
+  "eventId": "hunayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print pp. 403–408",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hunayn-2",
+  "set": "story",
+  "level": "kids",
+  "q": "How big was the Muslim army at Hunayn?",
+  "options": [
+   "3,000",
+   "12,000",
+   "10,000",
+   "30,000"
+  ],
+  "answer": 1,
+  "explanation": "There were 12,000: the 10,000 from Madinah and about 2,000 Makkans.",
+  "eventId": "hunayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print pp. 403–408",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hunayn-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What happened when the Muslims went down into the valley before dawn?",
+  "options": [
+   "They found an empty valley",
+   "It began to snow",
+   "They found treasure",
+   "Arrows flew from hiding places and many ran in confusion"
+  ],
+  "answer": 3,
+  "explanation": "Malik had hidden his men in the narrow places, and the front ranks broke.",
+  "eventId": "hunayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print pp. 403–408",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hunayn-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Who called the companions back with his loud voice?",
+  "options": [
+   "Bilal (RA)",
+   "Abu Bakr (RA)",
+   "al-'Abbas (RA)",
+   "Khalid (RA)"
+  ],
+  "answer": 2,
+  "explanation": "The Prophet ﷺ asked his uncle al-'Abbas (RA), who had a powerful voice, to call them back.",
+  "eventId": "hunayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print pp. 403–408",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hunayn-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What lesson does the Qur'an draw from Hunayn?",
+  "options": [
+   "Their great numbers did not help them until Allah sent down calm and help",
+   "Big numbers always win",
+   "Battles should be fought at night",
+   "Armour is all you need"
+  ],
+  "answer": 0,
+  "explanation": "Qur'an 9:25–26 says their numbers pleased them but did not help, until Allah sent down His tranquillity.",
+  "eventId": "hunayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print pp. 403–408",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:25–26 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "25-26",
+    "url": "https://quran.com/9/25-26",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hunayn-6",
+  "set": "story",
+  "level": "deep",
+  "q": "How did the Prophet ﷺ treat his foster sister ash-Shayma'?",
+  "options": [
+   "He ignored her",
+   "He kept her as a captive",
+   "He sent her to Makkah",
+   "He honoured her and sent her home to her people"
+  ],
+  "answer": 3,
+  "explanation": "He honoured his foster sister and sent her back to her people.",
+  "eventId": "hunayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print pp. 403–408",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-tabuk-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Why was the march to Tabuk so hard?",
+  "options": [
+   "It was winter and snowing",
+   "It was very hot, there was drought and the road was long",
+   "There were too many camels",
+   "The army had to cross the sea"
+  ],
+  "answer": 1,
+  "explanation": "It was the hottest time of year, with drought and a very long road.",
+  "eventId": "tabuk",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print pp. 422–434",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-tabuk-2",
+  "set": "story",
+  "level": "kids",
+  "q": "About how many Muslims marched to Tabuk?",
+  "options": [
+   "30,000",
+   "3,000",
+   "10,000",
+   "12,000"
+  ],
+  "answer": 0,
+  "explanation": "About 30,000 set out, the biggest Muslim army up to then.",
+  "eventId": "tabuk",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print pp. 422–434",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-tabuk-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Why was it called the army of hardship?",
+  "options": [
+   "Because it lost a battle",
+   "Because it marched at night",
+   "Because it was so short of camels and food",
+   "Because it had no leader"
+  ],
+  "answer": 2,
+  "explanation": "Eighteen men took turns on one camel and some ate leaves.",
+  "eventId": "tabuk",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print pp. 422–434",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-tabuk-4",
+  "set": "story",
+  "level": "kids",
+  "q": "What happened when the army reached Tabuk?",
+  "options": [
+   "A huge battle",
+   "The Byzantine army never came out to fight",
+   "The army got lost",
+   "It snowed for twenty days"
+  ],
+  "answer": 1,
+  "explanation": "They waited about twenty days, but the Byzantines scattered inside their own lands.",
+  "eventId": "tabuk",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print pp. 422–434",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-tabuk-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What did Ka'b ibn Malik (RA) and his two friends do when they came back?",
+  "options": [
+   "They made up excuses",
+   "They left Madinah",
+   "They blamed others",
+   "They told the truth that they had no excuse"
+  ],
+  "answer": 3,
+  "explanation": "They told the truth, waited patiently for fifty days, and Allah accepted their repentance.",
+  "eventId": "tabuk",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print pp. 422–434",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:118 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "118",
+    "url": "https://quran.com/9/118",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-tabuk-6",
+  "set": "story",
+  "level": "deep",
+  "q": "What did 'Uthman (RA) give for the army?",
+  "options": [
+   "Nothing",
+   "One camel",
+   "Nine hundred camels, a hundred horses and a thousand dinars",
+   "His house"
+  ],
+  "answer": 2,
+  "explanation": "'Uthman (RA) kept giving until it reached a hundred horses and nine hundred camels, as well as money.",
+  "eventId": "tabuk",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print pp. 422–434",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-year-of-delegations-1",
+  "set": "story",
+  "level": "kids",
+  "q": "What is a delegation?",
+  "options": [
+   "A group sent by a tribe to meet someone",
+   "A kind of camel",
+   "A type of tent",
+   "A battle"
+  ],
+  "answer": 0,
+  "explanation": "Tribes sent groups, called delegations, to Madinah to meet the Prophet ﷺ and learn about Islam.",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-year-of-delegations-2",
+  "set": "story",
+  "level": "kids",
+  "q": "About how many delegations do the early historians list?",
+  "options": [
+   "Seven",
+   "Twenty",
+   "A thousand",
+   "More than seventy"
+  ],
+  "answer": 3,
+  "explanation": "The book says the early historians list over seventy delegations.",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-year-of-delegations-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Where did Thaqif's visitors stay so they could hear the Qur'an?",
+  "options": [
+   "In a cave",
+   "In a tent in a corner of the mosque",
+   "On a ship",
+   "In Makkah"
+  ],
+  "answer": 1,
+  "explanation": "A tent was put up for them in a corner of the mosque, so they could hear the Qur'an and watch the prayer.",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-year-of-delegations-4",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the young man of Tujib ask for?",
+  "options": [
+   "A prayer that his heart would be content",
+   "Gold",
+   "A camel",
+   "To be made a leader"
+  ],
+  "answer": 0,
+  "explanation": "He asked only for a prayer for forgiveness and a contented heart, and he became the most contented of people.",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-year-of-delegations-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What new name did Zayd al-Khayl (RA) receive?",
+  "options": [
+   "Zayd the brave",
+   "Zayd the traveller",
+   "Zayd al-Khayr, Zayd of goodness",
+   "Zayd the poet"
+  ],
+  "answer": 2,
+  "explanation": "The Prophet ﷺ renamed him Zayd al-Khayr, Zayd of goodness.",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-year-of-delegations-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Which surah speaks of people entering the religion of Allah in crowds?",
+  "options": [
+   "Surah al-Fil",
+   "Surah an-Nasr",
+   "Surah al-Kawthar",
+   "Surah al-Ikhlas"
+  ],
+  "answer": 1,
+  "explanation": "Surah an-Nasr (110) speaks of people entering the religion of Allah in multitudes.",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 110:1–3 (Sahih International translation)",
+    "surah": 110,
+    "ayah": "1-3",
+    "url": "https://quran.com/110/1-3",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-farewell-hajj-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Why is it called the Farewell Hajj?",
+  "options": [
+   "It was the first Hajj ever",
+   "It was the shortest Hajj",
+   "Nobody said goodbye",
+   "It was the Prophet's ﷺ only Hajj after the Hijrah, shortly before he passed away"
+  ],
+  "answer": 3,
+  "explanation": "It was his only Hajj after the Hijrah, and about three months later he passed away.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-farewell-hajj-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Where did the Prophet ﷺ give his address on the Day of 'Arafah?",
+  "options": [
+   "Inside the Ka'bah",
+   "In Madinah",
+   "In the valley of 'Uranah at the edge of 'Arafah",
+   "On a ship"
+  ],
+  "answer": 2,
+  "explanation": "He rode down into the valley of 'Uranah, at the edge of 'Arafah, and spoke to the pilgrims there.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-farewell-hajj-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What did he say about every person's life, belongings and good name?",
+  "options": [
+   "They are sacred",
+   "They do not matter",
+   "They belong to the leader",
+   "They can be taken in war"
+  ],
+  "answer": 0,
+  "explanation": "He said they are as sacred as that day, that month and that town.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-farewell-hajj-4",
+  "set": "story",
+  "level": "kids",
+  "q": "How did people far away hear his words?",
+  "options": [
+   "By letter",
+   "They read them on a wall",
+   "They could not hear",
+   "A man repeated them in a loud voice"
+  ],
+  "answer": 3,
+  "explanation": "Rabi'ah ibn Umayyah ibn Khalaf repeated his words aloud so that everyone could hear.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-farewell-hajj-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the verse revealed at 'Arafah say Allah had done?",
+  "options": [
+   "Sent down rain",
+   "Perfected the religion and completed His favour",
+   "Opened Makkah",
+   "Built the Ka'bah"
+  ],
+  "answer": 1,
+  "explanation": "Qur'an 5:3 says that on this day Allah perfected the religion and completed His favour.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 5:3 (Sahih International translation, excerpt)",
+    "surah": 5,
+    "ayah": "3",
+    "url": "https://quran.com/5/3",
+    "refChecked": true
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-farewell-hajj-6",
+  "set": "story",
+  "level": "deep",
+  "q": "According to the book, how many pilgrims were with him?",
+  "options": [
+   "124,000 or 144,000",
+   "1,400",
+   "12,000",
+   "30,000"
+  ],
+  "answer": 0,
+  "explanation": "The book gives 124,000 or 144,000; other sources give different numbers.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-his-passing-1",
+  "set": "story",
+  "level": "kids",
+  "q": "In whose room did the Prophet ﷺ spend his last week?",
+  "options": [
+   "Fatimah (RA)",
+   "Abu Bakr (RA)",
+   "'A'ishah (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 2,
+  "explanation": "His wives agreed he could stay where he wished, and he moved to the room of 'A'ishah (RA), next to the mosque.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-his-passing-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Who led the prayers when the Prophet ﷺ became too weak?",
+  "options": [
+   "'Umar (RA)",
+   "Abu Bakr (RA)",
+   "'Ali (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 1,
+  "explanation": "He asked Abu Bakr (RA) to lead, and he led seventeen prayers.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-his-passing-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ do when he saw the Muslims praying in rows on his last morning?",
+  "options": [
+   "He frowned",
+   "He called them to stop",
+   "He left Madinah",
+   "He smiled, happy to see them"
+  ],
+  "answer": 3,
+  "explanation": "He lifted the curtain, smiled, and signalled them to carry on.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-his-passing-4",
+  "set": "story",
+  "level": "kids",
+  "q": "How old was the Prophet ﷺ when he passed away?",
+  "options": [
+   "Forty",
+   "Fifty",
+   "Sixty-three",
+   "Seventy"
+  ],
+  "answer": 2,
+  "explanation": "The book says he was sixty-three years old.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-his-passing-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What did Abu Bakr (RA) remind the grieving people?",
+  "options": [
+   "That Allah is Ever-Living and never dies",
+   "That they should go home",
+   "That they should leave Madinah",
+   "That nothing had happened"
+  ],
+  "answer": 0,
+  "explanation": "He reminded them that Allah lives for ever, and recited Qur'an 3:144.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 3:144 (Sahih International translation)",
+    "surah": 3,
+    "ayah": "144",
+    "url": "https://quran.com/3/144",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-his-passing-6",
+  "set": "story",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ leave behind to guide the Muslims?",
+  "options": [
+   "Gold and silver",
+   "Palaces",
+   "A great army",
+   "The Qur'an and his Sunnah"
+  ],
+  "answer": 3,
+  "explanation": "He left almost no riches, but he left the Qur'an and his Sunnah, his example.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
  }
 ]

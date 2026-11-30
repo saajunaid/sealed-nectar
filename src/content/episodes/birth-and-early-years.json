@@ -1,0 +1,420 @@
+{
+ "id": "birth-and-early-years",
+ "number": 3,
+ "eventId": "birth-and-early-years",
+ "title": "The Orphan of Makkah",
+ "subtitle": "His birth, his desert years with Halimah, and the family who cared for him",
+ "cover": {
+  "bg": "makkah-valley",
+  "time": "day",
+  "props": [
+   {
+    "id": "light",
+    "x": 50,
+    "y": 40,
+    "scale": 1.2
+   },
+   {
+    "id": "house",
+    "x": 22,
+    "y": 70,
+    "scale": 0.9
+   }
+  ],
+  "label": "مُحَمَّد ﷺ"
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "house",
+      "x": 25,
+      "y": 70,
+      "scale": 1
+     },
+     {
+      "id": "light",
+      "x": 55,
+      "y": 42,
+      "scale": 1
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "In the Year of the Elephant, on a Monday morning in the month of Rabi' al-Awwal, a baby boy was born in Makkah, in the part of town where the clan of Banu Hashim lived.",
+   "alt": "Houses of Makkah in the morning light with a soft glow above them and his name in calligraphy"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "palm",
+      "x": 25,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "camel",
+      "x": 62,
+      "y": 74,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "His father, 'Abdullah, had already passed away. He had died in Madinah while away on a journey, at only twenty-five years old. So the baby was born an orphan.",
+   "alt": "A lone camel resting beneath a palm tree on the road at dusk"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 15,
+      "y": 30,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "His mother Aminah sent the happy news to his grandfather, 'Abd al-Muttalib, who came gladly. He carried the baby to the Ka'bah, thanked Allah, and named him Muhammad, a name few Arabs used then.",
+   "alt": "The Ka'bah in bright morning light"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "tents",
+      "x": 30,
+      "y": 68,
+      "scale": 1.1
+     },
+     {
+      "id": "sheep",
+      "x": 68,
+      "y": 78,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "In those days, families in Makkah sent their babies to live with desert tribes for a while. The open air made children strong, and they grew up speaking the clearest, purest Arabic.",
+   "alt": "Tents of a desert tribe on open ground, with sheep grazing nearby"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camel",
+      "x": 45,
+      "y": 72,
+      "scale": 1.1
+     },
+     {
+      "id": "dust",
+      "x": 75,
+      "y": 82,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "A woman named Halimah, from the tribe of Banu Sa'd, came to Makkah looking for a baby to nurse. It was a year of drought and hunger. The other nurses had passed over the orphan, hoping for bigger rewards elsewhere.",
+   "alt": "A thin old camel standing on a dusty road under a hot sun"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "night",
+    "props": [
+     {
+      "id": "tents",
+      "x": 35,
+      "y": 68,
+      "scale": 1
+     },
+     {
+      "id": "camel",
+      "x": 65,
+      "y": 75,
+      "scale": 0.9,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "Halimah did not want to go home empty-handed, so she took him. At once things changed. She had milk enough for him and her own baby, and her old she-camel, which had been dry, was full of milk.",
+   "alt": "The old camel resting peacefully beside a tent under the night stars"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "tree",
+      "x": 20,
+      "y": 66,
+      "scale": 1
+     },
+     {
+      "id": "palm",
+      "x": 80,
+      "y": 64,
+      "scale": 0.9
+     },
+     {
+      "id": "sheep",
+      "x": 50,
+      "y": 80,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "Back in the land of Banu Sa'd, the ground had been dry. Now the grass grew green, and her animals came home full and gave plenty of milk. Halimah's family knew this child had brought them blessing.",
+   "alt": "Green grass and leafy trees around the desert camp, with plump sheep grazing"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "tents",
+      "x": 40,
+      "y": 68,
+      "scale": 1.1
+     },
+     {
+      "id": "sheep",
+      "x": 72,
+      "y": 80,
+      "scale": 0.8,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "After two years he was weaned. Halimah loved him so much that she begged his mother to let him stay longer. So he lived with Banu Sa'd until he was four or five.",
+   "alt": "The desert camp of Banu Sa'd at dusk, with sheep heading home"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Before Halimah, a woman named Thuwaybah nursed him for a short time. She had also nursed his uncle Hamzah (RA), and so had Halimah. That made Hamzah (RA) both his uncle and his foster brother!"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "tents",
+      "x": 70,
+      "y": 70,
+      "scale": 0.9
+     },
+     {
+      "id": "light",
+      "x": 35,
+      "y": 45,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "While he was with Banu Sa'd, the book relates a report that the angel Jibril (AS) came, opened the boy's chest, washed his heart with Zamzam water and made him whole again. Worried, Halimah brought him home to his mother.",
+   "alt": "A soft light shining over the desert near the tents in the afternoon"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 40,
+      "y": 72,
+      "scale": 1.1
+     },
+     {
+      "id": "palm",
+      "x": 85,
+      "y": 66,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "When he was six, his mother took him on a long journey of about 500 kilometres to Madinah, to visit his father's grave. His grandfather and Umm Ayman (RA), who helped to care for him, went with them.",
+   "alt": "A small caravan of camels on the long road north towards distant palm trees"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "tree",
+      "x": 60,
+      "y": 66,
+      "scale": 1
+     },
+     {
+      "id": "grave",
+      "x": 40,
+      "y": 80,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "After a month in Madinah they set off for home. On the way, at a place called al-Abwa', Aminah fell very ill and passed away. Now the little boy had lost both his father and his mother.",
+   "alt": "A quiet resting place beside an acacia tree on the road at dusk"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [
+     {
+      "id": "mats-lamp",
+      "x": 35,
+      "y": 80,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "His grandfather loved him more than his own sons. 'Abd al-Muttalib had a special mat in the shade of the Ka'bah where his sons would not sit, but he always let the boy sit on it with him.",
+   "alt": "A mat and a lamp laid in the shade beside the Ka'bah"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "house",
+      "x": 45,
+      "y": 68,
+      "scale": 1.2
+     },
+     {
+      "id": "lamp",
+      "x": 60,
+      "y": 58,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "At the age of eight years, two months and ten days, the boy lost his grandfather too. Then his uncle Abu Talib took him into his home and loved him like one of his own children.",
+   "alt": "A Makkan house at night, with a lamp glowing by its door"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "Did He not find you an orphan and give [you] refuge?",
+    "arabic": "أَلَمْ يَجِدْكَ يَتِيمًا فَـَٔاوَىٰ",
+    "speaker": "The Qur'an, Surah ad-Duha",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 93:6 (Sahih International translation)",
+     "surah": 93,
+     "ayah": "6",
+     "url": "https://quran.com/93/6",
+     "refChecked": true
+    }
+   },
+   "caption": "Years later, Allah reminded him of this in the Qur'an, in Surah ad-Duha, a surah of comfort and hope."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 42,
+      "scale": 1
+     },
+     {
+      "id": "palm",
+      "x": 14,
+      "y": 68,
+      "scale": 0.8
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "He lost his father, his mother and his grandfather while still a child, yet Allah never left him alone. He grew up to be the most caring of people, and his story teaches us to look after orphans.",
+   "alt": "The valley of Makkah at dusk with a warm glow in the sky and his name in calligraphy"
+  }
+ ],
+ "badge": {
+  "name": "The Orphan of Makkah",
+  "description": "You read how Allah cared for the young Muhammad ﷺ through Halimah, his grandfather and Abu Talib."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "His Birth",
+   "pages": "print p. 56",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Babyhood",
+   "pages": "print pp. 57–59",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Back to His Passionate Mother",
+   "pages": "print p. 59",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "To His Compassionate Grandfather",
+   "pages": "print pp. 59–60",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Lineage and Family of Muhammad ﷺ",
+   "pages": "print pp. 54–55",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 93:6 (Sahih International translation)",
+   "surah": 93,
+   "ayah": "6",
+   "url": "https://quran.com/93/6",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

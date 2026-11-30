@@ -1,0 +1,368 @@
+{
+ "id": "year-of-delegations",
+ "number": 25,
+ "eventId": "year-of-delegations",
+ "title": "Visitors from Every Tribe",
+ "subtitle": "When groups from all over Arabia came to Madinah to meet the Prophet ﷺ",
+ "cover": {
+  "bg": "madinah",
+  "time": "day",
+  "props": [
+   {
+    "id": "mosque-palm",
+    "x": 55,
+    "y": 62,
+    "scale": 1.1
+   },
+   {
+    "id": "camels",
+    "x": 20,
+    "y": 74,
+    "scale": 0.9
+   },
+   {
+    "id": "tents",
+    "x": 85,
+    "y": 70,
+    "scale": 0.7
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "tents",
+      "x": 30,
+      "y": 68,
+      "scale": 1
+     },
+     {
+      "id": "camels",
+      "x": 70,
+      "y": 72,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "For years many Arab tribes had waited. They thought that if Muhammad ﷺ won over his own people, Quraysh, he must be a true prophet. When Makkah opened and the march to Tabuk was over, they made up their minds.",
+   "alt": "Desert tents with camels resting beside them"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 25,
+      "y": 72,
+      "scale": 1
+     },
+     {
+      "id": "camels",
+      "x": 65,
+      "y": 70,
+      "scale": 0.9,
+      "flip": true
+     },
+     {
+      "id": "banners",
+      "x": 85,
+      "y": 60,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Group after group rode to Madinah, mostly in the ninth and tenth years after the Hijrah. These groups are called delegations. The early historians list more than seventy of them.",
+   "alt": "Several caravans of camels on roads coming from different directions"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 62,
+      "scale": 1.3
+     },
+     {
+      "id": "camels",
+      "x": 15,
+      "y": 76,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "The book says Madinah was now the centre that all Arabia looked to. The Prophet ﷺ usually welcomed the visitors in his mosque. He answered their questions and often sent teachers home with them.",
+   "alt": "The mosque of Madinah built of palm trunks and palm leaves, camels resting outside"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "garden",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "grapes",
+      "x": 30,
+      "y": 60,
+      "scale": 0.9
+     },
+     {
+      "id": "arrows",
+      "x": 65,
+      "y": 30,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "The tribe of Thaqif lived in Ta'if. Their chief 'Urwah ibn Mas'ud (RA) accepted Islam and went home to invite his people. Sadly, they shot arrows at him, and he was killed.",
+   "alt": "The orchards of Ta'if at dusk with hanging grapes, arrows passing high overhead"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 40,
+      "y": 62,
+      "scale": 1.1
+     },
+     {
+      "id": "tents",
+      "x": 78,
+      "y": 70,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Months later, Thaqif sent six men to Madinah. A tent was put up for them in a corner of the mosque, so they could hear the Qur'an and watch the Muslims pray.",
+   "alt": "A tent pitched in a corner beside the palm-trunk mosque"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "garden",
+    "time": "day",
+    "props": [
+     {
+      "id": "idols-broken",
+      "x": 50,
+      "y": 74,
+      "scale": 1.2
+     },
+     {
+      "id": "palm",
+      "x": 15,
+      "y": 66,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "They asked to keep their idol al-Lat and to skip the prayer. Every request was refused. In the end they accepted Islam, asking only not to break al-Lat themselves. Khalid (RA) and al-Mughirah (RA) knocked it down.",
+   "alt": "A broken stone idol lying in the orchards of Ta'if"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 25,
+      "y": 74,
+      "scale": 0.9
+     },
+     {
+      "id": "scroll",
+      "x": 68,
+      "y": 40,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "The youngest of them, 'Uthman ibn Abi al-'As (RA), was left to mind the camels. At midday, while the others rested, he went to the Prophet ﷺ to learn the Qur'an. He became the leader of his people.",
+   "alt": "Camels resting in the midday sun, a scroll of learning drawn beside them"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 30,
+      "y": 72,
+      "scale": 1
+     },
+     {
+      "id": "church",
+      "x": 75,
+      "y": 60,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "From Najran, far to the south, came sixty Christians with their bishop. They asked about 'Isa (AS), and verses of Surah Al 'Imran were revealed. They did not accept Islam then, but they made peace.",
+   "alt": "Camels on the road from Najran, a church in the distance"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 40,
+      "y": 40,
+      "scale": 0.8
+     },
+     {
+      "id": "inkpot",
+      "x": 62,
+      "y": 62,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "The agreement let them keep practising their religion. Abu 'Ubaydah ibn al-Jarrah (RA), whom the Prophet ﷺ called the trustworthy one of this ummah, went back with them.",
+   "alt": "A written agreement on a scroll, with an inkpot and reed pen"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "yemen-city",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 50,
+      "y": 36,
+      "scale": 0.7
+     },
+     {
+      "id": "light",
+      "x": 50,
+      "y": 60,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "The tribe of Hamdan in Yemen accepted Islam when 'Ali (RA) brought them the message. When the Prophet ﷺ read 'Ali's letter with the news, he bowed down to Allah in thanks.",
+   "alt": "The tall stone houses of Yemen with a letter and a gentle light above them"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "A man of the tribe of Tayy, Zayd al-Khayl (RA), impressed the Prophet ﷺ so much that he renamed him Zayd al-Khayr, which means Zayd of goodness."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "camel",
+      "x": 40,
+      "y": 74,
+      "scale": 1
+     },
+     {
+      "id": "light",
+      "x": 65,
+      "y": 35,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "A young man from the tribe of Tujib asked for only one thing: that the Prophet ﷺ pray for Allah to forgive him and make his heart content. After that, the book says, he was the most contented of people.",
+   "alt": "A single camel in the desert at dusk under a soft glow of light"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "When the victory of Allāh has come and the conquest, And you see the people entering into the religion of Allāh in multitudes, Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of Repentance.",
+    "arabic": "إِذَا جَآءَ نَصْرُ ٱللَّهِ وَٱلْفَتْحُ وَرَأَيْتَ ٱلنَّاسَ يَدْخُلُونَ فِى دِينِ ٱللَّهِ أَفْوَاجًا فَسَبِّحْ بِحَمْدِ رَبِّكَ وَٱسْتَغْفِرْهُ ۚ إِنَّهُۥ كَانَ تَوَّابًۢا",
+    "speaker": "The Qur'an, Surah an-Nasr",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 110:1–3 (Sahih International translation)",
+     "surah": 110,
+     "ayah": "1-3",
+     "url": "https://quran.com/110/1-3",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah sent down Surah an-Nasr about people entering Islam in crowds."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 64,
+      "scale": 1.2
+     },
+     {
+      "id": "lamp",
+      "x": 20,
+      "y": 40,
+      "scale": 0.6
+     }
+    ],
+    "label": "لَا إِلٰهَ إِلَّا اللّٰه"
+   },
+   "caption": "The Prophet ﷺ welcomed former enemies, answered hard questions patiently and kept his promises. He was gentle in manners but firm on what mattered. Kindness and honesty won people's hearts.",
+   "alt": "The palm-trunk mosque at night with a lamp glowing and calligraphy above"
+  }
+ ],
+ "badge": {
+  "name": "Welcome to Madinah",
+  "description": "You read how delegations from all over Arabia came to Madinah and were welcomed with kindness."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "People embrace the Religion of Allah",
+   "pages": "print pp. 441–442",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Delegations",
+   "pages": "print pp. 443–457",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 110:1–3 (Sahih International translation)",
+   "surah": 110,
+   "ayah": "1-3",
+   "url": "https://quran.com/110/1-3",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

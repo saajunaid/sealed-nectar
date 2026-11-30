@@ -1,0 +1,393 @@
+{
+ "id": "youth-and-marriage",
+ "number": 4,
+ "eventId": "youth-and-marriage",
+ "title": "Al-Amin, the Trustworthy",
+ "subtitle": "His honest youth, his marriage to Khadijah (RA), and the Black Stone",
+ "cover": {
+  "bg": "kaaba-close",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "black-stone",
+    "x": 50,
+    "y": 80,
+    "scale": 1.1
+   },
+   {
+    "id": "camels",
+    "x": 15,
+    "y": 74,
+    "scale": 0.7
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 35,
+      "y": 72,
+      "scale": 1.3
+     },
+     {
+      "id": "dust",
+      "x": 70,
+      "y": 82,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "When he was about twelve, Muhammad ﷺ travelled north to Syria with his uncle Abu Talib's trading caravan. It was a long, hot journey across the desert.",
+   "alt": "A trading caravan of camels heading north along the desert road, raising dust"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "monastery",
+      "x": 60,
+      "y": 62,
+      "scale": 1.2
+     },
+     {
+      "id": "camels",
+      "x": 20,
+      "y": 76,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Tradition holds that at Busra a Christian monk named Bahira welcomed the travellers warmly. He said he saw in the boy signs of a coming prophet, and urged Abu Talib to take him safely home.",
+   "alt": "A stone monastery beside the road at dusk, with camels resting nearby"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "sheep",
+      "x": 40,
+      "y": 78,
+      "scale": 1.2
+     },
+     {
+      "id": "tree",
+      "x": 78,
+      "y": 66,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "As a young man he looked after sheep, for Banu Sa'd and in Makkah. People knew him so well for his truthfulness and honesty that they called him al-Amin, the Trustworthy.",
+   "alt": "Sheep grazing on a rocky hillside near an acacia tree"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "banners",
+      "x": 30,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "arrows",
+      "x": 60,
+      "y": 40,
+      "scale": 1
+     },
+     {
+      "id": "dust",
+      "x": 55,
+      "y": 82,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "When he was about fifteen, Quraysh fought a war in the sacred months, so it was called the Fijar war. He went with his uncles but did not fight. He only gathered up fallen arrows and handed them to his uncles.",
+   "alt": "Arrows flying across a dusty evening sky above fluttering banners"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 50,
+      "y": 70,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "Afterwards, a trader from Zubayd sold goods to a Makkan chief, al-'As ibn Wa'il, who would not pay him. Nobody would help the trader, so he climbed a hill and called out his complaint in a poem.",
+   "alt": "A lone rocky hilltop high above the valley"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "house",
+      "x": 50,
+      "y": 66,
+      "scale": 1.3
+     },
+     {
+      "id": "lamp",
+      "x": 64,
+      "y": 56,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "Several clans then met in the house of an elder, 'Abdullah ibn Jud'an. They promised to stand by anyone treated unfairly in Makkah, and they made al-'As pay. This promise was called Hilf al-Fudul.",
+   "alt": "A Makkan house at night with lamplight glowing at its door"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Many years later, after Allah made him a Messenger, he still spoke warmly of Hilf al-Fudul. He said that if he were invited to such a promise in Islam, he would still say yes."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 45,
+      "y": 72,
+      "scale": 1.5
+     },
+     {
+      "id": "palm",
+      "x": 88,
+      "y": 66,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Khadijah (RA) was a wise and respected businesswoman who hired men to trade for her. She heard about his honesty and asked him to take her goods to Syria, with her servant Maysarah. He was twenty-five.",
+   "alt": "A long caravan of loaded camels setting out along the desert road"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "camels",
+      "x": 35,
+      "y": 74,
+      "scale": 1.1,
+      "flip": true
+     },
+     {
+      "id": "kaaba",
+      "x": 82,
+      "y": 62,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "The journey brought back far more profit than usual, and Maysarah told her how honest and good-mannered he had been. Khadijah (RA) wished to marry him, and sent her friend Nafisah to ask him.",
+   "alt": "The caravan returning towards the distant Ka'bah at sunset"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "house",
+      "x": 40,
+      "y": 66,
+      "scale": 1.2
+     },
+     {
+      "id": "palm",
+      "x": 70,
+      "y": 64,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "He agreed, and his uncles spoke to her family. The book gives her age as forty. They were happy together, he married no one else while she lived, and Allah gave them six children: two sons and four daughters.",
+   "alt": "A Makkan house in the sunshine with a palm tree beside it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "water-flood",
+      "x": 50,
+      "y": 80,
+      "scale": 1.4
+     },
+     {
+      "id": "cloud",
+      "x": 70,
+      "y": 18,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Years later, a great flood rushed through Makkah and badly damaged the Ka'bah. It was low and had no roof. So Quraysh decided to rebuild it, using only money that had been earned honestly.",
+   "alt": "Floodwater rushing through the valley of Makkah under heavy clouds"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [
+     {
+      "id": "stones",
+      "x": 25,
+      "y": 82,
+      "scale": 1.2
+     },
+     {
+      "id": "stones",
+      "x": 78,
+      "y": 82,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "The clans shared out the walls and worked together. But when it was time to put the Black Stone back, every clan wanted the honour. The quarrel lasted four or five days and nearly turned into fighting.",
+   "alt": "The Ka'bah with blocks of building stone heaped on both sides"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "black-stone",
+      "x": 50,
+      "y": 80,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "An old chief, Abu Umayyah, suggested that the first to enter the sanctuary should decide. The first to walk in was Muhammad ﷺ. When they saw him, they agreed at once, because they knew him as al-Amin.",
+   "alt": "The Black Stone wrapped in a cloth beside the Ka'bah at dusk"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [
+     {
+      "id": "black-stone",
+      "x": 30,
+      "y": 70,
+      "scale": 1.2
+     },
+     {
+      "id": "light",
+      "x": 30,
+      "y": 55,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "He spread out a cloth and placed the stone in the middle. A leader from each clan held an edge, and together they lifted it. Then he set the stone in its place himself, and the quarrel was over.",
+   "alt": "The Black Stone in its cloth near the corner of the Ka'bah, glowing softly in the daylight"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 15,
+      "y": 68,
+      "scale": 0.8
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "Long before any revelation came, all of Makkah trusted him. His honesty in trade, his love of fairness and his wisdom at the Ka'bah show us that good character is built in everyday life.",
+   "alt": "The valley of Makkah in bright daylight, with his name in calligraphy above"
+  }
+ ],
+ "badge": {
+  "name": "Al-Amin",
+  "description": "You read how Muhammad ﷺ earned a name for honesty and settled the quarrel over the Black Stone."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Bahira, the Monk",
+   "pages": "print pp. 60–61",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Sacrilegious War",
+   "pages": "print p. 61",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Al-Fudoul Confederacy",
+   "pages": "print pp. 61–62",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Muhammad's Early Job",
+   "pages": "print p. 62",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "His Marriage to Khadijah",
+   "pages": "print pp. 62–63",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Rebuilding Al-Ka'bah and the Arbitration Issue",
+   "pages": "print pp. 63–65",
+   "refChecked": false
+  }
+ ],
+ "reviewStatus": "draft"
+}

@@ -1,0 +1,362 @@
+{
+ "id": "hunayn",
+ "number": 23,
+ "eventId": "hunayn",
+ "title": "The Valley of Hunayn",
+ "subtitle": "When a huge army learned that help comes from Allah, not from numbers",
+ "cover": {
+  "bg": "valley",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "arrows",
+    "x": 50,
+    "y": 28,
+    "scale": 1.2
+   },
+   {
+    "id": "light",
+    "x": 50,
+    "y": 55,
+    "scale": 1.1
+   },
+   {
+    "id": "dust",
+    "x": 50,
+    "y": 82,
+    "scale": 1.2
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 50,
+      "y": 58,
+      "scale": 1
+     },
+     {
+      "id": "tents",
+      "x": 25,
+      "y": 70,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "After Makkah opened, two strong tribes, Hawazin and Thaqif, refused to accept it. They chose Malik ibn 'Awf an-Nasri as their commander and prepared to fight.",
+   "alt": "Banners and tents among rocky mountains"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "sheep",
+      "x": 30,
+      "y": 76,
+      "scale": 1
+     },
+     {
+      "id": "camels",
+      "x": 65,
+      "y": 72,
+      "scale": 1
+     },
+     {
+      "id": "tents",
+      "x": 85,
+      "y": 64,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Malik made his fighters bring their families and herds to the valley of Awtas, thinking they would fight harder. A wise old man, Durayd ibn as-Simmah, warned him this was a mistake, but Malik would not listen.",
+   "alt": "A desert valley full of sheep, camels and tents"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 30,
+      "y": 72,
+      "scale": 1.2
+     },
+     {
+      "id": "banners",
+      "x": 70,
+      "y": 60,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ left Makkah with 12,000 Muslims, his biggest army ever. Ten thousand had come from Madinah, and about two thousand were Makkans, many of them new to Islam.",
+   "alt": "Camels and banners leaving the valley of Makkah"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Before the march, the Prophet ﷺ borrowed a hundred coats of armour from Safwan ibn Umayyah, one of the Makkans he had just forgiven. Safwan later became a Muslim (RA)."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 50,
+      "y": 72,
+      "scale": 1.4
+     },
+     {
+      "id": "dust",
+      "x": 75,
+      "y": 80,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "Some looked at the huge army and said they could never be beaten. The Prophet ﷺ did not like this. Victory comes from Allah, not from numbers.",
+   "alt": "A very long line of camels on the road, dust rising high"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "rock",
+      "x": 25,
+      "y": 70,
+      "scale": 1.1
+     },
+     {
+      "id": "tree",
+      "x": 75,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "On the eve of 10 Shawwal the army reached Hunayn, a valley on the way towards Ta'if. Malik had already hidden his men in its passes and narrow places, waiting.",
+   "alt": "A narrow rocky ravine at night, a lone acacia tree and large boulders"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "arrows",
+      "x": 50,
+      "y": 30,
+      "scale": 1.4
+     },
+     {
+      "id": "dust",
+      "x": 50,
+      "y": 80,
+      "scale": 1.5
+     }
+    ]
+   },
+   "caption": "Before dawn, while it was still dark, the Muslims went down into the valley. Suddenly arrows flew from the hiding places. The front ranks broke, and many turned and ran in confusion.",
+   "alt": "Arrows flying across a dim narrow valley, thick dust rising from the ground"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 50,
+      "scale": 1.4
+     },
+     {
+      "id": "dust",
+      "x": 20,
+      "y": 82,
+      "scale": 0.8
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "But the Prophet ﷺ did not move back. He called out to the people and told them who he was, and urged his mule forward. Only a few Emigrants and his family stayed beside him. He asked Allah for help.",
+   "alt": "A soft, steady light shining in the middle of the dusty valley, his name in calligraphy above"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "wind",
+      "x": 50,
+      "y": 35,
+      "scale": 1.3
+     },
+     {
+      "id": "rock",
+      "x": 80,
+      "y": 74,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "His uncle al-'Abbas (RA) had a very loud voice. The Prophet ﷺ asked him to call the companions back, and his voice rang out through the valley.",
+   "alt": "Wind sweeping through the narrow valley between rocks"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 40,
+      "y": 74,
+      "scale": 1.1,
+      "flip": true
+     },
+     {
+      "id": "dust",
+      "x": 70,
+      "y": 80,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "They came back at once. Al-'Abbas (RA) said they turned like wild cattle rushing back to their young. Some could not turn their camels, so they jumped down and ran. About a hundred came first, then many more.",
+   "alt": "Camels turning back into the valley, dust flying behind them"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 40,
+      "y": 62,
+      "scale": 1
+     },
+     {
+      "id": "dust",
+      "x": 70,
+      "y": 80,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "The Muslims stood firm together. The Prophet ﷺ threw a handful of earth towards the enemy, and soon Hawazin and Thaqif broke and fled. Within a few hours the battle was over.",
+   "alt": "A banner standing firm in the mountains as the dust settles"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "Allāh has already given you victory in many regions and [even] on the day of Ḥunayn, when your great number pleased you, but it did not avail you at all, and the earth was confining for you with [i.e., in spite of] its vastness; then you turned back, fleeing. Then Allāh sent down His tranquility upon His Messenger and upon the believers and sent down soldiers [i.e., angels] whom you did not see and punished those who disbelieved. And that is the recompense of the disbelievers.",
+    "arabic": "لَقَدْ نَصَرَكُمُ ٱللَّهُ فِى مَوَاطِنَ كَثِيرَةٍ ۙ وَيَوْمَ حُنَيْنٍ ۙ إِذْ أَعْجَبَتْكُمْ كَثْرَتُكُمْ فَلَمْ تُغْنِ عَنكُمْ شَيْـًٔا وَضَاقَتْ عَلَيْكُمُ ٱلْأَرْضُ بِمَا رَحُبَتْ ثُمَّ وَلَّيْتُم مُّدْبِرِينَ ثُمَّ أَنزَلَ ٱللَّهُ سَكِينَتَهُۥ عَلَىٰ رَسُولِهِۦ وَعَلَى ٱلْمُؤْمِنِينَ وَأَنزَلَ جُنُودًا لَّمْ تَرَوْهَا وَعَذَّبَ ٱلَّذِينَ كَفَرُوا۟ ۚ وَذَٰلِكَ جَزَآءُ ٱلْكَـٰفِرِينَ",
+    "speaker": "The Qur'an, Surah at-Tawbah",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 9:25–26 (Sahih International translation)",
+     "surah": 9,
+     "ayah": "25-26",
+     "url": "https://quran.com/9/25-26",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah reminds the believers about the day of Hunayn in Surah at-Tawbah."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "sheep",
+      "x": 30,
+      "y": 76,
+      "scale": 1.1
+     },
+     {
+      "id": "camels",
+      "x": 70,
+      "y": 72,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Among the captives was ash-Shayma', the Prophet's ﷺ foster sister from his childhood. He honoured her and sent her home to her people. Later, when Hawazin came as Muslims, their families were returned.",
+   "alt": "Herds of sheep and camels grazing peacefully in the desert"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 45,
+      "scale": 1.3
+     },
+     {
+      "id": "cloud",
+      "x": 20,
+      "y": 20,
+      "scale": 0.8
+     }
+    ],
+    "label": "اللّٰه"
+   },
+   "caption": "Hunayn teaches that big numbers alone do not bring success. What matters is trusting Allah and standing firm when others panic, and being merciful after victory.",
+   "alt": "A bright sky with a soft glow and a small cloud"
+  }
+ ],
+ "badge": {
+  "name": "Steady at Hunayn",
+  "description": "You read how the Muslims rallied at Hunayn and learned that victory comes from Allah."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Hunain Ghazwah",
+   "pages": "print pp. 403–408",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 9:25–26 (Sahih International translation)",
+   "surah": 9,
+   "ayah": "25-26",
+   "url": "https://quran.com/9/25-26",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}
