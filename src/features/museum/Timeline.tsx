@@ -9,25 +9,35 @@ import type { TimelineEvent } from '../../schemas'
 import { DeepSections, DraftBadge, ModeBlock, Paras, PillRow, Quote, SaveButton, SearchInput, SectionHeader, SourceList } from '../../components/ui'
 import { Gallery } from '../../components/Photo'
 import { useTrackVisit } from './useTrackVisit'
+import { episodeForEvent } from '../../content/episodes'
+import { useMode } from '../../lib/storage'
+import { ArtPanel } from '../../art/kit'
+import { BookOpenText } from 'lucide-react'
 import { NotFound } from './NotFound'
 
 type EraF = (typeof ERAS)[number]['id'] | 'all'
 const OPTIONS = [{ id: 'all' as const, label: 'All eras' }, ...ERAS]
+type KindF = 'all' | 'event' | 'major' | 'ghazwah' | 'sariyyah'
+const KINDS: { id: KindF; label: string }[] = [{ id: 'all', label: 'Everything' }, { id: 'event', label: 'Life events' }, { id: 'major', label: 'Major battles' }, { id: 'ghazwah', label: 'Led by him ﷺ' }, { id: 'sariyyah', label: 'Missions sent' }]
+const KIND_LABEL: Record<string, string> = { major: 'Major battle', ghazwah: 'Led by him ﷺ', sariyyah: 'Mission' }
 
 export function Timeline() {
   const [era, setEra] = useState<EraF>('all')
   const [q, setQ] = useState('')
+  const [kind, setKind] = useState<KindF>('all')
   const list = useMemo(() => {
     const s = q.toLowerCase()
-    return events.filter((e) => (era === 'all' || e.era === era) && (!s || [e.title, e.summary, e.date.ceDisplay, e.date.hijriDisplay].join(' ').toLowerCase().includes(s)))
-  }, [era, q])
+    return events.filter((e) => (era === 'all' || e.era === era) && (kind === 'all' || (e.kind ?? 'event') === kind) && (!s || [e.title, e.summary, e.date.ceDisplay, e.date.hijriDisplay].join(' ').toLowerCase().includes(s)))
+  }, [era, q, kind])
   return (
     <div>
       <SectionHeader kicker="Museum wing" title="Timeline & events" lede="Every era of the Seerah, in order. Dates are shown in both calendars (Hijri and CE); early dates are approximate." />
       <div className="card p-4 flex flex-col gap-3 mb-6">
         <SearchInput label="Search events" value={q} onChange={setQ} placeholder="e.g. Hira, Abyssinia, Badr" />
         <PillRow label="Era" options={OPTIONS} value={era} onChange={setEra} />
+        <PillRow label="Type" options={KINDS} value={kind} onChange={setKind} />
       </div>
+      <p className="text-sm text-ink-soft mb-3" aria-live="polite">{list.length} events</p>
       <ol className="relative list-none p-0 m-0 flex flex-col gap-4 border-l-2 border-line ml-2 pl-5">
         {list.map((e) => <EventCard key={e.id} e={e} />)}
       </ol>
@@ -44,6 +54,8 @@ function EventCard({ e }: { e: TimelineEvent }) {
       <article className="card p-5">
         <div className="flex flex-wrap items-baseline gap-2">
           <span className="label">{ERAS.find((x) => x.id === e.era)?.label}</span>
+          {e.kind && KIND_LABEL[e.kind] && <span className="tag">{KIND_LABEL[e.kind]}</span>}
+          {(e.leaderId || e.leaderName) && <span className="text-xs text-ink-soft">Led by {e.leaderId && personRef[e.leaderId] ? displayName(personRef[e.leaderId]) : e.leaderName}</span>}
           <span className="font-label text-sm text-secondary">{e.date.hijriDisplay} · {e.date.ceDisplay}{e.date.approx ? ' (approx.)' : ''}</span>
         </div>
         <div className="flex items-start gap-2 mt-1">
@@ -98,6 +110,7 @@ export function EventDetail() {
           {(e.mapView || firstPlace) && <Link to="/map" search={{ event: e.id }} className="btn"><MapPin size={18} aria-hidden /> See on the map</Link>}
         </div>
       </header>
+      <StoryBox eventId={e.id} />
       <ModeBlock
         kids={<section className="card p-5 text-lg"><Paras paras={e.kids} /></section>}
         deep={<section className="card p-5"><DeepSections sections={[['What happened', e.deep.whatHappened], ['Who was there', e.deep.whoWasThere], ['Where', e.deep.where], ['Why it matters', e.deep.whyItMatters], ['A lesson for us', e.deep.lesson]]} /></section>}
@@ -120,5 +133,24 @@ export function EventDetail() {
         {next ? <Link to="/timeline/$id" params={{ id: next.id }} className="btn text-right">{next.title} →</Link> : <span />}
       </nav>
     </article>
+  )
+}
+
+/** In Story mode, an event page leads with its comic episode (or says one is coming). */
+function StoryBox({ eventId }: { eventId: string }) {
+  const [mode] = useMode()
+  if (mode !== 'story') return null
+  const ep = episodeForEvent(eventId)
+  if (!ep) return <p className="card p-4 m-0 flex gap-2 items-center"><BookOpenText size={18} aria-hidden /> The comic for this event is coming soon — here is the Kids version meanwhile.</p>
+  return (
+    <Link to="/story/$id" params={{ id: ep.id }} className="card overflow-hidden grid sm:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] no-underline text-ink">
+      <ArtPanel art={ep.cover} id={`evt-cover-${ep.id}`} title={`Cover: ${ep.title}`} />
+      <div className="p-5 flex flex-col gap-2 justify-center">
+        <span className="label">Story Mode · Episode {ep.number}</span>
+        <strong className="h-card">{ep.title}</strong>
+        <span className="text-ink-soft">{ep.subtitle}</span>
+        <span className="btn btn-primary self-start mt-2"><BookOpenText size={18} aria-hidden /> Read the comic</span>
+      </div>
+    </Link>
   )
 }

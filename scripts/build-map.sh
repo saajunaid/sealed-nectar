@@ -3,6 +3,7 @@
 # Requires: go-pmtiles (`go install github.com/protomaps/go-pmtiles@latest`).
 # Size measured with --dry-run on build 20261128: z11 5.3 MB · z12 12 MB · z13 24 MB · z14 46 MB. We use z13 and
 # overzoom inside the cities (our own markers carry the detail) to keep the offline download small.
+# Measured with the region layer added (z0–5 Middle East): ~26 MB total.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 PMTILES=${PMTILES:-$(command -v pmtiles || command -v go-pmtiles || echo "$HOME/go/bin/go-pmtiles")}
@@ -12,7 +13,15 @@ MAXZOOM=${MAXZOOM:-13}
 OUT=public/map
 mkdir -p "$OUT/style/fonts" "$OUT/style/sprites"
 
-"$PMTILES" extract "https://build.protomaps.com/$BUILD.pmtiles" "$OUT/hijaz.pmtiles" --bbox="$BBOX" --maxzoom="$MAXZOOM"
+# Two disjoint layers merged into one file: low-detail Middle East context (z0–5, ~2 MB) so overview maps
+# (letters to kings, the Abyssinia migration) are not blank, plus full Hijaz detail (z6–13).
+TMP=$(mktemp -d)
+"$PMTILES" extract "https://build.protomaps.com/$BUILD.pmtiles" "$TMP/region.pmtiles" --bbox=24,8,62,42 --maxzoom=5
+"$PMTILES" extract "https://build.protomaps.com/$BUILD.pmtiles" "$TMP/hijaz.pmtiles" --bbox="$BBOX" --minzoom=6 --maxzoom="$MAXZOOM"
+rm -f "$OUT/hijaz.pmtiles"
+"$PMTILES" merge "$TMP/region.pmtiles" "$TMP/hijaz.pmtiles" "$OUT/hijaz.pmtiles"
+"$PMTILES" verify "$OUT/hijaz.pmtiles"
+rm -rf "$TMP"
 ls -l "$OUT/hijaz.pmtiles"
 SIZE=$(stat -c %s "$OUT/hijaz.pmtiles")
 [ "$SIZE" -lt $((50 * 1024 * 1024)) ] || { echo "hijaz.pmtiles is over 50 MB"; exit 1; }

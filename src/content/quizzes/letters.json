@@ -1,0 +1,443 @@
+[
+ {
+  "id": "q-letter-negus-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did an-Najashi do when the Prophet's letter reached him?",
+  "options": [
+   "He lifted it to his eye and came down from his throne",
+   "He sent it back without reading it",
+   "He tore it up in anger",
+   "He hid it and told no one"
+  ],
+  "answer": 0,
+  "explanation": "The book says he placed the letter on his eye, came down from his throne and declared his faith.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (an-Najashi)",
+    "pages": "print pp. 350–352",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-negus-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why does the book doubt that the surviving letter to an-Najashi is the one sent after al-Hudaybiyah?",
+  "options": [
+   "It is written in Persian",
+   "It mentions the Battle of Mu'tah",
+   "It asks the king to look after Ja'far (RA) and the emigrants, which fits the Makkan period",
+   "It has no greeting"
+  ],
+  "answer": 2,
+  "explanation": "One version asks the king to be generous to Ja'far (RA) and his companions, who had arrived in Abyssinia during the Makkan years.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (an-Najashi)",
+    "pages": "print pp. 350–352",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-muqawqis-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who carried the Prophet's letter to al-Muqawqis, the ruler of Egypt?",
+  "options": [
+   "Dihyah al-Kalbi (RA)",
+   "Bilal (RA)",
+   "'Amr ibn al-'As (RA)",
+   "Hatib ibn Abi Balta'ah (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Hatib ibn Abi Balta'ah (RA) was the envoy to Egypt.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (al-Muqawqis)",
+    "pages": "print pp. 353–354",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-muqawqis-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How did al-Muqawqis respond to the letter?",
+  "options": [
+   "He accepted Islam at once",
+   "He kept the letter in an ivory casket, replied politely and sent gifts, but did not accept Islam",
+   "He had the envoy arrested",
+   "He tore the letter and threatened war"
+  ],
+  "answer": 1,
+  "explanation": "He honoured the letter and sent gifts, including Mariyah (RA), but did not become Muslim.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (al-Muqawqis)",
+    "pages": "print pp. 353–354",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-chosroes-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did Chosroes, the emperor of Persia, do with the Prophet's letter?",
+  "options": [
+   "He tore it to pieces",
+   "He kept it in a golden box",
+   "He read it to his army and became Muslim",
+   "He sent it on to Rome"
+  ],
+  "answer": 0,
+  "explanation": "He was angry that the Prophet's name came first, so he tore the letter apart.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (Chosroes)",
+    "pages": "print pp. 354–355",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-chosroes-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What happened to Badhan, the Persian governor of Yemen, after his men returned from Madinah?",
+  "options": [
+   "He marched on Madinah",
+   "He was removed from office by the new king",
+   "News of Chosroes' death was confirmed, and he and the Persians in Yemen accepted Islam",
+   "He fled to Abyssinia"
+  ],
+  "answer": 2,
+  "explanation": "The new king confirmed the death and stopped the order; Badhan and the Persians in Yemen became Muslim.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (Chosroes)",
+    "pages": "print pp. 354–355",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-caesar-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who did Heraclius question about the Prophet ﷺ after the letter arrived?",
+  "options": [
+   "Ja'far (RA)",
+   "Hatib (RA)",
+   "The king of Persia",
+   "Abu Sufyan, who was then still an opponent"
+  ],
+  "answer": 3,
+  "explanation": "Heraclius called Abu Sufyan, a Quraysh trader in Syria, and asked him many questions about the Prophet ﷺ.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (Caesar)",
+    "pages": "print pp. 355–358",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-caesar-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why did Heraclius seat Abu Sufyan's companions behind him during the questioning?",
+  "options": [
+   "So they could not hear the letter",
+   "So they could contradict him if he lied",
+   "Because they did not speak Arabic",
+   "So they could guard the envoy"
+  ],
+  "answer": 1,
+  "explanation": "Placing them behind him meant they could speak up if he told a lie, and Abu Sufyan later admitted this kept him truthful.",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 7",
+    "collection": "Sahih al-Bukhari",
+    "number": "7",
+    "grading": "sahih",
+    "url": "https://sunnah.com/bukhari:7",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (Caesar)",
+    "pages": "print pp. 355–358",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-mundhir-bin-sawa-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "In the Prophet's time, what did the name 'Bahrain' mean?",
+  "options": [
+   "The eastern coast of Arabia",
+   "A city in Yemen",
+   "Only the island that has that name today",
+   "A river in Iraq"
+  ],
+  "answer": 0,
+  "explanation": "Bahrain then meant the eastern coastal region of Arabia, where al-Mundhir ibn Sawa was governor.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (al-Mundhir ibn Sawa)",
+    "pages": "print pp. 358–359",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-mundhir-bin-sawa-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ decide about the Jews and Magians of Bahrain who kept their religion?",
+  "options": [
+   "They had to leave Bahrain",
+   "They were made governors",
+   "They would pay the jizyah and keep their religion",
+   "They were sent to Madinah"
+  ],
+  "answer": 2,
+  "explanation": "His reply said those who wished to remain Jews or Magians should pay the jizyah.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (al-Mundhir ibn Sawa)",
+    "pages": "print pp. 358–359",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-haudha-bin-ali-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did Hawdhah ibn 'Ali ask for before he would follow the Prophet ﷺ?",
+  "options": [
+   "A camel and a sword",
+   "Nothing at all",
+   "A house in Madinah",
+   "A share in ruling"
+  ],
+  "answer": 3,
+  "explanation": "He praised Islam but wanted a share of authority, and the Prophet ﷺ refused.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (Hawdhah ibn 'Ali)",
+    "pages": "print pp. 359–360",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-haudha-bin-ali-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "After news came of Hawdhah's death, what did the Prophet ﷺ foretell about al-Yamamah?",
+  "options": [
+   "That it would become the capital of Arabia",
+   "That a liar claiming prophethood would rise there and be killed by a Muslim",
+   "That its people would all move to Madinah",
+   "That it would be ruled by Persia"
+  ],
+  "answer": 1,
+  "explanation": "He said a false claimant to prophethood would appear in al-Yamamah and that a Muslim would kill him.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (Hawdhah ibn 'Ali)",
+    "pages": "print pp. 359–360",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-harith-ghassani-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How did al-Harith, the Ghassanid king, react to the letter?",
+  "options": [
+   "He became furious and threatened to fight",
+   "He sent gifts and a kind reply",
+   "He became Muslim straight away",
+   "He asked for more time to think"
+  ],
+  "answer": 0,
+  "explanation": "The book says he was enraged and threatened to march against the Prophet ﷺ.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (al-Harith al-Ghassani)",
+    "pages": "print p. 360",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-harith-ghassani-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who were the Ghassanids?",
+  "options": [
+   "Persian governors of Yemen",
+   "A clan of the Ansar in Madinah",
+   "Arab Christians ruling the Syrian borderlands as allies of Byzantium",
+   "Traders from Oman"
+  ],
+  "answer": 2,
+  "explanation": "They were an Arab Christian dynasty allied with the Byzantine emperor on the Syrian frontier.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (al-Harith al-Ghassani)",
+    "pages": "print p. 360",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-oman-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who carried the Prophet's letter to the two kings of Oman?",
+  "options": [
+   "Salman al-Farsi (RA)",
+   "Zaid ibn Harithah (RA)",
+   "Abu Bakr (RA)",
+   "'Amr ibn al-'As (RA)"
+  ],
+  "answer": 3,
+  "explanation": "'Amr ibn al-'As (RA) took the letter and later told the story of his visit.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (the kings of Oman)",
+    "pages": "print pp. 360–363",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-oman-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why does the book think the letter to Oman was sent later than the others?",
+  "options": [
+   "It mentions the Farewell Hajj",
+   "'Amr's account says Quraysh had already accepted Islam",
+   "It was written on paper from Persia",
+   "Oman was not yet a kingdom in 7 AH"
+  ],
+  "answer": 1,
+  "explanation": "In 'Amr's account Quraysh had already accepted Islam, so the book places it most likely after the Conquest of Makkah.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread the Message beyond Arabia (the kings of Oman)",
+    "pages": "print pp. 360–363",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-busra-harith-bin-umair-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What happened to al-Harith ibn 'Umair (RA), the envoy sent to Busra?",
+  "options": [
+   "He was stopped on the way and killed",
+   "He became the ruler of Busra",
+   "He got lost in the desert and came home",
+   "He delivered the letter and was given gifts"
+  ],
+  "answer": 0,
+  "explanation": "A governor allied with the Romans, Shurahbil, stopped and killed him, so the letter never arrived.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print p. 383",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-letter-busra-harith-bin-umair-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which battle followed the killing of the envoy to Busra?",
+  "options": [
+   "Badr",
+   "Uhud",
+   "Mu'tah",
+   "Hunayn"
+  ],
+  "answer": 2,
+  "explanation": "Killing an envoy amounted to a declaration of war, and the Prophet ﷺ sent the army that fought at Mu'tah.",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print p. 383",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ }
+]

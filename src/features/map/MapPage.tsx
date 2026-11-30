@@ -1,14 +1,11 @@
 import { Link, useNavigate, useSearch } from '@tanstack/react-router'
 import { Download, Gamepad2, Pause, Play, Route, SkipBack, SkipForward, Trash2 } from 'lucide-react'
 import * as maplibregl from 'maplibre-gl'
-import type { Map as MLMap, StyleSpecification } from 'maplibre-gl'
+import type { Map as MLMap } from 'maplibre-gl'
+import { BASE, PMTILES_CACHE, PMTILES_URL, ensureProtocol, mapStyle } from './mapCore'
 import 'maplibre-gl/dist/maplibre-gl.css'
-import { Protocol } from 'pmtiles'
-// MapLibre 6 loads its worker relative to its own module URL, which bundling breaks: let Vite bundle the worker.
-import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url'
-import { layers, namedFlavor } from '@protomaps/basemaps'
 import { useCallback, useEffect, useRef, useState } from 'react'
-import { eventById } from '../../content/events'
+import { eventById, events } from '../../content/events'
 import { placeById, places } from '../../content/places'
 import { photosForPlace } from '../../content/photos'
 import type { Place } from '../../schemas'
@@ -16,40 +13,15 @@ import { HIJRAH_STOPS, pointsPerStop, routeLine } from './hijrah'
 import { BATTLES } from './battles'
 import { WhereGame } from './WhereGame'
 
-const BASE = import.meta.env.BASE_URL
-// String concatenation on purpose: new URL() would percent-encode the {fontstack}/{range} placeholders.
-const abs = (p: string) => `${window.location.origin}${BASE}${p}`
-export const PMTILES_URL = abs('map/hijaz.pmtiles')
-export const PMTILES_CACHE = 'map-pmtiles'
-
-let protocolAdded = false
-function ensureProtocol() {
-  if (protocolAdded) return
-  maplibregl.setWorkerUrl(workerUrl)
-  maplibregl.addProtocol('pmtiles', new Protocol().tile)
-  protocolAdded = true
-}
-
 export const LAYER_META = {
   mosques: { label: 'Mosques', color: '#1d6356' },
   mountains: { label: 'Mountains', color: '#8e5a2b' },
   wells: { label: 'Wells', color: '#2d6f9a' },
   battles: { label: 'Battle sites', color: '#8c3838' },
   visitor: { label: 'Visitor sites', color: '#7a5a10' },
+  expeditions: { label: 'Expeditions', color: '#5b3f8a' },
 } as const
 type LayerId = keyof typeof LAYER_META
-
-function style(dark: boolean): StyleSpecification {
-  return {
-    version: 8,
-    glyphs: abs('map/style/fonts/{fontstack}/{range}.pbf'),
-    sprite: abs(`map/style/sprites/${dark ? 'dark' : 'light'}`),
-    sources: {
-      protomaps: { type: 'vector', url: `pmtiles://${PMTILES_URL}`, attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · Protomaps' },
-    },
-    layers: layers('protomaps', namedFlavor(dark ? 'dark' : 'light'), { lang: 'en' }),
-  }
-}
 
 export function MapPage() {
   const search = useSearch({ from: '/map' })
@@ -58,7 +30,8 @@ export function MapPage() {
   const map = useRef<MLMap | null>(null)
   const markers = useRef<{ m: maplibregl.Marker; p: Place }[]>([])
   const [ready, setReady] = useState(false)
-  const [visible, setVisible] = useState<Record<LayerId, boolean>>({ mosques: true, mountains: true, wells: true, battles: true, visitor: true })
+  const [visible, setVisible] = useState<Record<LayerId, boolean>>({ mosques: true, mountains: true, wells: true, battles: true, visitor: true, expeditions: false })
+  const expMarkers = useRef<maplibregl.Marker[]>([])
   const [mode, setMode] = useState<'explore' | 'hijrah' | 'game' | 'battle'>(search.route === 'hijrah' ? 'hijrah' : 'explore')
   const [battle, setBattle] = useState<string>('badr')
   const dark = document.documentElement.dataset.theme === 'dark'
@@ -67,7 +40,7 @@ export function MapPage() {
     ensureProtocol()
     const m = new maplibregl.Map({
       container: box.current!,
-      style: style(dark),
+      style: mapStyle(dark),
       center: [39.3, 22.9],
       zoom: 5.6,
       maxBounds: [[35.3, 19.8], [42.0, 29.7]],
@@ -106,7 +79,25 @@ export function MapPage() {
 
   useEffect(() => {
     markers.current.forEach(({ m, p }) => { m.getElement().style.display = visible[p.mapLayer] && mode !== 'game' ? '' : 'none' })
+    expMarkers.current.forEach((m) => { m.getElement().style.display = visible.expeditions && mode === 'explore' ? '' : 'none' })
   }, [visible, mode, ready])
+
+  // Expeditions layer: one marker per expedition/mission destination (approximate; mapView from the content).
+  useEffect(() => {
+    const m = map.current
+    if (!m || !ready) return
+    expMarkers.current.forEach((mk) => mk.remove())
+    // Only pins whose map view is a sourced site location (zoomed in); regional views (zoom < 8) would look like precise pins.
+    expMarkers.current = events.filter((e) => (e.kind === 'ghazwah' || e.kind === 'sariyyah' || e.kind === 'major') && e.mapView && e.mapView.zoom >= 8).map((e) => {
+      const el = document.createElement('button')
+      el.type = 'button'; el.className = 'map-marker'; el.style.background = LAYER_META.expeditions.color; el.style.width = '22px'; el.style.height = '22px'
+      el.setAttribute('aria-label', `${e.title} (${e.date.hijriDisplay})`)
+      el.style.display = 'none'
+      const pop = document.createElement('div'); pop.style.padding = '10px 12px'; pop.style.maxWidth = '240px'
+      pop.innerHTML = `<strong>${escapeHtml(e.title)}</strong><br><span style="font-size:12px">${escapeHtml(e.date.hijriDisplay)} · ${escapeHtml(e.date.ceDisplay)}</span><p style="font-size:13px;margin:6px 0">${escapeHtml(e.summary)}</p><a href="#/timeline/${e.id}" style="font-weight:600">Read more →</a>`
+      return new maplibregl.Marker({ element: el }).setLngLat([e.mapView!.lng, e.mapView!.lat]).setPopup(new maplibregl.Popup({ offset: 14 }).setDOMContent(pop)).addTo(m)
+    })
+  }, [ready])
 
   // Fly-to from ?place= or ?event=
   useEffect(() => {
@@ -292,7 +283,7 @@ function OfflineMap() {
       <Download size={20} className="text-primary" aria-hidden />
       <div className="flex-1 min-w-[200px]">
         <strong>Offline map</strong>
-        <p className="text-sm text-ink-soft m-0">{state === 'ready' ? `Saved on this device${size ? ` (${(size / 1048576).toFixed(0)} MB)` : ''}. The map works without internet.` : state === 'downloading' ? `Downloading… ${pct}%` : state === 'error' ? 'Download failed or not supported in this browser. Try again on Wi-Fi.' : 'Download the whole map (about 24 MB) to use it without internet.'}</p>
+        <p className="text-sm text-ink-soft m-0">{state === 'ready' ? `Saved on this device${size ? ` (${(size / 1048576).toFixed(0)} MB)` : ''}. The map works without internet.` : state === 'downloading' ? `Downloading… ${pct}%` : state === 'error' ? 'Download failed or not supported in this browser. Try again on Wi-Fi.' : 'Download the whole map (about 25 MB) to use it without internet.'}</p>
         {state === 'downloading' && <div className="h-2 mt-2 rounded-full bg-surface-mid overflow-hidden" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100} aria-label="Map download"><div className="h-full bg-primary" style={{ width: `${pct}%` }} /></div>}
       </div>
       {state === 'ready' ? <button type="button" className="btn" onClick={remove}><Trash2 size={16} aria-hidden /> Remove</button> : <button type="button" className="btn btn-primary" onClick={download} disabled={state === 'downloading'}>Download map for offline</button>}

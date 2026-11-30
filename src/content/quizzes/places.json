@@ -1531,5 +1531,847 @@
    }
   ],
   "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-jiranah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Where did the Prophet ﷺ share out what was won at Hunayn and then put on ihram for 'Umrah?",
+  "options": [
+   "Al-Ji'ranah",
+   "Badr",
+   "Quba",
+   "Tabuk"
+  ],
+  "answer": 0,
+  "explanation": "He divided the spoils at al-Ji'ranah and entered ihram there for 'Umrah.",
+  "placeId": "masjid-al-jiranah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Distribution of the Booty at al-Ji'ranah",
+    "pages": "print pp. 411–412",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Lesser Pilgrimage ('Umrah) to Makkah",
+    "pages": "print p. 416",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-jiranah-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Why did the Prophet ﷺ wait more than ten nights at al-Ji'ranah before dividing the spoils?",
+  "options": [
+   "He was waiting for reinforcements",
+   "The weather was too hot to travel",
+   "He hoped a Hawazin delegation would come in repentance and reclaim their losses",
+   "He was waiting for the new moon of Dhul-Hijjah"
+  ],
+  "answer": 2,
+  "explanation": "The book says he delayed in the hope that Hawazin would come and reclaim what they had lost.",
+  "placeId": "masjid-al-jiranah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Distribution of the Booty at al-Ji'ranah",
+    "pages": "print pp. 411–412",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-at-taneem-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Who took 'A'ishah (RA) to at-Tan'im so she could begin her 'Umrah?",
+  "options": [
+   "Bilal (RA)",
+   "'Ali (RA)",
+   "Her father Abu Bakr (RA)",
+   "Her brother 'Abd ar-Rahman (RA)"
+  ],
+  "answer": 3,
+  "explanation": "The Prophet ﷺ asked her brother 'Abd ar-Rahman ibn Abi Bakr (RA) to take her.",
+  "placeId": "masjid-at-taneem",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1518",
+    "collection": "Sahih al-Bukhari",
+    "number": "1518",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1784",
+    "collection": "Sahih al-Bukhari",
+    "number": "1784",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-at-taneem-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Why do people already staying in Makkah go to at-Tan'im to begin 'Umrah?",
+  "options": [
+   "It is the burial place of a companion",
+   "It lies just outside the sacred area, so ihram can be entered there",
+   "It is where the Ka'bah was first built",
+   "It is the miqat of the people of Yemen"
+  ],
+  "answer": 1,
+  "explanation": "At-Tan'im is on the edge of the Haram; following 'A'ishah's example, people inside the Haram step out to it to begin 'Umrah.",
+  "placeId": "masjid-at-taneem",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1518",
+    "collection": "Sahih al-Bukhari",
+    "number": "1518",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1784",
+    "collection": "Sahih al-Bukhari",
+    "number": "1784",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-dhul-hulayfah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What is Dhul-Hulayfah?",
+  "options": [
+   "The miqat where people from Madinah put on ihram",
+   "A well near Badr",
+   "A mountain in Makkah",
+   "The market of Madinah"
+  ],
+  "answer": 0,
+  "explanation": "The Prophet ﷺ named Dhul-Hulayfah as the miqat for the people of Madinah.",
+  "placeId": "dhul-hulayfah",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1524",
+    "collection": "Sahih al-Bukhari",
+    "number": "1524",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-dhul-hulayfah-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Which journey of 6 AH began with the believers entering ihram at Dhul-Hulayfah?",
+  "options": [
+   "The march to Tabuk",
+   "The expedition to Mu'tah",
+   "The journey that ended in the Treaty of al-Hudaybiyah",
+   "The Hijrah"
+  ],
+  "answer": 2,
+  "explanation": "On the way to Makkah for 'Umrah in 6 AH they garlanded the animals and entered ihram at Dhul-Hulayfah; the journey ended at al-Hudaybiyah.",
+  "placeId": "dhul-hulayfah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+    "pages": "print p. 339",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-namirah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "On the Day of 'Arafah, where did the Prophet ﷺ rest before giving his sermon?",
+  "options": [
+   "In a cave on Mount Hira",
+   "At the well of Zamzam",
+   "In the house of Abu Bakr (RA)",
+   "In a tent at Namirah"
+  ],
+  "answer": 3,
+  "explanation": "A tent was pitched for him at Namirah, and he rested there until midday.",
+  "placeId": "masjid-namirah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 463–464",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-namirah-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Where did the Prophet ﷺ deliver his sermon on the Day of 'Arafah?",
+  "options": [
+   "On the summit of Jabal ar-Rahmah",
+   "In the valley of 'Uranah at the edge of 'Arafah",
+   "Inside Masjid al-Haram",
+   "At Muzdalifah"
+  ],
+  "answer": 1,
+  "explanation": "He rode from Namirah down into the valley ('Uranah) and addressed the people there, then moved to the place of standing.",
+  "placeId": "masjid-namirah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 463–464",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-al-mashar-al-haram-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ do at al-Mash'ar al-Haram after Fajr?",
+  "options": [
+   "He faced the qiblah and praised Allah until the sky was bright",
+   "He slept until noon",
+   "He gave the farewell sermon",
+   "He threw pebbles at the pillars"
+  ],
+  "answer": 0,
+  "explanation": "He stood facing the qiblah, remembering and praising Allah until it was fully light, then left for Mina.",
+  "placeId": "al-mashar-al-haram",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 465–466",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-al-mashar-al-haram-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Which verse of the Qur'an tells pilgrims to remember Allah at al-Mash'ar al-Haram?",
+  "options": [
+   "33:9",
+   "3:64",
+   "2:198",
+   "5:3"
+  ],
+  "answer": 2,
+  "explanation": "Surat al-Baqarah 2:198 mentions remembering Allah at al-Mash'ar al-Haram after leaving 'Arafat.",
+  "placeId": "al-mashar-al-haram",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 2:198 (Sahih International translation)",
+    "surah": 2,
+    "ayah": "198",
+    "url": "https://quran.com/2/198",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-ijabah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Why is Masjid al-Ijabah called 'the Mosque of the Answer'?",
+  "options": [
+   "Because a famous judge answered questions there",
+   "Because it answered the call to Badr",
+   "Because the adhan was first called there",
+   "Because the Prophet ﷺ made du'a there and Allah granted two of his three requests"
+  ],
+  "answer": 3,
+  "explanation": "Sahih Muslim reports that he asked Allah for three things there and two were granted.",
+  "placeId": "masjid-al-ijabah",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 2890",
+    "collection": "Sahih Muslim",
+    "number": "2890",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-ijabah-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Which of the three requests made at the mosque of the Banu Mu'awiyah was withheld?",
+  "options": [
+   "That the community would not be destroyed by famine",
+   "That its people would not fight among themselves",
+   "That it would not be destroyed by drowning",
+   "That Madinah would never be attacked"
+  ],
+  "answer": 1,
+  "explanation": "Famine and drowning were granted; the request that Muslims would not fight each other was withheld.",
+  "placeId": "masjid-al-ijabah",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 2890",
+    "collection": "Sahih Muslim",
+    "number": "2890",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-fath-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What does the name Masjid al-Fath mean?",
+  "options": [
+   "The Mosque of Victory",
+   "The Mosque of the Well",
+   "The Mosque of the Cloud",
+   "The Mosque of the Two Qiblahs"
+  ],
+  "answer": 0,
+  "explanation": "Al-Fath means victory; the mosque is linked by tradition with his supplication during the Battle of the Trench.",
+  "placeId": "masjid-al-fath",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–314",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-fath-2",
+  "set": "places",
+  "level": "deep",
+  "q": "According to Surat al-Ahzab, what did Allah send against the confederate army?",
+  "options": [
+   "A flood and hail",
+   "A plague of locusts",
+   "A wind and forces they could not see",
+   "An earthquake"
+  ],
+  "answer": 2,
+  "explanation": "Qur'an 33:9 speaks of a wind and unseen forces sent against the armies that came against Madinah.",
+  "placeId": "masjid-al-fath",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 33:9 (Sahih International translation)",
+    "surah": 33,
+    "ayah": "9",
+    "url": "https://quran.com/33/9",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-bani-haram-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What happened when Jabir (RA) invited the Prophet ﷺ to a small meal during the digging of the trench?",
+  "options": [
+   "Only Jabir and the Prophet ﷺ ate",
+   "They saved it for the next day",
+   "The food was taken by the enemy",
+   "The Prophet ﷺ invited all the diggers and the food did not run out"
+  ],
+  "answer": 3,
+  "explanation": "The book recounts that about a thousand diggers ate their fill and the food remained.",
+  "placeId": "masjid-bani-haram",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print p. 312",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-bani-haram-2",
+  "set": "places",
+  "level": "deep",
+  "q": "The Banu Haram, after whom this mosque is named, were part of which clan?",
+  "options": [
+   "The Banu Hashim of Quraysh",
+   "The Banu Salimah of the Khazraj",
+   "The Banu an-Nadir",
+   "The Banu Thaqif of Ta'if"
+  ],
+  "answer": 1,
+  "explanation": "The Banu Haram were a family of the Banu Salimah, a clan of the Khazraj, and Jabir ibn 'Abdullah (RA) belonged to them.",
+  "placeId": "masjid-bani-haram",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print p. 312",
+    "refChecked": false
+   },
+   {
+    "kind": "web",
+    "label": "Wikipedia: Mosque of Bani Haram",
+    "url": "https://en.wikipedia.org/wiki/Mosque_of_Bani_Haram",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-mustarah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What does 'al-Mustarah' mean?",
+  "options": [
+   "The place of victory",
+   "The place of the market",
+   "The place of the well",
+   "The resting place"
+  ],
+  "answer": 3,
+  "explanation": "Al-Mustarah means 'the resting place'; tradition holds the Prophet ﷺ rested here on the way back from Uhud.",
+  "placeId": "masjid-al-mustarah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Burial of the Martyrs",
+    "pages": "print pp. 284–288",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-al-mustarah-2",
+  "set": "places",
+  "level": "deep",
+  "q": "According to the book, what did the Muslims do on the night after they returned from Uhud?",
+  "options": [
+   "They held a feast",
+   "They kept guard over Madinah in case the Makkan army returned",
+   "They set off for Makkah",
+   "They rebuilt the mosque"
+  ],
+  "answer": 1,
+  "explanation": "The book says they spent that night on guard, and the next day marched out to Hamra' al-Asad.",
+  "placeId": "masjid-al-mustarah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Burial of the Martyrs",
+    "pages": "print pp. 284–288",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-as-suqya-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Masjid as-Suqya is linked by reports with the start of which journey?",
+  "options": [
+   "The march to Badr",
+   "The Hijrah",
+   "The Farewell Hajj",
+   "The journey to Ta'if"
+  ],
+  "answer": 0,
+  "explanation": "Reports say the army gathered and was reviewed near the well of as-Suqya before Badr.",
+  "placeId": "masjid-as-suqya",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context: the march to Badr; the book does not name as-Suqya)",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-masjid-as-suqya-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Inside which modern landmark does Masjid as-Suqya stand today?",
+  "options": [
+   "The Uhud martyrs' cemetery",
+   "Masjid an-Nabawi's courtyard",
+   "The grounds of the old Hejaz Railway station",
+   "The King Fahd Qur'an printing complex"
+  ],
+  "answer": 2,
+  "explanation": "The small mosque stands within the old Hejaz Railway station area in al-'Anbariyyah.",
+  "placeId": "masjid-as-suqya",
+  "sourceRefs": [
+   {
+    "kind": "web",
+    "label": "Wikipedia: Mosque of As-Saqiya",
+    "url": "https://en.wikipedia.org/wiki/Mosque_of_As-Saqiya",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-abu-qubays-1",
+  "set": "places",
+  "level": "kids",
+  "q": "When the angel of the mountains offered to crush the people of Makkah, what did the Prophet ﷺ say?",
+  "options": [
+   "No; he hoped their children would worship Allah alone",
+   "Yes, at once",
+   "Only the people of Ta'if",
+   "He asked for more time"
+  ],
+  "answer": 0,
+  "explanation": "He refused, hoping that their descendants would worship Allah alone, as 'A'ishah (RA) narrated.",
+  "placeId": "jabal-abu-qubays",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3231",
+    "collection": "Sahih al-Bukhari",
+    "number": "3231",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-abu-qubays-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Which two mountains does the book name as al-Akhshabayn?",
+  "options": [
+   "Uhud and 'Ayr",
+   "Hira and Thawr",
+   "Abu Qubays and Qu'ayqi'an",
+   "Sal' and Quzah"
+  ],
+  "answer": 2,
+  "explanation": "The book identifies al-Akhshabayn as Abu Qubays and Qu'ayqi'an, the two mountains flanking Makkah.",
+  "placeId": "jabal-abu-qubays",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–138",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-sal-1",
+  "set": "places",
+  "level": "kids",
+  "q": "During the Battle of the Trench, where was Jabal Sal' in relation to the Muslim camp?",
+  "options": [
+   "In front of the trench",
+   "Inside Masjid an-Nabawi",
+   "Far away near Makkah",
+   "Behind the Muslims, guarding their backs"
+  ],
+  "answer": 3,
+  "explanation": "The Muslims camped with Sal' at their backs and the trench in front of them.",
+  "placeId": "jabal-sal",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 313–314",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-sal-2",
+  "set": "places",
+  "level": "deep",
+  "q": "In Sahih al-Bukhari, what did Ka'b ibn Malik (RA) hear called out from the top of Sal'?",
+  "options": [
+   "The call to prayer for Eid",
+   "The good news that his repentance had been accepted",
+   "A warning that the enemy was coming",
+   "The news of the Prophet's return from Tabuk"
+  ],
+  "answer": 1,
+  "explanation": "Ka'b (RA) heard a man on Sal' announcing that Allah had accepted his repentance.",
+  "placeId": "jabal-sal",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4418",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-ayr-1",
+  "set": "places",
+  "level": "kids",
+  "q": "Why is Jabal 'Ayr important in Madinah's history?",
+  "options": [
+   "The Prophet ﷺ named it as an edge of Madinah's sacred area",
+   "The Battle of Badr was fought on it",
+   "It is where the Qur'an was first revealed",
+   "The first mosque was built on its top"
+  ],
+  "answer": 0,
+  "explanation": "A hadith of 'Ali (RA) says Madinah is a sanctuary from 'Ayr to Thawr.",
+  "placeId": "jabal-ayr",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 6755",
+    "collection": "Sahih al-Bukhari",
+    "number": "6755",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1870",
+    "collection": "Sahih al-Bukhari",
+    "number": "1870",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1370",
+    "collection": "Sahih Muslim",
+    "number": "1370",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-ayr-2",
+  "set": "places",
+  "level": "deep",
+  "q": "In the hadith 'Madinah is a sanctuary from 'Ayr to Thawr', which Thawr is usually meant?",
+  "options": [
+   "The Mount Thawr of the cave near Makkah",
+   "A well in Quba",
+   "A small hill behind Uhud on Madinah's northern side",
+   "A valley near Khaybar"
+  ],
+  "answer": 2,
+  "explanation": "Scholars usually explain it as a small hill north of Uhud, not the Thawr of the Hijrah near Makkah.",
+  "placeId": "jabal-ayr",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 6755",
+    "collection": "Sahih al-Bukhari",
+    "number": "6755",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1870",
+    "collection": "Sahih al-Bukhari",
+    "number": "1870",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1370",
+    "collection": "Sahih Muslim",
+    "number": "1370",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-quzah-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ teach about standing at Muzdalifah?",
+  "options": [
+   "Only those on the hill of Quzah have done it properly",
+   "Pilgrims should skip Muzdalifah",
+   "It must be done at noon",
+   "The whole of Muzdalifah is a place for standing"
+  ],
+  "answer": 3,
+  "explanation": "He taught that all of Muzdalifah is a place of standing, so the crowd did not need to gather on one spot.",
+  "placeId": "jabal-quzah",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sunan Abi Dawud 1935",
+    "collection": "Sunan Abi Dawud",
+    "number": "1935",
+    "refChecked": false,
+    "grading": "Hasan Sahih (al-Albani); graders differ"
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jabal-quzah-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Before Islam, what did Quraysh do differently from other pilgrims at Hajj?",
+  "options": [
+   "They went to 'Arafah first",
+   "They stopped at al-Mash'ar al-Haram in Muzdalifah instead of going on to 'Arafah",
+   "They skipped Mina",
+   "They performed Hajj in Ramadan"
+  ],
+  "answer": 1,
+  "explanation": "Jabir's (RA) report in Sahih Muslim says Quraysh used to halt at al-Mash'ar al-Haram, but the Prophet ﷺ went on to 'Arafah.",
+  "placeId": "jabal-quzah",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jawatha-mosque-1",
+  "set": "places",
+  "level": "kids",
+  "q": "What is special about the mosque at Jawatha?",
+  "options": [
+   "It is the oldest mosque in Makkah",
+   "It is where the Qur'an was first written down",
+   "It was built by Persian kings",
+   "It was the first place after the Prophet's Mosque where the Friday prayer was held"
+  ],
+  "answer": 3,
+  "explanation": "Ibn 'Abbas (RA) reported that the first Jumu'ah after the one in the Prophet's Mosque was held at Jawatha.",
+  "placeId": "jawatha-mosque",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 892",
+    "collection": "Sahih al-Bukhari",
+    "number": "892",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-place-jawatha-mosque-2",
+  "set": "places",
+  "level": "deep",
+  "q": "Which tribe built the mosque at Jawatha?",
+  "options": [
+   "Banu Hanifah",
+   "'Abd al-Qays",
+   "Banu Thaqif",
+   "Banu Khuza'ah"
+  ],
+  "answer": 1,
+  "explanation": "It was the mosque of the 'Abd al-Qays, whose delegations came to Madinah twice.",
+  "placeId": "jawatha-mosque",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 443",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 892",
+    "collection": "Sahih al-Bukhari",
+    "number": "892",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
  }
 ]

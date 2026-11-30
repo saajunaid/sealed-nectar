@@ -1,0 +1,129 @@
+{
+ "sorter": {
+  "source": {
+   "kind": "web",
+   "label": "islamqa.info 11356 — Things to avoid in ihram",
+   "url": "https://islamqa.info/en/answers/11356",
+   "refChecked": false
+  },
+  "items": [
+   {
+    "text": "Shaving or cutting hair",
+    "answer": "forbidden",
+    "url": "https://islamqa.info/en/answers/11356"
+   },
+   {
+    "text": "Putting on perfume after entering ihram",
+    "answer": "forbidden",
+    "url": "https://islamqa.info/en/answers/11356"
+   },
+   {
+    "text": "Hunting or killing game",
+    "answer": "forbidden",
+    "url": "https://islamqa.info/en/answers/11356"
+   },
+   {
+    "text": "A man wearing a shirt, trousers or a turban",
+    "answer": "forbidden",
+    "url": "https://islamqa.info/en/answers/11356"
+   },
+   {
+    "text": "A woman wearing a niqab",
+    "answer": "forbidden",
+    "url": "https://islamqa.info/en/answers/11356"
+   },
+   {
+    "text": "Getting married or proposing marriage",
+    "answer": "forbidden",
+    "url": "https://islamqa.info/en/answers/11356"
+   },
+   {
+    "text": "Wearing ihram cloths that have patches or stitching on them",
+    "answer": "allowed",
+    "url": "https://islamqa.info/en/answers/11356"
+   },
+   {
+    "text": "A man wearing sandals",
+    "answer": "allowed",
+    "url": "https://islamqa.info/en/answers/11356"
+   },
+   {
+    "text": "Cutting a tree at 'Arafah (outside the sanctuary)",
+    "answer": "allowed",
+    "url": "https://islamqa.info/en/answers/11356"
+   },
+   {
+    "text": "Perfume put on before entering ihram, whose trace remains",
+    "answer": "allowed",
+    "url": "https://islamqa.info/en/answers/31819"
+   }
+  ]
+ },
+ "checklist": [
+  "Intention: do it for Allah alone, and learn the steps before you go",
+  "Permit / booking for Umrah (Nusuk) — check before you go",
+  "Passport, visa and travel documents",
+  "Men: two plain unstitched ihram sheets (izar and rida) and a belt",
+  "Women: loose, modest everyday clothes (no niqab or gloves in ihram)",
+  "Unscented soap, shampoo and deodorant (perfume is not allowed in ihram)",
+  "Comfortable sandals or walking shoes",
+  "Small bag for shoes inside the mosque",
+  "Water bottle and any regular medicines",
+  "Nail clippers and scissors — for after Umrah (taqsir), not during ihram",
+  "A small list of your own duas to make in tawaf and sa'i"
+ ],
+ "miqats": {
+  "source": {
+   "kind": "hadith",
+   "label": "The five miqats named by the Prophet ﷺ (Ibn 'Abbas)",
+   "collection": "Sahih al-Bukhari",
+   "number": "1524",
+   "grading": "sahih",
+   "url": "https://sunnah.com/bukhari:1524",
+   "refChecked": false
+  },
+  "items": [
+   {
+    "id": "dhul-hulayfah",
+    "name": "Dhul-Hulayfah (Abyar 'Ali)",
+    "for": "People coming from Madinah",
+    "lat": 24.414,
+    "lng": 39.542,
+    "checkedAgainst": "https://en.wikipedia.org/wiki/Miqat_Dhu_al-Hulayfah"
+   },
+   {
+    "id": "juhfah",
+    "name": "Al-Juhfah (pilgrims now use Rabigh)",
+    "for": "People coming from Syria, Egypt and the north-west coast",
+    "lat": 22.8,
+    "lng": 39.033,
+    "checkedAgainst": "https://en.wikipedia.org/wiki/Rabigh",
+    "note": "Marker shows Rabigh; the old site of al-Juhfah is nearby."
+   },
+   {
+    "id": "qarn-al-manazil",
+    "name": "Qarn al-Manazil (as-Sayl al-Kabir)",
+    "for": "People coming from Najd, Ta'if and the east",
+    "lat": 21.626,
+    "lng": 40.415,
+    "checkedAgainst": "https://en.wikipedia.org/wiki/Miqat_Qarn_al-Manazil"
+   },
+   {
+    "id": "yalamlam",
+    "name": "Yalamlam (as-Sa'diyyah)",
+    "for": "People coming from Yemen and the south",
+    "lat": 20.518,
+    "lng": 39.87,
+    "checkedAgainst": "https://en.wikipedia.org/wiki/Yalamlam"
+   },
+   {
+    "id": "dhat-irq",
+    "name": "Dhat 'Irq",
+    "for": "People coming from Iraq",
+    "lat": 21.93,
+    "lng": 40.425,
+    "checkedAgainst": "https://en.wikipedia.org/wiki/Dhat_Irq"
+   }
+  ]
+ }
+}

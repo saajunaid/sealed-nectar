@@ -36,6 +36,8 @@ export type SourceRef = z.infer<typeof SourceRef>
 /** Spec §2.2: words of the Prophet ﷺ or any historical person appear only as a quote WITH a source. */
 export const Quote = z.object({
   text: z.string().min(1),
+  /** Original Arabic, copied verbatim from quran.com / the hadith dataset (never typed by hand). */
+  arabic: z.string().optional(),
   speaker: z.string().min(1),
   source: SourceRef,
 })
@@ -54,7 +56,7 @@ export const MapView = z.object({ lng: z.number(), lat: z.number(), zoom: z.numb
 
 export const Coords = z.object({
   lat: z.number().min(15).max(32),
-  lng: z.number().min(34).max(45),
+  lng: z.number().min(34).max(50), // up to al-Ahsa (Jawatha)
   approx: z.literal(true),
   /** URLs of the references the coordinate was checked against (spec §7.6). */
   checkedAgainst: z.array(z.string().url()).min(1),
@@ -92,6 +94,11 @@ export type Person = z.infer<typeof Person>
 export const TimelineEvent = z.object({
   id: Id,
   era: Era,
+  /** event = life event; major = major battle/turning point (full depth); ghazwah = expedition he ﷺ led; sariyyah = mission he sent. */
+  kind: z.enum(['event', 'major', 'ghazwah', 'sariyyah']).default('event'),
+  /** Commander of a sariyyah (personId) — or a name when the person has no card. */
+  leaderId: Id.optional(),
+  leaderName: z.string().optional(),
   order: z.number(),
   title: z.string().min(1),
   date: DualDate,
@@ -180,7 +187,7 @@ export const CharacterTopic = z.object({
 export const QuizQuestion = z
   .object({
     id: Id,
-    set: z.enum(['overview', 'people', 'timeline', 'places', 'calendar', 'character']),
+    set: z.enum(['overview', 'people', 'timeline', 'places', 'calendar', 'character', 'story']),
     level: z.enum(['kids', 'deep']),
     q: z.string().min(1),
     options: z.array(z.string().min(1)).min(2).max(5),
@@ -202,27 +209,107 @@ export const Calendar = z.object({
   reviewStatus: ReviewStatus,
 })
 
-/** Story Mode panels (Phase 3) — defined now so the speech rule is enforced from day one. */
-export const NarratorId = z.enum(['narrator-girl', 'narrator-boy', 'narrator-grandparent'])
+/**
+ * Story Mode (comic) — owner decision round 2: NO drawn people and NO speech bubbles. Panels are compositions of
+ * art-kit pieces (places, animals, objects, light) with an author caption. The art kit (src/art) has no human figures,
+ * and these enums are the only pieces a panel can use, so a drawn person cannot be expressed in content.
+ */
+export const ArtBackground = z.enum(['desert', 'makkah-valley', 'kaaba-close', 'mountains', 'yemen-city', 'road', 'sky'])
+export const ArtProp = z.enum(['elephant', 'elephant-kneel', 'elephant-small', 'birds', 'stones', 'camel', 'camels', 'tents', 'banners', 'dust', 'lamp', 'palm', 'kaaba', 'cloud', 'church', 'scroll', 'house'])
+export const ArtComposition = z.object({
+  bg: ArtBackground,
+  time: z.enum(['day', 'dusk', 'night']).default('day'),
+  props: z.array(z.object({ id: ArtProp, x: z.number().min(0).max(100), y: z.number().min(0).max(100), scale: z.number().min(0.2).max(3).default(1), flip: z.boolean().optional() })).default([]),
+  label: z.string().optional(), // optional calligraphy/text label drawn in the panel
+})
 export const Panel = z.discriminatedUnion('type', [
-  z.object({ type: z.literal('scene'), art: z.string(), caption: z.string() }),
-  z.object({ type: z.literal('narrator'), speaker: NarratorId, pose: z.string(), bubble: z.string() }),
-  z.object({ type: z.literal('quote'), quote: Quote }),
-  z.object({ type: z.literal('fact'), text: z.string() }),
-  z.object({ type: z.literal('map'), view: MapView, caption: z.string() }),
+  z.object({ type: z.literal('scene'), art: ArtComposition, caption: z.string().min(1), alt: z.string().min(8) }),
+  z.object({ type: z.literal('quote'), quote: Quote, caption: z.string().optional() }),
+  z.object({ type: z.literal('fact'), title: z.string(), text: z.string() }),
+  z.object({ type: z.literal('map'), view: MapView, caption: z.string(), alt: z.string().min(8) }),
   z.object({ type: z.literal('photo'), photoId: Id, caption: z.string() }),
 ])
+export const Episode = z.object({
+  id: Id,
+  number: z.number().int().positive(),
+  eventId: Id,
+  title: z.string(),
+  subtitle: z.string(),
+  cover: ArtComposition,
+  panels: z.array(Panel).min(10).max(20),
+  badge: z.object({ name: z.string(), description: z.string() }),
+  sourceRefs: z.array(SourceRef).min(1),
+  reviewStatus: ReviewStatus,
+})
 
-/** Duas and Umrah (Phase 2) — rules from spec §2.4, enforced as soon as data arrives. */
+/** Duas and Umrah (spec §2.4, §3.6–3.7). */
 export const Dua = z.object({
   id: Id,
+  title: z.string().min(1),
+  /** Copied programmatically from quran.com / the hadith dataset; never typed by hand. */
   arabic: z.string().min(1),
   arabicSourceUrl: z.string().url().refine((u) => /quran\.com|sunnah\.com/.test(u), 'Arabic must come from quran.com or sunnah.com'),
+  /** The exact file the Arabic was copied from (for audit). */
+  datasetRef: z.string().url().optional(),
+  /** Set when a human must fix or confirm the Arabic before release (e.g. a dataset typo). Shown in the UI. */
+  arabicIssue: z.string().optional(),
   transliteration: z.string(),
   translation: z.string(),
   when: z.string(),
+  why: z.string().optional(),
   source: SourceRef.refine((s) => !!s.url, 'dua source needs a link'),
   grading: z.enum(['quran', 'sahih', 'hasan']),
+  gradingNote: z.string().optional(),
+  umrahStep: z.enum(['preparation', 'ihram', 'entering', 'tawaf', 'prayer', 'zamzam', 'sai', 'leaving']).optional(),
+  reviewStatus: ReviewStatus,
+})
+
+export const UmrahStep = z.object({
+  id: Id,
+  order: z.number().int(),
+  title: z.string().min(1),
+  arabicTitle: z.string().optional(),
+  ruling: z.enum(['preparation', 'rukn', 'wajib', 'sunnah']),
+  /** What to do if this is missed (required for rukn / wajib). */
+  ifMissed: z.string().optional(),
+  whatToDo: z.array(z.string().min(1)).min(1),
+  kids: Paras,
+  deep: Paras,
+  forWomen: z.array(z.string()).optional(),
+  duaIds: z.array(Id),
+  commonMistakes: z.array(z.string().min(1)).min(1),
+  tool: z.enum(['miqat-map', 'tawaf-counter', 'sai-counter', 'ihram-sorter', 'checklist']).optional(),
+  sourceRefs: z.array(SourceRef.refine((s) => !!s.url, 'Umrah sources need a link')).min(1),
+  reviewStatus: ReviewStatus,
+}).refine((s) => s.ruling === 'preparation' || s.ruling === 'sunnah' || !!s.ifMissed, 'rukn/wajib steps must say what to do if missed')
+
+export const UmrahPage = z.object({
+  id: Id,
+  title: z.string(),
+  kids: Paras,
+  deep: Paras,
+  table: z.object({ head: z.array(z.string()), rows: z.array(z.array(z.string())) }).optional(),
+  faqs: z.array(z.object({ q: z.string(), a: z.string(), url: z.string().url() })).optional(),
+  sourceRefs: z.array(SourceRef.refine((s) => !!s.url, 'Umrah sources need a link')).min(1),
+  reviewStatus: ReviewStatus,
+})
+
+/** Letters to kings and rulers (round 2). Words of the letters only as sourced quotes; otherwise indirect. */
+export const Letter = z.object({
+  id: Id,
+  recipient: z.string().min(1),
+  realm: z.string().min(1),
+  capital: z.string().min(1),
+  envoyName: z.string().min(1),
+  envoyId: Id.optional(),
+  hijriDisplay: z.string().min(1),
+  ceDisplay: z.string().min(1),
+  approx: z.boolean(),
+  kids: Paras,
+  deep: z.object({ theLetter: Paras, howItWasReceived: Paras, outcome: Paras }),
+  mapTo: z.object({ lng: z.number(), lat: z.number() }),
+  quotes: z.array(Quote).optional(),
+  sourceRefs: z.array(SourceRef).min(1),
   reviewStatus: ReviewStatus,
 })
 
@@ -230,4 +317,19 @@ export const Credits = z.object({
   book: z.object({ title: z.string(), arabicTitle: z.string(), author: z.string(), note: z.string() }),
   data: z.array(z.object({ name: z.string(), licence: z.string(), url: z.string().url(), note: z.string() })),
   software: z.array(z.object({ name: z.string(), licence: z.string(), url: z.string().url() })),
+})
+
+/** Family tree data (src/content/family.json). Nodes either link a person card or give a name only. */
+const FamilyNode = z.object({ personId: Id.optional(), name: z.string().optional(), note: z.string().optional() }).refine((n) => n.personId || n.name, 'node needs personId or name')
+export const Family = z.object({
+  grandfather: FamilyNode,
+  grandfatherChildren: z.array(FamilyNode),
+  parents: z.array(FamilyNode),
+  nurses: z.array(FamilyNode),
+  carers: z.array(FamilyNode),
+  wives: z.array(z.object({ personId: Id, father: FamilyNode.optional(), children: z.array(Id), note: z.string().optional() })),
+  daughters: z.array(z.object({ personId: Id, husbands: z.array(FamilyNode), children: z.array(FamilyNode), note: z.string().optional() })),
+  household: z.array(FamilyNode),
+  reviewStatus: ReviewStatus,
+  sourceRefs: z.array(SourceRef).min(1),
 })

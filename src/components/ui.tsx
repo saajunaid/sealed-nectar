@@ -61,7 +61,8 @@ export function SaveButton({ kind, id, label }: { kind: SavedKind; id: string; l
 /** Renders a Kids or Deep-dive block depending on the global reading mode. */
 export function ModeBlock({ kids, deep }: { kids: ReactNode; deep: ReactNode }) {
   const [mode] = useMode()
-  return <>{mode === 'kids' ? kids : deep}</>
+  // Story mode falls back to the Kids text where a page has no comic.
+  return <>{mode === 'deep' ? deep : kids}</>
 }
 
 export function DeepSections({ sections }: { sections: [string, string[] | undefined][] }) {
@@ -82,9 +83,9 @@ function refText(s: SourceRef): string {
   if (s.kind === 'hadith') return `${s.collection} ${s.number}${s.grading ? ` (${s.grading})` : ''}`
   return s.label
 }
-export function SourceList({ refs }: { refs: SourceRef[] }) {
+export function SourceList({ refs, open = false }: { refs: SourceRef[]; open?: boolean }) {
   return (
-    <details className="card p-4 mt-6">
+    <details className="card p-4 mt-6" open={open}>
       <summary className="cursor-pointer font-semibold min-h-[44px] flex items-center">Sources ({refs.length})</summary>
       <ul className="mt-2 flex flex-col gap-1 text-sm text-ink-soft list-disc pl-5">
         {refs.map((s, i) => (

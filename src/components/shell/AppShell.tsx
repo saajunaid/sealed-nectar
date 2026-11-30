@@ -1,5 +1,5 @@
 import { Link, Outlet, useNavigate, useRouterState } from '@tanstack/react-router'
-import { Baby, GraduationCap, Menu, Moon, PanelLeftClose, PanelLeftOpen, Search, Sun, X } from 'lucide-react'
+import { Baby, BookOpenText, GraduationCap, Menu, Moon, PanelLeftClose, PanelLeftOpen, Search, Sun, X } from 'lucide-react'
 import { useEffect, useRef, useState } from 'react'
 import { useRegisterSW } from 'virtual:pwa-register/react'
 import type { SearchHit } from '../../lib/search'
@@ -110,6 +110,7 @@ function Header({ title, onMenu, onSearch }: { title: string; onMenu: () => void
         <div role="group" aria-label="Reading level" className="flex rounded-lg border border-line overflow-hidden">
           <button type="button" className="pill rounded-none border-0" aria-pressed={mode === 'kids'} onClick={() => setMode('kids')} title="Kids: short and simple"><Baby size={16} aria-hidden /><span className="hidden md:inline">Kids</span><span className="sr-only md:hidden">Kids</span></button>
           <button type="button" className="pill rounded-none border-0" aria-pressed={mode === 'deep'} onClick={() => setMode('deep')} title="Deep-dive: full detail"><GraduationCap size={16} aria-hidden /><span className="hidden md:inline">Deep-dive</span><span className="sr-only md:hidden">Deep-dive</span></button>
+          <button type="button" className="pill rounded-none border-0" aria-pressed={mode === 'story'} onClick={() => setMode('story')} title="Story: illustrated comic narration"><BookOpenText size={16} aria-hidden /><span className="hidden md:inline">Story</span><span className="sr-only md:hidden">Story</span></button>
         </div>
         <button type="button" className="btn btn-icon" onClick={() => setTheme(isDark ? 'light' : 'dark')} aria-label={isDark ? 'Switch to light theme' : 'Switch to dark theme'} title={theme === 'system' ? 'Following system theme' : undefined}>
           {isDark ? <Sun size={20} aria-hidden /> : <Moon size={20} aria-hidden />}
@@ -168,7 +169,7 @@ function UpdateToast() {
   }, [offlineReady, needRefresh, setOfflineReady])
   if (!needRefresh && !offlineReady) return null
   return (
-    <div role="status" className="card fixed bottom-20 sm:bottom-6 right-4 left-4 sm:left-auto z-[75] p-4 flex items-center gap-3 max-w-md">
+    <div role="status" className="no-print card fixed bottom-20 sm:bottom-6 right-4 left-4 sm:left-auto z-[75] p-4 flex items-center gap-3 max-w-md">
       <span className="flex-1">{needRefresh ? 'A new version is available.' : 'Ready to work offline.'}</span>
       {needRefresh && <button type="button" className="btn btn-primary" onClick={() => updateServiceWorker(true)}>Reload</button>}
       <button type="button" className="btn" onClick={() => { setNeedRefresh(false); setOfflineReady(false) }}>Dismiss</button>

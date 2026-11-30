@@ -1445,50 +1445,400 @@
   "reviewStatus": "draft"
  },
  {
-  "id": "q-building-madinah-1",
+  "id": "q-sariyyah-sif-al-bahr-1",
   "set": "timeline",
   "level": "kids",
-  "q": "What was the first thing the Prophet ﷺ built when he arrived in Madinah?",
+  "q": "Who led the mission to Sif al-Bahr?",
   "options": [
-   "A market",
-   "A mosque",
-   "A fort",
-   "A palace"
+   "Hamzah (RA)",
+   "Abu Bakr (RA)",
+   "'Umar (RA)",
+   "Bilal (RA)"
   ],
-  "answer": 1,
-  "explanation": "He built the mosque where his camel knelt, carrying bricks himself.",
-  "eventId": "building-madinah",
+  "answer": 0,
+  "explanation": "The Prophet ﷺ sent his uncle Hamzah (RA) at the head of thirty Emigrants.",
+  "eventId": "sariyyah-sif-al-bahr",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
-    "chapter": "A New Society being built / A Charter of Islamic Alliance",
-    "pages": "print pp. 187–190",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 202",
     "refChecked": false
    }
   ],
   "reviewStatus": "draft"
  },
  {
-  "id": "q-building-madinah-2",
+  "id": "q-sariyyah-sif-al-bahr-2",
   "set": "timeline",
   "level": "deep",
-  "q": "When Sa'd ibn ar-Rabi' (RA) offered half his wealth, what did 'Abdur-Rahman ibn 'Awf (RA) ask for instead?",
+  "q": "What stopped a fight at Sif al-Bahr?",
   "options": [
-   "A house near the mosque",
-   "A camel to return to Makkah",
-   "To be shown the market",
-   "A share of the palm groves"
+   "Heavy rain flooded the valley",
+   "The caravan escaped at night",
+   "Majdi ibn 'Amr, on good terms with both sides, kept them apart",
+   "Quraysh surrendered their goods"
   ],
   "answer": 2,
-  "explanation": "He thanked his brother and asked to be directed to the market so he could earn his own living.",
-  "eventId": "building-madinah",
+  "explanation": "The book says Majdi ibn 'Amr, who had ties with both parties, stepped between them and prevented a clash.",
+  "eventId": "sariyyah-sif-al-bahr",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
-    "chapter": "A New Society being built / A Charter of Islamic Alliance",
-    "pages": "print pp. 187–190",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 202",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-rabigh-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Two Muslims crossed over from the Makkan caravan at Rabigh. Who were they?",
+  "options": [
+   "Abu Bakr (RA) and 'Umar (RA)",
+   "Bilal (RA) and Suhaib (RA)",
+   "Al-Miqdad (RA) and 'Utbah ibn Ghazwan (RA)",
+   "Hamzah (RA) and 'Ali (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Al-Miqdad ibn 'Amr (RA) and 'Utbah ibn Ghazwan (RA) left the Quraysh party and joined the Muslim riders.",
+  "eventId": "sariyyah-rabigh",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 202–203",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-rabigh-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many horsemen did 'Ubaidah ibn al-Harith (RA) lead to Batn Rabigh, according to the book?",
+  "options": [
+   "Twenty",
+   "Thirty",
+   "Sixty",
+   "Three hundred"
+  ],
+  "answer": 2,
+  "explanation": "The book gives sixty mounted Emigrants; the caravan they met had about two hundred men.",
+  "eventId": "sariyyah-rabigh",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 202–203",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-kharrar-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What order was Sa'd ibn Abi Waqqas (RA) given for the al-Kharrar mission?",
+  "options": [
+   "To reach Makkah",
+   "Not to go beyond al-Kharrar",
+   "To stay away for a whole year",
+   "To build a mosque there"
+  ],
+  "answer": 1,
+  "explanation": "The Prophet ﷺ told Sa'd (RA) not to go past al-Kharrar, and he obeyed.",
+  "eventId": "sariyyah-kharrar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 203",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-kharrar-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why was there no encounter on the al-Kharrar mission?",
+  "options": [
+   "Quraysh asked for peace",
+   "A storm turned the riders back",
+   "The riders lost their way",
+   "The caravan had passed the day before"
+  ],
+  "answer": 3,
+  "explanation": "After five days' march the riders found that the Quraysh camels had left the previous day.",
+  "eventId": "sariyyah-kharrar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 203",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-waddan-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What was special about the expedition of al-Abwa' (Waddan)?",
+  "options": [
+   "It was the last battle",
+   "It was fought inside Makkah",
+   "It was the first expedition the Prophet ﷺ led in person",
+   "It lasted a whole year"
+  ],
+  "answer": 2,
+  "explanation": "Al-Abwa' (Waddan) in Safar 2 AH was the first expedition he ﷺ led himself.",
+  "eventId": "ghazwah-waddan",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 201–203",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-waddan-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which tribe made a pact with the Muslims during the expedition of Waddan?",
+  "options": [
+   "Banu Damrah",
+   "Banu Qaynuqa'",
+   "Banu Sulaym",
+   "Banu Lihyan"
+  ],
+  "answer": 0,
+  "explanation": "A pact of security and mutual support was made with Banu Damrah through 'Amr ibn Makhshi ad-Damri.",
+  "eventId": "ghazwah-waddan",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 201–203",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-buwat-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How many camels were in the caravan the Muslims went to meet at Buwat?",
+  "options": [
+   "About 50",
+   "About 300",
+   "2,500",
+   "10,000"
+  ],
+  "answer": 2,
+  "explanation": "The book gives the caravan as 2,500 camels travelling with a hundred men of Quraysh.",
+  "eventId": "ghazwah-buwat",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 203",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-buwat-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who looked after Madinah while the Prophet ﷺ was away at Buwat?",
+  "options": [
+   "Abu Salamah (RA)",
+   "Zaid ibn Harithah (RA)",
+   "Ibn Umm Maktum (RA)",
+   "Sa'd ibn Mu'adh (RA)"
+  ],
+  "answer": 3,
+  "explanation": "The book says Sa'd ibn Mu'adh (RA) was mandated to manage the affairs of Madinah until he ﷺ returned.",
+  "eventId": "ghazwah-buwat",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 203",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-safwan-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why did the Prophet ﷺ go out to Safwan?",
+  "options": [
+   "To make Hajj",
+   "To chase raiders who had driven off Madinah's animals",
+   "To meet a king",
+   "To look for water"
+  ],
+  "answer": 1,
+  "explanation": "Kurz ibn Jabir had raided Madinah's pastures, and the Prophet ﷺ pursued him as far as Safwan.",
+  "eventId": "ghazwah-safwan",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 204–206",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-safwan-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What other name does the book give the Safwan expedition?",
+  "options": [
+   "The Expedition of Tabuk",
+   "The Mission of the Reciters",
+   "The first (preliminary) Badr expedition",
+   "The Battle of the Trench"
+  ],
+  "answer": 2,
+  "explanation": "Because the pursuit reached the area of Badr, it became known as the preliminary Badr expedition.",
+  "eventId": "ghazwah-safwan",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 204–206",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-dhul-ushairah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How did the men travel on the Dhul-'Ushairah expedition?",
+  "options": [
+   "They shared thirty camels and rode in turns",
+   "Each had his own horse",
+   "By ship along the coast",
+   "They all walked, with no animals"
+  ],
+  "answer": 0,
+  "explanation": "Between 150 and 200 volunteers shared thirty camels, riding them in turns.",
+  "eventId": "ghazwah-dhul-ushairah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 204",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-dhul-ushairah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why does the book link Dhul-'Ushairah with the Battle of Badr?",
+  "options": [
+   "Badr was fought at Dhul-'Ushairah",
+   "Abu Jahl was captured there",
+   "The pact with Banu Mudlij started the battle",
+   "The caravan that escaped was the one the Muslims went to meet on its return, which led to Badr"
+  ],
+  "answer": 3,
+  "explanation": "The book says the caravan missed at Dhul-'Ushairah, on its return from Syria, was the direct cause of Badr.",
+  "eventId": "ghazwah-dhul-ushairah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 204",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-nakhlah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "When was 'Abdullah ibn Jahsh (RA) told to open his letter?",
+  "options": [
+   "Before leaving Madinah",
+   "After two days of travel",
+   "When he reached Makkah",
+   "Only after coming home"
+  ],
+  "answer": 1,
+  "explanation": "The Prophet ﷺ told him to read the letter only after two days on the road.",
+  "eventId": "sariyyah-nakhlah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 204–206",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-nakhlah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which verse was revealed about the fighting at Nakhlah in the sacred month?",
+  "options": [
+   "Qur'an 2:217",
+   "Qur'an 8:9",
+   "Qur'an 3:139",
+   "Qur'an 59:2"
+  ],
+  "answer": 0,
+  "explanation": "Verse 2:217 answered the charge that the Muslims had broken the sacred month, naming greater wrongs done by Quraysh.",
+  "eventId": "sariyyah-nakhlah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print pp. 204–206",
     "refChecked": false
    }
   ],
@@ -1498,15 +1848,15 @@
   "id": "q-badr-1",
   "set": "timeline",
   "level": "kids",
-  "q": "In which month was the Battle of Badr?",
+  "q": "About how many Muslims fought at Badr?",
   "options": [
-   "Muharram",
-   "Shawwal",
-   "Rajab",
-   "Ramadan"
+   "About 30",
+   "About 300",
+   "About 3,000",
+   "About 10,000"
   ],
-  "answer": 3,
-  "explanation": "Badr took place on 17 Ramadan 2 AH.",
+  "answer": 1,
+  "explanation": "The book gives 300 to 317 Muslims, against about a thousand Makkans.",
   "eventId": "badr",
   "sourceRefs": [
    {
@@ -1522,16 +1872,16 @@
  {
   "id": "q-badr-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "Whose advice led the Muslims to camp at the well nearest the enemy at Badr?",
+  "level": "kids",
+  "q": "How did some prisoners of Badr win their freedom?",
   "options": [
-   "Al-Hubab ibn al-Mundhir (RA)",
-   "Sa'd ibn Mu'adh (RA)",
-   "Abu Bakr (RA)",
-   "Salman al-Farsi (RA)"
+   "By building a wall",
+   "By digging wells",
+   "By teaching children of Madinah to read and write",
+   "By working on farms for a year"
   ],
-  "answer": 0,
-  "explanation": "Al-Hubab (RA) asked if the first spot was revealed or a matter of planning, then proposed the nearest well.",
+  "answer": 2,
+  "explanation": "Literate prisoners who could not pay a ransom were freed after teaching ten children each to write.",
   "eventId": "badr",
   "sourceRefs": [
    {
@@ -1545,18 +1895,418 @@
   "reviewStatus": "draft"
  },
  {
+  "id": "q-badr-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which Companion advised moving the camp to the well nearest the enemy?",
+  "options": [
+   "Sa'd ibn Mu'adh (RA)",
+   "Abu Bakr (RA)",
+   "Al-Hubab ibn al-Mundhir (RA)",
+   "Mus'ab ibn 'Umair (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Al-Hubab ibn al-Mundhir (RA) asked whether the site was chosen by revelation; on hearing it was judgement, he proposed the move.",
+  "eventId": "badr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-badr-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why did the Prophet ﷺ especially want to hear from the Helpers before Badr?",
+  "options": [
+   "They were the fewest in number",
+   "They owned the only horses",
+   "They knew the caravan leader",
+   "Their pledge at 'Aqabah had not committed them to fight outside Madinah"
+  ],
+  "answer": 3,
+  "explanation": "The Helpers were the majority, and their pledge covered defending him in Madinah, so he sought their consent before fighting outside it.",
+  "eventId": "badr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-al-kudr-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What happened when the Muslims reached al-Kudr?",
+  "options": [
+   "Banu Sulaym had already fled",
+   "A long battle began",
+   "They found a lost caravan",
+   "They were invited to a feast"
+  ],
+  "answer": 0,
+  "explanation": "Banu Sulaym heard the Muslims were coming and scattered before they arrived.",
+  "eventId": "ghazwah-al-kudr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 234–235",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-al-kudr-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many camels did each fighter receive after al-Kudr?",
+  "options": [
+   "Ten",
+   "Five",
+   "One",
+   "Two"
+  ],
+  "answer": 3,
+  "explanation": "After the fifth was set aside, the five hundred camels were shared so that each man received two.",
+  "eventId": "ghazwah-al-kudr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 234–235",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-bani-qainuqa-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Where did Banu Qaynuqa' go after the siege?",
+  "options": [
+   "To Makkah",
+   "To Yemen",
+   "To Syria",
+   "To Abyssinia"
+  ],
+  "answer": 2,
+  "explanation": "Their lives were spared and they were exiled to Adhri'at in Syria.",
+  "eventId": "ghazwah-bani-qainuqa",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 236–239",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-bani-qainuqa-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who pressed the Prophet ﷺ to spare Banu Qaynuqa'?",
+  "options": [
+   "Sa'd ibn Mu'adh (RA)",
+   "'Abdullah ibn Ubayy",
+   "Abu Bakr (RA)",
+   "Hamzah (RA)"
+  ],
+  "answer": 1,
+  "explanation": "'Abdullah ibn Ubayy interceded for them because of their old alliance with Khazraj.",
+  "eventId": "ghazwah-bani-qainuqa",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 236–239",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-as-sawiq-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why is this expedition called 'as-Sawiq'?",
+  "options": [
+   "The fleeing raiders dropped bags of sawiq, a barley meal",
+   "It was fought at a well called as-Sawiq",
+   "Sawiq was the raiders' leader",
+   "It means 'the long march'"
+  ],
+  "answer": 0,
+  "explanation": "The raiders threw away their sawiq to run faster, and the Muslims picked it up.",
+  "eventId": "ghazwah-as-sawiq",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 240",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-as-sawiq-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did Abu Sufyan's raiders do at al-'Uraid?",
+  "options": [
+   "Burnt palm trees and killed two Muslims",
+   "Built a fort",
+   "Captured Madinah's market",
+   "Signed a treaty with Banu an-Nadir"
+  ],
+  "answer": 0,
+  "explanation": "They cut and burnt palms, killed two Muslims and fled before they could be caught.",
+  "eventId": "ghazwah-as-sawiq",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 240",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-dhi-amr-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who showed the Muslim army the way on the march to Dhi Amr?",
+  "options": [
+   "A Makkan spy",
+   "Abu Sufyan",
+   "A man they met who became Muslim",
+   "A shepherd boy from Makkah"
+  ],
+  "answer": 2,
+  "explanation": "The Muslims captured a man on the way; he accepted Islam and guided them.",
+  "eventId": "ghazwah-dhi-amr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 240–241",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-dhi-amr-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who looked after Madinah during the Dhi Amr expedition?",
+  "options": [
+   "'Ali (RA)",
+   "'Uthman ibn 'Affan (RA)",
+   "Sa'd ibn 'Ubadah (RA)",
+   "Abu Lubabah (RA)"
+  ],
+  "answer": 1,
+  "explanation": "The book says 'Uthman ibn 'Affan (RA) was asked to manage the affairs of Madinah.",
+  "eventId": "ghazwah-dhi-amr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 240–241",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-kab-bin-al-ashraf-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did Ka'b ibn al-Ashraf do after Badr?",
+  "options": [
+   "He wrote poems against the Muslims and urged Quraysh to fight again",
+   "He became Muslim",
+   "He moved to Abyssinia",
+   "He built a mosque"
+  ],
+  "answer": 0,
+  "explanation": "Ka'b attacked the Muslims in verse and went to Makkah to stir Quraysh into a new war.",
+  "eventId": "sariyyah-kab-bin-al-ashraf",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 241–243",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-kab-bin-al-ashraf-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who led the party sent against Ka'b ibn al-Ashraf?",
+  "options": [
+   "Zaid ibn Harithah (RA)",
+   "'Ali (RA)",
+   "Muhammad ibn Maslamah (RA)",
+   "Hamzah (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Muhammad ibn Maslamah (RA) volunteered and led a party of five.",
+  "eventId": "sariyyah-kab-bin-al-ashraf",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 241–243",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-buhran-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What kind of expedition was Buhran?",
+  "options": [
+   "A great battle",
+   "A pilgrimage",
+   "A trading journey",
+   "A patrol with no fighting"
+  ],
+  "answer": 3,
+  "explanation": "The book calls Buhran a patrolling expedition in which no fighting took place.",
+  "eventId": "ghazwah-buhran",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 243",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-buhran-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many men went with the Prophet ﷺ to Buhran, according to the book?",
+  "options": [
+   "70",
+   "300",
+   "1,000",
+   "3,000"
+  ],
+  "answer": 1,
+  "explanation": "He led a force of three hundred and stayed in the area until Jumada al-Ula 3 AH.",
+  "eventId": "ghazwah-buhran",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 243",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-qardah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who led the horsemen to al-Qardah?",
+  "options": [
+   "Abu Bakr (RA)",
+   "Zaid ibn Harithah (RA)",
+   "Bilal (RA)",
+   "'Uthman (RA)"
+  ],
+  "answer": 1,
+  "explanation": "The Prophet ﷺ sent Zaid ibn Harithah (RA) with a hundred horsemen.",
+  "eventId": "sariyyah-al-qardah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 243–244",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-qardah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which route were Quraysh trying when their caravan was taken at al-Qardah?",
+  "options": [
+   "The coastal road to Syria",
+   "A sea route to Abyssinia",
+   "The road to Yemen",
+   "A road across Najd towards Iraq"
+  ],
+  "answer": 3,
+  "explanation": "To avoid the watched coastal road, Quraysh sent the caravan across Najd towards Iraq.",
+  "eventId": "sariyyah-al-qardah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Military Activities between Badr and Uhud",
+    "pages": "print pp. 243–244",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
   "id": "q-uhud-1",
   "set": "timeline",
   "level": "kids",
-  "q": "Where did the Prophet ﷺ tell the archers to stay at Uhud?",
+  "q": "What did the Prophet ﷺ tell the archers at Uhud?",
   "options": [
-   "Inside Madinah",
-   "On a small hill, whatever happened",
-   "Behind the enemy",
-   "At the wells"
+   "To stay on the hill whatever happened",
+   "To chase the enemy",
+   "To go back to Madinah",
+   "To rest after an hour"
   ],
-  "answer": 1,
-  "explanation": "Fifty archers were placed on a small hill and told not to leave it, win or lose.",
+  "answer": 0,
+  "explanation": "He ordered the fifty archers not to leave their hill, whether the Muslims were winning or losing.",
   "eventId": "uhud",
   "sourceRefs": [
    {
@@ -1572,16 +2322,16 @@
  {
   "id": "q-uhud-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "According to the book, how many of the fifty archers left their position at Uhud?",
+  "level": "kids",
+  "q": "Which uncle of the Prophet ﷺ was martyred at Uhud?",
   "options": [
-   "Ten",
-   "Twenty",
-   "Forty",
-   "All fifty"
+   "Al-'Abbas (RA)",
+   "Abu Talib",
+   "Hamzah (RA)",
+   "Abu Lahab"
   ],
   "answer": 2,
-  "explanation": "Forty left; 'Abdullah ibn Jubayr (RA) and about nine others stayed at their post.",
+  "explanation": "Hamzah (RA), the Prophet's ﷺ uncle, was among about seventy Muslims martyred at Uhud.",
   "eventId": "uhud",
   "sourceRefs": [
    {
@@ -1595,18 +2345,518 @@
   "reviewStatus": "draft"
  },
  {
+  "id": "q-uhud-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "About how many men turned back with 'Abdullah ibn Ubayy before the battle?",
+  "options": [
+   "About 50",
+   "About 100",
+   "About 300",
+   "About 700"
+  ],
+  "answer": 2,
+  "explanation": "At ash-Shawt about three hundred withdrew with him, leaving roughly seven hundred.",
+  "eventId": "uhud",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-uhud-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why does the book argue that Uhud was not a Makkan victory?",
+  "options": [
+   "Quraysh took no captives, did not take the Muslim camp and did not attack Madinah",
+   "Quraysh lost more men",
+   "The Muslims captured Makkah soon after",
+   "Abu Sufyan became Muslim that day"
+  ],
+  "answer": 0,
+  "explanation": "Despite heavy Muslim losses, Quraysh achieved none of their larger aims and withdrew.",
+  "eventId": "uhud",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-hamra-al-asad-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who was allowed to march to Hamra' al-Asad?",
+  "options": [
+   "Anyone who wanted to go",
+   "Only the archers",
+   "Only those who had fought at Uhud",
+   "Only the Helpers"
+  ],
+  "answer": 2,
+  "explanation": "The Prophet ﷺ let only those who had fought at Uhud go out, with Jabir (RA) as the one exception.",
+  "eventId": "ghazwah-hamra-al-asad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 288–292",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-hamra-al-asad-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How does the book describe Hamra' al-Asad?",
+  "options": [
+   "As a separate war against Ghatafan",
+   "As a sequel to Uhud, pursuing the Makkan army",
+   "As a treaty meeting with Khuza'ah",
+   "As a trading fair"
+  ],
+  "answer": 1,
+  "explanation": "The book says Hamra' al-Asad was not a separate invasion but a sequel to Uhud.",
+  "eventId": "ghazwah-hamra-al-asad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 288–292",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-abu-salamah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What happened to Abu Salamah (RA) after this mission?",
+  "options": [
+   "His wound from Uhud grew worse and he died",
+   "He became a king",
+   "He moved to Syria",
+   "He led the Battle of Badr"
+  ],
+  "answer": 0,
+  "explanation": "The wound he had received at Uhud became inflamed after his return, and he died soon after.",
+  "eventId": "sariyyah-abu-salamah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Platoons and Missions between Uhud and the Confederates",
+    "pages": "print pp. 296–297",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-abu-salamah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many men did Abu Salamah (RA) lead against Banu Asad?",
+  "options": [
+   "700",
+   "1,500",
+   "150",
+   "30"
+  ],
+  "answer": 2,
+  "explanation": "The book gives a platoon of 150 Emigrants and Helpers.",
+  "eventId": "sariyyah-abu-salamah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Platoons and Missions between Uhud and the Confederates",
+    "pages": "print pp. 296–297",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-abdullah-bin-unais-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What gift did the Prophet ﷺ give 'Abdullah ibn Unais (RA)?",
+  "options": [
+   "A sword",
+   "A horse",
+   "A staff (walking stick)",
+   "A golden ring"
+  ],
+  "answer": 2,
+  "explanation": "He gave him a staff as a sign between them on the Day of Resurrection.",
+  "eventId": "sariyyah-abdullah-bin-unais",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Platoons and Missions between Uhud and the Confederates",
+    "pages": "print pp. 297",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-abdullah-bin-unais-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How long was 'Abdullah ibn Unais (RA) away on his mission?",
+  "options": [
+   "Two months",
+   "A year",
+   "Three days",
+   "Eighteen days"
+  ],
+  "answer": 3,
+  "explanation": "The book says he was away for eighteen days and returned seven days before the end of Muharram.",
+  "eventId": "sariyyah-abdullah-bin-unais",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Platoons and Missions between Uhud and the Confederates",
+    "pages": "print pp. 297",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ar-raji-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why did the Prophet ﷺ send a group to 'Adal and Qarah?",
+  "options": [
+   "Because they asked for teachers to explain Islam",
+   "To fight them",
+   "To trade with them",
+   "To bring them to Madinah by force"
+  ],
+  "answer": 0,
+  "explanation": "Men of 'Adal and Qarah asked for Companions to teach them the religion; the request turned out to be a trap.",
+  "eventId": "sariyyah-ar-raji",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Platoons and Missions between Uhud and the Confederates",
+    "pages": "print pp. 296–299",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ar-raji-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did Khubaib (RA) ask for before he was executed?",
+  "options": [
+   "Food and water",
+   "Time to pray two rak'ahs",
+   "To see Abu Sufyan alone",
+   "To be sent back to Madinah"
+  ],
+  "answer": 1,
+  "explanation": "He prayed two short rak'ahs, and the book says this began the practice of praying before execution.",
+  "eventId": "sariyyah-ar-raji",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Platoons and Missions between Uhud and the Confederates",
+    "pages": "print pp. 296–299",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bir-maunah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did the reciters do with the firewood they gathered on the way?",
+  "options": [
+   "Built a fort",
+   "Made a fire to signal Madinah",
+   "Sold it to buy food for the poor",
+   "Kept it for the winter"
+  ],
+  "answer": 2,
+  "explanation": "They gathered firewood by day to buy food for the poor of the Suffah, and studied the Qur'an by night.",
+  "eventId": "sariyyah-bir-maunah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Platoons and Missions between Uhud and the Confederates",
+    "pages": "print pp. 296–301",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bir-maunah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why did Banu 'Amir refuse to attack the reciters?",
+  "options": [
+   "The reciters were under Abu Bara''s protection",
+   "They were afraid of Quraysh",
+   "They had all become Muslim",
+   "They were away trading"
+  ],
+  "answer": 0,
+  "explanation": "Banu 'Amir would not break the protection Abu Bara' had given, so 'Amir ibn at-Tufayl turned to clans of Banu Sulaym.",
+  "eventId": "sariyyah-bir-maunah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Platoons and Missions between Uhud and the Confederates",
+    "pages": "print pp. 296–301",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-bani-an-nadir-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did some of Banu an-Nadir plan while the Prophet ﷺ waited by their wall?",
+  "options": [
+   "To give him a gift",
+   "To ask him to judge a dispute",
+   "To invite him to a meal",
+   "To drop a millstone on him"
+  ],
+  "answer": 3,
+  "explanation": "Some of them plotted to drop a millstone from the roof; he was warned by revelation and left.",
+  "eventId": "ghazwah-bani-an-nadir",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani An-Nadeer Invasion",
+    "pages": "print pp. 301–305",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-bani-an-nadir-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which surah of the Qur'an describes the departure of Banu an-Nadir?",
+  "options": [
+   "Surah al-Anfal",
+   "Surah al-Hashr",
+   "Surah al-Ahzab",
+   "Surah al-Fath"
+  ],
+  "answer": 1,
+  "explanation": "Surah al-Hashr (59) describes their banishment; Ibn 'Abbas called it the Surah of an-Nadir.",
+  "eventId": "ghazwah-bani-an-nadir",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani An-Nadeer Invasion",
+    "pages": "print pp. 301–305",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-najd-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did the tribes do when the Muslims marched against them in Najd?",
+  "options": [
+   "They fled into the mountains",
+   "They fought a great battle",
+   "They signed a treaty in Makkah",
+   "They attacked Madinah"
+  ],
+  "answer": 0,
+  "explanation": "Each time the Muslims came, the bedouin clans scattered into the mountains.",
+  "eventId": "ghazwah-najd",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Najd",
+    "pages": "print pp. 305–306",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-najd-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why does the book date Dhat ar-Riqa' to 7 AH rather than 4 AH?",
+  "options": [
+   "Because it rained heavily that year",
+   "Because the Qur'an names the date",
+   "Because Quraysh fought in it",
+   "Because Abu Hurairah (RA) and Abu Musa al-Ash'ari (RA), who joined around Khaybar, took part"
+  ],
+  "answer": 3,
+  "explanation": "Both Companions came to the Prophet ﷺ only around the time of Khaybar, so a campaign they took part in must be later.",
+  "eventId": "ghazwah-najd",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Najd",
+    "pages": "print pp. 305–306",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-badr-al-akhirah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why did the Muslims go to Badr a second time?",
+  "options": [
+   "To find a lost camel",
+   "To build a mosque",
+   "To keep an appointment made at the end of Uhud",
+   "To meet a king from Syria"
+  ],
+  "answer": 2,
+  "explanation": "Abu Sufyan had called out at Uhud that they would meet at Badr the next year, and the Prophet ﷺ agreed.",
+  "eventId": "ghazwah-badr-al-akhirah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Badr, the Second",
+    "pages": "print pp. 306–307",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-badr-al-akhirah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What reason did Abu Sufyan give for turning back?",
+  "options": [
+   "He was ill",
+   "It was a dry year with no grazing",
+   "The Muslims had too many horses",
+   "His allies had refused to come"
+  ],
+  "answer": 1,
+  "explanation": "At Mar az-Zahran he told Quraysh they needed a fertile year and that this one was dry.",
+  "eventId": "ghazwah-badr-al-akhirah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Badr, the Second",
+    "pages": "print pp. 306–307",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-dumat-al-jandal-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why did the Prophet ﷺ march to Dumat al-Jandal?",
+  "options": [
+   "To trade in its markets",
+   "To visit relatives",
+   "Because tribes there were robbing travellers and planning to attack Madinah",
+   "To meet the emperor of Rome"
+  ],
+  "answer": 2,
+  "explanation": "Tribes near Dumat al-Jandal were robbing people on the roads and gathering to attack Madinah, so he marched to stop them.",
+  "eventId": "ghazwah-dumat-al-jandal",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Doumat Al-Jandal",
+    "pages": "print pp. 307–308",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-dumat-al-jandal-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What happened when the Muslims reached Dumat al-Jandal?",
+  "options": [
+   "The raiders and townspeople had fled, so there was no fighting",
+   "A long siege of the town",
+   "A great battle with heavy losses",
+   "The town's people refused to open their gates"
+  ],
+  "answer": 0,
+  "explanation": "The raiders had moved away and the townspeople had scattered. The Prophet ﷺ stayed five days, found no one to fight and went home.",
+  "eventId": "ghazwah-dumat-al-jandal",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Doumat Al-Jandal",
+    "pages": "print pp. 307–308",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
   "id": "q-trench-1",
   "set": "timeline",
   "level": "kids",
   "q": "Who suggested digging a trench to protect Madinah?",
   "options": [
+   "Abu Bakr (RA)",
+   "Hamzah (RA)",
    "Bilal (RA)",
-   "Khalid ibn al-Walid (RA)",
-   "Zaid ibn Harithah (RA)",
    "Salman al-Farsi (RA)"
   ],
   "answer": 3,
-  "explanation": "Salman (RA) explained that in Persia people dug trenches when besieged.",
+  "explanation": "Salman al-Farsi (RA) explained that people in Persia dug trenches when they were besieged, and the Prophet ﷺ adopted the idea.",
   "eventId": "trench",
   "sourceRefs": [
    {
@@ -1622,16 +2872,16 @@
  {
   "id": "q-trench-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "Why was the trench dug on the northern side of Madinah?",
+  "level": "kids",
+  "q": "What finally made the huge army go home?",
   "options": [
-   "The other sides were protected by hills, lava fields and palm groves",
-   "The ground there was soft sand",
-   "The enemy had already camped to the south",
-   "The wells were on that side"
+   "They ran out of water",
+   "Quarrels among them and a freezing wind",
+   "A great battle that they lost",
+   "The Muslims paid them to leave"
   ],
-  "answer": 0,
-  "explanation": "The north was the open approach; the other sides were naturally protected.",
+  "answer": 1,
+  "explanation": "Nu'aym ibn Mas'ud (RA) made the allies distrust each other, and a cold wind blew down their tents, so they left.",
   "eventId": "trench",
   "sourceRefs": [
    {
@@ -1645,25 +2895,989 @@
   "reviewStatus": "draft"
  },
  {
+  "id": "q-trench-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which tribe living in Madinah broke its treaty with the Muslims during the siege?",
+  "options": [
+   "Banu Qurayzah",
+   "Banu Qaynuqa'",
+   "Khuza'ah",
+   "Banu 'Udhrah"
+  ],
+  "answer": 0,
+  "explanation": "Huyayy ibn Akhtab persuaded Ka'b ibn Asad of Banu Qurayzah to break the pact, which left the Muslims' families exposed.",
+  "eventId": "trench",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-trench-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "According to the book, how many people were killed in the whole battle?",
+  "options": [
+   "Hundreds on each side",
+   "About seventy Muslims",
+   "Six Muslims and ten of the attackers",
+   "No one at all"
+  ],
+  "answer": 2,
+  "explanation": "Because the trench kept the armies apart, the fighting was mostly arrows; the book counts six Muslims and ten attackers killed.",
+  "eventId": "trench",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-bani-quraizah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why did the Muslims surround the forts of Banu Qurayzah?",
+  "options": [
+   "Banu Qurayzah owed them money",
+   "Banu Qurayzah had stolen their camels",
+   "To make them leave for Syria",
+   "Banu Qurayzah had broken their promise and sided with the attackers during the Trench"
+  ],
+  "answer": 3,
+  "explanation": "They had agreed to defend Madinah together, but broke the treaty during the siege, putting the Muslims' families in danger.",
+  "eventId": "ghazwah-bani-quraizah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Invading Banu Quraiza",
+    "pages": "print pp. 321–324",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-bani-quraizah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who was chosen to give judgement on Banu Qurayzah after they surrendered?",
+  "options": [
+   "Abu Lubabah (RA)",
+   "Sa'd ibn Mu'adh (RA)",
+   "'Umar ibn al-Khattab (RA)",
+   "Ka'b ibn Asad"
+  ],
+  "answer": 1,
+  "explanation": "Their allies of al-Aws asked for leniency, and the Prophet ﷺ proposed the chief of al-Aws, Sa'd ibn Mu'adh (RA); both sides agreed.",
+  "eventId": "ghazwah-bani-quraizah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Invading Banu Quraiza",
+    "pages": "print pp. 321–324",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-abu-rafi-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What strict order did the Prophet ﷺ give the men sent against Abu Rafi'?",
+  "options": [
+   "Bring back all his treasure",
+   "Burn his fort",
+   "Do not harm any woman or child",
+   "Travel only by day"
+  ],
+  "answer": 2,
+  "explanation": "He allowed the mission only on condition that no woman or child would be harmed.",
+  "eventId": "sariyyah-abu-rafi",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Activities continued",
+    "pages": "print p. 325",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-abu-rafi-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why was Abu Rafi' seen as such a danger to Madinah?",
+  "options": [
+   "He had gathered and funded the confederate army",
+   "He had poisoned the wells of Madinah",
+   "He ruled the city of Makkah",
+   "He had captured Muslim traders in Syria"
+  ],
+  "answer": 0,
+  "explanation": "The book says he had rallied the confederates and supplied them with wealth and provisions, and kept speaking against the Prophet ﷺ.",
+  "eventId": "sariyyah-abu-rafi",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Activities continued",
+    "pages": "print p. 325",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-muhammad-bin-maslamah-bani-bakr-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did Thumamah ibn Uthal do after the Prophet ﷺ set him free?",
+  "options": [
+   "He ran back to Yamamah",
+   "He joined Quraysh",
+   "He asked for a reward",
+   "He washed, came back and became a Muslim"
+  ],
+  "answer": 3,
+  "explanation": "Thumamah was released after three days, then washed, returned and accepted Islam.",
+  "eventId": "sariyyah-muhammad-bin-maslamah-bani-bakr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Activities continued",
+    "pages": "print p. 326",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-muhammad-bin-maslamah-bani-bakr-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How did Thumamah put pressure on Quraysh after becoming Muslim?",
+  "options": [
+   "He closed the road to Syria",
+   "He stopped grain from Yamamah reaching Makkah",
+   "He refused to pay a debt",
+   "He took their caravans"
+  ],
+  "answer": 1,
+  "explanation": "He swore that no grain from Yamamah would reach Makkah without the Prophet's ﷺ permission, until the Makkans pleaded and the Prophet ﷺ asked him to let it through.",
+  "eventId": "sariyyah-muhammad-bin-maslamah-bani-bakr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Military Activities continued",
+    "pages": "print p. 326",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-bani-lihyan-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How did the Prophet ﷺ keep the march against Banu Lihyan secret at first?",
+  "options": [
+   "He set out as if heading for Syria",
+   "He travelled alone",
+   "He went by sea",
+   "He sent a false letter"
+  ],
+  "answer": 0,
+  "explanation": "He first made as if he was going to Syria, then turned towards Banu Lihyan's land.",
+  "eventId": "ghazwah-bani-lihyan",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani Lihyan Invasion",
+    "pages": "print p. 327",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-bani-lihyan-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ send ten horsemen to Kura' al-Ghamim to do?",
+  "options": [
+   "Collect taxes",
+   "Fetch water for the army",
+   "Show Quraysh, nearby, how strong Madinah had become",
+   "Invite Banu Lihyan to Islam"
+  ],
+  "answer": 2,
+  "explanation": "Kura' al-Ghamim was near Makkah, so the horsemen were a quiet signal to Quraysh of Madinah's growing strength.",
+  "eventId": "ghazwah-bani-lihyan",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani Lihyan Invasion",
+    "pages": "print p. 327",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ghamr-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did Banu Asad leave behind when they ran from 'Ukkashah's (RA) platoon?",
+  "options": [
+   "Their tents and swords",
+   "Sacks of dates",
+   "Their horses",
+   "200 camels"
+  ],
+  "answer": 3,
+  "explanation": "They fled before the Muslims arrived and left 200 camels, which were brought to Madinah.",
+  "eventId": "sariyyah-ghamr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 327",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ghamr-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why does the book include missions like this one, where no fighting took place?",
+  "options": [
+   "To list the Prophet's ﷺ trade routes",
+   "To show how far the balance of power had shifted after the Trench",
+   "Because they were major battles",
+   "To record the names of the camels"
+  ],
+  "answer": 1,
+  "explanation": "Tribes that once threatened Madinah now withdrew when a small platoon approached, showing how much had changed after the Trench.",
+  "eventId": "sariyyah-ghamr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 327",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dhul-qassah-1-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What happened to Muhammad ibn Maslamah's (RA) group at Dhul-Qassah?",
+  "options": [
+   "They won a great victory",
+   "They got lost in the desert",
+   "They were ambushed, and only their leader survived",
+   "They made peace with the tribe"
+  ],
+  "answer": 2,
+  "explanation": "About a hundred men ambushed them, and all were killed except Muhammad ibn Maslamah (RA), who escaped wounded.",
+  "eventId": "sariyyah-dhul-qassah-1",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 327",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dhul-qassah-1-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who was sent to Dhul-Qassah afterwards in response to the ambush?",
+  "options": [
+   "Abu 'Ubaydah ibn al-Jarrah (RA) with forty men",
+   "Khalid ibn al-Walid with 200 horsemen",
+   "'Ali (RA) with 100 men",
+   "No one was sent"
+  ],
+  "answer": 0,
+  "explanation": "The book says Abu 'Ubaydah (RA) led forty men to Dhul-Qassah in retaliation for the ambush.",
+  "eventId": "sariyyah-dhul-qassah-1",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 327",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dhul-qassah-2-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What happened to the wounded man left behind by Banu Tha'labah?",
+  "options": [
+   "He escaped to Makkah",
+   "He became a famous poet",
+   "He was sent to Syria",
+   "He later became a Muslim"
+  ],
+  "answer": 3,
+  "explanation": "The tribe fled into the mountains except one wounded man, who later accepted Islam.",
+  "eventId": "sariyyah-dhul-qassah-2",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print pp. 327–328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dhul-qassah-2-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How did Abu 'Ubaydah's (RA) forty men take Banu Tha'labah by surprise?",
+  "options": [
+   "They hid inside a caravan",
+   "They marched through the night and arrived at dawn",
+   "They came by sea",
+   "They sent a false message"
+  ],
+  "answer": 1,
+  "explanation": "The platoon walked through the night and reached the tribe in the morning, before it expected anyone.",
+  "eventId": "sariyyah-dhul-qassah-2",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print pp. 327–328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-jumum-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who showed Zaid's (RA) platoon the way to the camp at al-Jumum?",
+  "options": [
+   "A woman from the tribe of Muzaynah",
+   "A shepherd boy",
+   "A trader from Syria",
+   "A runaway camel"
+  ],
+  "answer": 0,
+  "explanation": "A woman of Muzaynah guided them, and the Prophet ﷺ later freed her.",
+  "eventId": "sariyyah-al-jumum",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-jumum-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why was Banu Sulaym a concern for Madinah at this time?",
+  "options": [
+   "They controlled the Red Sea ports",
+   "They had refused to trade",
+   "They had marched with the confederates at the Trench",
+   "They were allies of Abyssinia"
+  ],
+  "answer": 2,
+  "explanation": "The book lists Banu Sulaym among the eastern tribes that joined the confederate army against Madinah.",
+  "eventId": "sariyyah-al-jumum",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-is-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who was Abu al-'As, the leader of the caravan stopped at al-'Is?",
+  "options": [
+   "The chief of Banu Sulaym",
+   "A merchant from Yemen",
+   "The king of Abyssinia",
+   "The husband of the Prophet's ﷺ daughter Zainab (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Abu al-'As ibn ar-Rabi' was married to Zainab (RA), the Prophet's ﷺ daughter.",
+  "eventId": "sariyyah-al-is",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-is-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did Abu al-'As do in Makkah before becoming Muslim?",
+  "options": [
+   "He gathered an army",
+   "He returned every trust and good that people had left with him",
+   "He sold all his camels",
+   "He wrote a letter to Caesar"
+  ],
+  "answer": 1,
+  "explanation": "He gave back what others had entrusted to him, then declared his Islam and emigrated to Madinah.",
+  "eventId": "sariyyah-al-is",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-at-taraf-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How many men went with Zaid (RA) on his raid on Banu Tha'labah?",
+  "options": [
+   "Fifty",
+   "Five hundred",
+   "Fifteen",
+   "One thousand"
+  ],
+  "answer": 2,
+  "explanation": "Zaid (RA) went with only fifteen men, and the tribe still fled.",
+  "eventId": "sariyyah-at-taraf",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-at-taraf-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What does the book NOT say about this raid?",
+  "options": [
+   "The name of the place",
+   "The month it happened",
+   "The number of camels taken",
+   "The tribe that was raided"
+  ],
+  "answer": 0,
+  "explanation": "The book gives the month (Jumada al-Akhirah 6 AH), the tribe and the twenty camels, but no place name; other sources call it at-Taraf.",
+  "eventId": "sariyyah-at-taraf",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-wadi-al-qura-recon-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What was the job of Zaid's (RA) twelve men at Wadi al-Qura?",
+  "options": [
+   "To build a mosque",
+   "To trade dates",
+   "To bring water to Madinah",
+   "To scout and find out what the enemy was planning"
+  ],
+  "answer": 3,
+  "explanation": "It was a reconnaissance mission to watch the enemy's movements.",
+  "eventId": "sariyyah-wadi-al-qura-recon",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-wadi-al-qura-recon-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How did the scouting mission to Wadi al-Qura end?",
+  "options": [
+   "The enemy surrendered",
+   "Nine Muslims were killed and the rest, including Zaid (RA), escaped",
+   "All twelve came home safely",
+   "The valley's people became Muslim"
+  ],
+  "answer": 1,
+  "explanation": "The people of the area attacked the party and killed nine; Zaid (RA) and the others escaped.",
+  "eventId": "sariyyah-wadi-al-qura-recon",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print p. 328",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-khabat-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What kept Abu 'Ubaydah's (RA) hungry army fed for half a month?",
+  "options": [
+   "A huge whale washed up by the sea",
+   "A caravan of dates",
+   "Rain that made the desert bloom",
+   "Camels sent from Madinah"
+  ],
+  "answer": 0,
+  "explanation": "The sea cast up an enormous whale, and all 300 men lived on it for half a month.",
+  "eventId": "sariyyah-al-khabat",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print pp. 328–329",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-khabat-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why does the book place this expedition before the Treaty of al-Hudaybiyah?",
+  "options": [
+   "Because Abu 'Ubaydah (RA) died soon after",
+   "Because it happened in winter",
+   "Because after the truce the Muslims stopped intercepting Quraysh caravans",
+   "Because the Qur'an names its date"
+  ],
+  "answer": 2,
+  "explanation": "The mission was watching a Quraysh caravan, and the book notes such interceptions stopped after the truce.",
+  "eventId": "sariyyah-al-khabat",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Expeditions and Delegations continued",
+    "pages": "print pp. 328–329",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-bani-al-mustaliq-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why did the Muslims free a hundred families after the battle at al-Muraysi'?",
+  "options": [
+   "They were paid a ransom",
+   "The families promised to leave Arabia",
+   "It was the end of Ramadan",
+   "The Prophet ﷺ had married Juwayriyah (RA), so her people were now his relatives"
+  ],
+  "answer": 3,
+  "explanation": "After the Prophet ﷺ married Juwayriyah (RA), the Muslims freed her people, who had become his in-laws.",
+  "eventId": "ghazwah-bani-al-mustaliq",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani Al-Mustaliq (Muraisi') Ghazwah, Sha'ban 6 Hijri (incl. The Treacherous Role of the Hypocrites; The Slander Affair)",
+    "pages": "print pp. 330–336",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-bani-al-mustaliq-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What happened on the journey home from this expedition?",
+  "options": [
+   "Quraysh attacked the army",
+   "The hypocrites spread a slander about 'A'ishah (RA), later shown false by the Qur'an",
+   "The army got lost for a month",
+   "A treaty was signed with Banu Lihyan"
+  ],
+  "answer": 1,
+  "explanation": "'A'ishah (RA) was left behind searching for a necklace; the hypocrites spread a lie about her until verses of Surah an-Nur declared her innocence.",
+  "eventId": "ghazwah-bani-al-mustaliq",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Bani Al-Mustaliq (Muraisi') Ghazwah, Sha'ban 6 Hijri (incl. The Treacherous Role of the Hypocrites; The Slander Affair)",
+    "pages": "print pp. 330–336",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dumat-al-jandal-abd-ar-rahman-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How did Banu Kalb at Dumat al-Jandal respond to 'Abd ar-Rahman (RA)?",
+  "options": [
+   "They fought a long battle",
+   "They ran away",
+   "They accepted Islam after three days of invitation",
+   "They asked for money"
+  ],
+  "answer": 2,
+  "explanation": "He invited them for three days, and they accepted Islam.",
+  "eventId": "sariyyah-dumat-al-jandal-abd-ar-rahman",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Delegations and Expeditions following Al-Muraisi' Ghazwah",
+    "pages": "print p. 337",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dumat-al-jandal-abd-ar-rahman-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Whom did 'Abd ar-Rahman ibn 'Awf (RA) marry on this mission, as he had been instructed?",
+  "options": [
+   "Tumadir, daughter of the chief al-Asbagh",
+   "Juwayriyah, daughter of al-Harith",
+   "The daughter of 'Uyaynah ibn Hisn",
+   "No one"
+  ],
+  "answer": 0,
+  "explanation": "The Prophet ﷺ instructed him, if the tribe accepted, to marry its king's daughter, and he married Tumadir bint al-Asbagh.",
+  "eventId": "sariyyah-dumat-al-jandal-abd-ar-rahman",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Delegations and Expeditions following Al-Muraisi' Ghazwah",
+    "pages": "print p. 337",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-fadak-ali-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did the captured scout reveal to 'Ali's (RA) platoon?",
+  "options": [
+   "Where treasure was buried",
+   "That Quraysh was coming",
+   "The way to Syria",
+   "That Banu Sa'd planned to help Khaybar in return for dates"
+  ],
+  "answer": 3,
+  "explanation": "He admitted he had been sent to Khaybar to offer Banu Sa'd's help in exchange for dates.",
+  "eventId": "sariyyah-fadak-ali",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Delegations and Expeditions following Al-Muraisi' Ghazwah",
+    "pages": "print p. 337",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-fadak-ali-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which community were Banu Sa'd ibn Bakr preparing to support?",
+  "options": [
+   "Quraysh of Makkah",
+   "The Jews of Khaybar",
+   "The people of Ta'if",
+   "Banu Kalb"
+  ],
+  "answer": 1,
+  "explanation": "The book says they were rallying to support the Jews of Khaybar.",
+  "eventId": "sariyyah-fadak-ali",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Delegations and Expeditions following Al-Muraisi' Ghazwah",
+    "pages": "print p. 337",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-umm-qirfa-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What happened to Umm Qirfah's daughter after she was captured?",
+  "options": [
+   "She was sent to Makkah in exchange for Muslim prisoners",
+   "She became queen of Wadi al-Qura",
+   "She escaped to Syria",
+   "She was sent to Abyssinia"
+  ],
+  "answer": 0,
+  "explanation": "She was exchanged in Makkah so that Muslims held prisoner there could come home.",
+  "eventId": "sariyyah-umm-qirfa",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Delegations and Expeditions following Al-Muraisi' Ghazwah",
+    "pages": "print p. 337",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-umm-qirfa-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why is the commander of this mission uncertain?",
+  "options": [
+   "No one recorded it at all",
+   "Two armies went at once",
+   "Reports name either Abu Bakr (RA) or Zaid ibn Harithah (RA)",
+   "The commander's name was lost in a fire"
+  ],
+  "answer": 2,
+  "explanation": "The Sahih Muslim report the book cites names Abu Bakr (RA); other accounts name Zaid ibn Harithah (RA).",
+  "eventId": "sariyyah-umm-qirfa",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Delegations and Expeditions following Al-Muraisi' Ghazwah",
+    "pages": "print p. 337",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-uraniyyin-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why were the men of 'Uraynah sent out to the pastures?",
+  "options": [
+   "To guard the city walls",
+   "To find water",
+   "To trade with Syria",
+   "Madinah's weather made them ill, and the open pastures helped them recover"
+  ],
+  "answer": 3,
+  "explanation": "The climate of the city did not suit them, so they were sent to camp in the pastures, where they got better.",
+  "eventId": "sariyyah-uraniyyin",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Delegations and Expeditions following Al-Muraisi' Ghazwah",
+    "pages": "print pp. 337–338",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-uraniyyin-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did the men of 'Uraynah do after they recovered?",
+  "options": [
+   "They built a mosque",
+   "They killed the herdsman, abandoned Islam and drove off the camels",
+   "They returned home peacefully",
+   "They joined the army"
+  ],
+  "answer": 1,
+  "explanation": "They answered the help they had received with murder and theft, and twenty riders under Kurz ibn Jabir (RA) were sent after them.",
+  "eventId": "sariyyah-uraniyyin",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Delegations and Expeditions following Al-Muraisi' Ghazwah",
+    "pages": "print pp. 337–338",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-amr-bin-umayyah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What had Abu Sufyan done before this mission was sent?",
+  "options": [
+   "Built a new road to Madinah",
+   "Offered peace",
+   "Sent a man to kill the Prophet ﷺ",
+   "Sent gifts to Madinah"
+  ],
+  "answer": 2,
+  "explanation": "Abu Sufyan secretly sent a bedouin to kill the Prophet ﷺ, but the plot failed.",
+  "eventId": "sariyyah-amr-bin-umayyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Delegations and Expeditions following Al-Muraisi' Ghazwah",
+    "pages": "print p. 338",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-amr-bin-umayyah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How does the book describe the missions of this period, before al-Hudaybiyah?",
+  "options": [
+   "As skirmishes and deterrent moves, without real bitter fighting",
+   "As huge battles with great losses",
+   "As trading journeys",
+   "As pilgrimages"
+  ],
+  "answer": 0,
+  "explanation": "The book notes that none of them involved real, bitter fighting and reads them as signs of the enemy's collapsing morale.",
+  "eventId": "sariyyah-amr-bin-umayyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Delegations and Expeditions following Al-Muraisi' Ghazwah",
+    "pages": "print p. 338",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
   "id": "q-hudaybiyah-1",
   "set": "timeline",
   "level": "kids",
-  "q": "Why did the Prophet ﷺ travel towards Makkah in 6 AH?",
+  "q": "Why did the Prophet ﷺ and his companions set out for Makkah in 6 AH?",
   "options": [
-   "To trade",
-   "To perform 'Umrah",
    "To fight Quraysh",
-   "To meet a delegation"
+   "To trade at the market",
+   "To meet the king of Abyssinia",
+   "To perform 'Umrah after his dream"
   ],
-  "answer": 1,
-  "explanation": "He set out in pilgrim dress to perform 'Umrah after a dream of visiting the Ka'bah.",
+  "answer": 3,
+  "explanation": "He saw in a dream that they performed 'Umrah, so they set out as pilgrims with only sheathed swords.",
   "eventId": "hudaybiyah",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
-    "chapter": "Al-Hudaibiyah Treaty (Dhul Qu'dah 6 A.H.)",
-    "pages": "print pp. 339–348",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+    "pages": "print pp. 339–345",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiya Treaty: Socio-political Impact",
+    "pages": "print pp. 346–348",
     "refChecked": false
    }
   ],
@@ -1672,23 +3886,1007 @@
  {
   "id": "q-hudaybiyah-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "Who advised the Prophet ﷺ to sacrifice and shave first when the companions hesitated at al-Hudaybiyah?",
+  "level": "kids",
+  "q": "What promise did the Muslims make under a tree at al-Hudaybiyah?",
   "options": [
-   "Hafsah (RA)",
-   "'A'ishah (RA)",
-   "Umm Salamah (RA)",
-   "Zainab bint Jahsh (RA)"
+   "To go home at once",
+   "To stand firm with the Prophet ﷺ whatever happened",
+   "To build a mosque there",
+   "To fast for a month"
   ],
-  "answer": 2,
-  "explanation": "Umm Salamah (RA) advised him to act without a word; when they saw him, they all followed.",
+  "answer": 1,
+  "explanation": "Fearing 'Uthman (RA) had been killed, they pledged loyalty under a tree: the Pledge of Ridwan.",
   "eventId": "hudaybiyah",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
-    "chapter": "Al-Hudaibiyah Treaty (Dhul Qu'dah 6 A.H.)",
-    "pages": "print pp. 339–348",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+    "pages": "print pp. 339–345",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiya Treaty: Socio-political Impact",
+    "pages": "print pp. 346–348",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-hudaybiyah-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How long was fighting to stop under the Treaty of al-Hudaybiyah?",
+  "options": [
+   "Ten years",
+   "One year",
+   "Three years",
+   "Forever"
+  ],
+  "answer": 0,
+  "explanation": "The truce suspended war between the Muslims and Quraysh for ten years.",
+  "eventId": "hudaybiyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+    "pages": "print pp. 339–345",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiya Treaty: Socio-political Impact",
+    "pages": "print pp. 346–348",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-hudaybiyah-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did Umm Salamah (RA) advise when the companions were too upset to sacrifice?",
+  "options": [
+   "Wait until the next day",
+   "Send everyone home",
+   "That the Prophet ﷺ sacrifice and shave his head himself, without a word",
+   "Ask Quraysh for permission"
+  ],
+  "answer": 2,
+  "explanation": "She advised him to act first; when they saw him sacrifice and shave, they all followed.",
+  "eventId": "hudaybiyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+    "pages": "print pp. 339–345",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiya Treaty: Socio-political Impact",
+    "pages": "print pp. 346–348",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-hisma-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why was Zaid ibn Harithah (RA) sent to Hisma?",
+  "options": [
+   "To build a fort",
+   "To find a lost camel",
+   "To meet Caesar",
+   "Men of Judham had robbed Dihyah (RA) of the gifts he was bringing back"
+  ],
+  "answer": 3,
+  "explanation": "Dihyah al-Kalbi (RA) was robbed on his way home from Caesar, so Zaid (RA) was sent with 500 men.",
+  "eventId": "sariyyah-hisma",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread Islam beyond Arabia (letters to kings)",
+    "pages": "print pp. 350, 356–358",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-hisma-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ do when a Muslim chief of Judham complained?",
+  "options": [
+   "He ignored the complaint",
+   "He ordered all the captives and spoils returned",
+   "He sent another army",
+   "He asked for a ransom"
+  ],
+  "answer": 1,
+  "explanation": "He accepted the complaint and had everything taken at Hisma given back.",
+  "eventId": "sariyyah-hisma",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Prophet's Plans to spread Islam beyond Arabia (letters to kings)",
+    "pages": "print pp. 350, 356–358",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dhat-atlah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did Ka'b ibn 'Umayr's (RA) men do first when they met the army of Quda'ah?",
+  "options": [
+   "They attacked at once",
+   "They ran away",
+   "They invited them to Islam",
+   "They asked for food"
+  ],
+  "answer": 2,
+  "explanation": "They called the gathering to Islam before anything else, but were answered with arrows.",
+  "eventId": "sariyyah-dhat-atlah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print pp. 380–382",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dhat-atlah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Where does the book place this mission in time?",
+  "options": [
+   "Among the operations after the Compensatory 'Umrah",
+   "Before the Battle of Badr",
+   "During the Siege of the Trench",
+   "After the Conquest of Makkah"
+  ],
+  "answer": 0,
+  "explanation": "The book lists it among the operations that followed the Compensatory 'Umrah at the end of 7 AH; other sources date it to Rabi' al-Awwal 8 AH.",
+  "eventId": "sariyyah-dhat-atlah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print pp. 380–382",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-dhu-qarad-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who chased the camel raiders on foot at Dhu Qarad?",
+  "options": [
+   "Abu Bakr (RA)",
+   "Salamah ibn al-Akwa' (RA)",
+   "Bilal (RA)",
+   "Zaid ibn Harithah (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Salamah ibn al-Akwa' (RA) ran after the raiders alone and made them let go of the camels.",
+  "eventId": "ghazwah-dhu-qarad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Dhu Qarad Invasion",
+    "pages": "print pp. 364–365",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-dhu-qarad-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "According to most scholars cited in the book, when did Dhu Qarad take place?",
+  "options": [
+   "Three days before Khaybar",
+   "Just after Badr",
+   "During the siege of Ta'if",
+   "On the way back from Tabuk"
+  ],
+  "answer": 0,
+  "explanation": "The book follows the majority view that it was three days before the Khaybar campaign, early in 7 AH.",
+  "eventId": "ghazwah-dhu-qarad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Dhu Qarad Invasion",
+    "pages": "print pp. 364–365",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-aban-bin-said-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why did the Prophet ﷺ send Aban ibn Sa'id (RA) out during the Khaybar campaign?",
+  "options": [
+   "To trade in Syria",
+   "To guard Madinah from raiders",
+   "To carry a letter to Persia",
+   "To dig wells"
+  ],
+  "answer": 1,
+  "explanation": "With the army away, Aban (RA) and his men kept bedouin raiders away from Madinah.",
+  "eventId": "sariyyah-aban-bin-said",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print p. 375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-aban-bin-said-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Where did Aban ibn Sa'id (RA) meet the Prophet ﷺ after his mission?",
+  "options": [
+   "At Badr",
+   "At Khaybar, after it had fallen",
+   "At Makkah",
+   "At Tabuk"
+  ],
+  "answer": 1,
+  "explanation": "The book says Aban (RA) joined the Prophet ﷺ at Khaybar after its conquest.",
+  "eventId": "sariyyah-aban-bin-said",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print p. 375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-wadi-al-qura-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did the people of Tayma' do when the Muslim army came near?",
+  "options": [
+   "They fought for a month",
+   "They asked for a peace treaty",
+   "They ran away to Yemen",
+   "They closed the trade roads"
+  ],
+  "answer": 1,
+  "explanation": "Tayma' chose peace without fighting and agreed to pay tribute in return for protection.",
+  "eventId": "ghazwah-wadi-al-qura",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 374–375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-wadi-al-qura-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How long did the Prophet ﷺ stay at Wadi al-Qura after it surrendered?",
+  "options": [
+   "Four days",
+   "Forty days",
+   "One night",
+   "Three months"
+  ],
+  "answer": 0,
+  "explanation": "The book says he stayed four days, divided the spoils and made an agreement like Khaybar's.",
+  "eventId": "ghazwah-wadi-al-qura",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 374–375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-dhat-ar-riqa-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why is this expedition called Dhat ar-Riqa'?",
+  "options": [
+   "Because it rained",
+   "Because the companions wrapped their sore feet in rags",
+   "Because they found a treasure",
+   "Because of a tall mountain"
+  ],
+  "answer": 1,
+  "explanation": "Riqa' means rags: the companions bandaged their injured feet with strips of cloth.",
+  "eventId": "ghazwah-dhat-ar-riqa",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Expedition called Dhat-ur-Riqa' (in the year 7 A.H.)",
+    "pages": "print pp. 376–377",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Najd",
+    "pages": "print pp. 305–306",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-ghazwah-dhat-ar-riqa-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why does the book date Dhat ar-Riqa' after Khaybar?",
+  "options": [
+   "Because it rained heavily that year",
+   "Because Abu Hurayrah (RA) and Abu Musa (RA) took part in it",
+   "Because it was during Ramadan",
+   "Because Quraysh joined it"
+  ],
+  "answer": 1,
+  "explanation": "Both men joined the Muslims only around the time of Khaybar, so the book prefers 7 AH over 4 AH.",
+  "eventId": "ghazwah-dhat-ar-riqa",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Expedition called Dhat-ur-Riqa' (in the year 7 A.H.)",
+    "pages": "print pp. 376–377",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Najd",
+    "pages": "print pp. 305–306",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bani-al-mulawwih-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What stopped the big group that chased Ghalib (RA) and his men?",
+  "options": [
+   "A sandstorm",
+   "A flood",
+   "A wall",
+   "A snowstorm"
+  ],
+  "answer": 1,
+  "explanation": "Floodwater rushed through the valley and blocked the pursuers, so the platoon got home safely.",
+  "eventId": "sariyyah-bani-al-mulawwih",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 378",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bani-al-mulawwih-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who led the platoon against Banu al-Mulawwih?",
+  "options": [
+   "Ghalib ibn 'Abdullah al-Laythi (RA)",
+   "Khalid ibn al-Walid (RA)",
+   "Abu 'Ubaydah (RA)",
+   "'Amr ibn al-'As (RA)"
+  ],
+  "answer": 0,
+  "explanation": "Ghalib ibn 'Abdullah al-Laythi (RA) commanded this and two later missions in the book's list.",
+  "eventId": "sariyyah-bani-al-mulawwih",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 378",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-turbah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who led the thirty men to Turabah?",
+  "options": [
+   "'Ali ibn Abi Talib (RA)",
+   "'Umar ibn al-Khattab (RA)",
+   "Bilal (RA)",
+   "Salman al-Farsi (RA)"
+  ],
+  "answer": 1,
+  "explanation": "'Umar ibn al-Khattab (RA) led the mission, and Hawazin left before he arrived.",
+  "eventId": "sariyyah-turbah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 378",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-turbah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What happened when 'Umar's (RA) platoon reached the people of Hawazin at Turabah?",
+  "options": [
+   "A long siege",
+   "They fled and there was no fighting",
+   "They signed a trade deal",
+   "They joined the platoon"
+  ],
+  "answer": 1,
+  "explanation": "The book says Hawazin fled as the platoon arrived, so no fighting took place.",
+  "eventId": "sariyyah-turbah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 378",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bashir-fadak-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Where did Bashir ibn Sa'd (RA) shelter until he got better?",
+  "options": [
+   "Fadak",
+   "Makkah",
+   "Ta'if",
+   "Damascus"
+  ],
+  "answer": 0,
+  "explanation": "Wounded, he stayed in Fadak, which was at peace with the Muslims, until he recovered.",
+  "eventId": "sariyyah-bashir-fadak",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 378",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bashir-fadak-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many men set out with Bashir ibn Sa'd (RA) against Banu Murrah?",
+  "options": [
+   "Three hundred",
+   "Thirty",
+   "Seventy",
+   "Twelve"
+  ],
+  "answer": 1,
+  "explanation": "The book says thirty men went with him, and all but Bashir (RA) were killed on the way back.",
+  "eventId": "sariyyah-bashir-fadak",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 378",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-mayfaah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ teach Usamah (RA) after this mission?",
+  "options": [
+   "That speed wins battles",
+   "That only Allah knows what is in a person's heart",
+   "That camels must be shared",
+   "That night travel is best"
+  ],
+  "answer": 1,
+  "explanation": "He rebuked Usamah (RA) for killing a man who had declared his faith, since no one can see into a heart.",
+  "eventId": "sariyyah-mayfaah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 378",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-mayfaah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many men did Ghalib ibn 'Abdullah (RA) lead against Banu 'Awal and 'Abd ibn Tha'labah?",
+  "options": [
+   "30",
+   "130",
+   "300",
+   "1,300"
+  ],
+  "answer": 1,
+  "explanation": "The book gives the platoon as 130 men, in Ramadan 7 AH.",
+  "eventId": "sariyyah-mayfaah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 378",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-usayr-bin-razam-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did 'Abdullah ibn Rawahah (RA) first try to do with Usayr ibn Razam?",
+  "options": [
+   "Race him",
+   "Persuade him to come to Madinah",
+   "Buy his horses",
+   "Hide from him"
+  ],
+  "answer": 1,
+  "explanation": "The riders talked Usayr into travelling with them to meet the Prophet ﷺ in Madinah.",
+  "eventId": "sariyyah-usayr-bin-razam",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print pp. 378–379",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-usayr-bin-razam-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "According to the book, how did the fighting on the road start?",
+  "options": [
+   "A misunderstanding between the two parties",
+   "A storm scattered the camels",
+   "Quraysh attacked them",
+   "A dispute over water"
+  ],
+  "answer": 0,
+  "explanation": "The book says a misunderstanding arose on the way and turned into fighting.",
+  "eventId": "sariyyah-usayr-bin-razam",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print pp. 378–379",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-yumn-wa-jabar-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How did Bashir's (RA) men travel so the raiders would not see them?",
+  "options": [
+   "By boat",
+   "At night, hiding by day",
+   "In bright daylight with drums",
+   "Through tunnels"
+  ],
+  "answer": 1,
+  "explanation": "They marched at night and hid during the day until they reached the area.",
+  "eventId": "sariyyah-yumn-wa-jabar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 379",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-yumn-wa-jabar-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What happened to the two men taken back to Madinah from Yumn and Jabar?",
+  "options": [
+   "They escaped",
+   "They became Muslim",
+   "They were sent to Syria",
+   "They became guides to Tabuk"
+  ],
+  "answer": 1,
+  "explanation": "The book says both men accepted Islam when they reached Madinah.",
+  "eventId": "sariyyah-yumn-wa-jabar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 379",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-abu-hadrad-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How many men went on Abu Hadrad's (RA) mission?",
+  "options": [
+   "Three",
+   "Thirty",
+   "Three hundred",
+   "Three thousand"
+  ],
+  "answer": 0,
+  "explanation": "Abu Hadrad (RA) went with just two companions, so there were three in all.",
+  "eventId": "sariyyah-abu-hadrad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 379",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-abu-hadrad-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Whom was Jusham ibn Mu'awiyah trying to gather against the Muslims at al-Ghabah?",
+  "options": [
+   "Quraysh",
+   "The people of Qays",
+   "The Byzantines",
+   "Banu Hashim"
+  ],
+  "answer": 1,
+  "explanation": "The book says he came to al-Ghabah to rally the people of Qays to fight the Muslims.",
+  "eventId": "sariyyah-abu-hadrad",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Sporadic Invasions",
+    "pages": "print p. 379",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umrat-al-qada-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why did the pilgrims jog in the first three rounds around the Ka'bah?",
+  "options": [
+   "To finish before sunset",
+   "To show they were strong, not weakened by fever",
+   "Because the ground was hot",
+   "To race each other"
+  ],
+  "answer": 1,
+  "explanation": "Rumours said the Muslims were weak from Madinah's fever, so they walked briskly to show their strength.",
+  "eventId": "umrat-al-qada",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print pp. 380–381",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 48:27 (Sahih International translation)",
+    "surah": 48,
+    "ayah": "27",
+    "url": "https://quran.com/48/27",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umrat-al-qada-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many days did the Muslims stay in Makkah during this 'Umrah?",
+  "options": [
+   "One",
+   "Three",
+   "Ten",
+   "Nineteen"
+  ],
+  "answer": 1,
+  "explanation": "As the treaty allowed, they stayed three days and left on the fourth morning when Quraysh asked.",
+  "eventId": "umrat-al-qada",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print pp. 380–381",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 48:27 (Sahih International translation)",
+    "surah": 48,
+    "ayah": "27",
+    "url": "https://quran.com/48/27",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-umrat-al-qada-3",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Whom did the Prophet ﷺ marry at Sarif after this 'Umrah?",
+  "options": [
+   "Maymunah (RA)",
+   "Khadijah (RA)",
+   "Hafsah (RA)",
+   "Sawdah (RA)"
+  ],
+  "answer": 0,
+  "explanation": "His uncle al-'Abbas (RA) suggested the marriage to Maymunah bint al-Harith (RA), which took place at Sarif.",
+  "eventId": "umrat-al-qada",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print pp. 380–381",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 48:27 (Sahih International translation)",
+    "surah": 48,
+    "ayah": "27",
+    "url": "https://quran.com/48/27",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ibn-abi-al-awja-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What was the first aim of Ibn Abi al-'Awja's (RA) mission to Banu Sulaym?",
+  "options": [
+   "To trade dates",
+   "To invite them to Islam",
+   "To find water",
+   "To race horses"
+  ],
+  "answer": 1,
+  "explanation": "The fifty men were sent to call the tribe to Islam; fighting followed only after the tribe refused.",
+  "eventId": "sariyyah-ibn-abi-al-awja",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print p. 381",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ibn-abi-al-awja-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many men were in Ibn Abi al-'Awja's (RA) platoon?",
+  "options": [
+   "Fifteen",
+   "Fifty",
+   "Five hundred",
+   "Two thousand"
+  ],
+  "answer": 1,
+  "explanation": "The book says he led fifty men.",
+  "eventId": "sariyyah-ibn-abi-al-awja",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print p. 381",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ghalib-fadak-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How many men did Ghalib (RA) take to the Fadak area?",
+  "options": [
+   "20",
+   "200",
+   "2,000",
+   "12"
+  ],
+  "answer": 1,
+  "explanation": "The book says Ghalib ibn 'Abdullah (RA) led 200 men to Fadak.",
+  "eventId": "sariyyah-ghalib-fadak",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print p. 381",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ghalib-fadak-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which earlier mission do other sources connect with Ghalib's (RA) mission to Fadak?",
+  "options": [
+   "Bashir ibn Sa'd's (RA) losses to Banu Murrah",
+   "The Battle of Badr",
+   "The Hijrah",
+   "The Battle of Mu'tah"
+  ],
+  "answer": 0,
+  "explanation": "Other sirah sources describe it as a response to the loss of Bashir's (RA) men near Fadak; the book does not make the link.",
+  "eventId": "sariyyah-ghalib-fadak",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print p. 381",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-shuja-hawazin-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How many men went with Shuja' ibn Wahb (RA) towards Hawazin?",
+  "options": [
+   "Twenty-five",
+   "Two hundred",
+   "Five",
+   "Ten thousand"
+  ],
+  "answer": 0,
+  "explanation": "The book says twenty-five men went with him, and they met no resistance.",
+  "eventId": "sariyyah-shuja-hawazin",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print p. 382",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-shuja-hawazin-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which large tribal federation was Shuja' ibn Wahb's (RA) mission sent towards?",
+  "options": [
+   "Hawazin",
+   "Quda'ah",
+   "Banu Hanifah",
+   "Banu Tamim"
+  ],
+  "answer": 0,
+  "explanation": "His twenty-five men went towards Banu Hawazin in Rabi' al-Awwal 8 AH.",
+  "eventId": "sariyyah-shuja-hawazin",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Compensatory 'Umrah (Lesser Pilgrimage)",
+    "pages": "print p. 382",
     "refChecked": false
    }
   ],
@@ -1698,15 +4896,15 @@
   "id": "q-khaybar-1",
   "set": "timeline",
   "level": "kids",
-  "q": "Who was given the banner at Khaybar?",
+  "q": "To whom did the Prophet ﷺ give the banner at Khaybar?",
   "options": [
-   "'Umar (RA)",
    "Abu Bakr (RA)",
-   "Bilal (RA)",
-   "'Ali (RA)"
+   "'Umar (RA)",
+   "'Ali (RA)",
+   "Bilal (RA)"
   ],
-  "answer": 3,
-  "explanation": "'Ali (RA) was given the banner and told to invite people to Islam first.",
+  "answer": 2,
+  "explanation": "He gave it to 'Ali (RA), whose eyes had been sore, and told him to invite the people to Islam first.",
   "eventId": "khaybar",
   "sourceRefs": [
    {
@@ -1715,6 +4913,14 @@
     "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
     "pages": "print pp. 366–375",
     "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 48:20 (Sahih International translation)",
+    "surah": 48,
+    "ayah": "20",
+    "url": "https://quran.com/48/20",
+    "refChecked": true
    }
   ],
   "reviewStatus": "draft"
@@ -1722,16 +4928,16 @@
  {
   "id": "q-khaybar-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "What arrangement was made for the farmland of Khaybar after the conquest?",
+  "level": "kids",
+  "q": "After Khaybar was taken, what did its farmers ask for?",
   "options": [
-   "Its people farmed it and gave half the harvest",
-   "It was left empty",
-   "It was sold to Quraysh",
-   "It was given to the Byzantines"
+   "To move to Makkah",
+   "To stay and farm the land for half the harvest",
+   "To build a new fort",
+   "To join the Byzantines"
   ],
-  "answer": 0,
-  "explanation": "The inhabitants asked to stay as cultivators and agreed to hand over half of the produce.",
+  "answer": 1,
+  "explanation": "The Prophet ﷺ agreed that they could stay and farm, sharing the produce half and half.",
   "eventId": "khaybar",
   "sourceRefs": [
    {
@@ -1740,6 +4946,80 @@
     "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
     "pages": "print pp. 366–375",
     "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 48:20 (Sahih International translation)",
+    "surah": 48,
+    "ayah": "20",
+    "url": "https://quran.com/48/20",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-khaybar-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why did the Prophet ﷺ camp at ar-Raji' on the way to Khaybar?",
+  "options": [
+   "It had the best water",
+   "To keep Ghatafan from helping Khaybar",
+   "To wait for Quraysh",
+   "To meet the envoys from Abyssinia"
+  ],
+  "answer": 1,
+  "explanation": "Ar-Raji' lay between Khaybar and Ghatafan, so camping there stopped Ghatafan's fighters reaching Khaybar.",
+  "eventId": "khaybar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 366–375",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 48:20 (Sahih International translation)",
+    "surah": 48,
+    "ayah": "20",
+    "url": "https://quran.com/48/20",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-khaybar-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which nearby oasis made peace without fighting and became the Prophet's ﷺ own share?",
+  "options": [
+   "Tayma'",
+   "Fadak",
+   "Ta'if",
+   "Dumat al-Jandal"
+  ],
+  "answer": 1,
+  "explanation": "Fadak asked for peace, and because no army had fought for it, it belonged to the Prophet ﷺ himself.",
+  "eventId": "khaybar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 366–375",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 48:20 (Sahih International translation)",
+    "surah": 48,
+    "ayah": "20",
+    "url": "https://quran.com/48/20",
+    "refChecked": true
    }
   ],
   "reviewStatus": "draft"
@@ -1748,15 +5028,15 @@
   "id": "q-mutah-1",
   "set": "timeline",
   "level": "kids",
-  "q": "Who led the Muslims home safely from Mu'tah?",
+  "q": "Why did the Muslim army march to Mu'tah?",
   "options": [
-   "Ja'far (RA)",
-   "Khalid ibn al-Walid (RA)",
-   "Zaid ibn Harithah (RA)",
-   "'Abdullah ibn Rawahah (RA)"
+   "To trade in Syria",
+   "Because the Prophet's ﷺ messenger had been killed",
+   "To find a new home",
+   "To visit Jerusalem"
   ],
   "answer": 1,
-  "explanation": "After the three appointed commanders were martyred, Khalid (RA) took command and withdrew skilfully.",
+  "explanation": "A Byzantine-allied governor killed the envoy al-Harith ibn 'Umayr (RA), which was treated as an act of war.",
   "eventId": "mutah",
   "sourceRefs": [
    {
@@ -1765,6 +5045,13 @@
     "chapter": "The Battle of Mu'tah",
     "pages": "print pp. 383–386",
     "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 444",
+    "refChecked": false
    }
   ],
   "reviewStatus": "draft"
@@ -1772,16 +5059,16 @@
  {
   "id": "q-mutah-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "What event led to the expedition of Mu'tah?",
+  "level": "kids",
+  "q": "Who led the Muslims home safely after the three commanders fell?",
   "options": [
-   "An attack on Madinah",
-   "A broken trade agreement",
-   "The killing of the Prophet's envoy al-Harith ibn 'Umayr (RA)",
-   "The siege of Khaybar"
+   "Abu Bakr (RA)",
+   "Khalid ibn al-Walid (RA)",
+   "'Uthman (RA)",
+   "Salman al-Farsi (RA)"
   ],
-  "answer": 2,
-  "explanation": "Al-Harith (RA) was killed while carrying a letter to the ruler of Busra; killing an envoy was treated as an act of war.",
+  "answer": 1,
+  "explanation": "The army chose Khalid ibn al-Walid (RA), who made an orderly withdrawal.",
   "eventId": "mutah",
   "sourceRefs": [
    {
@@ -1789,6 +5076,227 @@
     "label": "The Sealed Nectar",
     "chapter": "The Battle of Mu'tah",
     "pages": "print pp. 383–386",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 444",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-mutah-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "In what order did the Prophet ﷺ name the commanders for Mu'tah?",
+  "options": [
+   "Ja'far, Zaid, Khalid",
+   "Zaid, Ja'far, 'Abdullah ibn Rawahah",
+   "'Abdullah ibn Rawahah, Zaid, Ja'far",
+   "Khalid, Zaid, Ja'far"
+  ],
+  "answer": 1,
+  "explanation": "He named Zaid ibn Harithah (RA) first, then Ja'far (RA), then 'Abdullah ibn Rawahah (RA).",
+  "eventId": "mutah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–386",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 444",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-mutah-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many Muslims were martyred at Mu'tah, according to the book?",
+  "options": [
+   "Twelve",
+   "Seventy",
+   "Three hundred",
+   "One thousand"
+  ],
+  "answer": 0,
+  "explanation": "The book gives twelve Muslim martyrs; the enemy's losses are unknown.",
+  "eventId": "mutah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Mu'tah",
+    "pages": "print pp. 383–386",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 444",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dhat-as-salasil-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who came with 200 extra men to help 'Amr ibn al-'As (RA)?",
+  "options": [
+   "Abu 'Ubaydah (RA)",
+   "Khalid (RA)",
+   "Hamzah (RA)",
+   "Mus'ab (RA)"
+  ],
+  "answer": 0,
+  "explanation": "Abu 'Ubaydah ibn al-Jarrah (RA) brought 200 men, including Abu Bakr (RA) and 'Umar (RA).",
+  "eventId": "sariyyah-dhat-as-salasil",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Dhat As-Salasil Campaign",
+    "pages": "print pp. 386–387",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dhat-as-salasil-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What happened when Abu 'Ubaydah (RA) was about to lead the prayer at Dhat as-Salasil?",
+  "options": [
+   "'Amr (RA) objected and Abu 'Ubaydah (RA) let him lead",
+   "They prayed separately",
+   "Abu Bakr (RA) led instead",
+   "They delayed the prayer"
+  ],
+  "answer": 0,
+  "explanation": "'Amr (RA) said the reinforcements had come to support him, and Abu 'Ubaydah (RA) gave way to keep the army united.",
+  "eventId": "sariyyah-dhat-as-salasil",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Dhat As-Salasil Campaign",
+    "pages": "print pp. 386–387",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-khadirah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How many men went with Abu Qatadah (RA) to Khadirah?",
+  "options": [
+   "Five",
+   "Fifteen",
+   "Fifty",
+   "Five hundred"
+  ],
+  "answer": 1,
+  "explanation": "He led just fifteen men, and the mission took fifteen days.",
+  "eventId": "sariyyah-khadirah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadrah Campaign",
+    "pages": "print p. 387",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-khadirah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which tribe was massing troops when Abu Qatadah (RA) was sent to Khadirah?",
+  "options": [
+   "Quraysh",
+   "Ghatafan",
+   "Thaqif",
+   "Khuza'ah"
+  ],
+  "answer": 1,
+  "explanation": "The book says clans of Ghatafan, still outside Islam, were gathering men in Sha'ban 8 AH.",
+  "eventId": "sariyyah-khadirah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadrah Campaign",
+    "pages": "print p. 387",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-batn-idam-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why did the Prophet ﷺ send eight men towards Idam?",
+  "options": [
+   "To find lost camels",
+   "To keep the plan for Makkah secret",
+   "To build a mosque",
+   "To fetch water"
+  ],
+  "answer": 1,
+  "explanation": "The small group drew attention away so Quraysh would not learn that Makkah was the real target.",
+  "eventId": "sariyyah-batn-idam",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 390",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-batn-idam-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who led the decoy platoon to Batn Idam?",
+  "options": [
+   "Abu Qatadah ibn Rib'i (RA)",
+   "Khalid ibn al-Walid (RA)",
+   "Zaid ibn Harithah (RA)",
+   "'Amr ibn al-'As (RA)"
+  ],
+  "answer": 0,
+  "explanation": "The book names Abu Qatadah ibn Rib'i (RA), with eight men, in Ramadan 8 AH.",
+  "eventId": "sariyyah-batn-idam",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 390",
     "refChecked": false
    }
   ],
@@ -1798,15 +5306,15 @@
   "id": "q-conquest-of-makkah-1",
   "set": "timeline",
   "level": "kids",
-  "q": "Who called the adhan from the roof of the Ka'bah on the day of the conquest?",
+  "q": "How many people marched with the Prophet ﷺ to Makkah?",
   "options": [
-   "Salman (RA)",
-   "Khalid (RA)",
-   "Al-'Abbas (RA)",
-   "Bilal (RA)"
+   "1,400",
+   "3,000",
+   "10,000",
+   "100,000"
   ],
-  "answer": 3,
-  "explanation": "Bilal (RA) climbed onto the Ka'bah and gave the call to prayer.",
+  "answer": 2,
+  "explanation": "An army of 10,000 left Madinah on 10 Ramadan 8 AH.",
   "eventId": "conquest-of-makkah",
   "sourceRefs": [
    {
@@ -1815,6 +5323,22 @@
     "chapter": "The Conquest of Makkah",
     "pages": "print pp. 388–402",
     "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 17:81 (Sahih International translation)",
+    "surah": 17,
+    "ayah": "81",
+    "url": "https://quran.com/17/81",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 12:92 (Sahih International translation)",
+    "surah": 12,
+    "ayah": "92",
+    "url": "https://quran.com/12/92",
+    "refChecked": true
    }
   ],
   "reviewStatus": "draft"
@@ -1822,16 +5346,16 @@
  {
   "id": "q-conquest-of-makkah-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "Which event broke the Treaty of al-Hudaybiyah and led to the conquest?",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ do to the people of Makkah who had opposed him?",
   "options": [
-   "Banu Bakr, helped by Quraysh, attacked Khuza'ah",
-   "Quraysh attacked Madinah",
-   "Khuza'ah attacked Quraysh",
-   "The Muslims entered Makkah early"
+   "He forgave them and set them free",
+   "He sent them all away",
+   "He made them pay a heavy fine",
+   "He took their homes"
   ],
   "answer": 0,
-  "explanation": "Banu Bakr attacked Khuza'ah, the Muslims' allies, with help from Quraysh, in Sha'ban 8 AH.",
+  "explanation": "He answered them with the words of Yusuf (AS): no blame upon you today, and told them they were free.",
   "eventId": "conquest-of-makkah",
   "sourceRefs": [
    {
@@ -1839,6 +5363,304 @@
     "label": "The Sealed Nectar",
     "chapter": "The Conquest of Makkah",
     "pages": "print pp. 388–402",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 17:81 (Sahih International translation)",
+    "surah": 17,
+    "ayah": "81",
+    "url": "https://quran.com/17/81",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 12:92 (Sahih International translation)",
+    "surah": 12,
+    "ayah": "92",
+    "url": "https://quran.com/12/92",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-conquest-of-makkah-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What broke the treaty of al-Hudaybiyah before the conquest?",
+  "options": [
+   "Quraysh helped Banu Bakr attack Khuza'ah",
+   "Khuza'ah attacked Quraysh",
+   "The Muslims entered Makkah early",
+   "Thaqif closed the roads"
+  ],
+  "answer": 0,
+  "explanation": "Banu Bakr, helped by men of Quraysh, attacked the Muslims' allies Khuza'ah at al-Watir in Sha'ban 8 AH.",
+  "eventId": "conquest-of-makkah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 17:81 (Sahih International translation)",
+    "surah": 17,
+    "ayah": "81",
+    "url": "https://quran.com/17/81",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 12:92 (Sahih International translation)",
+    "surah": 12,
+    "ayah": "92",
+    "url": "https://quran.com/12/92",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-conquest-of-makkah-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why did the Prophet ﷺ order many fires lit at Marr az-Zahran?",
+  "options": [
+   "To cook a feast",
+   "So Quraysh would see the army's size and not fight a hopeless battle",
+   "To signal the Byzantines",
+   "To keep wild animals away"
+  ],
+  "answer": 1,
+  "explanation": "The book says he wanted Quraysh to grasp their situation and not throw away their lives.",
+  "eventId": "conquest-of-makkah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print pp. 388–402",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 17:81 (Sahih International translation)",
+    "surah": 17,
+    "ayah": "81",
+    "url": "https://quran.com/17/81",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 12:92 (Sahih International translation)",
+    "surah": 12,
+    "ayah": "92",
+    "url": "https://quran.com/12/92",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-uzza-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who was sent to take down the idol al-'Uzza?",
+  "options": [
+   "Khalid ibn al-Walid (RA)",
+   "Bilal (RA)",
+   "Abu Bakr (RA)",
+   "'Uthman (RA)"
+  ],
+  "answer": 0,
+  "explanation": "Khalid ibn al-Walid (RA) rode with thirty horsemen to Nakhlah to remove it.",
+  "eventId": "sariyyah-al-uzza",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 399",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-uzza-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why did Khalid (RA) have to return to al-'Uzza a second time?",
+  "options": [
+   "He had forgotten his sword",
+   "The Prophet ﷺ told him the task was not yet complete",
+   "The road was flooded",
+   "The custodians asked him to"
+  ],
+  "answer": 1,
+  "explanation": "When Khalid (RA) said he had seen nothing, the Prophet ﷺ told him the job was unfinished, so he went back and completed it.",
+  "eventId": "sariyyah-al-uzza",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 399",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-suwa-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did 'Amr (RA) find inside the box beside the idol Suwa'?",
+  "options": [
+   "Gold coins",
+   "Nothing at all",
+   "A letter",
+   "A sword"
+  ],
+  "answer": 1,
+  "explanation": "The casket was empty, and the keeper became Muslim when he saw it.",
+  "eventId": "sariyyah-suwa",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 399",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-suwa-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which tribe venerated the idol Suwa'?",
+  "options": [
+   "Hudhayl",
+   "Thaqif",
+   "Aws and Khazraj",
+   "Banu Tamim"
+  ],
+  "answer": 0,
+  "explanation": "The book says Suwa' was the idol of Hudhayl.",
+  "eventId": "sariyyah-suwa",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 399",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-manat-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Which people had honoured the idol Manat before Islam?",
+  "options": [
+   "The people of Ta'if",
+   "The Aws and Khazraj of Madinah",
+   "The people of Yemen",
+   "The Byzantines"
+  ],
+  "answer": 1,
+  "explanation": "The book says Manat was honoured by the Aws and Khazraj, the two tribes of Madinah.",
+  "eventId": "sariyyah-manat",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 400",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-manat-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Where did Manat stand?",
+  "options": [
+   "At al-Mushallal",
+   "Inside the Ka'bah",
+   "At Khaybar",
+   "At Mu'tah"
+  ],
+  "answer": 0,
+  "explanation": "Sa'd ibn Zaid (RA) was sent to al-Mushallal, on the coastal route between Makkah and Madinah.",
+  "eventId": "sariyyah-manat",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 400",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bani-jadhimah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Whom did the Prophet ﷺ send to pay for the losses of Banu Jadhimah?",
+  "options": [
+   "'Ali (RA)",
+   "Khalid (RA)",
+   "Abu Sufyan (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 0,
+  "explanation": "He sent 'Ali (RA), who paid blood-money and compensation for every loss.",
+  "eventId": "sariyyah-bani-jadhimah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 400",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bani-jadhimah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ do when he heard what Khalid (RA) had done to Banu Jadhimah?",
+  "options": [
+   "He praised Khalid (RA)",
+   "He declared himself innocent of it before Allah and paid full compensation",
+   "He ignored it",
+   "He sent a bigger army"
+  ],
+  "answer": 1,
+  "explanation": "He raised his hands and twice declared he was innocent of Khalid's (RA) action, then sent 'Ali (RA) to make amends.",
+  "eventId": "sariyyah-bani-jadhimah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Makkah",
+    "pages": "print p. 400",
     "refChecked": false
    }
   ],
@@ -1848,23 +5670,38 @@
   "id": "q-hunayn-1",
   "set": "timeline",
   "level": "kids",
-  "q": "Who called the scattered Muslims back at Hunayn with his loud voice?",
+  "q": "Who called the scattered companions back at Hunayn with his loud voice?",
   "options": [
-   "Abu Bakr (RA)",
+   "Bilal (RA)",
    "Al-'Abbas (RA)",
-   "'Uthman (RA)",
-   "Salman (RA)"
+   "Khalid (RA)",
+   "'Umar (RA)"
   ],
   "answer": 1,
-  "explanation": "Al-'Abbas (RA), known for his strong voice, called the companions back.",
+  "explanation": "The Prophet ﷺ told his uncle al-'Abbas (RA), who had a powerful voice, to call them back.",
   "eventId": "hunayn",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
     "chapter": "Hunain Ghazwah",
-    "pages": "print pp. 403–416",
+    "pages": "print pp. 403–408",
     "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Ta'if Campaign",
+    "pages": "print pp. 411–415",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:25–26 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "25-26",
+    "url": "https://quran.com/9/25-26",
+    "refChecked": true
    }
   ],
   "reviewStatus": "draft"
@@ -1872,23 +5709,674 @@
  {
   "id": "q-hunayn-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "Why did Malik ibn 'Awf bring his tribe's families and herds to the battle?",
+  "level": "kids",
+  "q": "What lesson does the Qur'an draw from Hunayn?",
   "options": [
-   "To trade after the battle",
-   "Because Awtas was their home",
-   "So his men would fight hard and not flee",
-   "To offer them as ransom"
+   "Big numbers alone do not win; help comes from Allah",
+   "Always travel at night",
+   "Never fight in valleys",
+   "Horses are better than camels"
   ],
-  "answer": 2,
-  "explanation": "He thought having families and wealth behind them would stop his men running; the old warrior Durayd ibn as-Simmah disagreed.",
+  "answer": 0,
+  "explanation": "Qur'an 9:25–26 recalls that the Muslims' great numbers did not help them until Allah sent down calm and help.",
   "eventId": "hunayn",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
     "chapter": "Hunain Ghazwah",
-    "pages": "print pp. 403–416",
+    "pages": "print pp. 403–408",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Ta'if Campaign",
+    "pages": "print pp. 411–415",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:25–26 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "25-26",
+    "url": "https://quran.com/9/25-26",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-hunayn-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why did Malik ibn 'Awf bring his fighters' families and herds to Awtas?",
+  "options": [
+   "To trade them",
+   "So the men would fight harder to protect them",
+   "Because it was the time of a festival",
+   "To escape a drought"
+  ],
+  "answer": 1,
+  "explanation": "He believed men would not run with their families behind them; Durayd ibn as-Simmah warned that this risked losing everything.",
+  "eventId": "hunayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print pp. 403–408",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Ta'if Campaign",
+    "pages": "print pp. 411–415",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:25–26 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "25-26",
+    "url": "https://quran.com/9/25-26",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-hunayn-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How large was the Muslim army at Hunayn?",
+  "options": [
+   "3,000",
+   "10,000",
+   "12,000",
+   "30,000"
+  ],
+  "answer": 2,
+  "explanation": "The 10,000 who entered Makkah were joined by about 2,000 Makkans, making 12,000.",
+  "eventId": "hunayn",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print pp. 403–408",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Ta'if Campaign",
+    "pages": "print pp. 411–415",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:25–26 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "25-26",
+    "url": "https://quran.com/9/25-26",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-awtas-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who led the Muslims who followed the defeated army to Awtas?",
+  "options": [
+   "Abu 'Amir al-Ash'ari (RA)",
+   "Zaid ibn Harithah (RA)",
+   "Hamzah (RA)",
+   "Salman (RA)"
+  ],
+  "answer": 0,
+  "explanation": "Abu 'Amir al-Ash'ari (RA) led the group to Awtas and was martyred there.",
+  "eventId": "sariyyah-awtas",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print p. 408",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-awtas-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "In which three directions did the defeated tribes flee after Hunayn?",
+  "options": [
+   "Ta'if, Nakhlah and Awtas",
+   "Madinah, Badr and Khaybar",
+   "Yemen, Syria and Iraq",
+   "Makkah, Jeddah and Mina"
+  ],
+  "answer": 0,
+  "explanation": "The book says some went to Ta'if, some to Nakhlah and some to Awtas.",
+  "eventId": "sariyyah-awtas",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hunain Ghazwah",
+    "pages": "print p. 408",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-tufail-dhul-kaffain-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did at-Tufail (RA) first do when Quraysh told him not to listen to the Prophet ﷺ?",
+  "options": [
+   "He blocked his ears, but later listened and became Muslim",
+   "He left Makkah at once",
+   "He wrote a poem against Islam",
+   "He joined Quraysh"
+  ],
+  "answer": 0,
+  "explanation": "The book says he plugged his ears at first, but in the end he heard the Qur'an and became Muslim.",
+  "eventId": "sariyyah-tufail-dhul-kaffain",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Islam being introduced to Arabian Tribes & Individuals",
+    "pages": "print p. 143",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 443",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-tufail-dhul-kaffain-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "When at-Tufail (RA) asked the Prophet ﷺ to pray against Daws, what did he do?",
+  "options": [
+   "He prayed for Daws to be guided",
+   "He sent an army",
+   "He refused to speak to them",
+   "He cursed them"
+  ],
+  "answer": 0,
+  "explanation": "The book says he prayed for their guidance, and Daws later embraced Islam.",
+  "eventId": "sariyyah-tufail-dhul-kaffain",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Islam being introduced to Arabian Tribes & Individuals",
+    "pages": "print p. 143",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 443",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-siege-of-taif-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "When asked to pray against Thaqif, what did the Prophet ﷺ pray for?",
+  "options": [
+   "That they be guided and come as Muslims",
+   "That their walls fall",
+   "That it would rain",
+   "That they leave Arabia"
+  ],
+  "answer": 0,
+  "explanation": "He prayed for Thaqif's guidance, and they came to Islam the following year.",
+  "eventId": "siege-of-taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Ta'if Campaign",
+    "pages": "print pp. 409–416",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-siege-of-taif-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How did Abu Bakrah (RA) get his name?",
+  "options": [
+   "He lowered himself from the fort on a pulley wheel",
+   "He was born on a Monday",
+   "He owned many camels",
+   "He was the first to enter Ta'if"
+  ],
+  "answer": 0,
+  "explanation": "Bakrah means a pulley wheel; he let himself down the wall with one when freedom was offered.",
+  "eventId": "siege-of-taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Ta'if Campaign",
+    "pages": "print pp. 409–416",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-suda-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why was the army sent towards Suda' called back?",
+  "options": [
+   "A storm came",
+   "Ziyad (RA) came and spoke for his people",
+   "They ran out of water",
+   "They got lost"
+  ],
+  "answer": 1,
+  "explanation": "Ziyad ibn al-Harith as-Suda'i (RA) offered to answer for his tribe, so the force was recalled.",
+  "eventId": "sariyyah-suda",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 444",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-suda-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many men of Suda' later joined the Farewell Hajj, according to the book?",
+  "options": [
+   "Fifteen",
+   "One hundred",
+   "Four hundred",
+   "Ten"
+  ],
+  "answer": 1,
+  "explanation": "Fifteen came first to pledge; the book says a hundred later joined the Farewell Hajj.",
+  "eventId": "sariyyah-suda",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 444",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bani-tamim-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How did the chiefs of Banu Tamim try to show they were the best?",
+  "options": [
+   "With a contest of speeches and poetry",
+   "With a horse race",
+   "With a wrestling match",
+   "With a feast for the whole city"
+  ],
+  "answer": 0,
+  "explanation": "They brought their best speaker and poet; the Muslims' speaker and poet answered them, and the chiefs admitted the Muslims had done better.",
+  "eventId": "sariyyah-bani-tamim",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print pp. 418–419",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bani-tamim-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who answered the poet of Banu Tamim on behalf of the Muslims?",
+  "options": [
+   "Mu'adh ibn Jabal (RA)",
+   "Bilal ibn Rabah (RA)",
+   "Hassan ibn Thabit (RA)",
+   "Zaid ibn Harithah (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Hassan ibn Thabit (RA), the poet of Islam, replied to az-Zibriqan ibn Badr, while Thabit ibn Qays (RA) answered their speaker.",
+  "eventId": "sariyyah-bani-tamim",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print pp. 418–419",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-khatham-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Qutbah's (RA) twenty men had only ten camels. What did they do?",
+  "options": [
+   "They walked the whole way",
+   "They took turns to ride",
+   "They borrowed horses",
+   "They stayed at home"
+  ],
+  "answer": 1,
+  "explanation": "With ten camels for twenty men, they shared by riding in turns.",
+  "eventId": "sariyyah-khatham",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print p. 419",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-khatham-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Near which town does the book place Tabalah, home of Khath'am?",
+  "options": [
+   "Tabuk",
+   "Khaybar",
+   "Yanbu'",
+   "Turabah"
+  ],
+  "answer": 3,
+  "explanation": "The book describes Tabalah as not far from Turabah (OCR 'Turbah'), south-east of Makkah.",
+  "eventId": "sariyyah-khatham",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print p. 419",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bani-kilab-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What was ad-Dahhak's (RA) first task when he went to Banu Kilab?",
+  "options": [
+   "To invite them to Islam",
+   "To collect their camels",
+   "To build a mosque",
+   "To race their horses"
+  ],
+  "answer": 0,
+  "explanation": "He was sent to call his own tribe to Islam; they chose to fight instead.",
+  "eventId": "sariyyah-bani-kilab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print pp. 417, 419",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-bani-kilab-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "According to the book, how many were killed on Banu Kilab's side?",
+  "options": [
+   "About a hundred",
+   "None",
+   "One man",
+   "Ten men"
+  ],
+  "answer": 2,
+  "explanation": "The book's short account says Banu Kilab were defeated and lost one man.",
+  "eventId": "sariyyah-bani-kilab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print pp. 417, 419",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-fuls-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ give the sister of 'Adi (RA) when he set her free?",
+  "options": [
+   "A house in Madinah",
+   "A sword",
+   "A camel to ride",
+   "Nothing at all"
+  ],
+  "answer": 2,
+  "explanation": "He freed her and gave her a mount, and she went to find her brother and tell him of this kindness.",
+  "eventId": "sariyyah-al-fuls",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print pp. 419–421",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3595 ('Adi ibn Hatim (RA): the woman travelling from al-Hirah)",
+    "collection": "Sahih al-Bukhari",
+    "number": "3595",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-fuls-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What made 'Adi ibn Hatim (RA) come to Madinah after fleeing to Syria?",
+  "options": [
+   "A letter of safety from 'Ali (RA)",
+   "A defeat in Syria",
+   "An order from the Byzantine emperor",
+   "His sister's report of how kindly the Prophet ﷺ had treated her"
+  ],
+  "answer": 3,
+  "explanation": "His freed sister urged him to go; he came without any protector and accepted Islam.",
+  "eventId": "sariyyah-al-fuls",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print pp. 419–421",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3595 ('Adi ibn Hatim (RA): the woman travelling from al-Hirah)",
+    "collection": "Sahih al-Bukhari",
+    "number": "3595",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-jeddah-coast-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What happened when the sea raiders heard the Muslims were coming?",
+  "options": [
+   "They fought a long battle",
+   "They sailed to Makkah",
+   "They gave up their ships",
+   "They ran away"
+  ],
+  "answer": 3,
+  "explanation": "The raiders fled, so there was no fighting at all.",
+  "eventId": "sariyyah-jeddah-coast",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print p. 419",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4340 (the commander who ordered his men into a fire)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4340",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-jeddah-coast-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Where did 'Alqamah (RA) take his men to reach the raiders?",
+  "options": [
+   "Across the sea to an island",
+   "Into Abyssinia itself",
+   "Up the coast to Yanbu'",
+   "Inland to Ta'if"
+  ],
+  "answer": 0,
+  "explanation": "The book says he crossed the sea until he reached an island, where the raiders had been gathering.",
+  "eventId": "sariyyah-jeddah-coast",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Missions and Platoons After the Conquest",
+    "pages": "print p. 419",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4340 (the commander who ordered his men into a fire)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4340",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ukkashah-jinab-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What do the old history books tell us about what happened on the trip to al-Jinab?",
+  "options": [
+   "A great battle took place",
+   "They found treasure",
+   "They built a fort",
+   "Almost nothing"
+  ],
+  "answer": 3,
+  "explanation": "The early sources name the leader, the month and the place, but say almost nothing about what happened.",
+  "eventId": "sariyyah-ukkashah-jinab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context only: Bali delegation; this mission itself is not in the book)",
+    "chapter": "The Delegations",
+    "pages": "print p. 446",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 6542 ('Ukkashah (RA) and the seventy thousand)",
+    "collection": "Sahih al-Bukhari",
+    "number": "6542",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ukkashah-jinab-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "For what is 'Ukkashah ibn Mihsan (RA) best remembered in Sahih al-Bukhari?",
+  "options": [
+   "Carrying the letter to Khosrau",
+   "Asking to be among the seventy thousand who enter Paradise",
+   "Leading the army at Mu'tah",
+   "Calling the adhan in Madinah"
+  ],
+  "answer": 1,
+  "explanation": "He asked the Prophet ﷺ to pray that he would be among them; when another man asked next, he was told 'Ukkashah (RA) had got there first.",
+  "eventId": "sariyyah-ukkashah-jinab",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context only: Bali delegation; this mission itself is not in the book)",
+    "chapter": "The Delegations",
+    "pages": "print p. 446",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 6542 ('Ukkashah (RA) and the seventy thousand)",
+    "collection": "Sahih al-Bukhari",
+    "number": "6542",
     "refChecked": false
    }
   ],
@@ -1898,22 +6386,66 @@
   "id": "q-tabuk-1",
   "set": "timeline",
   "level": "kids",
-  "q": "What happened when the Muslim army reached Tabuk?",
+  "q": "Why was the army of Tabuk called 'the army of hardship'?",
   "options": [
-   "A huge battle",
-   "The army got lost",
-   "They found a new city",
-   "The enemy did not come to fight"
+   "It lost a big battle",
+   "It was very short of food, water and camels in great heat",
+   "It got lost in the desert",
+   "It marched for ten years"
   ],
-  "answer": 3,
-  "explanation": "The Byzantine forces did not advance, and nearby towns made peace.",
+  "answer": 1,
+  "explanation": "Supplies were so short that eighteen men shared one camel and some ate tree leaves, in the heat of summer.",
   "eventId": "tabuk",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
     "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
-    "pages": "print pp. 422–435",
+    "pages": "print pp. 422–434",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:118 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "118",
+    "url": "https://quran.com/9/118",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:92 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "92",
+    "url": "https://quran.com/9/92",
+    "refChecked": true
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4416 (Sa'd: 'Ali (RA) left in Madinah, like Harun to Musa)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4416",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4418 (Ka'b ibn Malik (RA): the story of Tabuk)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4422 (Abu Humayd: 'Uhud loves us' on the return)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4422",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4423 (Anas: those held back by a genuine excuse)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4423",
     "refChecked": false
    }
   ],
@@ -1922,23 +6454,776 @@
  {
   "id": "q-tabuk-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "About how many men marched to Tabuk, according to the book?",
+  "level": "kids",
+  "q": "What happened when the Muslim army reached Tabuk?",
   "options": [
-   "30,000",
-   "3,000",
-   "10,000",
-   "12,000"
+   "The enemy army did not come out to fight",
+   "There was a huge battle",
+   "They captured a great city",
+   "They turned back at once"
   ],
   "answer": 0,
-  "explanation": "It was the largest army of his lifetime, about 30,000 men.",
+  "explanation": "The Byzantines and their allies stayed away, and nearby towns such as Aylah made peace instead.",
   "eventId": "tabuk",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
     "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
-    "pages": "print pp. 422–435",
+    "pages": "print pp. 422–434",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:118 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "118",
+    "url": "https://quran.com/9/118",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:92 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "92",
+    "url": "https://quran.com/9/92",
+    "refChecked": true
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4416 (Sa'd: 'Ali (RA) left in Madinah, like Harun to Musa)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4416",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4418 (Ka'b ibn Malik (RA): the story of Tabuk)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4422 (Abu Humayd: 'Uhud loves us' on the return)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4422",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4423 (Anas: those held back by a genuine excuse)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4423",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-tabuk-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which three companions were boycotted for fifty days and then forgiven in Surah at-Tawbah?",
+  "options": [
+   "Abu Bakr, 'Umar and 'Uthman (RA)",
+   "Khalid ibn al-Walid, 'Ammar and Mu'adh (RA)",
+   "Ka'b ibn Malik, Murarah ibn ar-Rabi' and Hilal ibn Umayyah (RA)",
+   "Hudhayfah, Bilal and Salman (RA)"
+  ],
+  "answer": 2,
+  "explanation": "They stayed behind with no excuse but told the truth; Allah accepted their repentance in 9:118.",
+  "eventId": "tabuk",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print pp. 422–434",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:118 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "118",
+    "url": "https://quran.com/9/118",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:92 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "92",
+    "url": "https://quran.com/9/92",
+    "refChecked": true
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4416 (Sa'd: 'Ali (RA) left in Madinah, like Harun to Musa)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4416",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4418 (Ka'b ibn Malik (RA): the story of Tabuk)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4422 (Abu Humayd: 'Uhud loves us' on the return)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4422",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4423 (Anas: those held back by a genuine excuse)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4423",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-tabuk-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "According to the book, about how long did the whole Tabuk expedition last?",
+  "options": [
+   "About ten days",
+   "About six months",
+   "About a year",
+   "About fifty days, twenty of them at Tabuk"
+  ],
+  "answer": 3,
+  "explanation": "He left in Rajab and returned in Ramadan: about fifty days, including about twenty spent at Tabuk.",
+  "eventId": "tabuk",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print pp. 422–434",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:118 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "118",
+    "url": "https://quran.com/9/118",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:92 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "92",
+    "url": "https://quran.com/9/92",
+    "refChecked": true
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4416 (Sa'd: 'Ali (RA) left in Madinah, like Harun to Musa)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4416",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4418 (Ka'b ibn Malik (RA): the story of Tabuk)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4418",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4422 (Abu Humayd: 'Uhud loves us' on the return)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4422",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4423 (Anas: those held back by a genuine excuse)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4423",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ukaidir-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What was Ukaydir doing when Khalid's (RA) men found him?",
+  "options": [
+   "Riding out to hunt oryx",
+   "Sleeping in his castle",
+   "Leading an army to Tabuk",
+   "Trading in the market"
+  ],
+  "answer": 0,
+  "explanation": "On a moonlit night oryx came to his castle gate, and he rode out to hunt them.",
+  "eventId": "sariyyah-ukaidir",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print p. 430",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ukaidir-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Besides Dumat, from which places was Ukaydir made responsible for collecting tribute?",
+  "options": [
+   "Makkah, Ta'if and Jeddah",
+   "Khaybar, Fadak and Yanbu'",
+   "Najran, San'a' and Aden",
+   "Tabuk, Aylah and Tayma'"
+  ],
+  "answer": 3,
+  "explanation": "The book says he was charged with collecting the tribute from Dumat, Tabuk, Aylah and Tayma'.",
+  "eventId": "sariyyah-ukaidir",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+    "pages": "print p. 430",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-lat-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did the people of Thaqif ask NOT to have to do themselves?",
+  "options": [
+   "Pray",
+   "Fast in Ramadan",
+   "Break their idol al-Lat",
+   "Visit Madinah"
+  ],
+  "answer": 2,
+  "explanation": "They were afraid of al-Lat, so the Prophet ﷺ agreed to send others to pull it down.",
+  "eventId": "sariyyah-al-lat",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 446–448",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 53:19 (Sahih International translation)",
+    "surah": 53,
+    "ayah": "19",
+    "url": "https://quran.com/53/19",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-al-lat-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "According to the book, who struck down al-Lat?",
+  "options": [
+   "'Urwah ibn Mas'ud (RA)",
+   "Al-Mughirah ibn Shu'bah (RA)",
+   "'Abd Yalil ibn 'Amr",
+   "'Uthman ibn Abi al-'As (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Al-Mughirah (RA), himself of Thaqif, broke it down while the party sent under Khalid (RA) levelled it to its foundations.",
+  "eventId": "sariyyah-al-lat",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 446–448",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 53:19 (Sahih International translation)",
+    "surah": 53,
+    "ayah": "19",
+    "url": "https://quran.com/53/19",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-hamdan-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ do when he heard that Hamdan had become Muslim?",
+  "options": [
+   "He bowed down to Allah in thanks",
+   "He sent an army to Yemen",
+   "He travelled to Yemen himself",
+   "He said nothing"
+  ],
+  "answer": 0,
+  "explanation": "He prostrated in thanks and sent his greeting of peace to Hamdan.",
+  "eventId": "sariyyah-hamdan",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 449",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4349 (al-Bara': Khalid sent to Yemen, then 'Ali in his place)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4349",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1651 (Jabir: 'Ali (RA) arrived from Yemen for the Hajj)",
+    "collection": "Sahih al-Bukhari",
+    "number": "1651",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-hamdan-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How long did Khalid (RA) stay with Hamdan before 'Ali (RA) replaced him?",
+  "options": [
+   "Six days",
+   "Six weeks",
+   "Six months",
+   "Six years"
+  ],
+  "answer": 2,
+  "explanation": "The book says Khalid (RA) called them to Islam for six months without a response before 'Ali (RA) was sent.",
+  "eventId": "sariyyah-hamdan",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print p. 449",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4349 (al-Bara': Khalid sent to Yemen, then 'Ali in his place)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4349",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1651 (Jabir: 'Ali (RA) arrived from Yemen for the Hajj)",
+    "collection": "Sahih al-Bukhari",
+    "number": "1651",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-khalid-najran-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "How long was Khalid (RA) told to invite Banu al-Harith to Islam before any fighting?",
+  "options": [
+   "One hour",
+   "Three months",
+   "He was told to fight at once",
+   "Three days"
+  ],
+  "answer": 3,
+  "explanation": "He was to invite them for three days and fight only if they refused; they accepted, so there was no fighting.",
+  "eventId": "sariyyah-khalid-najran",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context only: Banu al-Harith ibn Ka'b among the delegations; the mission itself is not in the book)",
+    "chapter": "The Delegations",
+    "pages": "print p. 456",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-khalid-najran-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did Khalid (RA) do after Banu al-Harith ibn Ka'b accepted Islam?",
+  "options": [
+   "He left at once",
+   "He took their chiefs as captives",
+   "He stayed to teach them Islam and the Qur'an",
+   "He built a fort in Najran"
+  ],
+  "answer": 2,
+  "explanation": "According to Ibn Ishaq he stayed among them as a teacher, then returned with their delegation.",
+  "eventId": "sariyyah-khalid-najran",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context only: Banu al-Harith ibn Ka'b among the delegations; the mission itself is not in the book)",
+    "chapter": "The Delegations",
+    "pages": "print p. 456",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ali-yemen-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Where did 'Ali (RA) go after his work in Yemen?",
+  "options": [
+   "Back to Madinah to rest",
+   "To Syria",
+   "To Makkah to join the Farewell Hajj",
+   "To Abyssinia"
+  ],
+  "answer": 2,
+  "explanation": "He travelled from Yemen to Makkah and joined the Prophet ﷺ for the Hajj.",
+  "eventId": "sariyyah-ali-yemen",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context only: 'Ali (RA) shares the sacrifice at the Farewell Hajj; the expedition itself is not in the book)",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print p. 466",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1651 (Jabir: 'Ali (RA) arrived from Yemen for the Hajj)",
+    "collection": "Sahih al-Bukhari",
+    "number": "1651",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-ali-yemen-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why do historians discuss whether this was a separate expedition?",
+  "options": [
+   "It may be part of the same stay in Yemen as the mission to Hamdan",
+   "Its leader is unknown",
+   "It took place before the Hijrah",
+   "It was a journey by sea"
+  ],
+  "answer": 0,
+  "explanation": "Ibn Sa'd lists it on its own, but the time of 'Ali (RA) in Yemen may have included both the Hamdan mission and this one.",
+  "eventId": "sariyyah-ali-yemen",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context only: 'Ali (RA) shares the sacrifice at the Farewell Hajj; the expedition itself is not in the book)",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print p. 466",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 1651 (Jabir: 'Ali (RA) arrived from Yemen for the Hajj)",
+    "collection": "Sahih al-Bukhari",
+    "number": "1651",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dhul-khalasah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What problem did Jarir (RA) tell the Prophet ﷺ about?",
+  "options": [
+   "He could not swim",
+   "He could not read",
+   "He could not sit firmly on a horse",
+   "He was afraid of the dark"
+  ],
+  "answer": 2,
+  "explanation": "The Prophet ﷺ prayed for him to be steady, and Jarir (RA) said he never fell from a horse after that.",
+  "eventId": "sariyyah-dhul-khalasah",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4357 (Jarir: Dhul-Khalasah)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4357",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3020 (Jarir: Dhul-Khalasah)",
+    "collection": "Sahih al-Bukhari",
+    "number": "3020",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 2476 (Jarir: Dhul-Khalasah)",
+    "collection": "Sahih Muslim",
+    "number": "2476",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context only: the delegations of 9–10 AH; this mission is not in the book)",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-dhul-khalasah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "What did people call the shrine of Dhul-Khalasah?",
+  "options": [
+   "The House of Thamud",
+   "The Temple of the Sun",
+   "The Tower of Ta'if",
+   "The Ka'bah of Yemen"
+  ],
+  "answer": 3,
+  "explanation": "The hadith reports say it was called the Ka'bah of Yemen, a rival to the Ka'bah in Makkah.",
+  "eventId": "sariyyah-dhul-khalasah",
+  "sourceRefs": [
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4357 (Jarir: Dhul-Khalasah)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4357",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 3020 (Jarir: Dhul-Khalasah)",
+    "collection": "Sahih al-Bukhari",
+    "number": "3020",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 2476 (Jarir: Dhul-Khalasah)",
+    "collection": "Sahih Muslim",
+    "number": "2476",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar (context only: the delegations of 9–10 AH; this mission is not in the book)",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-usamah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Why did some people question Usamah's (RA) leadership?",
+  "options": [
+   "He was not a Muslim",
+   "He had never ridden a horse",
+   "He was very young",
+   "He lived far away"
+  ],
+  "answer": 2,
+  "explanation": "They thought he was too young, but the Prophet ﷺ said he was fit to lead, as his father had been.",
+  "eventId": "sariyyah-usamah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Last Expeditions",
+    "pages": "print p. 470",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4469 (Ibn 'Umar: Usamah's leadership questioned)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-sariyyah-usamah-2",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Who finally sent the army of Usamah (RA) on its way?",
+  "options": [
+   "Abu Bakr (RA), as the first army of his caliphate",
+   "'Umar (RA), years later",
+   "'Ali (RA), on his return from Yemen",
+   "The army never left"
+  ],
+  "answer": 0,
+  "explanation": "The army waited during the Prophet's ﷺ last illness and was the first sent out under Abu Bakr (RA).",
+  "eventId": "sariyyah-usamah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Last Expeditions",
+    "pages": "print p. 470",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 4469 (Ibn 'Umar: Usamah's leadership questioned)",
+    "collection": "Sahih al-Bukhari",
+    "number": "4469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-building-madinah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Where did the Prophet ﷺ build his mosque in Madinah?",
+  "options": [
+   "On top of a mountain",
+   "On the land where his camel knelt down",
+   "Inside a fort of Quraysh",
+   "Beside the sea"
+  ],
+  "answer": 1,
+  "explanation": "His camel knelt on land belonging to two orphans. It was bought from them, and the mosque was built there.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Charter of Islamic Alliance",
+    "pages": "print pp. 187–190",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-building-madinah-2",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who was told to call the adhan for the prayer in Madinah?",
+  "options": [
+   "Abu Ayyub (RA)",
+   "'Abdur-Rahman ibn 'Awf (RA)",
+   "Sa'd ibn ar-Rabi' (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 3,
+  "explanation": "After the companions discussed how to call people to prayer, Bilal (RA) was told to stand and make the call.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Charter of Islamic Alliance",
+    "pages": "print pp. 187–190",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 604 (Ibn 'Umar: how the call to prayer began)",
+    "collection": "Sahih al-Bukhari",
+    "number": "604",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-building-madinah-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Offered half of his brother's wealth, what did 'Abdur-Rahman ibn 'Awf (RA) ask for instead?",
+  "options": [
+   "To be shown the market",
+   "A house next to the mosque",
+   "A share of the palm groves",
+   "A horse and a sword"
+  ],
+  "answer": 0,
+  "explanation": "He thanked Sa'd ibn ar-Rabi' (RA), asked only to be shown the market, and soon earned his own living.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Charter of Islamic Alliance",
+    "pages": "print pp. 187–190",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-building-madinah-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Under the pact with the Jewish tribes, how were disputes between the parties to be settled?",
+  "options": [
+   "By the leaders of Quraysh",
+   "By a vote of every clan",
+   "By referring them to Allah and His Messenger ﷺ",
+   "By the ruler of Abyssinia"
+  ],
+  "answer": 2,
+  "explanation": "The pact said that any disagreement among those who signed it would be referred to Allah and His Messenger ﷺ.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Non-Aggression Pact with the Jews",
+    "pages": "print pp. 197–198",
     "refChecked": false
    }
   ],
@@ -1948,22 +7233,22 @@
   "id": "q-year-of-delegations-1",
   "set": "timeline",
   "level": "kids",
-  "q": "What were the delegations that came to Madinah?",
+  "q": "Where did the delegations travel to meet the Prophet ﷺ?",
   "options": [
-   "Armies",
-   "Groups sent by tribes to meet the Prophet ﷺ",
-   "Traders selling dates",
-   "Builders for the mosque"
+   "Ta'if",
+   "Damascus",
+   "Madinah",
+   "Najran"
   ],
-  "answer": 1,
-  "explanation": "Tribes from all over Arabia sent groups to meet him and learn about Islam.",
+  "answer": 2,
+  "explanation": "The tribes sent their delegations to Madinah, where they were usually received in the mosque.",
   "eventId": "year-of-delegations",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
     "chapter": "The Delegations",
-    "pages": "print pp. 441–460",
+    "pages": "print pp. 443–457",
     "refChecked": false
    }
   ],
@@ -1972,23 +7257,73 @@
  {
   "id": "q-year-of-delegations-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "Whom did the Prophet ﷺ send back with the delegation of Najran as 'the trustworthy one of this nation'?",
+  "level": "kids",
+  "q": "Which people, who had once treated the Prophet ﷺ badly, sent a delegation and became Muslims?",
   "options": [
-   "Mu'adh ibn Jabal (RA)",
-   "Khalid ibn al-Walid (RA)",
-   "Abu 'Ubaydah ibn al-Jarrah (RA)",
-   "Zaid ibn Harithah (RA)"
+   "Thaqif, the people of Ta'if",
+   "The Byzantines",
+   "The people of Abyssinia",
+   "The Persians"
   ],
-  "answer": 2,
-  "explanation": "Abu 'Ubaydah (RA) was sent to receive what had been agreed with Najran.",
+  "answer": 0,
+  "explanation": "Thaqif of Ta'if came in Ramadan 9 AH and accepted Islam.",
   "eventId": "year-of-delegations",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
     "chapter": "The Delegations",
-    "pages": "print pp. 441–460",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-year-of-delegations-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Whom did the Prophet ﷺ send with the people of Najran, calling him the trustworthy one of this ummah?",
+  "options": [
+   "Khalid ibn al-Walid (RA)",
+   "Mu'adh ibn Jabal (RA)",
+   "'Ali ibn Abi Talib (RA)",
+   "Abu 'Ubaydah ibn al-Jarrah (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Najran asked for a trustworthy man to receive what had been agreed, and he sent Abu 'Ubaydah ibn al-Jarrah (RA).",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-year-of-delegations-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why was 'Uthman ibn Abi al-'As (RA) made leader of Thaqif although he was the youngest delegate?",
+  "options": [
+   "He was the richest",
+   "He was the keenest to learn the Qur'an and the religion",
+   "He was the best fighter",
+   "He was the oldest chief's son"
+  ],
+  "answer": 1,
+  "explanation": "He spent the midday rest learning the Qur'an and asking about the religion, and the Prophet ﷺ appointed him for that eagerness.",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
     "refChecked": false
    }
   ],
@@ -1998,22 +7333,29 @@
   "id": "q-farewell-hajj-1",
   "set": "timeline",
   "level": "kids",
-  "q": "Where did the Prophet ﷺ give his Farewell Sermon?",
+  "q": "Where did the Prophet ﷺ give his great address on the Day of 'Arafah?",
   "options": [
-   "On top of Mount Uhud",
-   "Inside the Ka'bah",
-   "In Madinah",
-   "In the valley of 'Uranah at 'Arafah"
+   "On the roof of the Ka'bah",
+   "In the valley of 'Uranah at 'Arafah",
+   "On the top of Jabal al-Rahmah",
+   "In the market of Madinah"
   ],
-  "answer": 3,
-  "explanation": "He spoke from the valley of 'Uranah (Batn al-Wadi) at 'Arafah, then stood near Jabal al-Rahmah.",
+  "answer": 1,
+  "explanation": "He spoke from the valley of 'Uranah (Batn al-Wadi) at 'Arafah, and only afterwards stood near Jabal al-Rahmah in supplication.",
   "eventId": "farewell-hajj",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
     "chapter": "The Farewell Pilgrimage",
-    "pages": "print pp. 461–470",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218 (Jabir ibn 'Abdullah: the Hajj of the Prophet ﷺ)",
+    "collection": "Sahih Muslim",
+    "number": "1218",
     "refChecked": false
    }
   ],
@@ -2022,23 +7364,48 @@
  {
   "id": "q-farewell-hajj-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "Which verse was revealed at the Farewell Hajj, telling the Muslims their religion was complete?",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ teach about people's lives, belongings and good name?",
   "options": [
-   "Qur'an 5:3",
-   "Qur'an 2:144",
-   "Qur'an 48:1",
-   "Qur'an 110:1"
+   "They do not matter much",
+   "They only matter in Makkah",
+   "They are sacred and must not be harmed",
+   "They belong to the strongest tribe"
   ],
-  "answer": 0,
-  "explanation": "Qur'an 5:3 says that Allah has perfected the religion and completed His favour.",
+  "answer": 2,
+  "explanation": "He declared them as sacred as that holy day, month and town.",
   "eventId": "farewell-hajj",
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
     "chapter": "The Farewell Pilgrimage",
-    "pages": "print pp. 461–470",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-farewell-hajj-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which verse, revealed at the Farewell Hajj, speaks of the religion being perfected?",
+  "options": [
+   "Qur'an 110:1",
+   "Qur'an 3:144",
+   "Qur'an 8:75",
+   "Qur'an 5:3"
+  ],
+  "answer": 3,
+  "explanation": "Qur'an 5:3 says that Allah has perfected the religion, completed His favour and approved Islam as religion.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
     "refChecked": false
    },
    {
@@ -2053,18 +7420,43 @@
   "reviewStatus": "draft"
  },
  {
+  "id": "q-farewell-hajj-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many pilgrims does the book give for the Farewell Hajj in its chapter on the pilgrimage?",
+  "options": [
+   "124,000 or 144,000",
+   "10,000",
+   "30,000",
+   "About 1,400"
+  ],
+  "answer": 0,
+  "explanation": "The book gives 124,000 or 144,000; reports of the crowd's size differ.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
   "id": "q-his-passing-1",
   "set": "timeline",
   "level": "kids",
-  "q": "Who led the prayers when the Prophet ﷺ was too ill to do so?",
+  "q": "In whose room did the Prophet ﷺ stay during his last illness?",
   "options": [
-   "'Umar (RA)",
-   "Abu Bakr (RA)",
-   "'Ali (RA)",
-   "Bilal (RA)"
+   "Fatimah (RA)",
+   "'A'ishah (RA)",
+   "Hafsah (RA)",
+   "Umm Salamah (RA)"
   ],
   "answer": 1,
-  "explanation": "He asked that Abu Bakr (RA) lead the people in prayer.",
+  "explanation": "His wives agreed that he should be nursed in the room of 'A'ishah (RA), beside the mosque.",
   "eventId": "his-passing",
   "sourceRefs": [
    {
@@ -2080,16 +7472,41 @@
  {
   "id": "q-his-passing-2",
   "set": "timeline",
-  "level": "deep",
-  "q": "During his final illness, what did the Prophet ﷺ ask for before going out to address the people?",
+  "level": "kids",
+  "q": "Who led the prayers when the Prophet ﷺ became too ill to lead them?",
   "options": [
-   "Zamzam water to drink",
-   "To be carried to al-Baqi'",
-   "Seven waterskins, their mouths not yet untied, poured over him",
-   "Honey mixed with water"
+   "'Umar (RA)",
+   "'Ali (RA)",
+   "Abu Bakr (RA)",
+   "Bilal (RA)"
   ],
   "answer": 2,
-  "explanation": "He asked for seven waterskins to be poured over him to ease the fever; this narration does not name any particular well.",
+  "explanation": "He sent word for Abu Bakr (RA) to lead the people in prayer.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-his-passing-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which verse did Abu Bakr (RA) recite to steady the grieving Muslims?",
+  "options": [
+   "Qur'an 3:144",
+   "Qur'an 5:3",
+   "Qur'an 110:1",
+   "Qur'an 59:9"
+  ],
+  "answer": 0,
+  "explanation": "He recited Qur'an 3:144, which says that Muhammad ﷺ is a messenger and that messengers before him had passed on.",
   "eventId": "his-passing",
   "sourceRefs": [
    {
@@ -2100,10 +7517,36 @@
     "refChecked": false
    },
    {
-    "kind": "hadith",
-    "label": "Sahih al-Bukhari 198",
-    "collection": "Sahih al-Bukhari",
-    "number": "198",
+    "kind": "quran",
+    "label": "Qur'an 3:144 (Sahih International translation)",
+    "surah": 3,
+    "ayah": "144",
+    "url": "https://quran.com/3/144",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-his-passing-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "According to the book, how old was the Prophet ﷺ when he passed away?",
+  "options": [
+   "Forty years",
+   "Fifty-three years",
+   "Sixty years and two months",
+   "Sixty-three years and four days"
+  ],
+  "answer": 3,
+  "explanation": "The book gives sixty-three years and four days; a few narrations give other ages.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
     "refChecked": false
    }
   ],

@@ -7,7 +7,7 @@ Status: **working policy, pending scholar review.** Every rule is numbered so it
 - **D1. Never depicted.** The Prophet Muhammad ﷺ, any prophet (AS), his wives, his children, his family, and any named companion (RA). No face, silhouette, shadow, back view, outline, hand, or crowd member "standing in" for them.
 - **D2. Applies to every medium.** Illustrations, SVG scenes, icons, photos, paintings, film stills, "artist's impressions", AI images.
 - **D3. Showing presence without depiction.** Use places, objects, animals, light and calligraphy: his name in Arabic calligraphy, a soft glow, the spider's web at Thawr, the camel al-Qaswa', an empty path. Footprints, hands and shadows are **not** allowed (too close to a body).
-- **D4. Only drawn characters.** The three fictional present-day narrators: two children and a grandparent storyteller. No other human figure is drawn.
+- **D4. No drawn people at all.** (Decided by the project owner, round 2: no fictional narrators.) Story Mode comics show places, animals, objects, light and calligraphy only; no human figure of any kind is drawn — not the Prophet ﷺ, not companions, not opponents, not crowds or soldiers. An army is shown by tents, banners, dust and an elephant, never by figures. **[test]** panel art ids must come from the art kit, which contains no human figures.
 - **D5. People cards.** Calligraphy or geometric fronts only. **No portraits for anyone**, including opponents and unnamed people. **[test]** `people.json` has no image field.
 - **D6. Opponents and battles.** No people in battle maps; positions are simple shapes (rectangles, arrows). No gore.
 
@@ -21,7 +21,7 @@ Status: **working policy, pending scholar review.** Every rule is numbered so it
 
 ## S — Speech
 
-- **S1. Speech bubbles are for narrators only.** **[test]** a `narrator` panel's `speaker` must be one of `narrator-girl`, `narrator-boy`, `narrator-grandparent`.
+- **S1. No speech bubbles.** Comics are narrated by the author in caption boxes, like a non-fiction comic. **[test]** any `bubble` field, or a `narrator` panel, fails the build.
 - **S2. Historical words are quotes, never dialogue.** Words of the Prophet ﷺ or any historical person appear only in a `quote` with a required `source`: Qur'an (surah:ayah) or hadith (collection + number). **[test]** a quote without a complete source fails.
 - **S3. No source → narrate indirectly.** "He told them to be patient," not a quotation.
 - **S4. Never invent or paraphrase speech as if he ﷺ said it.** Indirect narration must still follow a known report.

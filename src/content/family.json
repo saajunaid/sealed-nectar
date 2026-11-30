@@ -1,0 +1,43 @@
+{
+ "grandfather": { "personId": "abdul-muttalib" },
+ "grandfatherChildren": [
+  { "personId": "abdullah-ibn-abdul-muttalib", "note": "his father" },
+  { "personId": "abu-talib" },
+  { "personId": "hamzah" },
+  { "personId": "al-abbas" },
+  { "personId": "abu-lahab" },
+  { "personId": "safiyyah-bint-abdul-muttalib", "note": "aunt" },
+  { "name": "Umaymah bint 'Abd al-Muttalib", "note": "aunt; mother of Zainab bint Jahsh" }
+ ],
+ "parents": [ { "personId": "abdullah-ibn-abdul-muttalib", "note": "father" }, { "personId": "aminah", "note": "mother" } ],
+ "nurses": [ { "personId": "thuwaybah", "note": "nursed him first" }, { "personId": "halimah", "note": "foster mother in the desert" }, { "personId": "umm-ayman", "note": "his nurse at home" } ],
+ "carers": [ { "personId": "abdul-muttalib", "note": "grandfather, cared for him after his mother died" }, { "personId": "abu-talib", "note": "uncle, raised him from age 8" }, { "personId": "fatimah-bint-asad", "note": "Abu Talib's wife, cared for him as a boy" } ],
+ "wives": [
+  { "personId": "khadijah", "father": { "name": "Khuwaylid ibn Asad" }, "children": ["al-qasim", "zainab-bint-muhammad", "ruqayyah", "umm-kulthum", "fatimah", "abdullah-ibn-muhammad"] },
+  { "personId": "sawdah", "father": { "name": "Zam'ah ibn Qays" }, "children": [] },
+  { "personId": "aishah", "father": { "personId": "abu-bakr" }, "children": [] },
+  { "personId": "hafsah", "father": { "personId": "umar" }, "children": [] },
+  { "personId": "zainab-bint-khuzaymah", "father": { "name": "Khuzaymah ibn al-Harith" }, "children": [] },
+  { "personId": "umm-salamah", "father": { "name": "Abu Umayyah ibn al-Mughirah" }, "children": [] },
+  { "personId": "zainab-bint-jahsh", "father": { "name": "Jahsh ibn Ri'ab" }, "children": [], "note": "Her mother Umaymah was his aunt." },
+  { "personId": "juwayriyah", "father": { "name": "al-Harith ibn Dirar" }, "children": [] },
+  { "personId": "umm-habibah", "father": { "personId": "abu-sufyan" }, "children": [] },
+  { "personId": "safiyyah", "father": { "personId": "huyayy-ibn-akhtab" }, "children": [] },
+  { "personId": "maymunah", "father": { "name": "al-Harith ibn Hazn" }, "children": [] },
+  { "personId": "mariyah", "children": ["ibrahim-ibn-muhammad"], "note": "Scholars differ on whether she was a wife or an umm walad; see her card." }
+ ],
+ "daughters": [
+  { "personId": "zainab-bint-muhammad", "husbands": [ { "personId": "abu-al-as" } ], "children": [ { "personId": "umamah" }, { "name": "'Ali ibn Abi al-'As", "note": "died young" } ] },
+  { "personId": "ruqayyah", "husbands": [ { "personId": "uthman" } ], "children": [ { "name": "'Abdullah ibn 'Uthman", "note": "died young" } ], "note": "Earlier engaged to 'Utbah, son of Abu Lahab; that marriage was never completed." },
+  { "personId": "umm-kulthum", "husbands": [ { "personId": "uthman", "note": "after Ruqayyah's death" } ], "children": [] },
+  { "personId": "fatimah", "husbands": [ { "personId": "ali" } ], "children": [ { "personId": "al-hasan" }, { "personId": "al-husayn" }, { "personId": "zainab-bint-ali" }, { "name": "Umm Kulthum bint 'Ali" } ] }
+ ],
+ "household": [
+  { "personId": "ali", "note": "cousin, raised in his home" },
+  { "personId": "zaid-ibn-harithah", "note": "freed and raised as a son, before adoption by name was ended" },
+  { "personId": "usamah-ibn-zaid", "note": "son of Zaid and Umm Ayman" },
+  { "personId": "jafar", "note": "cousin" }
+ ],
+ "reviewStatus": "draft",
+ "sourceRefs": [ { "kind": "book", "label": "The Sealed Nectar", "chapter": "The Prophetic Household", "pages": "print pp. 483–491", "refChecked": false } ]
+}

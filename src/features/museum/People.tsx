@@ -1,5 +1,5 @@
 import { Link, useParams } from '@tanstack/react-router'
-import { RotateCcw, Network } from 'lucide-react'
+import { RotateCcw } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import { PERSON_CATEGORIES, displayName } from '../../content/meta'
 import { people, personById } from '../../content/people'
@@ -8,6 +8,7 @@ import type { Person } from '../../schemas'
 import { Arabic, DeepSections, DraftBadge, ModeBlock, Paras, PillRow, Quote, SaveButton, SearchInput, SectionHeader, SourceList } from '../../components/ui'
 import { useTrackVisit } from './useTrackVisit'
 import { NotFound } from './NotFound'
+import { FamilyTree } from './FamilyTree'
 
 type Cat = (typeof PERSON_CATEGORIES)[number]['id'] | 'all' | 'tree'
 const OPTIONS = [{ id: 'all' as const, label: 'All' }, ...PERSON_CATEGORIES, { id: 'tree' as const, label: 'Family tree' }]
@@ -45,9 +46,9 @@ function FlipCard({ p }: { p: Person }) {
     <div className={`flip-card ${flipped ? 'is-flipped' : ''}`}>
       <div className="flip-card-inner">
         <div className="flip-face" aria-hidden={flipped}>
-          <div className="relative h-28 -mx-5 -mt-5 mb-2 grid place-items-center bg-surface-low overflow-hidden">
+          <div className="relative h-28 shrink-0 -mx-5 -mt-5 mb-2 grid place-items-center bg-surface-low overflow-hidden">
             <div className="geo-pattern absolute inset-0" aria-hidden />
-            <Arabic className="relative text-3xl text-primary px-3 text-center">{p.arabic}</Arabic>
+            <Arabic className="relative card-arabic text-primary text-center">{p.arabic}</Arabic>
           </div>
           <span className="label">{cat}</span>
           <h3 className="h-card">{displayName(p)}</h3>
@@ -62,9 +63,9 @@ function FlipCard({ p }: { p: Person }) {
         <div className="flip-face flip-back" aria-hidden={!flipped}>
           <h3 className="h-card">{displayName(p)}</h3>
           <span className="label">Role in the Seerah</span>
-          <ModeBlock kids={<p className="text-sm m-0">{p.kids[0]}</p>} deep={<p className="text-sm m-0">{p.deep.story[0]}</p>} />
+          <ModeBlock kids={<p className="text-sm m-0 line-clamp-6">{p.kids[0]}</p>} deep={<p className="text-sm m-0 line-clamp-6">{p.deep.story[0]}</p>} />
           <span className="label mt-1">Remembered for</span>
-          <p className="text-sm m-0">{p.deep.remembered[0].split('. ').slice(0, 2).join('. ')}{p.deep.remembered[0].includes('. ') ? '.' : ''}</p>
+          <p className="text-sm m-0 line-clamp-3">{p.deep.remembered[0].split('. ').slice(0, 2).join('. ')}{p.deep.remembered[0].includes('. ') ? '.' : ''}</p>
           <div className="flex gap-2 mt-auto pt-2">
             <Link to="/people/$id" params={{ id: p.id }} className="btn btn-primary flex-1" tabIndex={flipped ? 0 : -1}>Read more</Link>
             <button type="button" className="btn" onClick={() => setFlipped(false)} tabIndex={flipped ? 0 : -1} aria-label={`Flip back: ${p.name}`}><RotateCcw size={16} aria-hidden /></button>
@@ -114,39 +115,5 @@ export function PersonDetail() {
       <Link to="/quiz" search={{ person: p.id }} className="btn self-start">Quiz yourself on {p.name.split(' ')[0]}</Link>
       <SourceList refs={p.sourceRefs} />
     </article>
-  )
-}
-
-/** Simple lineage tree for Banu Hashim and the household (spec §3.2.2). Names only — no portraits. */
-function FamilyTree() {
-  const N = ({ id, label }: { id?: string; label?: string }) => {
-    const p = id ? personById.get(id) : undefined
-    const text = label ?? (p ? displayName(p) : id)
-    return p ? <Link to="/people/$id" params={{ id: p.id }} className="btn text-sm">{text}</Link> : <span className="btn text-sm cursor-default">{text}</span>
-  }
-  const Row = ({ title, ids }: { title: string; ids: string[] }) => (
-    <div className="flex flex-col items-center gap-2"><span className="label">{title}</span><div className="flex flex-wrap justify-center gap-2">{ids.map((i) => <N key={i} id={i} />)}</div></div>
-  )
-  const Down = () => <div className="w-px h-6 bg-line-strong mx-auto" aria-hidden />
-  return (
-    <figure className="card p-5 overflow-x-auto m-0" aria-label="Family tree of Banu Hashim and the Prophet's household">
-      <div className="flex items-center gap-2 mb-4"><Network size={20} className="text-primary" aria-hidden /><h2 className="h-card">Banu Hashim & the household</h2></div>
-      <div className="flex flex-col items-center gap-1 min-w-[300px]">
-        <Row title="Grandfather" ids={['abdul-muttalib']} />
-        <Down />
-        <Row title="His sons (the Prophet's father and uncles ﷺ)" ids={['abdullah-ibn-abdul-muttalib', 'abu-talib', 'hamzah', 'al-abbas', 'abu-lahab']} />
-        <Down />
-        <div className="flex flex-col items-center gap-1"><span className="label">'Abdullah + Aminah</span><div className="flex gap-2"><N id="abdullah-ibn-abdul-muttalib" /><N id="aminah" /></div></div>
-        <Down />
-        <div className="arch-card is-featured px-8"><span lang="ar" dir="rtl" className="text-3xl text-primary">مُحَمَّد ﷺ</span><span className="label">The Prophet Muhammad ﷺ</span></div>
-        <Down />
-        <Row title="Mothers of the Believers" ids={people.filter((p) => p.category === 'wives').map((p) => p.id)} />
-        <Down />
-        <Row title="His children" ids={people.filter((p) => p.category === 'children').map((p) => p.id)} />
-        <Down />
-        <Row title="Cousins raised close to him" ids={['ali', 'jafar']} />
-        <p className="text-xs text-ink-soft mt-4 text-center max-w-prose">Simplified. Abu Talib's sons 'Ali and Ja'far (RA) were his cousins; 'Ali (RA) married his daughter Fatimah (RA). Halimah (foster mother) and Umm Ayman (his nurse) cared for him as a child.</p>
-      </div>
-    </figure>
   )
 }

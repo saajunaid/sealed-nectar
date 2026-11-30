@@ -1,0 +1,179 @@
+[
+ {
+  "id": "q-story-elephant-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Where did Abraha build his big church?",
+  "options": [
+   "Makkah",
+   "San'a in Yemen",
+   "Madinah",
+   "Damascus"
+  ],
+  "answer": 1,
+  "explanation": "Abraha built a grand church in San'a, hoping the Arabs would go there instead of to the Ka'bah.",
+  "eventId": "year-of-the-elephant",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abdul-Muttalib (the Elephant raid)",
+    "pages": "print pp. 51–53",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-elephant-2",
+  "set": "story",
+  "level": "kids",
+  "q": "What did Abraha's army bring that the Arabs had never seen in battle?",
+  "options": [
+   "Ships",
+   "Horses",
+   "Elephants",
+   "Chariots"
+  ],
+  "answer": 2,
+  "explanation": "The army marched with elephants — the book says nine or thirteen of them.",
+  "eventId": "year-of-the-elephant",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abdul-Muttalib (the Elephant raid)",
+    "pages": "print pp. 51–53",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-elephant-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the great elephant do in the valley of Muhassir?",
+  "options": [
+   "It ran to the Ka'bah",
+   "It knelt down and would not go towards the Ka'bah",
+   "It fell asleep",
+   "It swam away"
+  ],
+  "answer": 1,
+  "explanation": "Whenever it was turned towards the Ka'bah it knelt down; in any other direction it walked.",
+  "eventId": "year-of-the-elephant",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abdul-Muttalib (the Elephant raid)",
+    "pages": "print pp. 51–53",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-elephant-4",
+  "set": "story",
+  "level": "kids",
+  "q": "What did Allah send against the army?",
+  "options": [
+   "A flood",
+   "Flocks of birds carrying stones",
+   "A sandstorm",
+   "Wolves"
+  ],
+  "answer": 1,
+  "explanation": "Allah sent birds in flocks carrying stones of baked clay (Qur'an 105:3–4).",
+  "eventId": "year-of-the-elephant",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 105:1–5 (Sahih International translation)",
+    "surah": 105,
+    "ayah": "1-5",
+    "url": "https://quran.com/105/1-5",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-elephant-5",
+  "set": "story",
+  "level": "kids",
+  "q": "Which surah of the Qur'an tells this story?",
+  "options": [
+   "Surah al-Fil",
+   "Surah al-Kawthar",
+   "Surah Quraysh",
+   "Surah an-Nas"
+  ],
+  "answer": 0,
+  "explanation": "Surah al-Fil, 'The Elephant', is the 105th surah.",
+  "eventId": "year-of-the-elephant",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 105:1–5 (Sahih International translation)",
+    "surah": 105,
+    "ayah": "1-5",
+    "url": "https://quran.com/105/1-5",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-elephant-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Roughly how long before the Prophet's birth ﷺ did the Elephant event happen, according to the book?",
+  "options": [
+   "A year",
+   "About 50–55 days",
+   "Ten years",
+   "On the same day"
+  ],
+  "answer": 1,
+  "explanation": "The book places it in Muharram, fifty or fifty-five days before his birth ﷺ.",
+  "eventId": "year-of-the-elephant",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abdul-Muttalib (the Elephant raid)",
+    "pages": "print pp. 51–53",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-elephant-7",
+  "set": "story",
+  "level": "deep",
+  "q": "Where did the people of Makkah go when the army came?",
+  "options": [
+   "They fought at the city gates",
+   "They went up into the hills and mountain tops",
+   "They sailed to Abyssinia",
+   "They hid inside the Ka'bah"
+  ],
+  "answer": 1,
+  "explanation": "They withdrew to the hills around Makkah and came back once the army was destroyed.",
+  "eventId": "year-of-the-elephant",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abdul-Muttalib (the Elephant raid)",
+    "pages": "print pp. 51–53",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ }
+]

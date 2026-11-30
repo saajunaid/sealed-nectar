@@ -14,7 +14,6 @@ const personIds = new Set(people.map((p) => p.id))
 const eventIds = new Set(events.map((e) => e.id))
 const placeIds = new Set(places.map((p) => p.id))
 const photoIds = new Set(photos.map((p) => p.id))
-const NARRATORS = new Set(['narrator-girl', 'narrator-boy', 'narrator-grandparent'])
 
 /** Walk any JSON value, yielding every object with its path. */
 function* objects(v: unknown, path = '$'): Generator<[string, Record<string, unknown>]> {
@@ -32,10 +31,11 @@ function* strings(v: unknown, path = '$'): Generator<[string, string]> {
 const all = allContentText().map(([f, t]) => [f, JSON.parse(t)] as const)
 
 describe('speech policy (§2.2)', () => {
-  it('speech bubbles only for fictional narrators', () => {
+  it('no speech bubbles or narrator panels anywhere (DEPICTION_POLICY S1, D4)', () => {
     for (const [file, data] of all)
       for (const [p, o] of objects(data)) {
-        if ('bubble' in o || o.type === 'narrator') expect(NARRATORS.has(String(o.speaker)), `${file} ${p}: bubble for "${o.speaker}"`).toBe(true)
+        expect('bubble' in o, `${file} ${p}: speech bubble`).toBe(false)
+        expect(o.type === 'narrator' || 'speaker' in o && !('source' in o) && !('text' in o), `${file} ${p}: narrator/speaker panel`).toBe(false)
       }
   })
   it('every quote has a complete source', () => {
@@ -54,6 +54,9 @@ describe('speech policy (§2.2)', () => {
 })
 
 describe('depiction policy (D5, P1–P5)', () => {
+  it('person names carry no honorific (displayName adds it once)', () => {
+    for (const p of people) expect(/\((RA|AS)\)|ﷺ/.test(p.name), `${p.id}: "${p.name}"`).toBe(false)
+  })
   it('people have no image/portrait fields', () => {
     for (const p of people) for (const k of ['image', 'photo', 'portrait', 'photoIds', 'img']) expect(k in p, `${p.id}.${k}`).toBe(false)
   })
@@ -95,6 +98,11 @@ describe('cross-references', () => {
       for (const id of p.photoIds) expect(photoIds.has(id), `${p.id} → photo ${id}`).toBe(true)
     }
     for (const ph of photos) expect(placeIds.has(ph.placeId), `${ph.id} → place ${ph.placeId}`).toBe(true)
+  })
+  it('family tree → people (every personId exists)', () => {
+    const fam = readJson<Record<string, unknown>>('family.json')
+    for (const [p, o] of objects(fam)) if (typeof o.personId === 'string') expect(personIds.has(o.personId), `family ${p} → ${o.personId}`).toBe(true)
+    for (const w of fam.wives as { children: string[] }[]) for (const c of w.children) expect(personIds.has(c), `family child ${c}`).toBe(true)
   })
   it('quizzes → events, people, places', () => {
     for (const q of quizzes) {

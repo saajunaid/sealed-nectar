@@ -1,13 +1,43 @@
 # Draft report (spec §2.3)
 
-Nothing goes public as "reviewed" without a knowledgeable human check. **107 of 107** core items are `draft` (+ quiz questions: 279 draft).
+Nothing goes public as "reviewed" without a knowledgeable human check. **217 of 217** core items are `draft` (+ quiz questions: 551 draft).
 
-## Hadith references not yet checked on sunnah.com (44)
+## Hadith references not yet checked on sunnah.com (90)
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1303 — Sahih al-Bukhari 1303
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043
+- mariyah: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043 (the eclipse on the day Ibrahim died)
+- mariyah: Sahih al-Bukhari 1303 — Sahih al-Bukhari 1303 (his tears for Ibrahim)
+- safiyyah-bint-abdul-muttalib: Sahih al-Bukhari 2753 — Sahih al-Bukhari 2753 (the warning to his near kin, naming Safiyyah)
+- umamah: Sahih al-Bukhari 516 — Sahih al-Bukhari 516 (praying while carrying Umamah)
+- al-hasan: Sahih al-Bukhari 3749 — Sahih al-Bukhari 3749 (carrying al-Hasan and asking Allah to love him)
+- al-hasan: Sahih al-Bukhari 3753 — Sahih al-Bukhari 3753 (his two fragrant flowers of this world)
+- al-hasan: Sahih al-Bukhari 2704 — Sahih al-Bukhari 2704 (a leader through whom Allah may reconcile two groups)
+- al-hasan: Jami' at-Tirmidhi 3768 — Jami' at-Tirmidhi 3768 (leaders of the youth of Paradise)
+- al-husayn: Sahih al-Bukhari 3753 — Sahih al-Bukhari 3753 (his two fragrant flowers of this world)
+- al-husayn: Jami' at-Tirmidhi 3768 — Jami' at-Tirmidhi 3768 (leaders of the youth of Paradise)
+- abu-al-as: Sahih al-Bukhari 3729 — Sahih al-Bukhari 3729 (praise of his son-in-law Abu al-'As)
+- abu-sufyan: Sahih al-Bukhari 7 — Sahih al-Bukhari 7 (Heraclius questions Abu Sufyan)
 - taif: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231 ('A'ishah (RA): the angel of the mountains)
 - taif: Sahih Muslim 1795 — Sahih Muslim 1795 ('A'ishah (RA): the angel of the mountains)
-- his-passing: Sahih al-Bukhari 198 — Sahih al-Bukhari 198
+- building-madinah: Sahih al-Bukhari 604 — Sahih al-Bukhari 604 (Ibn 'Umar: how the call to prayer began; Bilal (RA) told to make the call)
+- sariyyah-al-fuls: Sahih al-Bukhari 3595 — Sahih al-Bukhari 3595 ('Adi ibn Hatim (RA): the woman travelling from al-Hirah)
+- sariyyah-jeddah-coast: Sahih al-Bukhari 4340 — Sahih al-Bukhari 4340 (the commander who ordered his men into a fire)
+- sariyyah-ukkashah-jinab: Sahih al-Bukhari 6542 — Sahih al-Bukhari 6542 ('Ukkashah (RA) and the seventy thousand)
+- tabuk: Sahih al-Bukhari 4416 — Sahih al-Bukhari 4416 (Sa'd: 'Ali (RA) left in Madinah, like Harun to Musa)
+- tabuk: Sahih al-Bukhari 4416 — Sahih al-Bukhari 4416 (Sa'd: 'Ali (RA) left in Madinah, like Harun to Musa)
+- tabuk: Sahih al-Bukhari 4418 — Sahih al-Bukhari 4418 (Ka'b ibn Malik (RA): the story of Tabuk)
+- tabuk: Sahih al-Bukhari 4422 — Sahih al-Bukhari 4422 (Abu Humayd: 'Uhud loves us' on the return)
+- tabuk: Sahih al-Bukhari 4423 — Sahih al-Bukhari 4423 (Anas: those held back by a genuine excuse)
+- sariyyah-hamdan: Sahih al-Bukhari 4349 — Sahih al-Bukhari 4349 (al-Bara': Khalid sent to Yemen, then 'Ali in his place)
+- sariyyah-hamdan: Sahih al-Bukhari 1651 — Sahih al-Bukhari 1651 (Jabir: 'Ali (RA) arrived from Yemen for the Hajj)
+- sariyyah-ali-yemen: Sahih al-Bukhari 1651 — Sahih al-Bukhari 1651 (Jabir: 'Ali (RA) arrived from Yemen for the Hajj)
+- sariyyah-dhul-khalasah: Sahih al-Bukhari 4357 — Sahih al-Bukhari 4357 (Jarir: Dhul-Khalasah)
+- sariyyah-dhul-khalasah: Sahih al-Bukhari 3020 — Sahih al-Bukhari 3020 (Jarir: Dhul-Khalasah)
+- sariyyah-dhul-khalasah: Sahih Muslim 2476 — Sahih Muslim 2476 (Jarir: Dhul-Khalasah)
+- sariyyah-usamah: Sahih al-Bukhari 4469 — Sahih al-Bukhari 4469 (Ibn 'Umar: Usamah's leadership questioned)
+- sariyyah-usamah: Sahih al-Bukhari 4469 — Sahih al-Bukhari 4469 (Ibn 'Umar: Usamah's leadership questioned)
+- farewell-hajj: Sahih Muslim 1218 — Sahih Muslim 1218 (Jabir ibn 'Abdullah: the Hajj of the Prophet ﷺ)
+- his-passing: Sahih al-Bukhari 198 — Sahih al-Bukhari 198 ('A'ishah (RA): nursed in her house; seven waterskins poured over him)
 - safa-and-marwah: Sahih al-Bukhari 3364 — Sahih al-Bukhari 3364 (Ibn 'Abbas on Hajar and Isma'il)
 - taif: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231 ('A'ishah (RA): the angel of the mountains)
 - masjid-quba: Sahih al-Bukhari 1193 — Sahih al-Bukhari 1193 (Ibn 'Umar: visiting Quba walking or riding)
@@ -22,6 +52,22 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **107 of 
 - bir-ghars: Sunan Ibn Majah 1468 (da'if (weak)) — Sunan Ibn Majah 1468
 - bir-ha: Sahih al-Bukhari 1461 — Sahih al-Bukhari 1461
 - bir-budaah: Sunan Abi Dawud 66 — Sunan Abi Dawud 66
+- masjid-al-jiranah: Sahih al-Bukhari 1778 — Sahih al-Bukhari 1778
+- masjid-al-jiranah: Sahih al-Bukhari 3066 — Sahih al-Bukhari 3066
+- masjid-at-taneem: Sahih al-Bukhari 1518 — Sahih al-Bukhari 1518
+- masjid-at-taneem: Sahih al-Bukhari 1784 — Sahih al-Bukhari 1784
+- dhul-hulayfah: Sahih al-Bukhari 1524 — Sahih al-Bukhari 1524
+- masjid-namirah: Sahih Muslim 1218 — Sahih Muslim 1218
+- al-mashar-al-haram: Sahih Muslim 1218 — Sahih Muslim 1218
+- masjid-al-ijabah: Sahih Muslim 2890 — Sahih Muslim 2890
+- jabal-abu-qubays: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231
+- jabal-sal: Sahih al-Bukhari 4418 — Sahih al-Bukhari 4418
+- jabal-ayr: Sahih al-Bukhari 6755 — Sahih al-Bukhari 6755
+- jabal-ayr: Sahih al-Bukhari 1870 — Sahih al-Bukhari 1870
+- jabal-ayr: Sahih Muslim 1370 — Sahih Muslim 1370
+- jabal-quzah: Sunan Abi Dawud 1935 (Hasan Sahih (al-Albani); graders differ) — Sunan Abi Dawud 1935
+- jabal-quzah: Sahih Muslim 1218 — Sahih Muslim 1218
+- jawatha-mosque: Sahih al-Bukhari 892 — Sahih al-Bukhari 892
 - his-appearance: Sahih al-Bukhari 3551 — Sahih al-Bukhari 3551 (al-Bara' ibn 'Azib (RA) on his build and hair)
 - his-appearance: Sahih al-Bukhari 3561 — Sahih al-Bukhari 3561 (Anas (RA): softer than silk, sweeter than any scent)
 - his-appearance: Sahih al-Bukhari 3551 — Sahih al-Bukhari 3551 (al-Bara' ibn 'Azib (RA) on his build and hair)
@@ -64,15 +110,98 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **107 of 
 - event `aqabah-pledges` — The pledges of 'Aqabah
 - event `hijrah` — The Hijrah to Madinah
 - event `building-madinah` — Settling in Madinah: the mosque and brotherhood
+- event `sariyyah-sif-al-bahr` — The mission to Sif al-Bahr (the sea coast)
+- event `sariyyah-rabigh` — The mission to Batn Rabigh
+- event `sariyyah-kharrar` — The mission to al-Kharrar
+- event `ghazwah-waddan` — The expedition of al-Abwa' (Waddan)
+- event `ghazwah-buwat` — The expedition of Buwat
+- event `ghazwah-safwan` — The expedition of Safwan (the first Badr)
+- event `ghazwah-dhul-ushairah` — The expedition of Dhul-'Ushairah
+- event `sariyyah-nakhlah` — The mission to Nakhlah
 - event `badr` — The Battle of Badr
+- event `ghazwah-al-kudr` — The expedition of al-Kudr
+- event `ghazwah-bani-qainuqa` — The siege of Banu Qaynuqa'
+- event `ghazwah-as-sawiq` — The expedition of as-Sawiq
+- event `ghazwah-dhi-amr` — The expedition of Dhi Amr
+- event `sariyyah-kab-bin-al-ashraf` — The mission against Ka'b ibn al-Ashraf
+- event `ghazwah-buhran` — The expedition of Buhran
+- event `sariyyah-al-qardah` — Zaid ibn Harithah's mission to al-Qardah
 - event `uhud` — The Battle of Uhud
+- event `ghazwah-hamra-al-asad` — The expedition of Hamra' al-Asad
+- event `sariyyah-abu-salamah` — The mission of Abu Salamah
+- event `sariyyah-abdullah-bin-unais` — The mission of 'Abdullah ibn Unais
+- event `sariyyah-ar-raji` — The tragedy of ar-Raji'
+- event `sariyyah-bir-maunah` — The tragedy of Bi'r Ma'unah
+- event `ghazwah-bani-an-nadir` — The expedition against Banu an-Nadir
+- event `ghazwah-najd` — The expedition to Najd
+- event `ghazwah-badr-al-akhirah` — The second Badr (Badr of the Appointment)
+- event `ghazwah-dumat-al-jandal` — The Expedition to Dumat al-Jandal
 - event `trench` — The Battle of the Trench (al-Ahzab)
+- event `ghazwah-bani-quraizah` — The Siege of Banu Qurayzah
+- event `sariyyah-abu-rafi` — The Mission against Abu Rafi' (Sallam ibn Abi al-Huqayq)
+- event `sariyyah-muhammad-bin-maslamah-bani-bakr` — Muhammad ibn Maslamah's Mission to Banu Bakr and the Story of Thumamah
+- event `ghazwah-bani-lihyan` — The Expedition against Banu Lihyan
+- event `sariyyah-ghamr` — 'Ukkashah ibn Mihsan's Mission to al-Ghamr
+- event `sariyyah-dhul-qassah-1` — Muhammad ibn Maslamah's Mission to Dhul-Qassah
+- event `sariyyah-dhul-qassah-2` — Abu 'Ubaydah's Mission to Dhul-Qassah
+- event `sariyyah-al-jumum` — Zaid ibn Harithah's Mission to al-Jumum
+- event `sariyyah-al-is` — Zaid ibn Harithah's Mission to al-'Is and the Return of Abu al-'As
+- event `sariyyah-at-taraf` — Zaid ibn Harithah's Raid on Banu Tha'labah
+- event `sariyyah-wadi-al-qura-recon` — Zaid ibn Harithah's Scouting Mission to Wadi al-Qura
+- event `sariyyah-al-khabat` — The Expedition of al-Khabat (the Army of the Leaves)
+- event `ghazwah-bani-al-mustaliq` — The Expedition of Banu al-Mustaliq (al-Muraysi')
+- event `sariyyah-dumat-al-jandal-abd-ar-rahman` — 'Abd ar-Rahman ibn 'Awf's Mission to Dumat al-Jandal
+- event `sariyyah-fadak-ali` — 'Ali's Mission to Banu Sa'd ibn Bakr at Fadak
+- event `sariyyah-umm-qirfa` — The Mission to Wadi al-Qura against Banu Fazarah (Umm Qirfah)
+- event `sariyyah-uraniyyin` — Kurz ibn Jabir's Pursuit of the Men of 'Uraynah
+- event `sariyyah-amr-bin-umayyah` — 'Amr ibn Umayyah's Mission to Makkah
 - event `hudaybiyah` — The Treaty of al-Hudaybiyah
-- event `khaybar` — Khaybar
+- event `sariyyah-hisma` — Zaid ibn Harithah's Mission to Hisma
+- event `ghazwah-dhu-qarad` — Dhu Qarad (al-Ghabah)
+- event `sariyyah-aban-bin-said` — Aban ibn Sa'id's guard mission
+- event `khaybar` — The Conquest of Khaybar
+- event `ghazwah-wadi-al-qura` — Wadi al-Qura and Tayma'
+- event `ghazwah-dhat-ar-riqa` — The Expedition of Dhat ar-Riqa'
+- event `sariyyah-bani-al-mulawwih` — Ghalib ibn 'Abdullah's mission to Banu al-Mulawwih
+- event `sariyyah-turbah` — 'Umar's mission to Turabah
+- event `sariyyah-bashir-fadak` — Bashir ibn Sa'd's mission to Banu Murrah
+- event `sariyyah-mayfaah` — Ghalib ibn 'Abdullah's mission to Banu 'Awal and 'Abd ibn Tha'labah
+- event `sariyyah-usayr-bin-razam` — 'Abdullah ibn Rawahah's mission to Usayr ibn Razam
+- event `sariyyah-yumn-wa-jabar` — Bashir ibn Sa'd's mission to Yumn and Jabar
+- event `sariyyah-abu-hadrad` — Abu Hadrad's mission to al-Ghabah
+- event `umrat-al-qada` — The Compensatory 'Umrah ('Umrat al-Qada')
+- event `sariyyah-ibn-abi-al-awja` — Ibn Abi al-'Awja's mission to Banu Sulaym
+- event `sariyyah-ghalib-fadak` — Ghalib ibn 'Abdullah's mission to Fadak
+- event `sariyyah-shuja-hawazin` — Shuja' ibn Wahb's mission to Hawazin
+- event `sariyyah-dhat-atlah` — Ka'b ibn 'Umayr's Mission against Quda'ah
 - event `mutah` — The Battle of Mu'tah
+- event `sariyyah-dhat-as-salasil` — The Campaign of Dhat as-Salasil
+- event `sariyyah-khadirah` — Abu Qatadah's mission to Khadirah
+- event `sariyyah-batn-idam` — The decoy mission to Batn Idam
 - event `conquest-of-makkah` — The Conquest of Makkah
+- event `sariyyah-al-uzza` — Khalid's mission to remove al-'Uzza
+- event `sariyyah-suwa` — 'Amr ibn al-'As's mission to remove Suwa'
+- event `sariyyah-manat` — Sa'd ibn Zaid's mission to remove Manat
+- event `sariyyah-bani-jadhimah` — Khalid's mission to Banu Jadhimah
 - event `hunayn` — The Battle of Hunayn
+- event `sariyyah-awtas` — The pursuit to Awtas
+- event `sariyyah-tufail-dhul-kaffain` — At-Tufail's mission to Dhul-Kaffayn
+- event `siege-of-taif` — The Siege of Ta'if
+- event `sariyyah-suda` — The mission towards Suda'
+- event `sariyyah-bani-tamim` — 'Uyaynah ibn Hisn's Mission to Banu Tamim
+- event `sariyyah-khatham` — Qutbah ibn 'Amir's Raid on Khath'am at Tabalah
+- event `sariyyah-bani-kilab` — Ad-Dahhak ibn Sufyan's Mission to Banu Kilab
+- event `sariyyah-al-fuls` — 'Ali's Mission to al-Fuls, the Idol of Tayy
+- event `sariyyah-jeddah-coast` — 'Alqamah ibn Mujazziz's Expedition to the Jeddah Coast
+- event `sariyyah-ukkashah-jinab` — 'Ukkashah ibn Mihsan's Mission to al-Jinab
 - event `tabuk` — The Expedition of Tabuk
+- event `sariyyah-ukaidir` — Khalid ibn al-Walid's Mission to Ukaydir of Dumat al-Jandal
+- event `sariyyah-al-lat` — The Pulling Down of al-Lat at Ta'if
+- event `sariyyah-hamdan` — Khalid, then 'Ali, Sent to Hamdan in Yemen
+- event `sariyyah-khalid-najran` — Khalid ibn al-Walid's Mission to Banu al-Harith ibn Ka'b at Najran
+- event `sariyyah-ali-yemen` — 'Ali's Expedition to Madh-hij in Yemen
+- event `sariyyah-dhul-khalasah` — Jarir ibn 'Abdullah's Mission to Dhul-Khalasah
+- event `sariyyah-usamah` — The Army of Usamah ibn Zaid
 - event `year-of-delegations` — The Year of Delegations
 - event `farewell-hajj` — The Farewell Hajj
 - event `his-passing` — His passing ﷺ
@@ -94,39 +223,51 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **107 of 
 - person `abdullah-ibn-abdul-muttalib` — 'Abdullah ibn 'Abdul-Muttalib
 - person `halimah` — Halimah as-Sa'diyyah
 - person `umm-ayman` — Umm Ayman (Barakah)
-- person `abu-bakr` — Abu Bakr as-Siddiq (RA)
-- person `umar` — 'Umar ibn al-Khattab (RA)
-- person `uthman` — 'Uthman ibn 'Affan (RA)
-- person `ali` — 'Ali ibn Abi Talib (RA)
-- person `musab` — Mus'ab ibn 'Umayr (RA)
-- person `bilal` — Bilal ibn Rabah (RA)
-- person `zaid-ibn-harithah` — Zaid ibn Harithah (RA)
-- person `jafar` — Ja'far ibn Abi Talib (RA)
-- person `abu-ubaydah` — Abu 'Ubaydah ibn al-Jarrah (RA)
-- person `asma-bint-abi-bakr` — Asma' bint Abi Bakr (RA)
-- person `sumayyah` — Sumayyah bint Khayyat (RA)
-- person `najashi` — Ashamah an-Najashi (RA)
+- person `abu-bakr` — Abu Bakr as-Siddiq
+- person `umar` — 'Umar ibn al-Khattab
+- person `uthman` — 'Uthman ibn 'Affan
+- person `ali` — 'Ali ibn Abi Talib
+- person `musab` — Mus'ab ibn 'Umayr
+- person `bilal` — Bilal ibn Rabah
+- person `zaid-ibn-harithah` — Zaid ibn Harithah
+- person `jafar` — Ja'far ibn Abi Talib
+- person `abu-ubaydah` — Abu 'Ubaydah ibn al-Jarrah
+- person `asma-bint-abi-bakr` — Asma' bint Abi Bakr
+- person `sumayyah` — Sumayyah bint Khayyat
+- person `najashi` — Ashamah an-Najashi
 - person `bahira` — Bahira the Monk
 - person `addas` — 'Addas of Ta'if
 - person `waraqah` — Waraqah ibn Nawfal
-- person `suraqah` — Suraqah ibn Malik (RA)
+- person `suraqah` — Suraqah ibn Malik
 - person `abu-jahl` — Abu Jahl ('Amr ibn Hisham)
 - person `utbah-and-shaybah` — 'Utbah and Shaybah, sons of Rabi'ah
 - person `uqbah` — 'Uqbah ibn Abi Mu'ayt
 - person `umayyah-ibn-khalaf` — Umayyah ibn Khalaf
-- person `hafsah` — Hafsah bint 'Umar (RA)
-- person `zainab-bint-khuzaymah` — Zainab bint Khuzaymah (RA)
-- person `umm-salamah` — Umm Salamah, Hind bint Abi Umayyah (RA)
-- person `zainab-bint-jahsh` — Zainab bint Jahsh (RA)
-- person `juwayriyah` — Juwayriyah bint al-Harith (RA)
-- person `umm-habibah` — Umm Habibah, Ramlah bint Abi Sufyan (RA)
-- person `safiyyah` — Safiyyah bint Huyayy (RA)
-- person `maymunah` — Maymunah bint al-Harith (RA)
+- person `hafsah` — Hafsah bint 'Umar
+- person `zainab-bint-khuzaymah` — Zainab bint Khuzaymah
+- person `umm-salamah` — Umm Salamah, Hind bint Abi Umayyah
+- person `zainab-bint-jahsh` — Zainab bint Jahsh
+- person `juwayriyah` — Juwayriyah bint al-Harith
+- person `umm-habibah` — Umm Habibah, Ramlah bint Abi Sufyan
+- person `safiyyah` — Safiyyah bint Huyayy
+- person `maymunah` — Maymunah bint al-Harith
 - person `ibrahim-ibn-muhammad` — Ibrahim ibn Muhammad
-- person `khalid-ibn-al-walid` — Khalid ibn al-Walid (RA)
-- person `salman-al-farsi` — Salman al-Farsi (RA)
+- person `khalid-ibn-al-walid` — Khalid ibn al-Walid
+- person `salman-al-farsi` — Salman al-Farsi
 - person `khuzaah` — Banu Khuza'ah
 - person `abdullah-ibn-ubayy` — 'Abdullah ibn Ubayy ibn Salul
+- person `mariyah` — Mariyah al-Qibtiyyah
+- person `thuwaybah` — Thuwaybah
+- person `fatimah-bint-asad` — Fatimah bint Asad
+- person `safiyyah-bint-abdul-muttalib` — Safiyyah bint 'Abd al-Muttalib
+- person `umamah` — Umamah bint Abi al-'As
+- person `zainab-bint-ali` — Zainab bint 'Ali
+- person `al-hasan` — Al-Hasan ibn 'Ali
+- person `al-husayn` — Al-Husayn ibn 'Ali
+- person `abu-al-as` — Abu al-'As ibn ar-Rabi'
+- person `usamah-ibn-zaid` — Usamah ibn Zaid
+- person `abu-sufyan` — Abu Sufyan ibn Harb
+- person `huyayy-ibn-akhtab` — Huyayy ibn Akhtab
 - place `masjid-al-haram` — Masjid al-Haram
 - place `zamzam` — Well of Zamzam
 - place `safa-and-marwah` — As-Safa and Al-Marwah
@@ -156,3 +297,18 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **107 of 
 - place `bir-budaah` — Bi'r Buda'ah
 - place `badr-battlefield` — Badr Battlefield and Masjid al-'Arish
 - place `hudaybiyah` — Al-Hudaybiyah (al-Shumaysi)
+- place `masjid-al-jiranah` — Masjid al-Ji'ranah
+- place `masjid-at-taneem` — Masjid 'A'ishah (at-Tan'im)
+- place `dhul-hulayfah` — Dhul-Hulayfah (Masjid ash-Shajarah)
+- place `masjid-namirah` — Masjid Namirah
+- place `al-mashar-al-haram` — Masjid al-Mash'ar al-Haram (Muzdalifah)
+- place `masjid-al-ijabah` — Masjid al-Ijabah (Masjid Bani Mu'awiyah)
+- place `masjid-al-fath` — Masjid al-Fath (Jabal Sal')
+- place `masjid-bani-haram` — Masjid Bani Haram
+- place `masjid-al-mustarah` — Masjid al-Mustarah
+- place `masjid-as-suqya` — Masjid as-Suqya
+- place `jabal-abu-qubays` — Jabal Abu Qubays
+- place `jabal-sal` — Jabal Sal' (Sila')
+- place `jabal-ayr` — Jabal 'Ayr
+- place `jabal-quzah` — Jabal Quzah (Muzdalifah)
+- place `jawatha-mosque` — Jawatha Mosque

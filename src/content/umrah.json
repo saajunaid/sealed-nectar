@@ -1,0 +1,2022 @@
+{
+ "steps": [
+  {
+   "id": "preparation",
+   "order": 1,
+   "title": "Getting ready",
+   "ruling": "preparation",
+   "whatToDo": [
+    "Make your intention sincere: you are going for Allah alone, not to be seen or praised.",
+    "Learn the steps before you travel, so that what you do follows the Sunnah.",
+    "Book an Umrah permit on the Nusuk app or website for your date (check before you go).",
+    "Find out which miqat your route passes and, if you fly, roughly when the plane reaches it.",
+    "Pack ihram clothes, comfortable sandals, and soap, shampoo and cream with no scent.",
+    "Say the dua for a journey once you are seated in the car, coach or plane."
+   ],
+   "kids": [
+    "Umrah is a special visit to the Kaaba in Makkah. Before we go, we get our hearts ready, not just our bags!",
+    "We do Umrah only for Allah, not so that people will say \"Wow!\". We learn the steps at home first, like practising before a big match. A grown-up books a permit on the Nusuk app.",
+    "Then we pack: two plain white sheets for boys and men, normal modest clothes for girls and women, sandals, and soap and cream that have no perfume. When the journey starts, we say the travel dua together."
+   ],
+   "deep": [
+    "Scholars explain that Allah accepts an act of worship only when two things are present: it is done sincerely for Him, and it follows the way the Prophet ﷺ did it. That is why preparation starts with checking the heart and then learning the method, so that a long and costly journey is not spoiled by avoidable mistakes.",
+    "Is Umrah itself obligatory? The scholars differ. Abu Hanifah and Malik held it to be a strongly recommended Sunnah; al-Shafi'i and Ahmad held it to be obligatory once in a lifetime for those able, and islamqa.info, citing Ibn Baz, Ibn 'Uthaymin and the Standing Committee, follows that second view. Umrah may be done on any day of the year. Umrah in Ramadan carries a special reward, which scholars explain as a reward like that of Hajj; it does not replace the obligatory Hajj.",
+    "It helps to know the shape of what lies ahead. In the view islamqa.info follows, Umrah has three pillars (ihram, tawaf and sa'i) and two obligations (entering ihram from the miqat, and shaving or shortening the hair). A pillar cannot be skipped: without it there is no Umrah. If an obligation is left out, the Umrah still counts, but most scholars say a sheep must be sacrificed in Makkah for the poor. Everything else is Sunnah: rewarded if done, with nothing owed if missed. Each step in this guide is labelled with its class.",
+    "Practical rules are set by the Saudi authorities and change from season to season. At the time of writing, every pilgrim needs an Umrah permit booked through Nusuk, and a visa on its own is not enough (check before you go). Plan your miqat in advance: a flight may cross it well before landing. Packing is shaped by the ihram rules: scented products cannot be used once ihram begins, men need two unstitched sheets and sandals, and women simply need ordinary modest clothes."
+   ],
+   "forWomen": [
+    "islamqa.info's view is that a woman travels for Umrah with a mahram (husband or close male relative); some scholars allow travel with a trustworthy group when the road is safe. Ask a scholar you trust if this affects you.",
+    "No special colour or style is required for ihram; pack ordinary loose, modest clothes.",
+    "If your period may fall during the trip, allow spare days. islamqa.info says tablets to delay a period are allowed if they cause no harm (ask a doctor)."
+   ],
+   "duaIds": [
+    "dua-for-a-journey"
+   ],
+   "commonMistakes": [
+    "Treating Umrah mainly as a holiday or a photo trip and forgetting to renew the intention.",
+    "Assuming a visa is enough and not booking the Umrah permit (check before you go).",
+    "Packing a booklet that assigns a set dua to each round of tawaf or each lap of sa'i. There is no such list in the Sunnah.",
+    "Packing scented soap, wet wipes or deodorant for use while in ihram."
+   ],
+   "tool": "checklist",
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 39524: Ruling on ‘Umrah",
+     "url": "https://islamqa.info/en/answers/39524",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109313: It is permissible to do ‘Umrah at any time of the year",
+     "url": "https://islamqa.info/en/answers/109313",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 104926: How is ‘Umrah in Ramadan Equivalent to Hajj?",
+     "url": "https://islamqa.info/en/answers/104926",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 223333: Obligatory Acts of Hajj",
+     "url": "https://islamqa.info/en/answers/223333",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 25841: `Umrah without a Mahram",
+     "url": "https://islamqa.info/en/answers/25841",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36619: Hajj Rules for Women",
+     "url": "https://islamqa.info/en/answers/36619",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 154979: How to Perform ‘Umrah",
+     "url": "https://islamqa.info/en/answers/154979",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 31822: Description of Hajj",
+     "url": "https://islamqa.info/en/answers/31822",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "Ministry of Hajj and Umrah: Umrah permit application (Nusuk) (check before you go)",
+     "url": "https://haj.gov.sa/en/E-Services/Umrah-Permit-Application",
+     "refChecked": false
+    },
+    {
+     "kind": "web",
+     "label": "Ministry of Hajj and Umrah: FAQ (check before you go)",
+     "url": "https://haj.gov.sa/en/FAQ",
+     "refChecked": false
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "miqat",
+   "order": 2,
+   "title": "The miqat: where ihram begins",
+   "ruling": "wajib",
+   "ifMissed": "If you passed your miqat without ihram while intending Umrah, go back to it and enter ihram there; then nothing is owed. If you enter ihram later, after passing it, islamqa.info (following the well-known view of the scholars) says a sheep must be slaughtered in Makkah and its meat given to the poor there. Someone who passed it with no plan to do Umrah owes nothing. Ibn 'Uthaymin adds that a person who cannot afford the sheep is excused from it.",
+   "whatToDo": [
+    "Find your miqat: the one your route passes, or the point level with it if your route passes none.",
+    "Do ghusl and put on ihram clothes before you get there, at home, at the airport or on board.",
+    "On a plane, make your intention and start the talbiyah when you are level with the miqat, or a little before to be safe.",
+    "Do not wait until you land in Jeddah if your flight crosses a miqat first.",
+    "If you live between the miqat and Makkah, enter ihram from where you live.",
+    "If you are already in Makkah, go outside the Haram boundary (for example to al-Tan'im) to enter ihram for Umrah."
+   ],
+   "kids": [
+    "A miqat is a starting line. The Prophet ﷺ fixed special places around Makkah, and anyone going for Umrah must begin ihram there, not later.",
+    "There are five: one for people coming from Madinah, one for people coming from the Syria side, one for people from Najd, one for people from Yemen, and one for people from Iraq.",
+    "If you fly, the plane crosses the line high in the sky! So we change into ihram clothes before, and when the crew says we are near the miqat, we make our intention."
+   ],
+   "deep": [
+    "The four original miqats are named in a hadith of Ibn 'Abbas (RA) in al-Bukhari: Dhu'l-Hulayfah for the people of Madinah, al-Juhfah for the people of al-Sham (Syria and the lands beyond it), Qarn al-Manazil for the people of Najd, and Yalamlam for the people of Yemen. The same hadith says each miqat also serves anyone who passes it on the way to Hajj or Umrah, that people living closer to Makkah begin from where they live, and that the people of Makkah begin from Makkah.",
+    "The fifth, Dhat 'Irq, serves those coming from Iraq. A report in al-Bukhari says 'Umar (RA) set it as the point level with Qarn al-Manazil when the people of Basra and Kufa found Qarn out of their way; other reports attribute it to the Prophet ﷺ himself. Reports differ on who set it, but it is an accepted miqat either way.",
+    "Some miqats now go by other names. islamqa.info notes that Dhu'l-Hulayfah is now called Abyar 'Ali and Qarn al-Manazil is called al-Sayl al-Kabir, near al-Ta'if. Al-Juhfah fell into ruin, so people use Rabigh in its place. The interactive map shows each miqat and the routes that use it.",
+    "Entering ihram from the miqat is an obligation (wajib), not a pillar. Air and sea travellers are treated like land travellers: when the plane is level with the miqat, ihram must begin. Because planes move fast, scholars advise starting a little before. Washing and changing can be done anywhere beforehand; the point is that nobody crosses the miqat without having made the intention and begun the talbiyah. Jeddah is not a miqat for someone whose route crosses a miqat, or comes level with one, before reaching it. It is the starting point for its residents, for people who came there for another reason and only then decided on Umrah, and, in the fatwas of Ibn Baz and Ibn 'Uthaymin, for travellers (for example from Sudan) whose route reaches Jeddah before it comes level with any miqat.",
+    "Someone already inside Makkah who wants to do Umrah goes outside the Haram boundary to enter ihram. Al-Tan'im is the nearest and most used point, but any place outside the boundary will do."
+   ],
+   "forWomen": [
+    "A woman whose period has started still enters ihram at the miqat. She must not pass it without ihram and plan to start later in Makkah."
+   ],
+   "duaIds": [],
+   "commonMistakes": [
+    "Waiting to enter ihram in Jeddah even though the flight crossed a miqat first.",
+    "Thinking that putting on the ihram clothes is the ihram. The ihram is the intention; clothes alone do not start it.",
+    "Sleeping through the miqat on a plane. Ask the crew beforehand to announce it, and get ready early.",
+    "Entering ihram for Umrah from a hotel inside Makkah's Haram instead of going outside its boundary."
+   ],
+   "tool": "miqat-map",
+   "sourceRefs": [
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1524: the four miqats",
+     "collection": "Sahih al-Bukhari",
+     "number": "1524",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1524",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1531: Dhat 'Irq for the people of Iraq",
+     "collection": "Sahih al-Bukhari",
+     "number": "1531",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1531",
+     "refChecked": false
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 132269: When to Enter Ihram on a Plane",
+     "url": "https://islamqa.info/en/answers/132269",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 4635: When should airplane passengers enter ihram?",
+     "url": "https://islamqa.info/en/answers/4635",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 47357: Ruling on passing the meeqaat without entering ihraam",
+     "url": "https://islamqa.info/en/answers/47357",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 34902: From where did the Prophet ﷺ enter ihraam?",
+     "url": "https://islamqa.info/en/answers/34902",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 41978: The meeqaat for the people of Sudan, Somalia and Ethiopia",
+     "url": "https://islamqa.info/en/answers/41978",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 122973: If he came from Egypt to visit his father in ad-Dammaam, and was intending to perform ‘Umrah, from where should he enter ihram?",
+     "url": "https://islamqa.info/en/answers/122973",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 32845: Miqat for Makkans",
+     "url": "https://islamqa.info/en/answers/32845",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 33738: Mistakes Made in Ihram",
+     "url": "https://islamqa.info/en/answers/33738",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 21638: She passed the meeqaat when she was menstruating and did not enter ihraam",
+     "url": "https://islamqa.info/en/answers/21638",
+     "refChecked": true
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "ihram",
+   "order": 3,
+   "title": "Entering ihram",
+   "ruling": "rukn",
+   "ifMissed": "Ihram is the intention to begin Umrah, so without it there is no Umrah at all. If you reached Makkah without making the intention, go back to your miqat and make it there (see the miqat step).",
+   "whatToDo": [
+    "Before ihram, trim nails and moustache and remove underarm and pubic hair if needed.",
+    "Do ghusl, the full bath (a Sunnah, for women on their period too).",
+    "Men: put perfume on your head and beard if you wish, but not on the ihram cloth.",
+    "Men: wrap one sheet round the waist and one over the shoulders, and wear sandals. Women: wear ordinary modest clothes, with no niqab and no gloves.",
+    "Pray the obligatory prayer if it is due; otherwise, in islamqa.info's view, two rak'ahs as the Sunnah of wudu (there is no special ihram prayer).",
+    "Make the intention in your heart and say \"Labbayk Allahumma 'umrah\" (Here I am, O Allah, for Umrah).",
+    "If you fear illness or another obstacle, add the condition that you will leave ihram wherever you are stopped.",
+    "From now on avoid the ihram prohibitions; if one happens by mistake, stop it straight away."
+   ],
+   "kids": [
+    "Ihram is like switching into Umrah mode. First we have a full bath. Boys and men wear two plain white sheets: one round the waist and one over the shoulders. Girls and women wear their normal modest clothes, but no face veil with eye holes and no gloves.",
+    "Then we decide in our hearts that we are starting Umrah for Allah, and we say so softly. Now some ordinary things are paused: no perfume, no cutting hair or nails, no hunting, and boys and men don't cover their heads.",
+    "If you forget and do one by mistake, don't panic. Stop as soon as you remember. Allah forgives mistakes."
+   ],
+   "deep": [
+    "Ihram is the intention to begin the rites, and it is a pillar of Umrah. The bath, perfume and special clothes are Sunnahs that prepare for it. Men may perfume the head and body before the intention, and traces that remain afterwards do not matter; the ihram garments themselves should not be perfumed. islamqa.info's view is that there is no prayer specific to ihram: one enters it after an obligatory prayer or after two rak'ahs prayed as the Sunnah of wudu. Ibn 'Uthaymin, following Ibn Taymiyah, adds that outside a prayer time a pilgrim may simply enter ihram without praying. On every view, no prayer is required for ihram.",
+    "Men may not wear clothing cut and sewn to fit the body or a limb, such as shirts, trousers and underwear in the majority view, nor anything on the head, as in the hadith of Ibn 'Umar (RA) in al-Bukhari. 'Sewn' refers to the shape, not the stitching: a seamless knitted top is forbidden, while a patched sheet is fine. Women wear what they normally wear, in any colour, provided it is modest; they may not wear a niqab or gloves, and in islamqa.info's view she should cover her face with her head-covering or another loose cloth (never a niqab) when men who are not mahram are near, even if the cloth rests on her face.",
+    "Once ihram begins, the following become forbidden: removing hair and clipping nails; using perfume on the body, clothes or food; sexual intercourse and touching one's spouse with desire; making or proposing a marriage; and hunting land game. If a person is unsure of a case, they should ask before acting.",
+    "What if a prohibition happens? Ibn 'Uthaymin's explanation, which islamqa.info follows, is that someone who acts out of forgetfulness, ignorance of the rule or compulsion owes nothing. They must stop as soon as they remember or learn: take off the shirt, uncover the head, wash off the perfume. Knowing something is forbidden but not knowing its penalty is no excuse, however. Someone who does a forbidden act deliberately, or out of need, such as wearing a jacket against harmful cold, owes fidyah. The choice is to fast three days, feed six poor people (half a sa' of food each, given as food rather than cash), or sacrifice a sheep, as Qur'an 2:196 and the hadith of Ka'b ibn 'Ujrah (RA) describe. Killing game has its own penalty (Qur'an 5:95). Intercourse before sa'i is finished spoils the Umrah: it must still be completed, then made up from the same miqat, with a sheep sacrificed. Intercourse after sa'i but before cutting the hair is covered by the fidyah above. Some scholars say only fidyah is due in both cases."
+   ],
+   "forWomen": [
+    "Wear ordinary modest clothes in any colour, loose and not see-through; there is no special ihram colour for women.",
+    "Do not wear a niqab or gloves. islamqa.info's view is that you cover your face by drawing your scarf or a loose cloth over it when men who are not mahram are near; it is fine if it rests on your face.",
+    "A woman on her period, or bleeding after childbirth, still does ghusl and enters ihram; she does not pray."
+   ],
+   "duaIds": [
+    "talbiyah"
+   ],
+   "commonMistakes": [
+    "Thinking 'no sewn clothes' means 'no stitching', so wearing a seamless shirt but avoiding a patched sheet. It is the shape that matters.",
+    "Uncovering the right shoulder from the moment of ihram. That is only done during tawaf.",
+    "Believing two rak'ahs are obligatory before ihram.",
+    "Perfuming the ihram sheets.",
+    "Thinking the ihram sheets can never be washed or changed until Umrah is over."
+   ],
+   "tool": "ihram-sorter",
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 223333: Obligatory Acts of Hajj",
+     "url": "https://islamqa.info/en/answers/223333",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109225: What should the one who wants to perform Hajj or ‘Umrah do at the miqaat?",
+     "url": "https://islamqa.info/en/answers/109225",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 106568: Is Ghusl Necessary before ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/106568",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 194704: Can You Put on Perfume Before Ihram?",
+     "url": "https://islamqa.info/en/answers/194704",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 11356: Things to Avoid in Ihram",
+     "url": "https://islamqa.info/en/answers/11356",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 96679: Can We Wear Underwear in Ihram?",
+     "url": "https://islamqa.info/en/answers/96679",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 106559: Is it permissible for a woman to wear coloured garments in ihram?",
+     "url": "https://islamqa.info/en/answers/106559",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36522: Whoever does one of the things that are forbidden in ihraam out of forgetfulness or ignorance",
+     "url": "https://islamqa.info/en/answers/36522",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 49026: One who does something forbidden and is unaware of the consequences",
+     "url": "https://islamqa.info/en/answers/49026",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 112877: He is asking about the cost of the fidyah for removing hair",
+     "url": "https://islamqa.info/en/answers/112877",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 41140: Can You Wear a Jacket in Ihram If It’s Cold?",
+     "url": "https://islamqa.info/en/answers/41140",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 119134: How to Expiate for Intercourse during `Umrah",
+     "url": "https://islamqa.info/en/answers/119134",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109241: Is it mustahabb for everyone who wants to enter ihram for Hajj or ‘Umrah to stipulate a condition?",
+     "url": "https://islamqa.info/en/answers/109241",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 33738: Mistakes Made in Ihram",
+     "url": "https://islamqa.info/en/answers/33738",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1838: what the muhrim may not wear",
+     "collection": "Sahih al-Bukhari",
+     "number": "1838",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1838",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1814: Ka'b ibn 'Ujrah (RA) and the fidyah",
+     "collection": "Sahih al-Bukhari",
+     "number": "1814",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1814",
+     "refChecked": false
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 2:196 (complete Hajj and Umrah; fidyah)",
+     "surah": 2,
+     "ayah": "196",
+     "url": "https://quran.com/2/196",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 5:95 (game while in ihram)",
+     "surah": 5,
+     "ayah": "95",
+     "url": "https://quran.com/5/95",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 33:5 (no blame for honest mistakes)",
+     "surah": 33,
+     "ayah": "5",
+     "url": "https://quran.com/33/5",
+     "refChecked": true
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "talbiyah",
+   "order": 4,
+   "title": "The talbiyah",
+   "ruling": "sunnah",
+   "ifMissed": "Under the view that the talbiyah is Sunnah, nothing is owed if it was missed: start it as soon as you remember and continue until tawaf. Some scholars hold it to be obligatory; if you left it out completely, ask a scholar.",
+   "whatToDo": [
+    "Begin straight after making your intention at the miqat.",
+    "Men say it aloud. Women say it so that those beside them can hear, and quietly if men who are not mahram are near.",
+    "Repeat it often, especially when going uphill or downhill and when night or day begins.",
+    "Each person says it in their own voice; there is no leader-and-chorus group chanting.",
+    "Stop when you begin tawaf."
+   ],
+   "kids": [
+    "The talbiyah is the special call of the pilgrim. It means: \"I'm here, O Allah, ready to obey You!\" It is like answering when someone you love calls your name.",
+    "We start it right after we make our intention, and we keep saying it all the way to Makkah: in the car, on the plane, going up and down hills.",
+    "Boys and men say it out loud; girls and women say it more quietly. When we reach the Kaaba and start walking round it, we stop."
+   ],
+   "deep": [
+    "The talbiyah is the pilgrim's reply to Allah's call to His House. Scholars explain its meaning as 'I answer You again and again and stay devoted to Your obedience', and its words affirm that Allah has no partner and that all praise, blessing and sovereignty belong to Him. It is a declaration of tawhid that frames the whole journey. The authentic wording, with its Arabic and source, is on the Talbiyah dua card; Ibn 'Umar (RA) is reported to have added further words of praise, which shows that some extra praise is acceptable.",
+    "When to start and stop: in Umrah the talbiyah begins with the intention at the miqat and stops when tawaf begins. (In Hajj it continues until the stoning of Jamrat al-'Aqabah on the day of Eid.) It is recommended to say it a great deal, especially when circumstances change, such as climbing, descending, or the start of night or day.",
+    "How: men raise their voices, as the Sunnah directs. A woman recites so that the person next to her can hear, and quietly if men who are not mahram are beside her. islamqa.info, quoting the Standing Committee and Ibn 'Uthaymin, explains that reciting it in unison, with one person leading and a group repeating after him in one voice, was not the practice of the Prophet ﷺ or his Companions; each person says it for themselves, even if their voices happen to overlap.",
+    "Ruling: some scholars class the talbiyah as recommended and others as obligatory. Saying it frequently from the miqat to the start of tawaf satisfies every view."
+   ],
+   "forWomen": [
+    "Say the talbiyah so that the woman beside you can hear; lower your voice when men who are not mahram are near."
+   ],
+   "duaIds": [
+    "talbiyah"
+   ],
+   "commonMistakes": [
+    "Chanting it in unison behind a leader, as a group.",
+    "Saying it once at the miqat and then falling silent for the rest of the journey.",
+    "Carrying on with the talbiyah during tawaf and sa'i. In Umrah it stops when tawaf begins."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 31822: Description of Hajj",
+     "url": "https://islamqa.info/en/answers/31822",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 21617: Meaning of Labbayk Allahumma Labbayk",
+     "url": "https://islamqa.info/en/answers/21617",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 125399: Talbiyah in Unison: Permissible?",
+     "url": "https://islamqa.info/en/answers/125399",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 191409: Various issues concerning Hajj and ‘Umrah",
+     "url": "https://islamqa.info/en/answers/191409",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109225: What should the one who wants to perform Hajj or ‘Umrah do at the miqaat?",
+     "url": "https://islamqa.info/en/answers/109225",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1549: the talbiyah",
+     "collection": "Sahih al-Bukhari",
+     "number": "1549",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1549",
+     "refChecked": false
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "entering-makkah-and-the-haram",
+   "order": 5,
+   "title": "Entering Makkah and Al-Masjid Al-Haram",
+   "ruling": "sunnah",
+   "whatToDo": [
+    "If you can, have a bath (ghusl) before entering Makkah.",
+    "Keep saying the talbiyah until you begin tawaf.",
+    "Drop your bags if you need to, then come to the mosque with wudu so you are ready for tawaf.",
+    "Step in right foot first, then say the dua for entering a mosque.",
+    "Agree on a meeting point with your family before you go into the crowds.",
+    "Walk calmly to the tawaf area; be gentle with the elderly, children and the weak around you."
+   ],
+   "kids": [
+    "Makkah is the most special city in the world. Allah made it a safe and sacred place, where even the plants and animals are protected!",
+    "If we can, we have a bath before we go in. At the mosque we step in with our right foot and say the dua for entering a mosque.",
+    "Then we see the Kaaba, the first House built for worshipping Allah. It's busy, so we hold hands, stay calm, and choose a meeting place in case we get separated."
+   ],
+   "deep": [
+    "Makkah has a sanctity no other place shares. The Qur'an calls the Kaaba the first House set up for people to worship in (3:96) and says whoever enters the sanctuary is safe (3:97). It also warns that even intending wrongdoing there is serious (22:25); scholars explain that sins in Makkah are not multiplied in number but are graver in weight. islamqa.info notes that Makkah's sacredness was decreed by Allah when He first created the heavens and earth. Within its boundaries, hunting and cutting plants are forbidden to everyone, whether in ihram or not.",
+    "Prayer in Al-Masjid Al-Haram earns a multiplied reward: according to a hadith in Ibn Majah, graded sahih by al-Albani, a single prayer there outweighs a hundred thousand prayers in other places. Scholars differ on whether this applies to the whole Haram area or only to the mosque around the Kaaba. islamqa.info judges the second view stronger, while noting that praying anywhere in the Haram is still better than outside it.",
+    "The Sunnah on arrival is simple. Bathe before entering Makkah if possible, as the Prophet ﷺ did. Then enter the mosque with the right foot and say the dua for entering a mosque (see the dua card); this is the dua for every mosque, the Haram included. Keep the talbiyah going until tawaf begins.",
+    "Since tawaf requires wudu in the majority view, it saves trouble to arrive with wudu. In heavy crowds the greater virtue is calm: avoid pushing, keep children close, and set a meeting point. One islamqa.info answer suggests families meet at Maqam Ibrahim after tawaf."
+   ],
+   "duaIds": [
+    "entering-the-mosque"
+   ],
+   "commonMistakes": [
+    "Arriving without wudu, then having to leave the tawaf to find water.",
+    "Stopping the talbiyah at the edge of Makkah. In Umrah it continues until tawaf begins.",
+    "Pushing through the gates and mataf, or losing each other because no meeting point was agreed."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 154979: How to Perform ‘Umrah",
+     "url": "https://islamqa.info/en/answers/154979",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 235370: Virtues of Makkah and Madinah",
+     "url": "https://islamqa.info/en/answers/235370",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 124812: Does the Multiplied Prayer Reward Apply to All of the Haram (sanctuary)?",
+     "url": "https://islamqa.info/en/answers/124812",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 440985: Are good deeds and bad deeds multiplied during the sacred months?",
+     "url": "https://islamqa.info/en/answers/440985",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 11356: Things to Avoid in Ihram",
+     "url": "https://islamqa.info/en/answers/11356",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 147282: If he has women with him, can he trot and jog (in Tawaf and Sa`i)?",
+     "url": "https://islamqa.info/en/answers/147282",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sunan Ibn Majah 1406: prayer in Al-Masjid Al-Haram",
+     "collection": "Sunan Ibn Majah",
+     "number": "1406",
+     "grading": "sahih (al-Albani)",
+     "url": "https://sunnah.com/ibnmajah:1406",
+     "refChecked": false
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 3:96 (the first House)",
+     "surah": 3,
+     "ayah": "96",
+     "url": "https://quran.com/3/96",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 3:97 (whoever enters it is safe)",
+     "surah": 3,
+     "ayah": "97",
+     "url": "https://quran.com/3/97",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 22:25 (sanctity of al-Masjid al-Haram)",
+     "surah": 22,
+     "ayah": "25",
+     "url": "https://quran.com/22/25",
+     "refChecked": true
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "tawaf",
+   "order": 6,
+   "title": "Tawaf: seven rounds of the Kaaba",
+   "ruling": "rukn",
+   "ifMissed": "Without tawaf there is no Umrah. You stay in ihram until you do it, even if you have gone home: return in ihram, do tawaf, then sa'i, then cut your hair. A tawaf with even part of a round missing is incomplete and must be completed or repeated. If something genuinely stops you from finishing, ask a scholar: a pilgrim who is prevented sacrifices an animal and then cuts the hair, unless the condition was made at ihram.",
+   "whatToDo": [
+    "Have wudu. Men: uncover your right shoulder (idtiba') for this tawaf only.",
+    "Stop the talbiyah. Start level with the Black Stone, facing it.",
+    "Kiss the Black Stone if that is easy. If not, touch it and kiss your hand. If you can't do either, point at it with your right hand (don't kiss the hand) and say \"Allahu akbar\".",
+    "Walk with the Kaaba on your left, going around the Hijr (the curved low wall), not through it.",
+    "Men: walk briskly with short steps (raml) in the first three rounds if you can, and normally in the last four.",
+    "Touch the Yemeni Corner with your hand if it's easy; don't point at it or kiss it. Between it and the Black Stone, say Rabbana atina.",
+    "For the rest, make any dua, dhikr or Qur'an you like, in your own words.",
+    "Finish the seventh round at the Black Stone. Men: cover your shoulder again."
+   ],
+   "kids": [
+    "Tawaf means walking round the Kaaba seven times, with the Kaaba on your left. We begin at the corner with the Black Stone.",
+    "If it's not crowded, grown-ups may touch or kiss it. Usually it's very busy, so we just raise our right hand towards it and say \"Allahu akbar\". We do that every time we pass it.",
+    "At the corner just before the Black Stone, the Yemeni Corner, there is a special dua: Rabbana atina. The rest of the time you can talk to Allah in your own words, in any language! Boys and men walk a bit faster in the first three rounds.",
+    "Don't forget to count your rounds!"
+   ],
+   "deep": [
+    "Tawaf is a pillar of Umrah. For it to be valid, scholars list conditions: intention; covering the 'awrah; purity (wudu), which the majority require, while Abu Hanifah and Ibn Taymiyah did not (Ibn 'Uthaymin leaned to their view but still urged everyone to start tawaf with wudu); seven complete rounds, each from the Black Stone back to it; keeping the Kaaba on the left; walking if able (being carried or pushed only when there is a need); going around the Hijr, since most of it is part of the Kaaba; staying inside the mosque (the sa'i gallery is outside it); and keeping the rounds consecutive.",
+    "At the Black Stone the Sunnah has three levels: kiss it; or touch it and kiss the hand; or, if neither is easy, face it, point with the right hand and say Allahu akbar without kissing the hand. The takbir is repeated at every pass. Kissing is Sunnah, not a condition; pushing to reach it, or harming others, outweighs the reward. Of the whole Kaaba, only the Black Stone and the Yemeni Corner were touched by the Prophet ﷺ. The Yemeni Corner is touched if possible, with no kiss, no pointing and no takbir. Between it and the Black Stone the Sunnah is Rabbana atina (Qur'an 2:201, reported in Abu Dawud as hasan). There is no set dua for each round; islamqa.info warns against booklets that claim otherwise. Any dua, dhikr or Qur'an is fine, in any language.",
+    "Idtiba' (baring the right shoulder) and raml (brisk, short steps) are Sunnahs for men in the tawaf of Umrah and of arrival only. Idtiba' lasts all seven rounds; raml applies only to the first three. Women do neither. If crowds prevent raml, walk normally; nothing is lost. A man walking with women, children or elderly relatives who could get lost may skip it to stay beside them.",
+    "Losing count: if the doubt arises during tawaf, go with what you think most likely; if you are evenly unsure, take the lower number. Doubts that come after finishing are ignored unless you are certain. If wudu breaks mid-tawaf, the majority say leave and make wudu; Hanafi and Shafi'i scholars then resume where they stopped, while Maliki and Hanbali scholars start again, and Ibn Baz also advised starting again. Ibn 'Uthaymin held that wudu is not strictly a condition: when it is easy, renew it and start again to be safe, but someone who loses wudu in a heavy crowd may finish. Upper floors are fine as long as you stay within the mosque.",
+    "A parent carrying a young child can intend the tawaf for both, and one tawaf counts for both in the stronger view. A woman whose period starts before or during tawaf stops; tawaf waits until she is pure."
+   ],
+   "forWomen": [
+    "No raml and no uncovering of the shoulder; walk normally throughout.",
+    "Keep away from crowding with men; touch the Black Stone or Yemeni Corner only when it is not crowded, otherwise point to the Stone.",
+    "If your period starts before or during tawaf, stop: tawaf waits until you are pure and have done ghusl."
+   ],
+   "duaIds": [
+    "takbir-at-the-black-stone",
+    "rabbana-atina-between-the-corners"
+   ],
+   "commonMistakes": [
+    "Cutting through the Hijr (inside the curved wall). That round does not count.",
+    "Pushing, shoving or hurting people to reach the Black Stone.",
+    "Saying the intention out loud at the start (\"I intend seven rounds...\").",
+    "Touching or wiping the walls, the other corners or the Maqam for blessing.",
+    "Reading set words for each round from a booklet instead of making your own dua."
+   ],
+   "tool": "tawaf-counter",
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 154979: How to Perform ‘Umrah",
+     "url": "https://islamqa.info/en/answers/154979",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 223333: Obligatory Acts of Hajj",
+     "url": "https://islamqa.info/en/answers/223333",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 253569: What Are the Conditions of Tawaf?",
+     "url": "https://islamqa.info/en/answers/253569",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 34695: Do You Need Wudu for Tawaf and Sa`i?",
+     "url": "https://islamqa.info/en/answers/34695",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 145246: What to Do If Wudu Breaks during Tawaf",
+     "url": "https://islamqa.info/en/answers/145246",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 46597: Passing through the Hijr when doing Tawaaf",
+     "url": "https://islamqa.info/en/answers/46597",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 34644: Mistakes in Tawaf",
+     "url": "https://islamqa.info/en/answers/34644",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36644: Is Touching the Ka`bah Sunnah?",
+     "url": "https://islamqa.info/en/answers/36644",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 42153: Uncovering Shoulder During Tawaf: When?",
+     "url": "https://islamqa.info/en/answers/42153",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109286: Should Women Trot during Tawaf or Sa`i?",
+     "url": "https://islamqa.info/en/answers/109286",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 192991: During tawaaf he became unsure (of how many circuits he had completed), so he proceeded on the basis of what he thought was most likely to be the case. Is his tawaaf valid, or does he have to repeat it?",
+     "url": "https://islamqa.info/en/answers/192991",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 104345: ‘Umrah on the part of a child who has not reached the age of discernment",
+     "url": "https://islamqa.info/en/answers/104345",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36619: Hajj Rules for Women",
+     "url": "https://islamqa.info/en/answers/36619",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 106598: Types of Tawaf around the Ka`bah",
+     "url": "https://islamqa.info/en/answers/106598",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sunan Abi Dawud 1892: Rabbana atina between the two corners",
+     "collection": "Sunan Abi Dawud",
+     "number": "1892",
+     "grading": "hasan",
+     "url": "https://sunnah.com/abudawud:1892",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1650: 'A'ishah (RA) and tawaf during menses",
+     "collection": "Sahih al-Bukhari",
+     "number": "1650",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1650",
+     "refChecked": false
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 22:29 (circumambulate the Ancient House)",
+     "surah": 22,
+     "ayah": "29",
+     "url": "https://quran.com/22/29",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 2:201 (Rabbana atina)",
+     "surah": 2,
+     "ayah": "201",
+     "url": "https://quran.com/2/201",
+     "refChecked": true
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "two-rakahs",
+   "order": 7,
+   "title": "Two rak'ahs behind Maqam Ibrahim",
+   "ruling": "sunnah",
+   "ifMissed": "If you forget them, your tawaf and Umrah are still valid and nothing is owed (islamqa.info, quoting Ibn Baz).",
+   "whatToDo": [
+    "Men: cover your right shoulder before praying.",
+    "Walk towards Maqam Ibrahim and recite the verse from Qur'an 2:125 about taking it as a place of prayer.",
+    "Pray two short rak'ahs with the Maqam between you and the Kaaba, if there is room.",
+    "If it is crowded, pray anywhere else in the mosque. Never block people doing tawaf.",
+    "After al-Fatihah, recite al-Kafirun (surah 109) in the first rak'ah and al-Ikhlas (surah 112) in the second."
+   ],
+   "kids": [
+    "After seven rounds we pray two short rak'ahs. The best place is behind Maqam Ibrahim, the stone that Ibrahim (AS) stood on while building the Kaaba. It is kept in a shiny glass case near the Kaaba.",
+    "In the first rak'ah, after al-Fatihah, we recite Qul ya ayyuhal-kafirun. In the second, we recite Qul huwa Allahu ahad.",
+    "If it's too crowded, we can pray further back. The prayer still counts!"
+   ],
+   "deep": [
+    "After tawaf it is Sunnah to pray two rak'ahs, and recommended to pray them behind Maqam Ibrahim, following Allah's instruction to take the station of Ibrahim (AS) as a place of prayer (2:125). Ibn 'Umar (RA) described the Prophet ﷺ circling the House seven times, praying two rak'ahs behind the Maqam and then going out to Safa (reported by al-Bukhari and Muslim, as cited by islamqa.info). On the way, the pilgrim recites that verse; the dua card has it.",
+    "The recommended recitation after al-Fatihah is Surat al-Kafirun in the first rak'ah and Surat al-Ikhlas in the second. Both are declarations of pure tawhid, a fitting close to tawaf. Any other recitation is still valid.",
+    "Location is flexible. islamqa.info cites Ibn al-Mundhir: the scholars agree the prayer is valid wherever it is offered, although Malik disliked praying it inside the Hijr. 'Umar (RA) once prayed them at Dhu Tuwa, outside the mosque. Ibn Baz said these rak'ahs are Sunnah, not obligatory, and that it is wrong to push into the tawaf to reach the Maqam. Ibn 'Uthaymin was sharper still: those who insist on praying right behind the Maqam when the people doing tawaf need the space wrong themselves and others.",
+    "Some scholars hold these rak'ahs to be obligatory; islamqa.info follows Ibn Baz in calling them Sunnah. There is no specific dua to be said at the Maqam. The Sunnah is to keep the two rak'ahs short and stand up right after the salam, so that others can use the place."
+   ],
+   "duaIds": [
+    "maqam-ibrahim-verse"
+   ],
+   "commonMistakes": [
+    "Pushing to pray right behind the Maqam and blocking people who are still doing tawaf.",
+    "Thinking the prayer only counts right behind the Maqam.",
+    "Reciting a special invented dua at the Maqam. There is none in the Sunnah.",
+    "Keeping the right shoulder uncovered during the prayer."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 457850: What is the ruling on praying the two rak‘ahs following tawaf outside the mataf area?",
+     "url": "https://islamqa.info/en/answers/457850",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36948: There is no specific du’aa’ to be recited at Maqaam Ibraaheem",
+     "url": "https://islamqa.info/en/answers/36948",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 154979: How to Perform ‘Umrah",
+     "url": "https://islamqa.info/en/answers/154979",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 2:125 (take the station of Ibrahim as a place of prayer)",
+     "surah": 2,
+     "ayah": "125",
+     "url": "https://quran.com/2/125",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an surah 109 (al-Kafirun)",
+     "surah": 109,
+     "ayah": "1-end",
+     "url": "https://quran.com/109",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an surah 112 (al-Ikhlas)",
+     "surah": 112,
+     "ayah": "1-end",
+     "url": "https://quran.com/112",
+     "refChecked": true
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "zamzam",
+   "order": 8,
+   "title": "Drinking Zamzam",
+   "ruling": "sunnah",
+   "whatToDo": [
+    "Drink Zamzam from the coolers in the mosque.",
+    "Say Bismillah, face the Kaaba if you can, and drink in three breaths.",
+    "Drink your fill, then praise Allah.",
+    "Make your own dua for good in this life and the next; there are no fixed words.",
+    "If it is easy, go back and touch the Black Stone (no pointing this time), then head for Safa."
+   ],
+   "kids": [
+    "Long ago, Allah made water burst out of the ground for baby Isma'il (AS) and his mother in the dry valley of Makkah. That water is Zamzam, and it still flows today!",
+    "We say Bismillah, take three sips with a breath in between, and say Alhamdulillah. While we drink, we can ask Allah for anything good, like doing well at school or for our family to be happy."
+   ],
+   "deep": [
+    "Zamzam is the well that Allah brought forth for Isma'il (AS) and his mother, as told in a long hadith of Ibn 'Abbas (RA) in al-Bukhari. islamqa.info gathers its virtues: it is blessed water that nourishes, and in some narrations it is also a cure. A narration in Ibn Majah says Zamzam serves whatever purpose a person drinks it for; scholars differ on its grading, and the dua card sets out the details. That is why believers drink it with a sincere dua, in their own words, for this life and the next.",
+    "Drinking it after the two rak'ahs is part of the Sunnah sequence of tawaf. islamqa.info describes the order as the two rak'ahs, then Zamzam, then returning to touch the Black Stone, then going out to Safa. It is recommended, not required. When returning to the Black Stone at this point, the Sunnah is to touch it only if possible, and not to point if you cannot reach it.",
+    "The etiquette the jurists mention: say Bismillah, face the qiblah, breathe three times outside the cup, drink your fill and praise Allah afterwards. Sitting is the general etiquette for drinking, though the Prophet ﷺ is reported to have drunk Zamzam standing, so standing is permitted. Its blessing is not limited to Makkah: 'A'ishah (RA) carried Zamzam home, and islamqa.info says its barakah reaches whoever drinks it, wherever they are."
+   ],
+   "duaIds": [
+    "zamzam-is-for-what-it-is-drunk-for"
+   ],
+   "commonMistakes": [
+    "Pushing at the coolers, or wasting water that others are waiting for.",
+    "Thinking there is a fixed dua you must read before drinking. Make your own.",
+    "Pointing at the Black Stone from afar on the way back. After the prayer it is only touched, if that is easy."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 1698: Merits of Zamzam Water",
+     "url": "https://islamqa.info/en/answers/1698",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 6383: Virtues of Zamzam Water",
+     "url": "https://islamqa.info/en/answers/6383",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 125862: The barakah of Zamzam water is attained by everyone who drinks it, whether he is in Makkah or not",
+     "url": "https://islamqa.info/en/answers/125862",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 369: It is Sunnah to acknowledge the Black Stone after performing two \nrak’ahs of Tawaaf and before performing al-Saa’iee",
+     "url": "https://islamqa.info/en/answers/369",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 3364: Isma'il (AS), his mother and Zamzam",
+     "collection": "Sahih al-Bukhari",
+     "number": "3364",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:3364",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sunan Ibn Majah 3062: Zamzam is for what it is drunk for",
+     "collection": "Sunan Ibn Majah",
+     "number": "3062",
+     "grading": "graded sahih by al-Albani; others weaker",
+     "url": "https://sunnah.com/ibnmajah:3062",
+     "refChecked": false
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "sai",
+   "order": 9,
+   "title": "Sa'i between Safa and Marwah",
+   "ruling": "rukn",
+   "ifMissed": "Without sa'i the Umrah is not complete; you remain in ihram until you do it, and then cut your hair. If you did sa'i before tawaf, repeat it after tawaf. Ibn 'Uthaymin held this to be required in Umrah; Ibn Baz thought the first sa'i could count but still advised repeating it to be safe. Hair cut too early does not count: cut it again after the new sa'i (nothing more is owed if you did not know).",
+   "whatToDo": [
+    "As you near Safa at the very start, recite the opening of Qur'an 2:158 once, then say \"We begin with what Allah began with\".",
+    "Climb Safa until you can see the Kaaba. Face it, raise your hands, and say the dhikr three times, making your own dua in between.",
+    "Walk towards Marwah. Men: run between the green lights if you can do so without bothering anyone; walk normally elsewhere.",
+    "On Marwah, face the Kaaba and do as you did on Safa.",
+    "Safa to Marwah is one lap; Marwah back to Safa is the second. The seventh lap ends at Marwah.",
+    "Fill the walk with any dhikr, dua or Qur'an you like.",
+    "Wudu is better but not required for sa'i."
+   ],
+   "kids": [
+    "Long ago, Hajar, the mother of baby Isma'il (AS), ran between two small hills, Safa and Marwah, looking for water for her baby. Allah helped her, and the water of Zamzam came!",
+    "Now we walk between the same two hills to remember her trust in Allah. We start on Safa and walk to Marwah: that's one. Back to Safa is two. We end on Marwah after seven.",
+    "Between the green lights, boys and men jog. Girls and women keep walking. On each hill we face the Kaaba and make dua."
+   ],
+   "deep": [
+    "Sa'i is a pillar of Umrah in the classification islamqa.info follows. Allah calls Safa and Marwah among His symbols (2:158). Scholars explain that sa'i recalls the mother of Isma'il (AS) running between the two hills in search of water, as Ibn 'Abbas (RA) narrated in al-Bukhari.",
+    "Sa'i comes after tawaf. On approaching Safa at the very start, the pilgrim recites the opening of 2:158 and says 'We begin with what Allah began with'. The verse is said only that once, not at every lap. Climbing Safa until the Kaaba is visible, facing it with raised hands and repeating the dhikr three times with dua in between is the Sunnah reported in the long hadith of Jabir (RA) in Muslim; the same is done on Marwah. The words are on the dua cards.",
+    "Between the two green markers, which mark the old valley bed, men run if they can do so without harming anyone; the rest of the way is walked. Women walk the whole distance, and Ibn al-Mundhir reported agreement on this. Seven laps are counted with each one-way trip as a lap, so sa'i starts at Safa and ends at Marwah. Pilgrims who counted round trips and did fourteen laps out of ignorance still have a valid Umrah, according to islamqa.info; the extra laps simply do not count.",
+    "Purity is not a condition of sa'i: all four imams held it valid without wudu, though it is better with wudu. So a woman whose period starts after she has finished tawaf carries on with sa'i and completes her Umrah. There is no voluntary sa'i outside Hajj and Umrah, and no set words for each lap. Make any dhikr or dua you like."
+   ],
+   "forWomen": [
+    "Walk the whole way; women do not run between the green markers.",
+    "If your period starts after you have finished tawaf, carry on with sa'i, cut your hair, and your Umrah is complete."
+   ],
+   "duaIds": [
+    "safa-verse-at-start-of-sai",
+    "abdau-bima-badaallahu-bih",
+    "dhikr-on-safa-and-marwah"
+   ],
+   "commonMistakes": [
+    "Counting Safa to Marwah and back as one lap, and so doing fourteen.",
+    "Reciting the Safa verse at the start of every lap. It is recited once, at the beginning.",
+    "Women running between the green markers.",
+    "Starting at Marwah instead of Safa.",
+    "Reading set words per lap from a booklet instead of your own dhikr and dua."
+   ],
+   "tool": "sai-counter",
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 154979: How to Perform ‘Umrah",
+     "url": "https://islamqa.info/en/answers/154979",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 223333: Obligatory Acts of Hajj",
+     "url": "https://islamqa.info/en/answers/223333",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 39814: She did not do the tawaaf of ‘Umrah because she was menstruating",
+     "url": "https://islamqa.info/en/answers/39814",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 175579: Why Do We Run Between Safa and Marwa?",
+     "url": "https://islamqa.info/en/answers/175579",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109286: Should Women Trot during Tawaf or Sa`i?",
+     "url": "https://islamqa.info/en/answers/109286",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 137928: They did fourteen laps of sa‘i for ‘umrah out of ignorance; is their ‘umrah valid?",
+     "url": "https://islamqa.info/en/answers/137928",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 34695: Do You Need Wudu for Tawaf and Sa`i?",
+     "url": "https://islamqa.info/en/answers/34695",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 13369: Do You Need Wudu for Sa`i?",
+     "url": "https://islamqa.info/en/answers/13369",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 21638: She passed the meeqaat when she was menstruating and did not enter ihraam",
+     "url": "https://islamqa.info/en/answers/21638",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36869: Is It Permissible to Do a Voluntary Sa`i?",
+     "url": "https://islamqa.info/en/answers/36869",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36619: Hajj Rules for Women",
+     "url": "https://islamqa.info/en/answers/36619",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 2:158 (Safa and Marwah among the symbols of Allah)",
+     "surah": 2,
+     "ayah": "158",
+     "url": "https://quran.com/2/158",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih Muslim 1218a: the hadith of Jabir (RA) on the Prophet's ﷺ Hajj",
+     "collection": "Sahih Muslim",
+     "number": "1218a",
+     "grading": "sahih",
+     "url": "https://sunnah.com/muslim:1218a",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 3364: the mother of Isma'il (AS) between Safa and Marwah",
+     "collection": "Sahih al-Bukhari",
+     "number": "3364",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:3364",
+     "refChecked": false
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "halq-or-taqsir",
+   "order": 10,
+   "title": "Shaving or shortening the hair",
+   "ruling": "wajib",
+   "ifMissed": "If you took off your ihram before cutting your hair because you didn't know, there is no sin. Once you find out, take off your ordinary clothes, put the ihram back on, shave or shorten, and then come out of ihram. Until the hair is cut you are still in ihram, so do it as soon as you can, wherever you are.",
+   "whatToDo": [
+    "Men: shave the whole head (best), or cut the hair short from all over the head so the change is clearly visible.",
+    "Women: gather the hair, or each braid, and cut about a fingertip's length (roughly 2 cm) from the ends.",
+    "Do it after sa'i. It can be done in Makkah or elsewhere.",
+    "Don't shave a patch or snip a few hairs from one side.",
+    "Women: cut your hair where no man who is not mahram can see it.",
+    "Now you are out of ihram: everything that was forbidden is allowed again."
+   ],
+   "kids": [
+    "Last step! Boys and men either shave their whole head, which is best, or cut it short all over. Girls and women never shave: they just snip off a tiny bit from the ends, about as long as the tip of a finger.",
+    "Then ihram is over. You can wear your normal clothes, use your nice-smelling soap again, and say: Alhamdulillah, we did Umrah!"
+   ],
+   "deep": [
+    "Shaving or shortening the hair is an obligation of Umrah. Allah describes the believers entering the Sacred Mosque 'with heads shaved and hair shortened' (48:27). Ihram does not end without it.",
+    "For men, shaving is better. The Prophet ﷺ prayed three times for those who shaved and once for those who shortened (al-Bukhari, from Abu Hurayrah (RA); Muslim has similar reports), and the jurists agree that shaving the whole head is preferable. When shortening, islamqa.info follows the Maliki and Hanbali view that the hair must be cut from the whole head, in a way that is clearly visible. The schools differ on the minimum: Hanafi scholars accept a quarter of the head, and Shafi'i scholars accept three hairs. Someone who already cut less on a scholar's fatwa need not redo it, islamqa.info says, but next time should cover the whole head, which satisfies every view.",
+    "Women do not shave, and on this there is agreement. A woman cuts from all of her hair: with braids, she snips the tip of every braid; with loose hair, she gathers it and trims the ends together. A fingertip's length is recommended, and less is acceptable, since no exact amount is fixed. Her hair is 'awrah, so she should not cut it where men who are not mahram can see. For a young boy, shaving is preferable, but cutting is fine if cold or another reason makes it better.",
+    "Common errors noted by scholars include shaving half the head and keeping the other half 'for the next Umrah', and snipping a few hairs from one side. Both go against the plain meaning of the verse. Someone who could not find a barber after sa'i stays in ihram until the hair is cut. Once it is done, all the ihram restrictions are lifted and the Umrah is complete."
+   ],
+   "forWomen": [
+    "Never shave. Cut about a fingertip's length from the ends of all your hair, or from each braid.",
+    "Cut it in private, or with your husband, a mahram or another woman, not in front of men who are not mahram."
+   ],
+   "duaIds": [],
+   "commonMistakes": [
+    "Cutting a few hairs from one side only.",
+    "Shaving half the head and keeping the other half for another Umrah.",
+    "Taking off ihram after sa'i and cutting the hair later at home.",
+    "Women cutting their hair in the open at the end of sa'i, in front of men.",
+    "Women winding a lock round a finger and snipping it there, instead of trimming the ends of all the hair."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 154979: How to Perform ‘Umrah",
+     "url": "https://islamqa.info/en/answers/154979",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 223333: Obligatory Acts of Hajj",
+     "url": "https://islamqa.info/en/answers/223333",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 82077: Rules of Cutting Hair in Hajj and ‘Umrah",
+     "url": "https://islamqa.info/en/answers/82077",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 96466: Do You Have to Shave Your Head for ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/96466",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 110804: How should a woman cut her hair in Hajj and ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/110804",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36847: Mistakes made when cutting the hair or shaving the head",
+     "url": "https://islamqa.info/en/answers/36847",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 104345: ‘Umrah on the part of a child who has not reached the age of discernment",
+     "url": "https://islamqa.info/en/answers/104345",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36619: Hajj Rules for Women",
+     "url": "https://islamqa.info/en/answers/36619",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 48:27 (heads shaved and hair shortened)",
+     "surah": 48,
+     "ayah": "27",
+     "url": "https://quran.com/48/27",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1728: dua for those who shave and those who shorten",
+     "collection": "Sahih al-Bukhari",
+     "number": "1728",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1728",
+     "refChecked": false
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "complete",
+   "order": 11,
+   "title": "Umrah complete",
+   "ruling": "preparation",
+   "whatToDo": [
+    "Thank Allah and ask Him to accept your Umrah.",
+    "Say the dua for leaving a mosque when you leave Al-Masjid Al-Haram.",
+    "There is no obligatory farewell tawaf after Umrah, but a tawaf just before leaving Makkah is a good Sunnah.",
+    "Make the most of praying in the Haram while you are in Makkah.",
+    "Thinking of another Umrah on the same trip? Scholars differ; read the FAQ, and enter ihram from outside the Haram if you do.",
+    "Visiting Madinah is a separate journey, not part of Umrah; see the Madinah page."
+   ],
+   "kids": [
+    "Mabruk, you did it! Umrah is done. We thank Allah and ask Him to accept it from us.",
+    "While we are still in Makkah, we keep praying in the Haram, because each prayer there is worth so much. When we leave the mosque, we say the dua for leaving a mosque.",
+    "Many families visit Madinah next. That's a separate trip to the Prophet's ﷺ Mosque, not part of Umrah."
+   ],
+   "deep": [
+    "Once the hair is shaved or shortened after sa'i, the Umrah is complete and every ihram restriction is lifted. Its four parts are ihram, tawaf, sa'i and cutting the hair. The best response is gratitude, a prayer that Allah accepts the Umrah, and holding on to the good habits it built: patience in crowds, guarding the tongue, and remembering Allah.",
+    "A farewell tawaf is not obligatory for Umrah. The Standing Committee explained that the command for it was given to people performing Hajj, and that it is a Sunnah for someone leaving Makkah after Umrah. islamqa.info notes that the Prophet ﷺ is not reported to have done one after his Umrah of fulfilment.",
+    "Should you do a second Umrah on the same trip? The scholars differ. Ibn al-Qayyim and others note that the Prophet ﷺ and his Companions did not leave Makkah to start fresh Umrahs, and some scholars therefore call repeating it on one trip contrary to the Sunnah. Others, including Ibn Baz, and the majority according to one islamqa.info answer, allow it, especially for someone who has come from far away. If you do, you must go outside the Haram boundary to enter ihram again. Many scholars consider extra tawaf and prayer in the Haram an excellent use of the remaining time.",
+    "Visiting the Prophet's ﷺ Mosque in Madinah is a separate act of worship. It is a Sunnah in its own right, not a part of Umrah or Hajj, and it has its own page in this guide."
+   ],
+   "duaIds": [
+    "leaving-the-mosque"
+   ],
+   "commonMistakes": [
+    "Thinking a farewell tawaf is obligatory after Umrah.",
+    "Spending the remaining days at the shops instead of the Haram.",
+    "Treating a visit to Madinah as a required part of Umrah."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 154979: How to Perform ‘Umrah",
+     "url": "https://islamqa.info/en/answers/154979",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109282: Is Tawaf Al-Wada` Necessary in `Umrah?",
+     "url": "https://islamqa.info/en/answers/109282",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 180123: Is Doing Multiple ‘Umrahs in One Trip Allowed?",
+     "url": "https://islamqa.info/en/answers/180123",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109321: Is it permissible to do ‘umrah more than once in a year?",
+     "url": "https://islamqa.info/en/answers/109321",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36636: Should he do more tawaaf or more prayers in al-Masjid al-Haraam?",
+     "url": "https://islamqa.info/en/answers/36636",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36863: Islamic Guidelines for Visitors to the Prophet’s ﷺ Mosque",
+     "url": "https://islamqa.info/en/answers/36863",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 124812: Does the Multiplied Prayer Reward Apply to All of the Haram (sanctuary)?",
+     "url": "https://islamqa.info/en/answers/124812",
+     "refChecked": true
+    }
+   ],
+   "reviewStatus": "draft"
+  }
+ ],
+ "pages": [
+  {
+   "id": "umrah-for-children",
+   "title": "Umrah for children",
+   "kids": [
+    "Guess what? Children can do Umrah too, even babies! Allah gives them the reward, and their parents get a reward for helping them.",
+    "If you're old enough to understand, you make your own intention and do the steps yourself, with a grown-up holding your hand. A baby gets carried, and the grown-up makes the intention for them.",
+    "Children's Umrah is a gift, but it's not the 'big one' that grown-ups must do. When you grow up, you can do Umrah again!"
+   ],
+   "deep": [
+    "A child's Hajj or Umrah is valid, whether or not the child is old enough to understand. This is the majority view, and some report consensus on it. In a hadith in Muslim, a woman lifted up her child and asked the Prophet ﷺ whether the child could perform Hajj; he said yes, and that she would have a reward. The child's pilgrimage is voluntary: it does not replace the obligatory one, which is due after puberty for those able.",
+    "A child who understands (often around seven or older) puts on ihram, makes the intention, and does the rites personally, with the guardian guiding them and keeping them away from the ihram prohibitions. For a child too young to understand, the guardian dresses the child in ihram clothes, keeps them from the prohibitions, and makes the intention that this child is now entering ihram. Ibn 'Uthaymin points out that the intention is that the child enters ihram, not that the adult enters ihram for the child. The guardian also says the talbiyah for the child and intends the tawaf and sa'i on the child's behalf.",
+    "A small child may be carried in tawaf and sa'i. Scholars differ on whether the adult needs a separate round for the child. The stronger view, held by Ibn Baz and Ibn Jibrin, is that one tawaf and one sa'i count for both, because the Prophet ﷺ gave no such instruction when asked about a child's pilgrimage. Doing them separately is more cautious if it is easy.",
+    "If a child breaks an ihram rule out of ignorance, nothing is owed. If it is done deliberately, for example wearing ordinary clothes against the cold, the guardian pays the fidyah. Guardians should judge the crowds honestly: Ibn 'Uthaymin advised that if the crowding will be too hard, it is better not to put a young child into ihram at all. If a child starts and cannot continue, the well-known Hanbali view is that the Umrah must be completed, while Abu Hanifah's view, which Ibn 'Uthaymin preferred, is that the child may come out of ihram with nothing owed.",
+    "At the end, shaving is preferable for boys, but cutting from all over the head is fine if there is a reason, such as cold. Girls trim their hair like women. A girl who has reached puberty follows all the rules for women."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 104345: ‘Umrah on the part of a child who has not reached the age of discernment",
+     "url": "https://islamqa.info/en/answers/104345",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 12945: Is it necessary to do two Tawaafs, one for the child and one for the person who is carrying him, or is one Tawaaf sufficient for both?",
+     "url": "https://islamqa.info/en/answers/12945",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 14621: Hajj of a minor",
+     "url": "https://islamqa.info/en/answers/14621",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 49028: He is asking about ihraam for children",
+     "url": "https://islamqa.info/en/answers/49028",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 253569: What Are the Conditions of Tawaf?",
+     "url": "https://islamqa.info/en/answers/253569",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih Muslim 1336a: a child's Hajj is valid and the parent is rewarded",
+     "collection": "Sahih Muslim",
+     "number": "1336a",
+     "grading": "sahih",
+     "url": "https://sunnah.com/muslim:1336a",
+     "refChecked": false
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "umrah-for-women",
+   "title": "Umrah for women",
+   "kids": [
+    "Women and girls do the same Umrah as men, with a few differences. They wear their normal modest clothes instead of white sheets. They don't jog in tawaf or between the green lights. And they snip just a little from the ends of their hair instead of shaving.",
+    "If a woman's period comes, she isn't left out! She can do almost everything; she just waits until it finishes before walking around the Kaaba."
+   ],
+   "deep": [
+    "Clothing: a woman enters ihram in her ordinary clothes, in any colour, as long as they are modest, loose and not see-through. Picking out green or white for women has no basis, according to islamqa.info. She may not wear a niqab or gloves. islamqa.info's view is that she covers her face by lowering her head-covering or another cloth when men who are not mahram are near, even if it touches the face. Face masks are treated like the niqab. She says the talbiyah so the person beside her can hear, and lowers her voice near men who are not mahram. She does not do raml in tawaf or run between the green markers, she keeps out of the crush of men around the two corners that are touched, and she cuts about a fingertip's length from her hair, out of the sight of men who are not mahram.",
+    "If her period starts before the miqat: she must not pass the miqat without ihram. She does ghusl, protects herself with a pad, makes the intention and says the talbiyah, but does not pray. Her ihram is valid. Asma' bint 'Umays (RA), who gave birth at Dhu'l-Hulayfah, was told to do exactly this.",
+    "If it starts after ihram but before tawaf: she stays in ihram and waits. When she is pure she does ghusl, then tawaf and sa'i, then cuts her hair. No fidyah is owed for the delay. The basis is the instruction to 'A'ishah (RA), who got her period during Umrah, to do everything a pilgrim does except tawaf until she was pure.",
+    "If it starts during tawaf: she stops, because tawaf needs purity in the majority view, and completes it after her period ends.",
+    "If it starts after tawaf or during sa'i: she carries on. Sa'i does not need purity, so she completes sa'i, cuts her hair and her Umrah is done.",
+    "If she cannot wait because her group or mahram must leave: islamqa.info reports that some scholars, following Ibn Taymiyah, allow a woman from far away who cannot stay or come back to do tawaf with protection, while a woman who lives nearby should wait or return later. This is a serious case; ask a scholar before acting. Tablets to delay a period are allowed if they cause no harm.",
+    "Travel: islamqa.info holds that a woman should travel for Umrah with a mahram, and that a woman without one is excused from going. Some scholars permit travel with a trustworthy group on a safe route. Other questions, such as visiting graves in Madinah, are covered on their own pages."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 36619: Hajj Rules for Women",
+     "url": "https://islamqa.info/en/answers/36619",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109225: What should the one who wants to perform Hajj or ‘Umrah do at the miqaat?",
+     "url": "https://islamqa.info/en/answers/109225",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 106559: Is it permissible for a woman to wear coloured garments in ihram?",
+     "url": "https://islamqa.info/en/answers/106559",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 11356: Things to Avoid in Ihram",
+     "url": "https://islamqa.info/en/answers/11356",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 315882: Ruling on a woman in ihram wearing a face mask",
+     "url": "https://islamqa.info/en/answers/315882",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 223954: Why Is Niqab Not Allowed in Hajj?",
+     "url": "https://islamqa.info/en/answers/223954",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109286: Should Women Trot during Tawaf or Sa`i?",
+     "url": "https://islamqa.info/en/answers/109286",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 110804: How should a woman cut her hair in Hajj and ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/110804",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 47289: Can She Perform `Umrah During Menses?",
+     "url": "https://islamqa.info/en/answers/47289",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 21638: She passed the meeqaat when she was menstruating and did not enter ihraam",
+     "url": "https://islamqa.info/en/answers/21638",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 82012: Her period came before she did her ‘umrah",
+     "url": "https://islamqa.info/en/answers/82012",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 20465: If a woman who is doing ‘Umrah gets her period, she should wait until she becomes pure",
+     "url": "https://islamqa.info/en/answers/20465",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 39814: She did not do the tawaaf of ‘Umrah because she was menstruating",
+     "url": "https://islamqa.info/en/answers/39814",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 112271: Can You Do Tawaf on Your Period?",
+     "url": "https://islamqa.info/en/answers/112271",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 11574: What should the menstruating woman do when she enters ihraam?",
+     "url": "https://islamqa.info/en/answers/11574",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 25841: `Umrah without a Mahram",
+     "url": "https://islamqa.info/en/answers/25841",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1650: 'A'ishah (RA): everything except tawaf until pure",
+     "collection": "Sahih al-Bukhari",
+     "number": "1650",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1650",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1838: no niqab or gloves in ihram",
+     "collection": "Sahih al-Bukhari",
+     "number": "1838",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1838",
+     "refChecked": false
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "umrah-vs-hajj",
+   "title": "Umrah and Hajj: what is the difference?",
+   "kids": [
+    "Umrah is sometimes called the 'small pilgrimage', and Hajj the 'big pilgrimage'. You can do Umrah on any day of the year, and it takes a few hours. Hajj happens only once a year, on special days, and lasts several days.",
+    "Both have ihram, tawaf and sa'i. Hajj adds big days at Mina, Arafah and Muzdalifah."
+   ],
+   "deep": [
+    "Umrah and Hajj share their core. Both begin with ihram from a miqat, and both include tawaf of the Kaaba, sa'i between Safa and Marwah, and shaving or shortening the hair. Hajj adds the standing at Arafah, which is its greatest pillar, nights at Muzdalifah and Mina, the stoning of the jamarat, and, for some pilgrims, a sacrifice. Hajj is obligatory once in a lifetime for every adult Muslim able to make the journey (3:97). Umrah is obligatory once in the view of al-Shafi'i and Ahmad, which islamqa.info follows, and a strongly recommended Sunnah in the view of Abu Hanifah and Malik.",
+    "The table below follows islamqa.info's classification. 'Pillar' means the pilgrimage is invalid without it; 'obligation' means it stays valid if the act is missed, but a sheep is owed according to the majority.",
+    "Many Hajj pilgrims combine the two. Tamattu' means doing Umrah in the months of Hajj, leaving ihram, and then entering ihram again for Hajj on the 8th of Dhu'l-Hijjah. Qiran means doing both in one ihram. Both require a sacrifice from those who do not live in Makkah (2:196)."
+   ],
+   "table": {
+    "head": [
+     "",
+     "Umrah",
+     "Hajj"
+    ],
+    "rows": [
+     [
+      "Is it obligatory?",
+      "Scholars differ: obligatory once (al-Shafi'i, Ahmad, islamqa.info) or a strong Sunnah (Abu Hanifah, Malik)",
+      "Obligatory once in a lifetime for those able"
+     ],
+     [
+      "When",
+      "Any day of the year",
+      "Only on set days in Dhu'l-Hijjah (from the 8th)"
+     ],
+     [
+      "How long",
+      "A few hours",
+      "Five to six days"
+     ],
+     [
+      "Places",
+      "Al-Masjid Al-Haram and the sa'i gallery",
+      "Also Mina, Arafah and Muzdalifah"
+     ],
+     [
+      "Pillars",
+      "Three: ihram, tawaf, sa'i",
+      "Four: ihram, standing at Arafah, tawaf al-ifadah, sa'i"
+     ],
+     [
+      "Obligations",
+      "Two: ihram from the miqat; shaving or shortening",
+      "Seven: ihram from the miqat, staying at Arafah until sunset, the nights at Muzdalifah and Mina, stoning, shaving or shortening, and the farewell tawaf"
+     ],
+     [
+      "Talbiyah stops",
+      "When tawaf begins",
+      "On Eid day, at the start of stoning Jamrat al-'Aqabah"
+     ],
+     [
+      "Leaving ihram",
+      "In one go, after cutting the hair",
+      "In two stages: partly after two of the Eid-day rites, fully after the third"
+     ],
+     [
+      "Farewell tawaf",
+      "Not obligatory (a Sunnah when leaving Makkah)",
+      "Obligatory (except for women on their period)"
+     ],
+     [
+      "Sacrifice",
+      "None, unless owed as a penalty",
+      "Required for tamattu' and qiran pilgrims who live outside Makkah"
+     ]
+    ]
+   },
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 223333: Obligatory Acts of Hajj",
+     "url": "https://islamqa.info/en/answers/223333",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 39524: Ruling on ‘Umrah",
+     "url": "https://islamqa.info/en/answers/39524",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109313: It is permissible to do ‘Umrah at any time of the year",
+     "url": "https://islamqa.info/en/answers/109313",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 31822: Description of Hajj",
+     "url": "https://islamqa.info/en/answers/31822",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 106594: First and second stages of exiting ihram",
+     "url": "https://islamqa.info/en/answers/106594",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109282: Is Tawaf Al-Wada` Necessary in `Umrah?",
+     "url": "https://islamqa.info/en/answers/109282",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 22658: Can We Do ‘Umrah During the Months of Hajj?",
+     "url": "https://islamqa.info/en/answers/22658",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 3:97 (Hajj for those able)",
+     "surah": 3,
+     "ayah": "97",
+     "url": "https://quran.com/3/97",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 2:196 (complete Hajj and Umrah; tamattu' sacrifice)",
+     "surah": 2,
+     "ayah": "196",
+     "url": "https://quran.com/2/196",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 2:197 (Hajj in the well-known months)",
+     "surah": 2,
+     "ayah": "197",
+     "url": "https://quran.com/2/197",
+     "refChecked": true
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "faqs",
+   "title": "Umrah questions families ask",
+   "kids": [
+    "Here are questions lots of families ask about Umrah. Each answer is short and links to a scholar's fuller answer, so a grown-up can read more."
+   ],
+   "deep": [
+    "These answers summarise fatwas from islamqa.info in our own words. They follow islamqa.info's view where scholars differ, and say so where the difference matters. For a situation of your own, read the linked answer in full or ask a scholar you trust."
+   ],
+   "faqs": [
+    {
+     "q": "Can I do Umrah if my period starts?",
+     "a": "Yes. Enter ihram at the miqat as normal, without praying. Do not do tawaf until you are pure and have done ghusl; then do tawaf, sa'i and the hair cut. No fidyah is owed for waiting.",
+     "url": "https://islamqa.info/en/answers/47289"
+    },
+    {
+     "q": "My flight crossed the miqat and I only entered ihram in Jeddah. What now?",
+     "a": "If you haven't started yet, go back to your miqat and enter ihram there, and nothing is owed. If you started Umrah from Jeddah, the scholars' well-known view is that a sheep is owed, slaughtered in Makkah for the poor.",
+     "url": "https://islamqa.info/en/answers/47357"
+    },
+    {
+     "q": "Can I put on my ihram clothes at home or at the airport?",
+     "a": "Yes. Bathing and changing can be done anywhere beforehand. What must happen at the miqat, or when you are level with it, is the intention and talbiyah, and doing it a little early on a plane is safer.",
+     "url": "https://islamqa.info/en/answers/4635"
+    },
+    {
+     "q": "I did something forbidden in ihram by mistake. Do I owe anything?",
+     "a": "Not if it was out of forgetfulness or not knowing the rule: just stop at once, for example take off the cap or wash off the perfume. Doing it deliberately means fidyah: fast three days, feed six poor people, or sacrifice a sheep. Hunting and intercourse have their own rulings (see the ihram step).",
+     "url": "https://islamqa.info/en/answers/36522"
+    },
+    {
+     "q": "Do I need wudu for tawaf and for sa'i?",
+     "a": "For tawaf, yes, in the view of most scholars. For sa'i, no, though it is better to have it.",
+     "url": "https://islamqa.info/en/answers/34695"
+    },
+    {
+     "q": "I lost count of my rounds. What should I do?",
+     "a": "If it happens during tawaf, go with what you think most likely; if you are evenly unsure, take the lower number. If the doubt only comes after you have finished, ignore it unless you are certain.",
+     "url": "https://islamqa.info/en/answers/192991"
+    },
+    {
+     "q": "Is there a special dua for each round of tawaf?",
+     "a": "No. Apart from the takbir at the Black Stone and Rabbana atina between the Yemeni Corner and the Stone, make any dua or dhikr you like, in any language.",
+     "url": "https://islamqa.info/en/answers/154979"
+    },
+    {
+     "q": "Do I have to do a farewell tawaf after Umrah?",
+     "a": "No. The farewell tawaf is required in Hajj. After Umrah it is a Sunnah if you are about to leave Makkah, not an obligation.",
+     "url": "https://islamqa.info/en/answers/109282"
+    },
+    {
+     "q": "Can I do more than one Umrah on the same trip?",
+     "a": "Scholars differ. Some say repeating it on one trip isn't the Sunnah; many allow it, especially for those from far away. If you do, enter ihram from outside the Haram boundary, such as at al-Tan'im.",
+     "url": "https://islamqa.info/en/answers/180123"
+    },
+    {
+     "q": "It's cold. Can I wear a jacket over my ihram?",
+     "a": "Men may wrap a jacket or blanket around themselves without wearing it in the normal way. Putting it on properly out of need is allowed, but fidyah is then owed.",
+     "url": "https://islamqa.info/en/answers/41140"
+    },
+    {
+     "q": "Can I carry my baby in tawaf and count it for both of us?",
+     "a": "Yes, in the stronger view: intend the tawaf and sa'i for yourself and the child, and one counts for both. Doing them separately is more cautious if easy.",
+     "url": "https://islamqa.info/en/answers/104345"
+    },
+    {
+     "q": "Can a woman go for Umrah without a mahram?",
+     "a": "islamqa.info's view is no: she travels with a mahram, and if she has none she is excused from going. Some scholars allow travel with a trustworthy group on a safe route; ask a scholar you trust.",
+     "url": "https://islamqa.info/en/answers/25841"
+    }
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 47289: Can She Perform `Umrah During Menses?",
+     "url": "https://islamqa.info/en/answers/47289",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 47357: Ruling on passing the meeqaat without entering ihraam",
+     "url": "https://islamqa.info/en/answers/47357",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 4635: When should airplane passengers enter ihram?",
+     "url": "https://islamqa.info/en/answers/4635",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36522: Whoever does one of the things that are forbidden in ihraam out of forgetfulness or ignorance",
+     "url": "https://islamqa.info/en/answers/36522",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 34695: Do You Need Wudu for Tawaf and Sa`i?",
+     "url": "https://islamqa.info/en/answers/34695",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 192991: During tawaaf he became unsure (of how many circuits he had completed), so he proceeded on the basis of what he thought was most likely to be the case. Is his tawaaf valid, or does he have to repeat it?",
+     "url": "https://islamqa.info/en/answers/192991",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 154979: How to Perform ‘Umrah",
+     "url": "https://islamqa.info/en/answers/154979",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109282: Is Tawaf Al-Wada` Necessary in `Umrah?",
+     "url": "https://islamqa.info/en/answers/109282",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 180123: Is Doing Multiple ‘Umrahs in One Trip Allowed?",
+     "url": "https://islamqa.info/en/answers/180123",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 41140: Can You Wear a Jacket in Ihram If It’s Cold?",
+     "url": "https://islamqa.info/en/answers/41140",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 104345: ‘Umrah on the part of a child who has not reached the age of discernment",
+     "url": "https://islamqa.info/en/answers/104345",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 25841: `Umrah without a Mahram",
+     "url": "https://islamqa.info/en/answers/25841",
+     "refChecked": true
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "etiquette-in-the-two-holy-mosques",
+   "title": "Manners in the Two Holy Mosques",
+   "kids": [
+    "The Haram in Makkah and the Prophet's ﷺ Mosque in Madinah are the two most special mosques in the world. Millions of people come, so good manners matter a lot!",
+    "Walk calmly, never push, and let older people go first. Keep your voice low and don't step over people who are praying. Don't pick plants or chase the pigeons in Makkah, because everything there is protected.",
+    "Pray as much as you can: each prayer there is worth far more than anywhere else!"
+   ],
+   "deep": [
+    "Both mosques carry great reward. A single prayer in Al-Masjid Al-Haram outweighs a hundred thousand prayers in other places, and one in the Prophet's ﷺ Mosque outweighs a thousand, as reported in Ibn Majah (graded sahih by al-Albani) and al-Bukhari. Since good deeds there weigh so much, so do bad ones. Scholars explain from 22:25 that a sin in Makkah is graver in weight, even if it is not multiplied in number.",
+    "Makkah's Haram was declared sacred by Allah when He first created the heavens and earth. Within it, hunting animals and cutting its plants are forbidden to everyone, in ihram or not. Madinah is also a sanctuary, but scholars note that its rules are lighter than Makkah's.",
+    "Crowds are the real test. The scholars repeatedly warn against pushing at the Black Stone, at the Yemeni Corner, behind Maqam Ibrahim and in the Rawdah: harming people cancels out the good you hoped for. Do not reserve space you are not using, do not block the flow of tawaf with long prayers, and give way to the weak. Women should avoid crowding with men; 'A'ishah (RA) used to do tawaf apart from the men. Choosing quieter times makes everything easier.",
+    "Small things count too. Enter with the right foot and say the dua for entering a mosque. Keep voices low, keep phones silent, and don't let photos take over worship. Keep the mosque and its washrooms clean and do not waste Zamzam water. Remember that you are a guest of Allah's House among guests from every land, so patience and kindness are part of the worship.",
+    "Avoid newly invented acts: wiping walls, pillars or the Maqam for blessing, saying intentions out loud, and following booklets with made-up duas. Keep to what the Sunnah teaches."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 124812: Does the Multiplied Prayer Reward Apply to All of the Haram (sanctuary)?",
+     "url": "https://islamqa.info/en/answers/124812",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 235370: Virtues of Makkah and Madinah",
+     "url": "https://islamqa.info/en/answers/235370",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 440985: Are good deeds and bad deeds multiplied during the sacred months?",
+     "url": "https://islamqa.info/en/answers/440985",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 11356: Things to Avoid in Ihram",
+     "url": "https://islamqa.info/en/answers/11356",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 34644: Mistakes in Tawaf",
+     "url": "https://islamqa.info/en/answers/34644",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36644: Is Touching the Ka`bah Sunnah?",
+     "url": "https://islamqa.info/en/answers/36644",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36619: Hajj Rules for Women",
+     "url": "https://islamqa.info/en/answers/36619",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 457850: What is the ruling on praying the two rak‘ahs following tawaf outside the mataf area?",
+     "url": "https://islamqa.info/en/answers/457850",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36863: Islamic Guidelines for Visitors to the Prophet’s ﷺ Mosque",
+     "url": "https://islamqa.info/en/answers/36863",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 2808: Difficulties of Hajj",
+     "url": "https://islamqa.info/en/answers/2808",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 31819: What Is ‘Umrah?",
+     "url": "https://islamqa.info/en/answers/31819",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sunan Ibn Majah 1406: prayer in the two mosques",
+     "collection": "Sunan Ibn Majah",
+     "number": "1406",
+     "grading": "sahih (al-Albani)",
+     "url": "https://sunnah.com/ibnmajah:1406",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1190: prayer in the Prophet's ﷺ Mosque",
+     "collection": "Sahih al-Bukhari",
+     "number": "1190",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1190",
+     "refChecked": false
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 22:25 (sanctity of al-Masjid al-Haram)",
+     "surah": 22,
+     "ayah": "25",
+     "url": "https://quran.com/22/25",
+     "refChecked": true
+    },
+    {
+     "kind": "quran",
+     "label": "Qur'an 3:97 (whoever enters it is safe)",
+     "surah": 3,
+     "ayah": "97",
+     "url": "https://quran.com/3/97",
+     "refChecked": true
+    }
+   ],
+   "reviewStatus": "draft"
+  },
+  {
+   "id": "visiting-madinah",
+   "title": "Visiting Madinah",
+   "kids": [
+    "Madinah is the city the Prophet ﷺ moved to, where he built his mosque. Visiting it isn't part of Umrah, but it's a lovely Sunnah of its own.",
+    "We go to pray in the Prophet's ﷺ Mosque, where one prayer is worth more than a thousand elsewhere. There's a small area inside called the Rawdah, which the Prophet ﷺ called a garden from the gardens of Paradise. You need to book a time to pray there.",
+    "Near the city is Masjid Quba, the first mosque built in Islam. Praying there brings a reward like Umrah!"
+   ],
+   "deep": [
+    "Visiting Madinah is separate from Umrah and Hajj: it is a Sunnah in its own right, not a rite, and leaving it out takes nothing away from a pilgrimage. Reports linking Hajj to a visit to the grave are judged fabricated or weak by scholars of hadith. Following the hadith that journeys for worship are made only to three mosques (al-Bukhari), the intention of the trip is to visit and pray in the Prophet's ﷺ Mosque.",
+    "In the mosque: enter with the right foot, say the dua for entering a mosque, and pray. One prayer there outweighs a thousand in other mosques, Al-Masjid Al-Haram aside (al-Bukhari). The Rawdah is the strip between the Prophet's ﷺ house and his minbar, which he ﷺ described as a garden among the gardens of Paradise (al-Bukhari); and praying there is recommended, but never by pushing or stepping over people. Women may pray there when it is not mixed with crowds of men. At the time of writing, praying in the Rawdah needs a time slot booked through the Nusuk app, separate from the Umrah permit (check before you go).",
+    "Greeting at the grave: after praying, a man may walk to the Prophet's ﷺ grave and stand facing it calmly and respectfully. He gives the salam, says salawat on him, and may testify that he conveyed the message. Then he moves a little to the right to greet Abu Bakr (RA), and a little further to greet 'Umar (RA). He does not touch the grave or its walls, walk around it, or face it to make dua. For dua he turns towards the qiblah, anywhere in the mosque. islamqa.info's view, citing the Standing Committee, is that women do not visit graves; they send salam and salawat from wherever they are, because it reaches him ﷺ wherever it is said. islamqa.info presents this as the stronger of two scholarly views; the other view permits women to visit graves, so ask a scholar you trust.",
+    "Quba: it is Sunnah to go to Masjid Quba and pray there. The Prophet ﷺ used to go every Saturday, walking or riding (al-Bukhari), and a hadith graded sahih by al-Albani says that whoever purifies himself at home and then prays in Quba has a reward like Umrah (Ibn Majah). Men may also visit al-Baqi' cemetery and the graves of the Uhud martyrs, greeting them and praying for them. Ibn 'Uthaymin said there are no other places in Madinah that are prescribed to visit; touring other sites as acts of worship has no basis."
+   ],
+   "sourceRefs": [
+    {
+     "kind": "web",
+     "label": "IslamQA 34464: Etiquette of Visiting the Prophet’s ﷺ Mosque",
+     "url": "https://islamqa.info/en/answers/34464",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 26286: How should I send salaams upon the Messenger ﷺ when visiting his grave?",
+     "url": "https://islamqa.info/en/answers/26286",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36863: Islamic Guidelines for Visitors to the Prophet’s ﷺ Mosque",
+     "url": "https://islamqa.info/en/answers/36863",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 109332: Do the pilgrims have to visit the grave of the Messenger ﷺ and Baqee’, Uhud and Quba’?",
+     "url": "https://islamqa.info/en/answers/109332",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 11669: Going to visit places and mosques in which the Prophet ﷺ prayed",
+     "url": "https://islamqa.info/en/answers/11669",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 115693: “The area between my house and my minbar is one of the gardens of Paradise”",
+     "url": "https://islamqa.info/en/answers/115693",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 106574: Can a woman pray in the Rawdah?",
+     "url": "https://islamqa.info/en/answers/106574",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 36860: Mistakes made when visiting the Prophet’s ﷺ Mosque",
+     "url": "https://islamqa.info/en/answers/36860",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 2534: How sound is the hadeeth “Whoever visits my grave after I die, it is as if he visited me when I was still alive”?",
+     "url": "https://islamqa.info/en/answers/2534",
+     "refChecked": true
+    },
+    {
+     "kind": "web",
+     "label": "IslamQA 235370: Virtues of Makkah and Madinah",
+     "url": "https://islamqa.info/en/answers/235370",
+     "refChecked": true
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1189: journeys only to three mosques",
+     "collection": "Sahih al-Bukhari",
+     "number": "1189",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1189",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1190: prayer in the Prophet's ﷺ Mosque",
+     "collection": "Sahih al-Bukhari",
+     "number": "1190",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1190",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1196: the Rawdah",
+     "collection": "Sahih al-Bukhari",
+     "number": "1196",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1196",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sahih al-Bukhari 1193: Quba every Saturday",
+     "collection": "Sahih al-Bukhari",
+     "number": "1193",
+     "grading": "sahih",
+     "url": "https://sunnah.com/bukhari:1193",
+     "refChecked": false
+    },
+    {
+     "kind": "hadith",
+     "label": "Sunan Ibn Majah 1412: prayer in Quba like Umrah",
+     "collection": "Sunan Ibn Majah",
+     "number": "1412",
+     "grading": "sahih (al-Albani)",
+     "url": "https://sunnah.com/ibnmajah:1412",
+     "refChecked": false
+    },
+    {
+     "kind": "web",
+     "label": "Ministry of Hajj and Umrah: Rawdah visit permit (Nusuk) (check before you go)",
+     "url": "https://haj.gov.sa/en/E-Services/Permit-to-Visit-Al-Rawdah-Al-Sharifiyah-for-Men-Women",
+     "refChecked": false
+    },
+    {
+     "kind": "web",
+     "label": "Nusuk, the official Hajj and Umrah platform (check before you go)",
+     "url": "https://www.nusuk.sa/",
+     "refChecked": false
+    }
+   ],
+   "reviewStatus": "draft"
+  }
+ ]
+}
