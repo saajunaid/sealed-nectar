@@ -175,5 +175,930 @@
    }
   ],
   "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-building-madinah-1",
+  "set": "story",
+  "level": "kids",
+  "q": "What was the first thing the Prophet ﷺ built in Madinah?",
+  "options": [
+   "A market",
+   "A fort",
+   "A mosque",
+   "A well"
+  ],
+  "answer": 2,
+  "explanation": "His first task was a mosque, on the land where his camel had knelt.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A New Society being built",
+    "pages": "print pp. 187–189",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-building-madinah-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Who owned the land where the camel knelt?",
+  "options": [
+   "Two orphans",
+   "Abu Bakr (RA)",
+   "The king of Madinah",
+   "Nobody"
+  ],
+  "answer": 0,
+  "explanation": "The plot belonged to two orphans, and it was bought from them.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A New Society being built",
+    "pages": "print pp. 187–189",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-building-madinah-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What was the roof of the first mosque made of?",
+  "options": [
+   "Stone slabs",
+   "Palm leaves",
+   "Clay tiles",
+   "Cloth"
+  ],
+  "answer": 1,
+  "explanation": "Palm trunks held up a roof of palm leaves, over walls of mud brick.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A New Society being built",
+    "pages": "print pp. 187–189",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-building-madinah-4",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ do to help the Emigrants who had arrived with almost nothing?",
+  "options": [
+   "Sent them back to Makkah",
+   "Gave each of them a camel",
+   "Built them a new town",
+   "Paired each one with a Helper as a brother"
+  ],
+  "answer": 3,
+  "explanation": "He joined the Emigrants and the Helpers as brothers in faith, in pairs.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A New Society being built",
+    "pages": "print pp. 187–189",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-building-madinah-5",
+  "set": "story",
+  "level": "kids",
+  "q": "Who called the first adhan, the call to prayer?",
+  "options": [
+   "Bilal (RA)",
+   "'Ali (RA)",
+   "Abu Ayyub (RA)",
+   "Sa'd (RA)"
+  ],
+  "answer": 0,
+  "explanation": "Bilal (RA) called the believers to prayer with the adhan.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A New Society being built",
+    "pages": "print pp. 187–189",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-building-madinah-6",
+  "set": "story",
+  "level": "deep",
+  "q": "What did 'Abdur-Rahman ibn 'Awf (RA) ask his new brother for?",
+  "options": [
+   "Half of his house",
+   "Some of his camels",
+   "To be shown the way to the market",
+   "A job in his garden"
+  ],
+  "answer": 2,
+  "explanation": "He thanked Sa'd ibn ar-Rabi' (RA) for his generous offer and asked only to be shown the market, then earned his own living.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A New Society being built",
+    "pages": "print pp. 187–189",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-badr-1",
+  "set": "story",
+  "level": "kids",
+  "q": "In which month did the Battle of Badr take place?",
+  "options": [
+   "Muharram",
+   "Ramadan",
+   "Dhul-Hijjah",
+   "Shawwal"
+  ],
+  "answer": 1,
+  "explanation": "It took place on 17 Ramadan in the year 2 AH.",
+  "eventId": "badr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-badr-2",
+  "set": "story",
+  "level": "kids",
+  "q": "How many horses did the Muslims have at Badr?",
+  "options": [
+   "Two",
+   "Twenty",
+   "A hundred",
+   "None"
+  ],
+  "answer": 0,
+  "explanation": "They had only two horses and seventy camels, so they took turns to ride.",
+  "eventId": "badr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-badr-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What did Allah send the night before the battle?",
+  "options": [
+   "Snow",
+   "A sandstorm",
+   "An earthquake",
+   "Rain, and peaceful sleep"
+  ],
+  "answer": 3,
+  "explanation": "Rain firmed the ground under the Muslims, and they slept peacefully (Qur'an 8:11).",
+  "eventId": "badr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 8:11 (Sahih International translation)",
+    "surah": 8,
+    "ayah": "11",
+    "url": "https://quran.com/8/11",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-badr-4",
+  "set": "story",
+  "level": "kids",
+  "q": "How could a prisoner who had no ransom win his freedom?",
+  "options": [
+   "By digging a well",
+   "By teaching ten children of Madinah to write",
+   "By building a house",
+   "By looking after camels"
+  ],
+  "answer": 1,
+  "explanation": "Prisoners who could write but could not pay were freed after teaching ten children of Madinah.",
+  "eventId": "badr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-badr-5",
+  "set": "story",
+  "level": "kids",
+  "q": "Who suggested camping at the well nearest the enemy?",
+  "options": [
+   "Abu Jahl",
+   "'Umar (RA)",
+   "Al-Hubab ibn al-Mundhir (RA)",
+   "Abu Sufyan"
+  ],
+  "answer": 2,
+  "explanation": "Al-Hubab (RA) asked if the place was chosen by revelation or by judgement, then suggested the better well.",
+  "eventId": "badr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-badr-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Why did the Prophet ﷺ especially want to hear what the Ansar thought before the battle?",
+  "options": [
+   "They were the oldest companions",
+   "They owned the most camels",
+   "Their pledge had been to protect him in Madinah, not to fight outside it",
+   "They knew the road to Badr"
+  ],
+  "answer": 2,
+  "explanation": "The pledge at 'Aqabah had not bound the Helpers to fight outside Madinah, so he asked them, and Sa'd ibn Mu'adh (RA) answered that they would follow him.",
+  "eventId": "badr",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Badr",
+    "pages": "print pp. 210–233",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-uhud-1",
+  "set": "story",
+  "level": "kids",
+  "q": "How many archers did the Prophet ﷺ place on the small hill?",
+  "options": [
+   "Ten",
+   "Fifty",
+   "Three hundred",
+   "A thousand"
+  ],
+  "answer": 1,
+  "explanation": "He placed fifty archers on the hill under 'Abdullah ibn Jubair (RA).",
+  "eventId": "uhud",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-uhud-2",
+  "set": "story",
+  "level": "kids",
+  "q": "What were the archers told to do?",
+  "options": [
+   "Stay on the hill whether the Muslims were winning or losing",
+   "Go back to Madinah",
+   "Chase the enemy",
+   "Guard the camels"
+  ],
+  "answer": 0,
+  "explanation": "They were ordered never to leave their post, whatever happened in the battle.",
+  "eventId": "uhud",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-uhud-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What went wrong when the Makkans began to run?",
+  "options": [
+   "It started to rain",
+   "The camels ran away",
+   "The Muslims ran out of water",
+   "Most of the archers left the hill"
+  ],
+  "answer": 3,
+  "explanation": "Forty archers came down thinking the battle was over, leaving the hill almost empty for the horsemen.",
+  "eventId": "uhud",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-uhud-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Which uncle of the Prophet ﷺ was martyred at Uhud?",
+  "options": [
+   "Abu Talib",
+   "Al-'Abbas (RA)",
+   "Hamzah (RA)",
+   "Abu Lahab"
+  ],
+  "answer": 2,
+  "explanation": "Hamzah (RA) was among about seventy Muslims martyred at Uhud.",
+  "eventId": "uhud",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-uhud-5",
+  "set": "story",
+  "level": "kids",
+  "q": "Where did the Prophet ﷺ lead his companions when the battle turned?",
+  "options": [
+   "Up the slopes of Mount Uhud",
+   "Into the town",
+   "Towards Makkah",
+   "Down to the sea"
+  ],
+  "answer": 0,
+  "explanation": "He gathered them and led them up the mountain, where the Makkans could not reach them.",
+  "eventId": "uhud",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-uhud-6",
+  "set": "story",
+  "level": "deep",
+  "q": "What did the Prophet ﷺ do on the day after Uhud?",
+  "options": [
+   "He held a feast",
+   "He led the wounded Muslims out to Hamra' al-Asad",
+   "He sent a letter to Makkah",
+   "He moved to a new town"
+  ],
+  "answer": 1,
+  "explanation": "He led the wounded survivors out to Hamra' al-Asad to show that the Muslims were not broken.",
+  "eventId": "uhud",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Battle of Uhud",
+    "pages": "print pp. 245–295",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-trench-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Who suggested digging a trench?",
+  "options": [
+   "Abu Bakr (RA)",
+   "Salman al-Farsi (RA)",
+   "'Umar (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 1,
+  "explanation": "Salman (RA), who came from Persia, explained that people there dug trenches to defend themselves.",
+  "eventId": "trench",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-trench-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Why was the trench dug on the north side of Madinah?",
+  "options": [
+   "The ground was softer there",
+   "It was closest to the sea",
+   "The other sides were protected by lava fields, hills and palm groves",
+   "The enemy asked for it"
+  ],
+  "answer": 2,
+  "explanation": "Only the north lay open, because lava fields, hills and palm groves shielded the other sides.",
+  "eventId": "trench",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-trench-3",
+  "set": "story",
+  "level": "kids",
+  "q": "How did the diggers work?",
+  "options": [
+   "Alone, one by one",
+   "Only at night",
+   "With machines",
+   "In teams of ten, each with about forty yards to dig"
+  ],
+  "answer": 3,
+  "explanation": "Each group of ten dug a stretch of about forty yards, by day.",
+  "eventId": "trench",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-trench-4",
+  "set": "story",
+  "level": "kids",
+  "q": "What finally drove the huge army away?",
+  "options": [
+   "A flood",
+   "Distrust among the attackers and a freezing wind",
+   "An earthquake",
+   "A great battle"
+  ],
+  "answer": 1,
+  "explanation": "The attackers stopped trusting each other, and a cold wind and rain wrecked their camp (Qur'an 33:9).",
+  "eventId": "trench",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 33:9 (Sahih International translation)",
+    "surah": 33,
+    "ayah": "9",
+    "url": "https://quran.com/33/9",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-trench-5",
+  "set": "story",
+  "level": "kids",
+  "q": "About how big was the army that came against Madinah?",
+  "options": [
+   "About 10,000",
+   "About 300",
+   "About 1,000",
+   "About 100"
+  ],
+  "answer": 0,
+  "explanation": "The book says the allied tribes numbered about 10,000 fighters.",
+  "eventId": "trench",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-trench-6",
+  "set": "story",
+  "level": "deep",
+  "q": "What did Nu'aym ibn Mas'ud (RA) do?",
+  "options": [
+   "He dug the deepest part of the trench",
+   "He led the archers",
+   "He went between the attacking groups until they no longer trusted each other",
+   "He carried water to the diggers"
+  ],
+  "answer": 2,
+  "explanation": "He had secretly become Muslim, and his visits to Qurayzah, Quraysh and Ghatafan sowed mistrust among them.",
+  "eventId": "trench",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Ahzab (the Confederates) Invasion",
+    "pages": "print pp. 311–320",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hudaybiyah-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Why did the Muslims set out for Makkah?",
+  "options": [
+   "To perform 'Umrah and visit the Ka'bah",
+   "To trade in the market",
+   "To fight Quraysh",
+   "To find water"
+  ],
+  "answer": 0,
+  "explanation": "After his dream, the Prophet ﷺ set out with the Muslims to perform 'Umrah, carrying only sheathed swords.",
+  "eventId": "hudaybiyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+    "pages": "print pp. 339–345",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hudaybiyah-2",
+  "set": "story",
+  "level": "kids",
+  "q": "What is the promise made under the tree called?",
+  "options": [
+   "The Pledge of Ridwan",
+   "The Pledge of 'Aqabah",
+   "The Farewell Pledge",
+   "The Promise of Badr"
+  ],
+  "answer": 0,
+  "explanation": "The Muslims pledged to stand firm under a tree; it is called the Pledge of Ridwan (Qur'an 48:18).",
+  "eventId": "hudaybiyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+    "pages": "print pp. 339–345",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 48:18 (Sahih International translation)",
+    "surah": 48,
+    "ayah": "18",
+    "url": "https://quran.com/48/18",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hudaybiyah-3",
+  "set": "story",
+  "level": "kids",
+  "q": "For how many years did the two sides agree to stop fighting?",
+  "options": [
+   "One",
+   "Three",
+   "Ten",
+   "Forty"
+  ],
+  "answer": 2,
+  "explanation": "The treaty set a truce of ten years.",
+  "eventId": "hudaybiyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+    "pages": "print pp. 339–345",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hudaybiyah-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Who advised the Prophet ﷺ to offer his own sacrifice first?",
+  "options": [
+   "'Umar (RA)",
+   "Umm Salamah (RA)",
+   "'Ali (RA)",
+   "Suhayl ibn 'Amr"
+  ],
+  "answer": 1,
+  "explanation": "Umm Salamah (RA) advised him to sacrifice first; when the Muslims saw him, they all followed.",
+  "eventId": "hudaybiyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+    "pages": "print pp. 339–345",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hudaybiyah-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What did Allah call the treaty in Surah al-Fath?",
+  "options": [
+   "A long journey",
+   "A hard lesson",
+   "A small step",
+   "A clear victory"
+  ],
+  "answer": 3,
+  "explanation": "Surah al-Fath, revealed on the way home, called it a clear victory (Qur'an 48:1).",
+  "eventId": "hudaybiyah",
+  "sourceRefs": [
+   {
+    "kind": "quran",
+    "label": "Qur'an 48:1 (Sahih International translation)",
+    "surah": 48,
+    "ayah": "1",
+    "url": "https://quran.com/48/1",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hudaybiyah-6",
+  "set": "story",
+  "level": "deep",
+  "q": "How did the number of Muslims marching with the Prophet ﷺ change two years after al-Hudaybiyah?",
+  "options": [
+   "It stayed the same",
+   "It fell to a few hundred",
+   "It grew from about 1,400 to 10,000",
+   "It doubled to 3,000"
+  ],
+  "answer": 2,
+  "explanation": "About 1,400 came to al-Hudaybiyah, but 10,000 marched to Makkah two years later.",
+  "eventId": "hudaybiyah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Hudaibiya Treaty: Socio-political Impact",
+    "pages": "print pp. 346–348",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-khaybar-1",
+  "set": "story",
+  "level": "kids",
+  "q": "What was Khaybar?",
+  "options": [
+   "A port on the Red Sea",
+   "An oasis of farms and palms with strong forts",
+   "A mountain cave",
+   "A market in Makkah"
+  ],
+  "answer": 1,
+  "explanation": "Khaybar was a wide oasis of farms and date palms guarded by hilltop forts, north of Madinah.",
+  "eventId": "khaybar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 366–375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-khaybar-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Who carried the banner at Khaybar?",
+  "options": [
+   "'Ali ibn Abi Talib (RA)",
+   "Abu Bakr (RA)",
+   "Salman (RA)",
+   "Ja'far (RA)"
+  ],
+  "answer": 0,
+  "explanation": "The Prophet ﷺ gave the banner to 'Ali (RA), whose eyes had been sore.",
+  "eventId": "khaybar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 366–375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-khaybar-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ say was better than the finest camels?",
+  "options": [
+   "A strong fort",
+   "A big harvest",
+   "Guiding even one person to Islam",
+   "Winning quickly"
+  ],
+  "answer": 2,
+  "explanation": "He told 'Ali (RA) to invite the people to Islam first, because guiding even one person was better than the finest camels.",
+  "eventId": "khaybar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 366–375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-khaybar-4",
+  "set": "story",
+  "level": "kids",
+  "q": "How was the harvest of Khaybar shared after the battle?",
+  "options": [
+   "The Muslims took it all",
+   "It was burned",
+   "It was sent to Makkah",
+   "Half and half between the farmers and the Muslims"
+  ],
+  "answer": 3,
+  "explanation": "The people of Khaybar stayed to farm the land and gave half of the produce to the Muslims.",
+  "eventId": "khaybar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 366–375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-khaybar-5",
+  "set": "story",
+  "level": "kids",
+  "q": "Who arrived back from Abyssinia at the time of Khaybar?",
+  "options": [
+   "Ja'far ibn Abi Talib (RA)",
+   "'Umar (RA)",
+   "Hamzah (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 0,
+  "explanation": "Ja'far (RA), the Prophet's ﷺ cousin, came back from Abyssinia with the last of the Muslims there.",
+  "eventId": "khaybar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 366–375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-khaybar-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Why did the Prophet ﷺ camp at ar-Raji'?",
+  "options": [
+   "It had the best water",
+   "To keep Khaybar and Ghatafan apart",
+   "To rest before going home",
+   "Because the road was blocked"
+  ],
+  "answer": 1,
+  "explanation": "Khaybar had asked Ghatafan for help, so he camped between them to stop the two joining together.",
+  "eventId": "khaybar",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+    "pages": "print pp. 366–375",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
  }
 ]

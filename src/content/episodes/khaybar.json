@@ -1,0 +1,406 @@
+{
+ "id": "khaybar",
+ "number": 20,
+ "eventId": "khaybar",
+ "title": "The Forts of Khaybar",
+ "subtitle": "Strong forts, a banner, and a fair agreement",
+ "cover": {
+  "bg": "mountains",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "fortress",
+    "x": 55,
+    "y": 56,
+    "scale": 1.3
+   },
+   {
+    "id": "palm",
+    "x": 20,
+    "y": 68,
+    "scale": 1
+   },
+   {
+    "id": "banners",
+    "x": 82,
+    "y": 70,
+    "scale": 0.8
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "fortress",
+      "x": 60,
+      "y": 52,
+      "scale": 1.2
+     },
+     {
+      "id": "palm",
+      "x": 20,
+      "y": 68,
+      "scale": 1
+     },
+     {
+      "id": "palm",
+      "x": 38,
+      "y": 70,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Far to the north of Madinah, about 60 to 80 miles away, lay Khaybar. It was a wide oasis of farms and date palms, with strong forts standing on its hills.",
+   "alt": "Date palms in a green oasis below a strong fort on a hill"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "night",
+    "props": [
+     {
+      "id": "fortress",
+      "x": 50,
+      "y": 52,
+      "scale": 1.3
+     },
+     {
+      "id": "lamp",
+      "x": 70,
+      "y": 40,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "Some of Khaybar's leaders had helped the huge army that attacked Madinah at the Trench, and they kept making plans against the Muslims. Messengers sent to make peace with them achieved nothing.",
+   "alt": "A fort on a hilltop at night with one lamp burning in a window"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 45,
+      "y": 74,
+      "scale": 1.2
+     },
+     {
+      "id": "banners",
+      "x": 75,
+      "y": 66,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Early in the year 7 AH, the Prophet ﷺ set out with the 1,400 companions who had made the pledge at al-Hudaybiyah. Only those ready to strive in Allah's cause went with him.",
+   "alt": "Camels and a banner travelling north along the desert road"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "tents",
+      "x": 50,
+      "y": 68,
+      "scale": 1.1
+     },
+     {
+      "id": "banners",
+      "x": 25,
+      "y": 64,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Khaybar's leaders asked the tribe of Ghatafan for help. So the Prophet ﷺ camped at a place called ar-Raji', between Khaybar and Ghatafan, to keep the two apart.",
+   "alt": "A camp of tents with a banner in a desert valley"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "night",
+    "props": [
+     {
+      "id": "camels",
+      "x": 40,
+      "y": 74,
+      "scale": 1
+     },
+     {
+      "id": "light",
+      "x": 70,
+      "y": 32,
+      "scale": 0.6
+     }
+    ],
+    "label": "اللّٰهُ أَكْبَر"
+   },
+   "caption": "On the march, 'Amir ibn al-Akwa' (RA) chanted verses to keep the camels moving. When the army called out Allahu akbar very loudly, the Prophet ﷺ told them to lower their voices, because Allah is near and hears everything.",
+   "alt": "Camels walking under the stars with calligraphy glowing softly in the sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "fortress",
+      "x": 55,
+      "y": 52,
+      "scale": 1.2
+     },
+     {
+      "id": "sheep",
+      "x": 30,
+      "y": 76,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "At sunrise, the farmers of Khaybar came out with their tools and animals to start the day's work. When they saw the army, they hurried back inside their forts.",
+   "alt": "A fort on a hill at sunrise with a small flock of sheep near the gate"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 40,
+      "y": 64,
+      "scale": 1.3
+     },
+     {
+      "id": "fortress",
+      "x": 75,
+      "y": 52,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ gave the banner to 'Ali ibn Abi Talib (RA), whose eyes had been sore. He told him to invite the people to Islam first, because guiding even one person would be better than the finest camels.",
+   "alt": "A single banner raised in front of a distant fort"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Khaybar was in two parts. The first part had five forts, among them Na'im, as-Sa'b and an-Nizar, the strongest of all. The second part, called al-Katibah, had three more."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "fortress",
+      "x": 55,
+      "y": 52,
+      "scale": 1.2
+     },
+     {
+      "id": "arrows",
+      "x": 40,
+      "y": 30,
+      "scale": 0.9
+     },
+     {
+      "id": "dust",
+      "x": 50,
+      "y": 80,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "The forts were taken one by one, after days of hard struggle. When the fort of as-Sa'b fell, the Muslims found food inside, just when they were very hungry.",
+   "alt": "A fort at dusk with arrows high in the sky and dust at its foot"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "fortress",
+      "x": 60,
+      "y": 50,
+      "scale": 1.4
+     },
+     {
+      "id": "well",
+      "x": 25,
+      "y": 74,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Another fort held out until the Muslims learned of its hidden water supply and cut it off. The strongest fort, an-Nizar, stood high on a hilltop and gave way only when its walls began to crack.",
+   "alt": "A tall fort high on a hilltop with a well below it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "fortress",
+      "x": 35,
+      "y": 54,
+      "scale": 1
+     },
+     {
+      "id": "fortress",
+      "x": 70,
+      "y": 56,
+      "scale": 0.9
+     },
+     {
+      "id": "banners",
+      "x": 85,
+      "y": 70,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "Last of all, the forts of al-Katibah were surrounded for fourteen days. Then their people asked for terms of peace, and it was agreed that their lives would be spared.",
+   "alt": "Two forts at dusk with a banner waiting below"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 25,
+      "y": 66,
+      "scale": 1.2
+     },
+     {
+      "id": "palm",
+      "x": 50,
+      "y": 64,
+      "scale": 1.1
+     },
+     {
+      "id": "house",
+      "x": 78,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "The people of Khaybar asked to stay and keep farming their land. The Prophet ﷺ agreed. They would go on working the palm groves and share the harvest half and half with the Muslims.",
+   "alt": "Rows of date palms beside a farmhouse in the oasis"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "day",
+    "props": [
+     {
+      "id": "ship",
+      "x": 50,
+      "y": 52,
+      "scale": 1.2
+     },
+     {
+      "id": "cloud",
+      "x": 75,
+      "y": 18,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Just then, happy news arrived. Ja'far ibn Abi Talib (RA), the Prophet's ﷺ cousin, came back from Abyssinia with the last of the Muslims who had sheltered there for years. Everyone was overjoyed.",
+   "alt": "A ship sailing home across a calm blue sea"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 45,
+      "y": 62,
+      "scale": 1.1
+     },
+     {
+      "id": "camels",
+      "x": 78,
+      "y": 74,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "With Khaybar settled, the danger from the north was over. The Emigrants could at last give back the gifts the Helpers had shared with them, and 'Abdullah ibn 'Umar (RA) recalled that they never ate their fill until Khaybar.",
+   "alt": "The mosque of Madinah with laden camels arriving"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 38,
+      "scale": 1.1
+     },
+     {
+      "id": "palm",
+      "x": 20,
+      "y": 68,
+      "scale": 0.9
+     },
+     {
+      "id": "fortress",
+      "x": 78,
+      "y": 58,
+      "scale": 0.7
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "Even at the gates of a fortress, the Prophet ﷺ cared most about guiding people to good. And when it was over, he made a fair agreement. Strength is best used to open doors to good, not to crush others.",
+   "alt": "A soft light glowing over the palms of the oasis at dusk with his name in calligraphy"
+  }
+ ],
+ "badge": {
+  "name": "Banner of Khaybar",
+  "description": "You read how the forts of Khaybar were taken and a fair agreement was made with its farmers."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Conquest of Khaibar (Moharram 7 A.H.)",
+   "pages": "print pp. 366–375",
+   "refChecked": false
+  }
+ ],
+ "reviewStatus": "draft"
+}

@@ -1,0 +1,402 @@
+{
+ "id": "trench",
+ "number": 18,
+ "eventId": "trench",
+ "title": "The Great Trench",
+ "subtitle": "How a ditch, a wind and patient hearts kept Madinah safe",
+ "cover": {
+  "bg": "trench",
+  "time": "night",
+  "props": [
+   {
+    "id": "wind",
+    "x": 60,
+    "y": 30,
+    "scale": 1.2
+   },
+   {
+    "id": "tents",
+    "x": 75,
+    "y": 66,
+    "scale": 0.9
+   },
+   {
+    "id": "campfires",
+    "x": 30,
+    "y": 76,
+    "scale": 0.8
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "tents",
+      "x": 25,
+      "y": 68,
+      "scale": 1
+     },
+     {
+      "id": "banners",
+      "x": 55,
+      "y": 62,
+      "scale": 1
+     },
+     {
+      "id": "dust",
+      "x": 75,
+      "y": 80,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "In the year 5 AH, many tribes joined together against the Muslims. Quraysh came from Makkah, and Ghatafan and other tribes from the east. The book says the army numbered about 10,000, more than everyone living in Madinah.",
+   "alt": "A vast desert camp of tents and banners with dust rising behind it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 62,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "Scouts brought the news in time. The Prophet ﷺ gathered his companions in council to decide what to do. How could one town stand against such a huge army?",
+   "alt": "The palm-roofed mosque of Madinah in daylight"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 35,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "light",
+      "x": 70,
+      "y": 38,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "Salman al-Farsi (RA), who came from Persia, had an idea. He explained that in his homeland, people under attack dug a trench to keep the enemy out. The plan was taken up at once.",
+   "alt": "The mosque in daylight with a small bright glow beside it, like a new idea"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "trench",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 25,
+      "y": 72,
+      "scale": 1
+     },
+     {
+      "id": "palm",
+      "x": 75,
+      "y": 66,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Madinah's other sides were guarded by rough lava fields, hills and thick palm groves. Only the north lay open to an army, so that was where the trench would go.",
+   "alt": "Rough black lava rocks on one side and palm groves on the other, with open ground between"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "trench",
+    "time": "day",
+    "props": [
+     {
+      "id": "stones",
+      "x": 30,
+      "y": 80,
+      "scale": 1.1
+     },
+     {
+      "id": "dust",
+      "x": 60,
+      "y": 76,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "The Muslims worked in teams of ten, each digging a stretch of about forty yards. They dug by day and went home at night, carrying the earth away on their backs. The Prophet ﷺ dug and carried earth with them.",
+   "alt": "A long freshly dug trench with heaps of earth and stones beside it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "trench",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "campfires",
+      "x": 50,
+      "y": 76,
+      "scale": 1
+     },
+     {
+      "id": "sheep",
+      "x": 75,
+      "y": 74,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "They were very hungry, but they kept going. The book tells how, by Allah's blessing, a small meal prepared by Jabir ibn 'Abdullah (RA) was enough to feed all the diggers.",
+   "alt": "A cooking fire glowing beside the trench at dusk, with a sheep nearby"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "trench",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 50,
+      "y": 74,
+      "scale": 1.4
+     },
+     {
+      "id": "light",
+      "x": 50,
+      "y": 46,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "One hard rock would not break. The Prophet ﷺ struck it three times. With each blow he gave good news that one day Syria, Persia and Yemen would be opened to the Muslims.",
+   "alt": "A large rock in the bottom of the trench with a soft glow above it"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Nobody in Arabia had used a trench like this before. When the great army arrived, it was taken completely by surprise, and its horsemen could not simply ride across."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "trench",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "tents",
+      "x": 75,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "campfires",
+      "x": 70,
+      "y": 76,
+      "scale": 0.8
+     },
+     {
+      "id": "arrows",
+      "x": 40,
+      "y": 32,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "The army camped on the far side of the trench. For weeks the two sides watched each other and shot arrows across. About 3,000 Muslims held their places, with Mount Sila' behind them.",
+   "alt": "Enemy tents and campfires beyond the trench at dusk, arrows high in the air"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "trench",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "fortress",
+      "x": 30,
+      "y": 62,
+      "scale": 1
+     },
+     {
+      "id": "house",
+      "x": 70,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Then came frightening news. Banu Qurayzah, a tribe living in Madinah that had promised to help defend it, broke their treaty. The Muslims' families were now in danger, so the Prophet ﷺ sent men back to guard them.",
+   "alt": "A fort and the houses of Madinah at dusk"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "trench",
+    "time": "night",
+    "props": [
+     {
+      "id": "campfires",
+      "x": 25,
+      "y": 76,
+      "scale": 0.8
+     },
+     {
+      "id": "campfires",
+      "x": 75,
+      "y": 76,
+      "scale": 0.8
+     },
+     {
+      "id": "tents",
+      "x": 50,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "A man of Ghatafan named Nu'aym ibn Mas'ud (RA) had secretly become Muslim. He went quietly from one group of attackers to another, and soon they no longer trusted each other.",
+   "alt": "Separate campfires burning far apart in the dark enemy camp"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "trench",
+    "time": "night",
+    "props": [
+     {
+      "id": "wind",
+      "x": 50,
+      "y": 32,
+      "scale": 1.5
+     },
+     {
+      "id": "rain",
+      "x": 30,
+      "y": 30,
+      "scale": 1
+     },
+     {
+      "id": "tents",
+      "x": 65,
+      "y": 70,
+      "scale": 1,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ prayed to Allah to defeat the allied army. Then, on a bitterly cold night, a fierce wind and rain struck their camp. Tents blew down and cooking pots tipped over.",
+   "alt": "A fierce wind and rain at night blowing over tents in the enemy camp"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "O you who have believed, remember the favor of Allāh upon you when armies came to [attack] you and We sent upon them a wind and armies [of angels] you did not see. And ever is Allāh, of what you do, Seeing.",
+    "arabic": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ نِعْمَةَ ٱللَّهِ عَلَيْكُمْ إِذْ جَآءَتْكُمْ جُنُودٌ فَأَرْسَلْنَا عَلَيْهِمْ رِيحًا وَجُنُودًا لَّمْ تَرَوْهَا ۚ وَكَانَ ٱللَّهُ بِمَا تَعْمَلُونَ بَصِيرًا",
+    "speaker": "The Qur'an, Surah al-Ahzab",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 33:9 (Sahih International translation)",
+     "surah": 33,
+     "ayah": "9",
+     "url": "https://quran.com/33/9",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah reminds the believers of that wind in Surah al-Ahzab, which is named after the allied armies."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "trench",
+    "time": "night",
+    "props": [
+     {
+      "id": "dust",
+      "x": 60,
+      "y": 78,
+      "scale": 1.2
+     },
+     {
+      "id": "wind",
+      "x": 40,
+      "y": 36,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "That night Hudhayfah ibn al-Yaman (RA) went out to see what the enemy was doing. He found them getting ready to leave. After a siege of more than a month, the huge army went home with nothing.",
+   "alt": "An emptying camp at night, dust and wind blowing across the abandoned ground"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 1
+     },
+     {
+      "id": "palm",
+      "x": 20,
+      "y": 66,
+      "scale": 0.9
+     },
+     {
+      "id": "palm",
+      "x": 82,
+      "y": 66,
+      "scale": 0.9
+     }
+    ],
+    "label": "اللّٰهُ أَكْبَر"
+   },
+   "caption": "The book counts only six Muslims and ten attackers who lost their lives, yet Madinah was saved. Good ideas can come from anyone, and patient hearts that trust Allah will find His help.",
+   "alt": "Madinah in calm daylight with a soft light over the palms and calligraphy in the sky"
+  }
+ ],
+ "badge": {
+  "name": "Trench Digger",
+  "description": "You read how the Muslims dug the trench and stayed patient until Allah sent His help."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Al-Ahzab (the Confederates) Invasion",
+   "pages": "print pp. 311–320",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 33:9 (Sahih International translation)",
+   "surah": 33,
+   "ayah": "9",
+   "url": "https://quran.com/33/9",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

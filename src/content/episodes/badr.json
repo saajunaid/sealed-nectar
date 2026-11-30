@@ -1,0 +1,416 @@
+{
+ "id": "badr",
+ "number": 16,
+ "eventId": "badr",
+ "title": "The Wells of Badr",
+ "subtitle": "How a small, tired band trusted Allah on a Ramadan morning",
+ "cover": {
+  "bg": "badr",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "well",
+    "x": 30,
+    "y": 74,
+    "scale": 1
+   },
+   {
+    "id": "banners",
+    "x": 70,
+    "y": 66,
+    "scale": 1
+   },
+   {
+    "id": "cloud",
+    "x": 60,
+    "y": 18,
+    "scale": 0.9
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 45,
+      "y": 72,
+      "scale": 1.3
+     },
+     {
+      "id": "dust",
+      "x": 75,
+      "y": 82,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "A great caravan of Quraysh was on its way home from Syria. The book says it carried goods worth fifty thousand gold coins. The Prophet ﷺ invited the Muslims to ride out and meet it, but he made no one go.",
+   "alt": "A long caravan of heavily loaded camels crossing the desert road"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "camel",
+      "x": 35,
+      "y": 72,
+      "scale": 1.1
+     },
+     {
+      "id": "camel",
+      "x": 62,
+      "y": 74,
+      "scale": 0.9,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "About three hundred Muslims set out in the month of Ramadan. They had only two horses and seventy camels, so they took turns to ride. The Prophet ﷺ shared one camel with 'Ali (RA) and another companion.",
+   "alt": "Two camels walking through open desert under a bright sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 40,
+      "y": 74,
+      "scale": 1
+     },
+     {
+      "id": "cloud",
+      "x": 75,
+      "y": 18,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "But Abu Sufyan, the caravan's leader, was watchful. He sent a messenger racing to Makkah for help, and he turned the caravan away towards the coast of the Red Sea. It slipped safely past.",
+   "alt": "A caravan of camels moving along the shore of the Red Sea"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "banners",
+      "x": 40,
+      "y": 66,
+      "scale": 1.1
+     },
+     {
+      "id": "dust",
+      "x": 65,
+      "y": 80,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "In Makkah, Quraysh gathered about 1,300 fighters. Even after news came that the caravan was safe, Abu Jahl insisted on marching to Badr to show their strength. One clan went home, leaving about a thousand.",
+   "alt": "Banners raised in the valley of Makkah at dusk with a cloud of dust beyond"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "night",
+    "props": [
+     {
+      "id": "campfires",
+      "x": 50,
+      "y": 76,
+      "scale": 1.1
+     },
+     {
+      "id": "tents",
+      "x": 25,
+      "y": 68,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Now the Muslims faced a real army, about three times their size. The Prophet ﷺ asked his companions for advice. Abu Bakr (RA), 'Umar (RA) and al-Miqdad (RA) each promised to stand by him.",
+   "alt": "A small desert camp at night with a few tents and glowing campfires"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "night",
+    "props": [
+     {
+      "id": "campfires",
+      "x": 60,
+      "y": 76,
+      "scale": 0.9
+     },
+     {
+      "id": "light",
+      "x": 30,
+      "y": 40,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "He wanted to hear from the Ansar, the Helpers, too, because their pledge had been to protect him in Madinah. Sa'd ibn Mu'adh (RA) answered for them: they believed in him and would follow him wherever he led.",
+   "alt": "Campfires under a starry sky, a soft glow above the camp"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "badr",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "well",
+      "x": 55,
+      "y": 74,
+      "scale": 1.3
+     },
+     {
+      "id": "tents",
+      "x": 20,
+      "y": 68,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "At Badr, al-Hubab ibn al-Mundhir (RA) asked whether their camp had been chosen by revelation or by judgement. It was judgement, so he suggested moving to the well nearest the enemy and stopping up the others. The Prophet ﷺ agreed.",
+   "alt": "A stone well in the valley of Badr at dusk with tents nearby"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "badr",
+    "time": "night",
+    "props": [
+     {
+      "id": "rain",
+      "x": 50,
+      "y": 30,
+      "scale": 1.4
+     },
+     {
+      "id": "tents",
+      "x": 40,
+      "y": 70,
+      "scale": 1
+     },
+     {
+      "id": "cloud",
+      "x": 70,
+      "y": 15,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "That night rain fell. It made the sandy ground firm under the Muslims, while it made the way hard for the Makkans. The tired Muslims slept peacefully, but the Prophet ﷺ spent the whole night in prayer.",
+   "alt": "Rain falling from dark clouds onto a row of tents in the valley at night"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "[Remember] when He overwhelmed you with drowsiness [giving] security from Him and sent down upon you from the sky, rain by which to purify you and remove from you the evil [suggestions] of Satan and to make steadfast your hearts and plant firmly thereby your feet.",
+    "arabic": "إِذْ يُغَشِّيكُمُ ٱلنُّعَاسَ أَمَنَةً مِّنْهُ وَيُنَزِّلُ عَلَيْكُم مِّنَ ٱلسَّمَآءِ مَآءً لِّيُطَهِّرَكُم بِهِۦ وَيُذْهِبَ عَنكُمْ رِجْزَ ٱلشَّيْطَـٰنِ وَلِيَرْبِطَ عَلَىٰ قُلُوبِكُمْ وَيُثَبِّتَ بِهِ ٱلْأَقْدَامَ",
+    "speaker": "The Qur'an, Surah al-Anfal",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 8:11 (Sahih International translation)",
+     "surah": 8,
+     "ayah": "11",
+     "url": "https://quran.com/8/11",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah reminds the believers of that night of rest and rain in Surah al-Anfal."
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "The battle took place on 17 Ramadan in the year 2 AH. The Muslims had just two horses, while the book says the Makkan army had set out with a hundred horsemen."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "badr",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 30,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "banners",
+      "x": 70,
+      "y": 64,
+      "scale": 1,
+      "flip": true
+     },
+     {
+      "id": "arrows",
+      "x": 50,
+      "y": 30,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "In the morning the Prophet ﷺ arranged the ranks. When the fighting grew fierce, he prayed to Allah so earnestly that his cloak slipped from his shoulders, and Abu Bakr (RA) gently put it back.",
+   "alt": "Two sets of banners facing each other across the valley of Badr, arrows flying high overhead"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "badr",
+    "time": "day",
+    "props": [
+     {
+      "id": "dust",
+      "x": 60,
+      "y": 76,
+      "scale": 1.5
+     },
+     {
+      "id": "banners",
+      "x": 25,
+      "y": 64,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "Then he ordered the advance. The Muslims stood firm, the Makkan lines broke, and their army fled. The Qur'an tells that Allah sent help from the angels that day.",
+   "alt": "Banners standing firm while a great cloud of dust drifts away across the valley"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "And already had Allāh given you victory at [the battle of] Badr while you were weak [i.e., few in number]. Then fear Allāh; perhaps you will be grateful.",
+    "arabic": "وَلَقَدْ نَصَرَكُمُ ٱللَّهُ بِبَدْرٍ وَأَنتُمْ أَذِلَّةٌ ۖ فَٱتَّقُوا۟ ٱللَّهَ لَعَلَّكُمْ تَشْكُرُونَ",
+    "speaker": "The Qur'an, Surah Al 'Imran",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 3:123 (Sahih International translation)",
+     "surah": 3,
+     "ayah": "123",
+     "url": "https://quran.com/3/123",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah reminds the believers in Surah Al 'Imran that the victory came from Him."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "badr",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "well",
+      "x": 40,
+      "y": 74,
+      "scale": 1
+     },
+     {
+      "id": "banners",
+      "x": 72,
+      "y": 70,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Fourteen Muslims were martyred at Badr. Seventy of the Makkans died, many of them leaders of Quraysh, and about seventy more were taken prisoner.",
+   "alt": "The quiet wells of Badr at dusk with a lowered banner"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "inkpot",
+      "x": 40,
+      "y": 66,
+      "scale": 1
+     },
+     {
+      "id": "scroll",
+      "x": 68,
+      "y": 60,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ told the Muslims to treat their prisoners well. Some captors gave their prisoners bread and kept only dates for themselves. A prisoner who could write but had no ransom could win his freedom by teaching ten children of Madinah.",
+   "alt": "An inkpot with a reed pen beside an open scroll, ready for a writing lesson"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 44,
+      "scale": 1.2
+     },
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 66,
+      "scale": 1
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "Badr showed that a small band who plan carefully, listen to good advice and trust Allah completely can stand firm. And it showed that even in victory, a believer stays kind.",
+   "alt": "The mosque of Madinah at night beneath a soft golden light, with his name in calligraphy"
+  }
+ ],
+ "badge": {
+  "name": "Steady at Badr",
+  "description": "You read how the Muslims trusted Allah at Badr and treated their prisoners kindly."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Battle of Badr",
+   "pages": "print pp. 210–233",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 8:11 (Sahih International translation)",
+   "surah": 8,
+   "ayah": "11",
+   "url": "https://quran.com/8/11",
+   "refChecked": true
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 3:123 (Sahih International translation)",
+   "surah": 3,
+   "ayah": "123",
+   "url": "https://quran.com/3/123",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}
