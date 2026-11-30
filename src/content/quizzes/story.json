@@ -3228,5 +3228,1835 @@
    }
   ],
   "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-abyssinia-1",
+  "set": "story",
+  "level": "kids",
+  "q": "What was the fair king of Abyssinia known as?",
+  "options": [
+   "Abraha",
+   "Abu Jahl",
+   "an-Najashi",
+   "Caesar"
+  ],
+  "answer": 2,
+  "explanation": "The Christian king of Abyssinia was known by the title an-Najashi, and he was famous for his fairness.",
+  "eventId": "abyssinia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–102",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Machination against the Emigrants",
+    "pages": "print pp. 102–104",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-abyssinia-2",
+  "set": "story",
+  "level": "kids",
+  "q": "How did the first group reach Abyssinia?",
+  "options": [
+   "By boat across the Red Sea",
+   "By camel across the desert",
+   "On foot over the mountains",
+   "On horseback through Yemen"
+  ],
+  "answer": 0,
+  "explanation": "They found two boats at the port of Shu'aybah and sailed across the Red Sea.",
+  "eventId": "abyssinia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–102",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Machination against the Emigrants",
+    "pages": "print pp. 102–104",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-abyssinia-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Who spoke for the Muslims at the king's court?",
+  "options": [
+   "'Amr ibn al-'As",
+   "Ja'far ibn Abi Talib (RA)",
+   "Abu Talib",
+   "'Abdullah ibn Abi Rabi'ah"
+  ],
+  "answer": 1,
+  "explanation": "Ja'far (RA), a cousin of the Prophet ﷺ, explained Islam to the king.",
+  "eventId": "abyssinia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–102",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Machination against the Emigrants",
+    "pages": "print pp. 102–104",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-abyssinia-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Which surah did Ja'far (RA) recite to the king?",
+  "options": [
+   "Surah al-Fil",
+   "Surah Quraysh",
+   "Surah an-Nas",
+   "Surah Maryam"
+  ],
+  "answer": 3,
+  "explanation": "He recited the opening of Surah Maryam, which tells of Maryam and the birth of 'Isa (AS).",
+  "eventId": "abyssinia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–102",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Machination against the Emigrants",
+    "pages": "print pp. 102–104",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-abyssinia-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the king do with the gifts from Quraysh?",
+  "options": [
+   "He kept them",
+   "He gave them to the Muslims",
+   "He sent them back",
+   "He put them in a church"
+  ],
+  "answer": 2,
+  "explanation": "The king refused to hand over the Muslims and returned the envoys' gifts.",
+  "eventId": "abyssinia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–102",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Machination against the Emigrants",
+    "pages": "print pp. 102–104",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-abyssinia-6",
+  "set": "story",
+  "level": "deep",
+  "q": "According to the book, who was in the first group of emigrants?",
+  "options": [
+   "Twelve men and four women",
+   "Eighty-three men and nineteen women",
+   "Six men",
+   "Seventy-three men and two women"
+  ],
+  "answer": 0,
+  "explanation": "Twelve men and four women made up the first group, which left in the month of Rajab.",
+  "eventId": "abyssinia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–102",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Machination against the Emigrants",
+    "pages": "print pp. 102–104",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-abyssinia-7",
+  "set": "story",
+  "level": "deep",
+  "q": "Why did most of the first group come back to Makkah a few months later?",
+  "options": [
+   "The king sent them away",
+   "They heard a false report that Quraysh had accepted Islam",
+   "They ran out of money",
+   "The Prophet ﷺ called them back"
+  ],
+  "answer": 1,
+  "explanation": "They heard that Quraysh had become Muslim, but found out near Makkah that it was not true.",
+  "eventId": "abyssinia",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First Migration to Abyssinia (Ethiopia)",
+    "pages": "print pp. 99–102",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Quraish's Machination against the Emigrants",
+    "pages": "print pp. 102–104",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-boycott-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Where was the unfair agreement hung up?",
+  "options": [
+   "On the walls of Ta'if",
+   "Inside the Ka'bah",
+   "In the market",
+   "On Mount Safa"
+  ],
+  "answer": 1,
+  "explanation": "Quraysh hung the written agreement inside the Ka'bah.",
+  "eventId": "boycott",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Talib assembles Bani Hashim",
+    "pages": "print p. 116",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "General Social Boycott",
+    "pages": "print p. 117",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Pact of Injustice and Aggression",
+    "pages": "print pp. 117–119",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-boycott-2",
+  "set": "story",
+  "level": "kids",
+  "q": "What was the valley where the family stayed called?",
+  "options": [
+   "Shi'b Abi Talib",
+   "Wadi Nakhlah",
+   "Badr",
+   "Mina"
+  ],
+  "answer": 0,
+  "explanation": "Abu Talib led the two clans into the narrow valley of Shi'b Abi Talib.",
+  "eventId": "boycott",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Talib assembles Bani Hashim",
+    "pages": "print p. 116",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "General Social Boycott",
+    "pages": "print p. 117",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Pact of Injustice and Aggression",
+    "pages": "print pp. 117–119",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-boycott-3",
+  "set": "story",
+  "level": "kids",
+  "q": "How long did the boycott last?",
+  "options": [
+   "Three days",
+   "Three months",
+   "Ten years",
+   "Three years"
+  ],
+  "answer": 3,
+  "explanation": "It lasted three years, from Muharram of the 7th year of Prophethood to Muharram of the 10th.",
+  "eventId": "boycott",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Talib assembles Bani Hashim",
+    "pages": "print p. 116",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "General Social Boycott",
+    "pages": "print p. 117",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Pact of Injustice and Aggression",
+    "pages": "print pp. 117–119",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-boycott-4",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the hungry families sometimes have to eat?",
+  "options": [
+   "Dates and honey",
+   "Leaves and animal skin",
+   "Fish from the sea",
+   "Bread from Yemen"
+  ],
+  "answer": 1,
+  "explanation": "Very little food got in, so they ate leaves from the trees and pieces of animal skin.",
+  "eventId": "boycott",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Talib assembles Bani Hashim",
+    "pages": "print p. 116",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "General Social Boycott",
+    "pages": "print p. 117",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Pact of Injustice and Aggression",
+    "pages": "print pp. 117–119",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-boycott-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What did al-Mut'im find when he looked at the agreement?",
+  "options": [
+   "It was brand new",
+   "It had been torn in half",
+   "It was eaten away except for the name of Allah",
+   "It had disappeared"
+  ],
+  "answer": 2,
+  "explanation": "Only the words with Allah's name were left; tradition holds that tiny insects had eaten the rest.",
+  "eventId": "boycott",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Talib assembles Bani Hashim",
+    "pages": "print p. 116",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "General Social Boycott",
+    "pages": "print p. 117",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Pact of Injustice and Aggression",
+    "pages": "print pp. 117–119",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-boycott-6",
+  "set": "story",
+  "level": "deep",
+  "q": "How many Makkans joined together to end the pact?",
+  "options": [
+   "Two",
+   "Five",
+   "Twelve",
+   "Seventy"
+  ],
+  "answer": 1,
+  "explanation": "Five men, led by Hisham ibn 'Amr, campaigned to cancel it because the besieged families were their relatives.",
+  "eventId": "boycott",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Talib assembles Bani Hashim",
+    "pages": "print p. 116",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "General Social Boycott",
+    "pages": "print p. 117",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Pact of Injustice and Aggression",
+    "pages": "print pp. 117–119",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-boycott-7",
+  "set": "story",
+  "level": "deep",
+  "q": "Why could the families not buy much food even in the sacred months?",
+  "options": [
+   "The markets were closed",
+   "They had no camels",
+   "Sellers raised prices far beyond their reach",
+   "The Prophet ﷺ told them to fast"
+  ],
+  "answer": 2,
+  "explanation": "They could come out in the sacred months, but prices were raised so high that they could hardly buy anything.",
+  "eventId": "boycott",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Abu Talib assembles Bani Hashim",
+    "pages": "print p. 116",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "General Social Boycott",
+    "pages": "print p. 117",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Pact of Injustice and Aggression",
+    "pages": "print pp. 117–119",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-grief-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Which uncle protected the Prophet ﷺ from Quraysh for many years?",
+  "options": [
+   "Abu Lahab",
+   "Abu Talib",
+   "Abu Jahl",
+   "Abu Sufyan"
+  ],
+  "answer": 1,
+  "explanation": "Abu Talib cared for him from boyhood and protected him for about forty years.",
+  "eventId": "year-of-grief",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Final Phase of the Diplomacy",
+    "pages": "print pp. 120–122",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–125",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadijah passes away",
+    "pages": "print pp. 124–126",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "His Marriage to Sawdah, in Shawwal, the tenth year of Prophethood",
+    "pages": "print p. 126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-grief-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Who was the very first person to believe in the Prophet ﷺ?",
+  "options": [
+   "Khadijah (RA)",
+   "Sawdah (RA)",
+   "Abu Talib",
+   "Zaid (RA)"
+  ],
+  "answer": 0,
+  "explanation": "Khadijah (RA) believed in him when others did not, and supported him with her wealth.",
+  "eventId": "year-of-grief",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Final Phase of the Diplomacy",
+    "pages": "print pp. 120–122",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–125",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadijah passes away",
+    "pages": "print pp. 124–126",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "His Marriage to Sawdah, in Shawwal, the tenth year of Prophethood",
+    "pages": "print p. 126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-grief-3",
+  "set": "story",
+  "level": "kids",
+  "q": "What did people call this sad time?",
+  "options": [
+   "The Year of the Elephant",
+   "The Year of Delegations",
+   "The Year of Grief",
+   "The Year of Victory"
+  ],
+  "answer": 2,
+  "explanation": "Because sorrow followed sorrow, it became known as the Year of Grief.",
+  "eventId": "year-of-grief",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Final Phase of the Diplomacy",
+    "pages": "print pp. 120–122",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–125",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadijah passes away",
+    "pages": "print pp. 124–126",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "His Marriage to Sawdah, in Shawwal, the tenth year of Prophethood",
+    "pages": "print p. 126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-grief-4",
+  "set": "story",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ tell his daughter when she cried?",
+  "options": [
+   "To stay inside",
+   "That Allah would protect her father",
+   "To leave Makkah",
+   "That he was not hurt"
+  ],
+  "answer": 1,
+  "explanation": "He comforted her, telling her that Allah would protect her father.",
+  "eventId": "year-of-grief",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Final Phase of the Diplomacy",
+    "pages": "print pp. 120–122",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–125",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadijah passes away",
+    "pages": "print pp. 124–126",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "His Marriage to Sawdah, in Shawwal, the tenth year of Prophethood",
+    "pages": "print p. 126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-grief-5",
+  "set": "story",
+  "level": "kids",
+  "q": "Whom did the Prophet ﷺ marry in Shawwal of that year?",
+  "options": [
+   "'A'ishah (RA)",
+   "Hafsah (RA)",
+   "Zaynab (RA)",
+   "Sawdah bint Zam'ah (RA)"
+  ],
+  "answer": 3,
+  "explanation": "He married Sawdah (RA), an early Muslim who had been left alone after her husband died.",
+  "eventId": "year-of-grief",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Final Phase of the Diplomacy",
+    "pages": "print pp. 120–122",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–125",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadijah passes away",
+    "pages": "print pp. 124–126",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "His Marriage to Sawdah, in Shawwal, the tenth year of Prophethood",
+    "pages": "print p. 126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-grief-6",
+  "set": "story",
+  "level": "deep",
+  "q": "According to the book, how long after Abu Talib did Khadijah (RA) pass away?",
+  "options": [
+   "Three years",
+   "About two months",
+   "One week",
+   "Ten years"
+  ],
+  "answer": 1,
+  "explanation": "The book places Abu Talib's death in Rajab and Khadijah's (RA) in Ramadan, about two months later; another report says only three days apart.",
+  "eventId": "year-of-grief",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Final Phase of the Diplomacy",
+    "pages": "print pp. 120–122",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Year Of Grief",
+    "pages": "print pp. 123–125",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Khadijah passes away",
+    "pages": "print pp. 124–126",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "His Marriage to Sawdah, in Shawwal, the tenth year of Prophethood",
+    "pages": "print p. 126",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-taif-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Who travelled with the Prophet ﷺ to Ta'if?",
+  "options": [
+   "Abu Bakr (RA)",
+   "'Ali (RA)",
+   "Zaid ibn Harithah (RA)",
+   "Hamzah (RA)"
+  ],
+  "answer": 2,
+  "explanation": "Zaid ibn Harithah (RA) was his only companion, and was hurt while shielding him.",
+  "eventId": "taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–140",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 46:29 (Sahih International translation)",
+    "surah": 46,
+    "ayah": "29",
+    "url": "https://quran.com/46/29",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-taif-2",
+  "set": "story",
+  "level": "kids",
+  "q": "What did 'Addas bring to the Prophet ﷺ?",
+  "options": [
+   "A plate of grapes",
+   "A jug of milk",
+   "Some bread",
+   "A cloak"
+  ],
+  "answer": 0,
+  "explanation": "'Utbah and Shaybah sent their servant 'Addas with a plate of grapes.",
+  "eventId": "taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–140",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 46:29 (Sahih International translation)",
+    "surah": 46,
+    "ayah": "29",
+    "url": "https://quran.com/46/29",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-taif-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Which prophet did the Prophet ﷺ speak about with 'Addas?",
+  "options": [
+   "Musa (AS)",
+   "Yunus (AS)",
+   "Nuh (AS)",
+   "Ibrahim (AS)"
+  ],
+  "answer": 1,
+  "explanation": "'Addas came from Nineveh, the town of Yunus (AS), whom the Prophet ﷺ called his brother in prophethood.",
+  "eventId": "taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–140",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 46:29 (Sahih International translation)",
+    "surah": 46,
+    "ayah": "29",
+    "url": "https://quran.com/46/29",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-taif-4",
+  "set": "story",
+  "level": "kids",
+  "q": "When he was offered the chance to punish the people, what did the Prophet ﷺ choose?",
+  "options": [
+   "Punishment",
+   "To never return",
+   "To ask for an army",
+   "Mercy, hoping their children would worship Allah"
+  ],
+  "answer": 3,
+  "explanation": "He declined and hoped that their descendants would worship Allah alone.",
+  "eventId": "taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–140",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 46:29 (Sahih International translation)",
+    "surah": 46,
+    "ayah": "29",
+    "url": "https://quran.com/46/29",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-taif-5",
+  "set": "story",
+  "level": "kids",
+  "q": "Who listened to his recitation at Nakhlah, as the Qur'an tells?",
+  "options": [
+   "A group of jinn",
+   "A caravan from Syria",
+   "The people of Ta'if",
+   "Shepherds"
+  ],
+  "answer": 0,
+  "explanation": "Surah al-Ahqaf (46:29) tells how a group of jinn listened to the Qur'an.",
+  "eventId": "taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–140",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 46:29 (Sahih International translation)",
+    "surah": 46,
+    "ayah": "29",
+    "url": "https://quran.com/46/29",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-taif-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Under whose protection did the Prophet ﷺ return to Makkah?",
+  "options": [
+   "Abu Talib",
+   "Abu Lahab",
+   "Al-Mut'im ibn 'Adi",
+   "'Utbah ibn Rabi'ah"
+  ],
+  "answer": 2,
+  "explanation": "Al-Mut'im ibn 'Adi, who was not a Muslim, gave him protection to re-enter Makkah.",
+  "eventId": "taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–140",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 46:29 (Sahih International translation)",
+    "surah": 46,
+    "ayah": "29",
+    "url": "https://quran.com/46/29",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-taif-7",
+  "set": "story",
+  "level": "deep",
+  "q": "According to the book, how long did the Prophet ﷺ stay in Ta'if?",
+  "options": [
+   "One day",
+   "About ten days",
+   "Three months",
+   "A whole year"
+  ],
+  "answer": 1,
+  "explanation": "The book says he stayed about ten days, speaking to one person after another.",
+  "eventId": "taif",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Calling unto Islam beyond Makkah",
+    "pages": "print pp. 136–140",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 46:29 (Sahih International translation)",
+    "surah": 46,
+    "ayah": "29",
+    "url": "https://quran.com/46/29",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-isra-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Where did the Night Journey take the Prophet ﷺ from and to?",
+  "options": [
+   "From Makkah to Madinah",
+   "From Makkah to Jerusalem",
+   "From Ta'if to Makkah",
+   "From Makkah to Abyssinia"
+  ],
+  "answer": 1,
+  "explanation": "He was taken from al-Masjid al-Haram in Makkah to al-Masjid al-Aqsa in Jerusalem.",
+  "eventId": "isra-and-miraj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Isra' and Al-Mi'raj",
+    "pages": "print pp. 147–153",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-isra-2",
+  "set": "story",
+  "level": "kids",
+  "q": "What gift was given to Muslims on this journey?",
+  "options": [
+   "The fast of Ramadan",
+   "The Hajj",
+   "The five daily prayers",
+   "Zakah"
+  ],
+  "answer": 2,
+  "explanation": "The prayer, salah, was made a duty: at first fifty, and then five.",
+  "eventId": "isra-and-miraj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Isra' and Al-Mi'raj",
+    "pages": "print pp. 147–153",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-isra-3",
+  "set": "story",
+  "level": "kids",
+  "q": "How many prayers a day were first ordered?",
+  "options": [
+   "Fifty",
+   "Ten",
+   "Seven",
+   "Three"
+  ],
+  "answer": 0,
+  "explanation": "At first fifty prayers were ordered, and they were made lighter until there were five.",
+  "eventId": "isra-and-miraj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Isra' and Al-Mi'raj",
+    "pages": "print pp. 147–153",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-isra-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Which prophet urged him to ask for fewer prayers?",
+  "options": [
+   "Ibrahim (AS)",
+   "Adam (AS)",
+   "'Isa (AS)",
+   "Musa (AS)"
+  ],
+  "answer": 3,
+  "explanation": "Musa (AS) told him his people could not manage so many and urged him to ask for fewer.",
+  "eventId": "isra-and-miraj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Isra' and Al-Mi'raj",
+    "pages": "print pp. 147–153",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-isra-5",
+  "set": "story",
+  "level": "kids",
+  "q": "Who believed the story straight away?",
+  "options": [
+   "Abu Jahl",
+   "Abu Bakr (RA)",
+   "Abu Lahab",
+   "Abu Sufyan"
+  ],
+  "answer": 1,
+  "explanation": "Abu Bakr (RA) said at once that he believed it.",
+  "eventId": "isra-and-miraj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Isra' and Al-Mi'raj",
+    "pages": "print pp. 147–153",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-isra-6",
+  "set": "story",
+  "level": "deep",
+  "q": "What do al-Isra' and al-Mi'raj mean?",
+  "options": [
+   "The Night Journey and the Ascent",
+   "The Migration and the Return",
+   "The Pledge and the Promise",
+   "The Morning and the Evening"
+  ],
+  "answer": 0,
+  "explanation": "Al-Isra' is the night journey to Jerusalem; al-Mi'raj is the ascent through the heavens.",
+  "eventId": "isra-and-miraj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Isra' and Al-Mi'raj",
+    "pages": "print pp. 147–153",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-isra-7",
+  "set": "story",
+  "level": "deep",
+  "q": "What does the book say about the date of this journey?",
+  "options": [
+   "It is known to the day",
+   "It was in the first year of Prophethood",
+   "It is disputed; most place it 16 to 12 months before the Hijrah",
+   "It happened after the Hijrah"
+  ],
+  "answer": 2,
+  "explanation": "The book says the date is still disputed, and most scholars place it 16 to 12 months before the Hijrah.",
+  "eventId": "isra-and-miraj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Al-Isra' and Al-Mi'raj",
+    "pages": "print pp. 147–153",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-aqabah-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Where did the believers from Yathrib meet the Prophet ﷺ?",
+  "options": [
+   "In the cave of Hira",
+   "At 'Aqabah, near Mina",
+   "At the market of 'Ukaz",
+   "Inside the Ka'bah"
+  ],
+  "answer": 1,
+  "explanation": "They met him secretly at night at 'Aqabah, a mountain pass at Mina.",
+  "eventId": "aqabah-pledges",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hope inspiring Breezes from the Madinese",
+    "pages": "print pp. 145–146",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First 'Aqabah Pledge",
+    "pages": "print p. 154",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Muslim Envoy in Madinah",
+    "pages": "print pp. 154–156",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second 'Aqabah Pledge",
+    "pages": "print pp. 157–162",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-aqabah-2",
+  "set": "story",
+  "level": "kids",
+  "q": "How many men from Yathrib did he meet the very first time?",
+  "options": [
+   "Six",
+   "Twelve",
+   "Seventy",
+   "Two"
+  ],
+  "answer": 0,
+  "explanation": "In the eleventh year of Prophethood he met six men from Yathrib, and they became Muslim.",
+  "eventId": "aqabah-pledges",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hope inspiring Breezes from the Madinese",
+    "pages": "print pp. 145–146",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First 'Aqabah Pledge",
+    "pages": "print p. 154",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Muslim Envoy in Madinah",
+    "pages": "print pp. 154–156",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second 'Aqabah Pledge",
+    "pages": "print pp. 157–162",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-aqabah-3",
+  "set": "story",
+  "level": "kids",
+  "q": "Whom did the Prophet ﷺ send to Yathrib as a teacher?",
+  "options": [
+   "Abu Bakr (RA)",
+   "Bilal (RA)",
+   "Zaid (RA)",
+   "Mus'ab ibn 'Umair (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Mus'ab ibn 'Umair (RA) taught the Qur'an in Yathrib, and Islam spread from house to house.",
+  "eventId": "aqabah-pledges",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hope inspiring Breezes from the Madinese",
+    "pages": "print pp. 145–146",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First 'Aqabah Pledge",
+    "pages": "print p. 154",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Muslim Envoy in Madinah",
+    "pages": "print pp. 154–156",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second 'Aqabah Pledge",
+    "pages": "print pp. 157–162",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-aqabah-4",
+  "set": "story",
+  "level": "kids",
+  "q": "What did Mus'ab (RA) ask the angry Usayd to do?",
+  "options": [
+   "Leave at once",
+   "Sit and listen first, then decide",
+   "Fight him",
+   "Go to Makkah"
+  ],
+  "answer": 1,
+  "explanation": "He calmly invited Usayd to listen before judging, and Usayd accepted Islam.",
+  "eventId": "aqabah-pledges",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hope inspiring Breezes from the Madinese",
+    "pages": "print pp. 145–146",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First 'Aqabah Pledge",
+    "pages": "print p. 154",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Muslim Envoy in Madinah",
+    "pages": "print pp. 154–156",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second 'Aqabah Pledge",
+    "pages": "print pp. 157–162",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-aqabah-5",
+  "set": "story",
+  "level": "kids",
+  "q": "In the second pledge, they promised to protect the Prophet ﷺ just as they protected whom?",
+  "options": [
+   "Their camels",
+   "Their trade",
+   "Their own families",
+   "Their fortresses"
+  ],
+  "answer": 2,
+  "explanation": "They promised to protect him as they protected their own families, and Paradise was promised in return.",
+  "eventId": "aqabah-pledges",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hope inspiring Breezes from the Madinese",
+    "pages": "print pp. 145–146",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First 'Aqabah Pledge",
+    "pages": "print p. 154",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Muslim Envoy in Madinah",
+    "pages": "print pp. 154–156",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second 'Aqabah Pledge",
+    "pages": "print pp. 157–162",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-aqabah-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Who came with the Prophet ﷺ to the second pledge and spoke first?",
+  "options": [
+   "Abu Talib",
+   "Hamzah (RA)",
+   "Abu Bakr (RA)",
+   "His uncle al-'Abbas (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Al-'Abbas (RA), not yet a Muslim, warned them to take his nephew only if they would truly defend him.",
+  "eventId": "aqabah-pledges",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hope inspiring Breezes from the Madinese",
+    "pages": "print pp. 145–146",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First 'Aqabah Pledge",
+    "pages": "print p. 154",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Muslim Envoy in Madinah",
+    "pages": "print pp. 154–156",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second 'Aqabah Pledge",
+    "pages": "print pp. 157–162",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-aqabah-7",
+  "set": "story",
+  "level": "deep",
+  "q": "How many leaders were chosen at the second pledge?",
+  "options": [
+   "Five",
+   "Twelve",
+   "Seven",
+   "Seventy-three"
+  ],
+  "answer": 1,
+  "explanation": "Twelve leaders were chosen: nine from the Khazraj and three from the Aws.",
+  "eventId": "aqabah-pledges",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Hope inspiring Breezes from the Madinese",
+    "pages": "print pp. 145–146",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The First 'Aqabah Pledge",
+    "pages": "print p. 154",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Muslim Envoy in Madinah",
+    "pages": "print pp. 154–156",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Second 'Aqabah Pledge",
+    "pages": "print pp. 157–162",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hijrah-1",
+  "set": "story",
+  "level": "kids",
+  "q": "Who slept in the Prophet's ﷺ bed on the night he left?",
+  "options": [
+   "Abu Bakr (RA)",
+   "'Ali (RA)",
+   "Zaid (RA)",
+   "'Umar (RA)"
+  ],
+  "answer": 1,
+  "explanation": "'Ali (RA) slept in his bed under his green cloak.",
+  "eventId": "hijrah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Vanguard of Migration",
+    "pages": "print pp. 163–165",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In An-Nadwah (Council) House",
+    "pages": "print pp. 166–167",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–177",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 8:30 (Sahih International translation)",
+    "surah": 8,
+    "ayah": "30",
+    "url": "https://quran.com/8/30",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hijrah-2",
+  "set": "story",
+  "level": "kids",
+  "q": "Where did the Prophet ﷺ and Abu Bakr (RA) hide?",
+  "options": [
+   "In a cave on Mount Thawr",
+   "In the cave of Hira",
+   "In a house in Ta'if",
+   "On a boat"
+  ],
+  "answer": 0,
+  "explanation": "They hid in a cave on Mount Thawr, south of Makkah.",
+  "eventId": "hijrah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Vanguard of Migration",
+    "pages": "print pp. 163–165",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In An-Nadwah (Council) House",
+    "pages": "print pp. 166–167",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–177",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 8:30 (Sahih International translation)",
+    "surah": 8,
+    "ayah": "30",
+    "url": "https://quran.com/8/30",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hijrah-3",
+  "set": "story",
+  "level": "kids",
+  "q": "How many nights did they stay hidden in the cave?",
+  "options": [
+   "One",
+   "Seven",
+   "Ten",
+   "Three"
+  ],
+  "answer": 3,
+  "explanation": "They stayed in the cave for three nights before their guide brought the camels.",
+  "eventId": "hijrah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Vanguard of Migration",
+    "pages": "print pp. 163–165",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In An-Nadwah (Council) House",
+    "pages": "print pp. 166–167",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–177",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 8:30 (Sahih International translation)",
+    "surah": 8,
+    "ayah": "30",
+    "url": "https://quran.com/8/30",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hijrah-4",
+  "set": "story",
+  "level": "kids",
+  "q": "Why was Asma' (RA) called she of the two waistbands?",
+  "options": [
+   "She owned many belts",
+   "She tied up the food with half of her waistband",
+   "She made belts for the camels",
+   "She sold waistbands in the market"
+  ],
+  "answer": 1,
+  "explanation": "She tore her waistband in two to tie up the food for the journey.",
+  "eventId": "hijrah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Vanguard of Migration",
+    "pages": "print pp. 163–165",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In An-Nadwah (Council) House",
+    "pages": "print pp. 166–167",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–177",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 8:30 (Sahih International translation)",
+    "surah": 8,
+    "ayah": "30",
+    "url": "https://quran.com/8/30",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hijrah-5",
+  "set": "story",
+  "level": "kids",
+  "q": "What happened when Suraqah chased them?",
+  "options": [
+   "He caught them",
+   "He lost his way",
+   "His horse stumbled again and again",
+   "He fell asleep"
+  ],
+  "answer": 2,
+  "explanation": "His horse kept stumbling, so he asked for safety and turned back.",
+  "eventId": "hijrah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Vanguard of Migration",
+    "pages": "print pp. 163–165",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In An-Nadwah (Council) House",
+    "pages": "print pp. 166–167",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–177",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 8:30 (Sahih International translation)",
+    "surah": 8,
+    "ayah": "30",
+    "url": "https://quran.com/8/30",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hijrah-6",
+  "set": "story",
+  "level": "deep",
+  "q": "Why did they first go south to Mount Thawr instead of north?",
+  "options": [
+   "It was the shortest road to Yathrib",
+   "Quraysh did not expect them to go that way",
+   "Their guide lived there",
+   "They were going to Yemen"
+  ],
+  "answer": 1,
+  "explanation": "Yathrib lay to the north, so going south, the way no one expected, helped them stay hidden.",
+  "eventId": "hijrah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Vanguard of Migration",
+    "pages": "print pp. 163–165",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In An-Nadwah (Council) House",
+    "pages": "print pp. 166–167",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–177",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 8:30 (Sahih International translation)",
+    "surah": 8,
+    "ayah": "30",
+    "url": "https://quran.com/8/30",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-story-hijrah-7",
+  "set": "story",
+  "level": "deep",
+  "q": "Where did the Prophet ﷺ arrive first, and what was founded there?",
+  "options": [
+   "Badr, a well",
+   "Ta'if, a fort",
+   "Quba, the foundation of Masjid Quba",
+   "Mina, a camp"
+  ],
+  "answer": 2,
+  "explanation": "He reached Quba on Monday 8 Rabi' al-Awwal, and the foundation of Masjid Quba was laid there.",
+  "eventId": "hijrah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Vanguard of Migration",
+    "pages": "print pp. 163–165",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "In An-Nadwah (Council) House",
+    "pages": "print pp. 166–167",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 168–177",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 8:30 (Sahih International translation)",
+    "surah": 8,
+    "ayah": "30",
+    "url": "https://quran.com/8/30",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
  }
 ]

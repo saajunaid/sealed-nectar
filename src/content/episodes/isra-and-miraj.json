@@ -1,0 +1,270 @@
+{
+ "id": "isra-and-miraj",
+ "number": 12,
+ "eventId": "isra-and-miraj",
+ "title": "The Night Journey",
+ "subtitle": "A gift from Allah after the hardest years",
+ "cover": {
+  "bg": "jerusalem",
+  "time": "night",
+  "props": [
+   {
+    "id": "light",
+    "x": 50,
+    "y": 30,
+    "scale": 1.3
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": []
+   },
+   "caption": "After the Year of Grief and the sorrow of Ta'if, Allah honoured the Prophet ﷺ with a wonderful gift. It happened in a single night, towards the end of his years in Makkah.",
+   "alt": "Makkah asleep under a sky full of stars"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 22,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "That night he was taken from al-Masjid al-Haram, the Sacred Mosque around the Ka'bah in Makkah. Jibril (AS) was with him for the whole journey.",
+   "alt": "The Ka'bah at night with a soft glow of light rising above it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 30,
+      "y": 55,
+      "scale": 0.8
+     },
+     {
+      "id": "light",
+      "x": 70,
+      "y": 35,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "In that one night he travelled all the way to al-Masjid al-Aqsa, the Farthest Mosque, in Jerusalem. This part of the journey is called al-Isra', the Night Journey.",
+   "alt": "A deep night sky with soft glows of light among the stars"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "Exalted is He who took His Servant [i.e., Prophet Muḥammad (ﷺ)] by night from al-Masjid al-Ḥarām to al-Masjid al-Aqṣā, whose surroundings We have blessed, to show him of Our signs. Indeed, He is the Hearing, the Seeing.",
+    "arabic": "سُبْحَـٰنَ ٱلَّذِىٓ أَسْرَىٰ بِعَبْدِهِۦ لَيْلًا مِّنَ ٱلْمَسْجِدِ ٱلْحَرَامِ إِلَى ٱلْمَسْجِدِ ٱلْأَقْصَا ٱلَّذِى بَـٰرَكْنَا حَوْلَهُۥ لِنُرِيَهُۥ مِنْ ءَايَـٰتِنَآ ۚ إِنَّهُۥ هُوَ ٱلسَّمِيعُ ٱلْبَصِيرُ",
+    "speaker": "The Qur'an, Surah al-Isra'",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 17:1 (Sahih International translation)",
+     "surah": 17,
+     "ayah": "1",
+     "url": "https://quran.com/17/1",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah tells of this journey in the very first verse of Surah al-Isra'."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "jerusalem",
+    "time": "night",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 45,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Jerusalem was the land of many earlier prophets. There, at al-Aqsa, the Prophet ﷺ led the prophets in prayer. The last of Allah's messengers stood at the front of them all.",
+   "alt": "The city of Jerusalem by night, a lamp glowing over its rooftops"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 50,
+      "scale": 1.4
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "Then he was taken up through the heavens. This part is called al-Mi'raj, the Ascent. In each heaven he met earlier prophets, and every one of them welcomed him.",
+   "alt": "Stars and a column of soft golden light rising into the night sky, with his name in calligraphy"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 0.9
+     },
+     {
+      "id": "cloud",
+      "x": 20,
+      "y": 70,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "He met Adam (AS) in the first heaven, then Yahya (AS) and 'Isa (AS), Yusuf (AS), Idris (AS), Harun (AS) and Musa (AS), and Ibrahim (AS) in the seventh heaven.",
+   "alt": "Bright stars scattered across a dark sky around a gentle glow"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 45,
+      "scale": 1.2
+     }
+    ],
+    "label": "اللّٰه"
+   },
+   "caption": "Then Allah gave him a precious gift for all Muslims: the prayer, or salah. At first, fifty prayers were made a duty every day.",
+   "alt": "A calm night sky with a soft radiant light and calligraphy above it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 70,
+      "y": 40,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "On the way back, Musa (AS) told him his people would not manage so many, and urged him to ask for fewer. Again and again he asked, until they became five. Then he felt too shy to ask for less.",
+   "alt": "A quiet night sky with a single gentle light among the stars"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Scholars do not agree on the date of the Night Journey. The book says most place it between sixteen and twelve months before the Hijrah, the move to Madinah."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 12,
+      "y": 68,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "In the morning he told the people of Makkah what had happened. Many of Quraysh mocked him, and some used the story to make fun of the Muslims.",
+   "alt": "Makkah in the morning sun, the Ka'bah at the centre of the valley"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "jerusalem",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 25,
+      "y": 78,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "They asked him to describe the mosque in Jerusalem, a place he had never visited before, and he described it accurately. He also gave them news of their caravans on the road.",
+   "alt": "The city of Jerusalem by day, with a camel caravan on the road below"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": []
+   },
+   "caption": "When some of them went to Abu Bakr (RA), he said at once that he believed it. Tradition holds that this is when he came to be called as-Siddiq, the one who confirms the truth.",
+   "alt": "The Ka'bah close up in bright daylight"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "mats-lamp",
+      "x": 50,
+      "y": 74,
+      "scale": 1.1
+     }
+    ],
+    "label": "اللّٰهُ أَكْبَر"
+   },
+   "caption": "The Night Journey brought comfort after great hardship, and it brought the five daily prayers. Every time a Muslim prays, they hold on to the gift that was given to the Prophet ﷺ above the heavens.",
+   "alt": "A prayer mat and a lamp under the night sky of Makkah, with calligraphy above"
+  }
+ ],
+ "badge": {
+  "name": "The Night Journey",
+  "description": "You read how the five daily prayers were given on the Night Journey."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Al-Isra' and Al-Mi'raj",
+   "pages": "print pp. 147–153",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 17:1 (Sahih International translation)",
+   "surah": 17,
+   "ayah": "1",
+   "url": "https://quran.com/17/1",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

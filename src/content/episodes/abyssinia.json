@@ -1,0 +1,352 @@
+{
+ "id": "abyssinia",
+ "number": 8,
+ "eventId": "abyssinia",
+ "title": "A Safe Place Across the Sea",
+ "subtitle": "How the first Muslims found shelter with a fair king",
+ "cover": {
+  "bg": "sea",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "ship",
+    "x": 55,
+    "y": 62,
+    "scale": 1.3
+   },
+   {
+    "id": "light",
+    "x": 82,
+    "y": 30,
+    "scale": 0.8
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "house",
+      "x": 25,
+      "y": 70,
+      "scale": 0.9
+     },
+     {
+      "id": "house",
+      "x": 72,
+      "y": 72,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "In the fifth year after the revelation began, life in Makkah had become very hard for the Muslims. Many were mocked and treated cruelly, only because they worshipped Allah alone.",
+   "alt": "The valley of Makkah at dusk, its houses quiet and dark"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "day",
+    "props": [
+     {
+      "id": "cloud",
+      "x": 75,
+      "y": 18,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Across the Red Sea lay the land of Abyssinia. Its Christian king, known as an-Najashi, was famous for being fair. He did not allow anyone in his land to be treated unjustly.",
+   "alt": "The Red Sea shining in daylight, with a far-off coastline across the water"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "camels",
+      "x": 70,
+      "y": 76,
+      "scale": 0.8,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "So the Prophet ﷺ allowed some of the Muslims to go there. In the month of Rajab, twelve men and four women crept out of Makkah while the night was dark.",
+   "alt": "Makkah at night, a few camels moving quietly along the edge of the valley"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "night",
+    "props": [
+     {
+      "id": "ship",
+      "x": 35,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "ship",
+      "x": 68,
+      "y": 66,
+      "scale": 0.9,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "Among them were 'Uthman ibn 'Affan (RA) and his wife Ruqayyah (RA), the daughter of the Prophet ﷺ. At the little port of Shu'aybah, two boats were just about to sail.",
+   "alt": "Two wooden boats at a small harbour under the stars"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "day",
+    "props": [
+     {
+      "id": "ship",
+      "x": 82,
+      "y": 50,
+      "scale": 0.5
+     },
+     {
+      "id": "dust",
+      "x": 22,
+      "y": 82,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Quraysh heard about it and sent riders to catch them. But when they reached the shore, the boats had already gone. In Abyssinia the Muslims were welcomed kindly.",
+   "alt": "An empty shore with dust settling, and one boat far out at sea"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Some months later, the Muslims in Abyssinia heard that Quraysh had all become Muslim. It was not true! Most of them sailed home, found out the truth near Makkah, and some went straight back."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "day",
+    "props": [
+     {
+      "id": "ship",
+      "x": 25,
+      "y": 60,
+      "scale": 0.9
+     },
+     {
+      "id": "ship",
+      "x": 55,
+      "y": 64,
+      "scale": 1.1
+     },
+     {
+      "id": "ship",
+      "x": 82,
+      "y": 58,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Life in Makkah then grew even harder, so a second, bigger group set out. The book counts eighty-three men and eighteen or nineteen women. This time too, Quraysh could not stop them.",
+   "alt": "Several boats with full sails crossing the blue sea"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "day",
+    "props": [
+     {
+      "id": "palace",
+      "x": 58,
+      "y": 58,
+      "scale": 1.3
+     },
+     {
+      "id": "camels",
+      "x": 20,
+      "y": 76,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Quraysh did not give up. They sent two envoys with fine gifts for the king and his churchmen: 'Amr ibn al-'As (RA), who became a Muslim years later, and 'Abdullah ibn Abi Rabi'ah.",
+   "alt": "A royal palace near the sea, with gift-laden camels waiting outside"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "palace",
+      "x": 50,
+      "y": 58,
+      "scale": 1.5
+     },
+     {
+      "id": "lamp",
+      "x": 20,
+      "y": 35,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "The envoys asked the king to send the Muslims back. The king called the Muslims to his court to hear their side. Ja'far ibn Abi Talib (RA), a cousin of the Prophet ﷺ, spoke for them all.",
+   "alt": "The palace at dusk, a lamp glowing beside its walls"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "night",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 35,
+      "y": 45,
+      "scale": 0.9
+     },
+     {
+      "id": "scroll",
+      "x": 62,
+      "y": 72,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Ja'far (RA) said they had once worshipped idols and treated the weak unfairly. Then Allah sent a Messenger who taught them to worship Him alone, to tell the truth, to keep their promises and to be kind to family and neighbours.",
+   "alt": "A lamp and an open scroll resting by the palace at night"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "church",
+      "x": 50,
+      "y": 58,
+      "scale": 1.3
+     },
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "The king asked to hear some of what Allah had revealed. Ja'far (RA) recited the opening of Surah Maryam, which tells of Maryam and the birth of 'Isa (AS). The king and his bishops wept.",
+   "alt": "A church at dusk with a soft glow of light shining over it"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "Kāf, Hā, Yā, ʿAyn, Ṣād. [This is] a mention of the mercy of your Lord to His servant Zechariah When he called to his Lord a private call [i.e., supplication].",
+    "arabic": "كٓهيعٓصٓ ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُۥ زَكَرِيَّآ إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا",
+    "speaker": "The Qur'an, Surah Maryam",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 19:1–3 (Sahih International translation)",
+     "surah": 19,
+     "ayah": "1-3",
+     "url": "https://quran.com/19/1-3",
+     "refChecked": true
+    }
+   },
+   "caption": "These are the very first verses of Surah Maryam, the surah Ja'far (RA) began to recite."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "day",
+    "props": [
+     {
+      "id": "palace",
+      "x": 70,
+      "y": 58,
+      "scale": 1.1
+     },
+     {
+      "id": "camels",
+      "x": 25,
+      "y": 76,
+      "scale": 0.9,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "The king refused to hand the Muslims over. The next day the envoys tried again, but Ja'far (RA) calmly said that 'Isa (AS) was Allah's servant and messenger. The king agreed, and sent the envoys' gifts back.",
+   "alt": "Camels with their loads leaving the palace gates"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 70,
+      "y": 35,
+      "scale": 1.2
+     },
+     {
+      "id": "ship",
+      "x": 30,
+      "y": 66,
+      "scale": 0.7
+     }
+    ],
+    "label": "اللّٰه"
+   },
+   "caption": "The Muslims lived safely in Abyssinia for years. Their story shows that believers would leave their homes rather than give up their faith, and that the truth, spoken calmly, can open even a king's heart.",
+   "alt": "A calm sea at sunset with a soft glow over the far shore"
+  }
+ ],
+ "badge": {
+  "name": "Safe Across the Sea",
+  "description": "You read how the first Muslims found safety in Abyssinia by telling the truth."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The First Migration to Abyssinia (Ethiopia)",
+   "pages": "print pp. 99–102",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Quraish's Machination against the Emigrants",
+   "pages": "print pp. 102–104",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 19:1–3 (Sahih International translation)",
+   "surah": 19,
+   "ayah": "1-3",
+   "url": "https://quran.com/19/1-3",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

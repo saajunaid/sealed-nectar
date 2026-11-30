@@ -1,6 +1,6 @@
 # Draft report (spec §2.3)
 
-Nothing goes public as "reviewed" without a knowledgeable human check. **217 of 217** core items are `draft` (+ quiz questions: 551 draft).
+Nothing goes public as "reviewed" without a knowledgeable human check. **217 of 217** core items are `draft` (+ quiz questions: 716 draft).
 
 ## Hadith references not yet checked on sunnah.com (90)
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1303 — Sahih al-Bukhari 1303

@@ -1,0 +1,340 @@
+{
+ "id": "year-of-grief",
+ "number": 10,
+ "eventId": "year-of-grief",
+ "title": "The Year of Grief",
+ "subtitle": "Two great losses, and a heart that kept trusting Allah",
+ "cover": {
+  "bg": "makkah-valley",
+  "time": "night",
+  "props": [
+   {
+    "id": "lamp",
+    "x": 50,
+    "y": 45,
+    "scale": 0.9
+   },
+   {
+    "id": "palm",
+    "x": 14,
+    "y": 68,
+    "scale": 0.8
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "tree",
+      "x": 70,
+      "y": 70,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "The boycott was over, and the families had come home from the valley. But the hard years had worn out Abu Talib, the old uncle of the Prophet ﷺ, and soon he fell ill.",
+   "alt": "The narrow ravine, now empty, under a clear sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "house",
+      "x": 50,
+      "y": 70,
+      "scale": 1.2
+     },
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 50,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "Abu Talib had looked after his nephew since he was a boy. For about forty years he had protected him from Quraysh, even though he never accepted Islam himself.",
+   "alt": "A house in Makkah at dusk with a lamp in its doorway"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "house",
+      "x": 50,
+      "y": 70,
+      "scale": 1.2
+     },
+     {
+      "id": "lamp",
+      "x": 30,
+      "y": 45,
+      "scale": 0.6
+     }
+    ],
+    "label": "لَا إِلٰهَ إِلَّا اللّٰه"
+   },
+   "caption": "While Abu Talib was ill, leaders of Quraysh came to his house to make a deal. The Prophet ﷺ asked them for just one thing: to say the words of faith, that none deserves worship except Allah. They refused and went away.",
+   "alt": "A lamp-lit house at night with calligraphy glowing above it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 50,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "As Abu Talib lay dying, the Prophet ﷺ urged him again and again to say those words, so that he could speak for him before Allah. But Abu Jahl and another man pressed him to keep his fathers' religion, and he died upon it.",
+   "alt": "A single lamp burning low in the dark of night"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "Indeed, [O Muḥammad], you do not guide whom you like, but Allāh guides whom He wills. And He is most knowing of the [rightly] guided.",
+    "arabic": "إِنَّكَ لَا تَهْدِى مَنْ أَحْبَبْتَ وَلَـٰكِنَّ ٱللَّهَ يَهْدِى مَن يَشَآءُ ۚ وَهُوَ أَعْلَمُ بِٱلْمُهْتَدِينَ",
+    "speaker": "The Qur'an, Surah al-Qasas",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 28:56 (Sahih International translation)",
+     "surah": 28,
+     "ayah": "56",
+     "url": "https://quran.com/28/56",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah revealed this verse, teaching that guiding a heart is in His hands alone."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "house",
+      "x": 40,
+      "y": 72,
+      "scale": 0.9
+     },
+     {
+      "id": "lamp",
+      "x": 40,
+      "y": 52,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "Only about two months later, in Ramadan, another sorrow came. Khadijah (RA), his beloved wife, passed away. The book gives her age as sixty-five, and his ﷺ as fifty.",
+   "alt": "Makkah at dusk with a single lamp lit in a quiet house"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "mats-lamp",
+      "x": 50,
+      "y": 74,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "For twenty-five years Khadijah (RA) had shared his life. She believed in him when others did not, comforted him, and spent her wealth to help Islam. He always remembered her with love.",
+   "alt": "A prayer mat and a glowing lamp in a quiet room"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Khadijah (RA) was the very first person to believe in the Prophet ﷺ. A report from Abu Hurayrah (RA) tells that Jibril (AS) brought her greetings of peace from her Lord, and good news of a home in Paradise."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "grave",
+      "x": 50,
+      "y": 74,
+      "scale": 1
+     },
+     {
+      "id": "tree",
+      "x": 78,
+      "y": 70,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Khadijah (RA) was buried in the cemetery of al-Mu'alla, in the upper part of Makkah. The cemetery is still there today, and is known as Jannat al-Mu'alla.",
+   "alt": "A simple grave marker in a hillside cemetery at dusk"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "dust",
+      "x": 50,
+      "y": 70,
+      "scale": 1.2
+     },
+     {
+      "id": "house",
+      "x": 15,
+      "y": 68,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "With Abu Talib gone, some of Quraysh grew bolder and treated the Prophet ﷺ more harshly. One day, in the street, a man threw dust over his head.",
+   "alt": "A dusty street in Makkah with a puff of dust hanging in the air"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "house",
+      "x": 50,
+      "y": 70,
+      "scale": 1.1
+     },
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 50,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "When he came home, one of his daughters cried as she washed the dust away. He gently comforted her, telling her that Allah would protect her father.",
+   "alt": "A warm lamp glowing in the doorway of a house at night"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 45,
+      "scale": 1
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "Sorrow had followed sorrow, so this time became known as the Year of Grief. Yet the Prophet ﷺ did not stop. He kept praying, kept trusting Allah, and kept calling people to Him.",
+   "alt": "Makkah at night beneath the stars, a soft golden light glowing with his name in calligraphy"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "house",
+      "x": 35,
+      "y": 70,
+      "scale": 0.9
+     },
+     {
+      "id": "palm",
+      "x": 70,
+      "y": 68,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "In Shawwal of that same year he married Sawdah bint Zam'ah (RA). She was an early Muslim who had gone to Abyssinia with her husband, and had been left alone in hardship after he died.",
+   "alt": "A house among palm trees in the afternoon sun"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "The Year of Grief shows that the Prophet ﷺ felt sadness just as we do. He mourned deeply, stayed loyal to those who had stood by him, and kept trusting Allah through it all.",
+   "alt": "The valley of Makkah at dusk, a gentle glow of light above it"
+  }
+ ],
+ "badge": {
+  "name": "Year of Grief",
+  "description": "You read how the Prophet ﷺ kept trusting Allah after losing Abu Talib and Khadijah (RA)."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Final Phase of the Diplomacy",
+   "pages": "print pp. 120–122",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Year Of Grief",
+   "pages": "print pp. 123–125",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Khadijah passes away",
+   "pages": "print pp. 124–126",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "His Marriage to Sawdah, in Shawwal, the tenth year of Prophethood",
+   "pages": "print p. 126",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 28:56 (Sahih International translation)",
+   "surah": 28,
+   "ayah": "56",
+   "url": "https://quran.com/28/56",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}
