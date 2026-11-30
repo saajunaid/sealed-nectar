@@ -214,8 +214,8 @@ export const Calendar = z.object({
  * art-kit pieces (places, animals, objects, light) with an author caption. The art kit (src/art) has no human figures,
  * and these enums are the only pieces a panel can use, so a drawn person cannot be expressed in content.
  */
-export const ArtBackground = z.enum(['desert', 'makkah-valley', 'kaaba-close', 'mountains', 'yemen-city', 'road', 'sky'])
-export const ArtProp = z.enum(['elephant', 'elephant-kneel', 'elephant-small', 'birds', 'stones', 'camel', 'camels', 'tents', 'banners', 'dust', 'lamp', 'palm', 'kaaba', 'cloud', 'church', 'scroll', 'house'])
+export const ArtBackground = z.enum(['desert', 'makkah-valley', 'kaaba-close', 'mountains', 'yemen-city', 'road', 'sky', 'sea', 'cave-hira', 'cave-thawr', 'madinah', 'badr', 'uhud', 'trench', 'arafat', 'garden', 'valley', 'jerusalem', 'safa', 'mina'])
+export const ArtProp = z.enum(['elephant', 'elephant-kneel', 'elephant-small', 'birds', 'stones', 'camel', 'camels', 'tents', 'banners', 'dust', 'lamp', 'palm', 'kaaba', 'cloud', 'church', 'scroll', 'house', 'sheep', 'idols', 'idols-broken', 'ship', 'palace', 'spider-web', 'dove-nest', 'horse', 'mosque-palm', 'well', 'rain', 'wind', 'arrows', 'tree', 'fortress', 'campfires', 'grapes', 'grave', 'light', 'rock', 'black-stone', 'scroll-eaten', 'inkpot', 'monastery', 'garland-camels', 'water-flood', 'mats-lamp'])
 export const ArtComposition = z.object({
   bg: ArtBackground,
   time: z.enum(['day', 'dusk', 'night']).default('day'),
