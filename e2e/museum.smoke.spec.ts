@@ -80,6 +80,11 @@ test('story: Story mode, comic reader and A4 print', async ({ page, browserName 
   await page.getByRole('button', { name: /^Story/ }).click()
   await page.getByRole('link', { name: /Read the comic/ }).click()
   await expect(page.getByRole('heading', { name: 'The Year of the Elephant', level: 1 })).toBeVisible()
+  // Shaped panels (slants, arch, zigzag) must never cut off caption or quote text.
+  const overflowing = await page.evaluate(() =>
+    [...document.querySelectorAll<HTMLElement>('.comic-panel')].filter((e) => e.offsetParent && e.scrollHeight > e.clientHeight + 1).length)
+  expect(overflowing).toBe(0)
+  await expect(page.locator('.comic-frame').first()).toBeVisible()
   if (info.project.name === 'mobile') {
     await page.getByRole('button', { name: 'Next panel' }).click()
     await expect(page.getByText('2/16')).toBeVisible()
