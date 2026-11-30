@@ -1,8 +1,8 @@
 # Draft report (spec §2.3)
 
-Nothing goes public as "reviewed" without a knowledgeable human check. **119 of 119** core items are `draft` (+ quiz questions: 310 draft).
+Nothing goes public as "reviewed" without a knowledgeable human check. **202 of 202** core items are `draft` (+ quiz questions: 495 draft).
 
-## Hadith references not yet checked on sunnah.com (56)
+## Hadith references not yet checked on sunnah.com (72)
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1303 — Sahih al-Bukhari 1303
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043
 - mariyah: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043 (the eclipse on the day Ibrahim died)
@@ -19,6 +19,22 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **119 of 
 - abu-sufyan: Sahih al-Bukhari 7 — Sahih al-Bukhari 7 (Heraclius questions Abu Sufyan)
 - taif: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231 ('A'ishah (RA): the angel of the mountains)
 - taif: Sahih Muslim 1795 — Sahih Muslim 1795 ('A'ishah (RA): the angel of the mountains)
+- sariyyah-al-fuls: Sahih al-Bukhari 3595 — Sahih al-Bukhari 3595 ('Adi ibn Hatim (RA): the woman travelling from al-Hirah)
+- sariyyah-jeddah-coast: Sahih al-Bukhari 4340 — Sahih al-Bukhari 4340 (the commander who ordered his men into a fire)
+- sariyyah-ukkashah-jinab: Sahih al-Bukhari 6542 — Sahih al-Bukhari 6542 ('Ukkashah (RA) and the seventy thousand)
+- tabuk: Sahih al-Bukhari 4416 — Sahih al-Bukhari 4416 (Sa'd: 'Ali (RA) left in Madinah, like Harun to Musa)
+- tabuk: Sahih al-Bukhari 4416 — Sahih al-Bukhari 4416 (Sa'd: 'Ali (RA) left in Madinah, like Harun to Musa)
+- tabuk: Sahih al-Bukhari 4418 — Sahih al-Bukhari 4418 (Ka'b ibn Malik (RA): the story of Tabuk)
+- tabuk: Sahih al-Bukhari 4422 — Sahih al-Bukhari 4422 (Abu Humayd: 'Uhud loves us' on the return)
+- tabuk: Sahih al-Bukhari 4423 — Sahih al-Bukhari 4423 (Anas: those held back by a genuine excuse)
+- sariyyah-hamdan: Sahih al-Bukhari 4349 — Sahih al-Bukhari 4349 (al-Bara': Khalid sent to Yemen, then 'Ali in his place)
+- sariyyah-hamdan: Sahih al-Bukhari 1651 — Sahih al-Bukhari 1651 (Jabir: 'Ali (RA) arrived from Yemen for the Hajj)
+- sariyyah-ali-yemen: Sahih al-Bukhari 1651 — Sahih al-Bukhari 1651 (Jabir: 'Ali (RA) arrived from Yemen for the Hajj)
+- sariyyah-dhul-khalasah: Sahih al-Bukhari 4357 — Sahih al-Bukhari 4357 (Jarir: Dhul-Khalasah)
+- sariyyah-dhul-khalasah: Sahih al-Bukhari 3020 — Sahih al-Bukhari 3020 (Jarir: Dhul-Khalasah)
+- sariyyah-dhul-khalasah: Sahih Muslim 2476 — Sahih Muslim 2476 (Jarir: Dhul-Khalasah)
+- sariyyah-usamah: Sahih al-Bukhari 4469 — Sahih al-Bukhari 4469 (Ibn 'Umar: Usamah's leadership questioned)
+- sariyyah-usamah: Sahih al-Bukhari 4469 — Sahih al-Bukhari 4469 (Ibn 'Umar: Usamah's leadership questioned)
 - his-passing: Sahih al-Bukhari 198 — Sahih al-Bukhari 198
 - safa-and-marwah: Sahih al-Bukhari 3364 — Sahih al-Bukhari 3364 (Ibn 'Abbas on Hajar and Isma'il)
 - taif: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231 ('A'ishah (RA): the angel of the mountains)
@@ -76,15 +92,98 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **119 of 
 - event `aqabah-pledges` — The pledges of 'Aqabah
 - event `hijrah` — The Hijrah to Madinah
 - event `building-madinah` — Settling in Madinah: the mosque and brotherhood
+- event `sariyyah-sif-al-bahr` — The mission to Sif al-Bahr (the sea coast)
+- event `sariyyah-rabigh` — The mission to Batn Rabigh
+- event `sariyyah-kharrar` — The mission to al-Kharrar
+- event `ghazwah-waddan` — The expedition of al-Abwa' (Waddan)
+- event `ghazwah-buwat` — The expedition of Buwat
+- event `ghazwah-safwan` — The expedition of Safwan (the first Badr)
+- event `ghazwah-dhul-ushairah` — The expedition of Dhul-'Ushairah
+- event `sariyyah-nakhlah` — The mission to Nakhlah
 - event `badr` — The Battle of Badr
+- event `ghazwah-al-kudr` — The expedition of al-Kudr
+- event `ghazwah-bani-qainuqa` — The siege of Banu Qaynuqa'
+- event `ghazwah-as-sawiq` — The expedition of as-Sawiq
+- event `ghazwah-dhi-amr` — The expedition of Dhi Amr
+- event `sariyyah-kab-bin-al-ashraf` — The mission against Ka'b ibn al-Ashraf
+- event `ghazwah-buhran` — The expedition of Buhran
+- event `sariyyah-al-qardah` — Zaid ibn Harithah's mission to al-Qardah
 - event `uhud` — The Battle of Uhud
+- event `ghazwah-hamra-al-asad` — The expedition of Hamra' al-Asad
+- event `sariyyah-abu-salamah` — The mission of Abu Salamah
+- event `sariyyah-abdullah-bin-unais` — The mission of 'Abdullah ibn Unais
+- event `sariyyah-ar-raji` — The tragedy of ar-Raji'
+- event `sariyyah-bir-maunah` — The tragedy of Bi'r Ma'unah
+- event `ghazwah-bani-an-nadir` — The expedition against Banu an-Nadir
+- event `ghazwah-najd` — The expedition to Najd
+- event `ghazwah-badr-al-akhirah` — The second Badr (Badr of the Appointment)
+- event `ghazwah-dumat-al-jandal` — The Expedition to Dumat al-Jandal
 - event `trench` — The Battle of the Trench (al-Ahzab)
+- event `ghazwah-bani-quraizah` — The Siege of Banu Qurayzah
+- event `sariyyah-abu-rafi` — The Mission against Abu Rafi' (Sallam ibn Abi al-Huqayq)
+- event `sariyyah-muhammad-bin-maslamah-bani-bakr` — Muhammad ibn Maslamah's Mission to Banu Bakr and the Story of Thumamah
+- event `ghazwah-bani-lihyan` — The Expedition against Banu Lihyan
+- event `sariyyah-ghamr` — 'Ukkashah ibn Mihsan's Mission to al-Ghamr
+- event `sariyyah-dhul-qassah-1` — Muhammad ibn Maslamah's Mission to Dhul-Qassah
+- event `sariyyah-dhul-qassah-2` — Abu 'Ubaydah's Mission to Dhul-Qassah
+- event `sariyyah-al-jumum` — Zaid ibn Harithah's Mission to al-Jumum
+- event `sariyyah-al-is` — Zaid ibn Harithah's Mission to al-'Is and the Return of Abu al-'As
+- event `sariyyah-at-taraf` — Zaid ibn Harithah's Raid on Banu Tha'labah
+- event `sariyyah-wadi-al-qura-recon` — Zaid ibn Harithah's Scouting Mission to Wadi al-Qura
+- event `sariyyah-al-khabat` — The Expedition of al-Khabat (the Army of the Leaves)
+- event `ghazwah-bani-al-mustaliq` — The Expedition of Banu al-Mustaliq (al-Muraysi')
+- event `sariyyah-dumat-al-jandal-abd-ar-rahman` — 'Abd ar-Rahman ibn 'Awf's Mission to Dumat al-Jandal
+- event `sariyyah-fadak-ali` — 'Ali's Mission to Banu Sa'd ibn Bakr at Fadak
+- event `sariyyah-umm-qirfa` — The Mission to Wadi al-Qura against Banu Fazarah (Umm Qirfah)
+- event `sariyyah-uraniyyin` — Kurz ibn Jabir's Pursuit of the Men of 'Uraynah
+- event `sariyyah-amr-bin-umayyah` — 'Amr ibn Umayyah's Mission to Makkah
 - event `hudaybiyah` — The Treaty of al-Hudaybiyah
-- event `khaybar` — Khaybar
+- event `sariyyah-hisma` — Zaid ibn Harithah's Mission to Hisma
+- event `ghazwah-dhu-qarad` — Dhu Qarad (al-Ghabah)
+- event `sariyyah-aban-bin-said` — Aban ibn Sa'id's guard mission
+- event `khaybar` — The Conquest of Khaybar
+- event `ghazwah-wadi-al-qura` — Wadi al-Qura and Tayma'
+- event `ghazwah-dhat-ar-riqa` — The Expedition of Dhat ar-Riqa'
+- event `sariyyah-bani-al-mulawwih` — Ghalib ibn 'Abdullah's mission to Banu al-Mulawwih
+- event `sariyyah-turbah` — 'Umar's mission to Turabah
+- event `sariyyah-bashir-fadak` — Bashir ibn Sa'd's mission to Banu Murrah
+- event `sariyyah-mayfaah` — Ghalib ibn 'Abdullah's mission to Banu 'Awal and 'Abd ibn Tha'labah
+- event `sariyyah-usayr-bin-razam` — 'Abdullah ibn Rawahah's mission to Usayr ibn Razam
+- event `sariyyah-yumn-wa-jabar` — Bashir ibn Sa'd's mission to Yumn and Jabar
+- event `sariyyah-abu-hadrad` — Abu Hadrad's mission to al-Ghabah
+- event `umrat-al-qada` — The Compensatory 'Umrah ('Umrat al-Qada')
+- event `sariyyah-ibn-abi-al-awja` — Ibn Abi al-'Awja's mission to Banu Sulaym
+- event `sariyyah-ghalib-fadak` — Ghalib ibn 'Abdullah's mission to Fadak
+- event `sariyyah-shuja-hawazin` — Shuja' ibn Wahb's mission to Hawazin
+- event `sariyyah-dhat-atlah` — Ka'b ibn 'Umayr's Mission against Quda'ah
 - event `mutah` — The Battle of Mu'tah
+- event `sariyyah-dhat-as-salasil` — The Campaign of Dhat as-Salasil
+- event `sariyyah-khadirah` — Abu Qatadah's mission to Khadirah
+- event `sariyyah-batn-idam` — The decoy mission to Batn Idam
 - event `conquest-of-makkah` — The Conquest of Makkah
+- event `sariyyah-al-uzza` — Khalid's mission to remove al-'Uzza
+- event `sariyyah-suwa` — 'Amr ibn al-'As's mission to remove Suwa'
+- event `sariyyah-manat` — Sa'd ibn Zaid's mission to remove Manat
+- event `sariyyah-bani-jadhimah` — Khalid's mission to Banu Jadhimah
 - event `hunayn` — The Battle of Hunayn
+- event `sariyyah-awtas` — The pursuit to Awtas
+- event `sariyyah-tufail-dhul-kaffain` — At-Tufail's mission to Dhul-Kaffayn
+- event `siege-of-taif` — The Siege of Ta'if
+- event `sariyyah-suda` — The mission towards Suda'
+- event `sariyyah-bani-tamim` — 'Uyaynah ibn Hisn's Mission to Banu Tamim
+- event `sariyyah-khatham` — Qutbah ibn 'Amir's Raid on Khath'am at Tabalah
+- event `sariyyah-bani-kilab` — Ad-Dahhak ibn Sufyan's Mission to Banu Kilab
+- event `sariyyah-al-fuls` — 'Ali's Mission to al-Fuls, the Idol of Tayy
+- event `sariyyah-jeddah-coast` — 'Alqamah ibn Mujazziz's Expedition to the Jeddah Coast
+- event `sariyyah-ukkashah-jinab` — 'Ukkashah ibn Mihsan's Mission to al-Jinab
 - event `tabuk` — The Expedition of Tabuk
+- event `sariyyah-ukaidir` — Khalid ibn al-Walid's Mission to Ukaydir of Dumat al-Jandal
+- event `sariyyah-al-lat` — The Pulling Down of al-Lat at Ta'if
+- event `sariyyah-hamdan` — Khalid, then 'Ali, Sent to Hamdan in Yemen
+- event `sariyyah-khalid-najran` — Khalid ibn al-Walid's Mission to Banu al-Harith ibn Ka'b at Najran
+- event `sariyyah-ali-yemen` — 'Ali's Expedition to Madh-hij in Yemen
+- event `sariyyah-dhul-khalasah` — Jarir ibn 'Abdullah's Mission to Dhul-Khalasah
+- event `sariyyah-usamah` — The Army of Usamah ibn Zaid
 - event `year-of-delegations` — The Year of Delegations
 - event `farewell-hajj` — The Farewell Hajj
 - event `his-passing` — His passing ﷺ

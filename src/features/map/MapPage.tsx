@@ -87,7 +87,8 @@ export function MapPage() {
     const m = map.current
     if (!m || !ready) return
     expMarkers.current.forEach((mk) => mk.remove())
-    expMarkers.current = events.filter((e) => (e.kind === 'ghazwah' || e.kind === 'sariyyah' || e.kind === 'major') && e.mapView).map((e) => {
+    // Only pins whose map view is a sourced site location (zoomed in); regional views (zoom < 8) would look like precise pins.
+    expMarkers.current = events.filter((e) => (e.kind === 'ghazwah' || e.kind === 'sariyyah' || e.kind === 'major') && e.mapView && e.mapView.zoom >= 8).map((e) => {
       const el = document.createElement('button')
       el.type = 'button'; el.className = 'map-marker'; el.style.background = LAYER_META.expeditions.color; el.style.width = '22px'; el.style.height = '22px'
       el.setAttribute('aria-label', `${e.title} (${e.date.hijriDisplay})`)
