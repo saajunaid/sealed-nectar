@@ -1516,73 +1516,145 @@
  {
   "id": "building-madinah",
   "era": "madinah",
+  "kind": "event",
   "order": 150,
   "title": "Settling in Madinah: the mosque and brotherhood",
   "date": {
    "hijriYear": 1,
-   "hijriDisplay": "Rabi' al-Awwal 1 AH onwards",
+   "hijriDisplay": "Rabi' al-Awwal 1 AH and the months that followed",
    "ceYear": 622,
    "ceDisplay": "September 622 CE onwards",
-   "approx": false,
-   "note": "The book dates his arrival in Madinah to Friday 12 Rabi' al-Awwal 1 AH (27 September 622 CE)."
+   "approx": true,
+   "note": "The book dates his entry into Madinah to Friday 12 Rabi' al-Awwal 1 AH and gives 27 September 622 CE; the tabular calendar puts that Hijri date at about 24 September 622 CE (Julian). The mosque, the brotherhood, the charter and the adhan all belong to the first months in Madinah, but the sources do not fix each one to a day."
   },
-  "summary": "Once in Madinah, the Prophet ﷺ first built a simple mosque and then paired each emigrant from Makkah with a Madinan helper as a brother. These two steps turned a mix of newcomers and hosts into one community.",
+  "summary": "Settled in Madinah from Rabi' al-Awwal 1 AH, the Prophet ﷺ first built a simple mosque where his camel had knelt and then joined the Emigrants from Makkah and the Helpers of Madinah as pairs of brothers. A written charter bound the Muslims and their Jewish neighbours to defend the city together, and Bilal (RA) began calling the believers to prayer with the adhan.",
   "kids": [
-   "When the Prophet ﷺ reached Madinah, his camel knelt on a piece of land. He bought it and helped to build a mosque there, carrying bricks himself. The roof was made of palm leaves. Next, he paired the Muslims who had left Makkah with the Muslims of Madinah as brothers. The people of Madinah shared their homes, food and work. Everyone now belonged to one family of faith."
+   "When the Prophet ﷺ rode into Madinah, his camel knelt on a piece of land that belonged to two orphans. He paid for it, and everyone helped to build a mosque there. The Prophet ﷺ carried bricks himself! The walls were made of mud bricks and the roof of palm leaves.",
+   "Many Muslims from Makkah had arrived with almost nothing. So the Prophet ﷺ paired each of them with a Muslim of Madinah as a brother. The Madinah brothers shared their homes, their food and the work in their date gardens.",
+   "He also wrote an agreement so that all the groups in the city would live in peace and protect Madinah together. And when it was time to pray, Bilal (RA) called out the adhan in his strong voice, inviting everyone to the mosque."
   ],
   "deep": {
    "whatHappened": [
-    "His first task after arriving was the mosque, built where his camel knelt on land bought from two orphans. Walls were of mud brick, two palm trunks held a roof of palm leaves, and the first prayer direction faced Jerusalem. Rooms for his household stood alongside, and a shaded corner housed believers with no home. The call to prayer began in this period. He then held a gathering of ninety men, half emigrants and half helpers, and joined them in pairs as brothers in faith."
+    "After his days at Quba, the Prophet ﷺ entered Madinah on a Friday. Every family of the Ansar wanted him as its guest, but he let his camel walk on until it knelt among Banu an-Najjar, his mother's relatives, and he lodged with Abu Ayyub al-Ansari (RA). Soon his family followed from Makkah, with the household of Abu Bakr (RA).",
+    "His first project was the mosque, on the ground where the camel had knelt. The plot belonged to two orphans and was bought from them. He worked beside his companions, carrying bricks and reciting a short verse asking Allah to forgive the Emigrants and the Helpers. The walls were of mud brick, palm trunks held up a roof of fronds, and the prayer direction at first faced Jerusalem; by the book's dating it was turned to the Ka'bah in Sha'ban 2 AH. Rooms for his family stood alongside, and a shelter at the back housed believers with no home.",
+    "Next came the brotherhood (al-mu'akhah). Ninety men, half Emigrants and half Helpers, met in the house of Anas ibn Malik (RA), and he paired them as brothers in faith. This was a binding tie: at first such brothers even inherited from one another, until Qur'an 8:75, revealed around Badr, returned inheritance to blood relatives. When the Helpers offered to divide their palm groves, he would not burden them; instead the Emigrants worked the orchards and shared the harvest.",
+    "He also had an agreement written down, often called the Charter of Madinah. It made the believers one community: each clan paid its own blood money and ransomed its own captives, no one was left alone under such a debt, no believer would shelter a wrongdoer, and disputes went to Allah and His Messenger ﷺ. A matching pact with the Jewish tribes let each side keep its religion and meet its own costs; both would defend Madinah, help anyone wronged and give no support to Quraysh, and the city was inviolable for all who signed.",
+    "The book notes that the adhan began in this period. Sahih al-Bukhari records that the companions discussed a bell or a horn, that 'Umar (RA) suggested sending a man to call, and that the Prophet ﷺ told Bilal (RA) to make the call; reports in the Sunan collections add that 'Abdullah ibn Zayd (RA) saw its words in a dream."
    ],
    "whoWasThere": [
-    "The Emigrants (al-Muhajirun) had left property and family in Makkah; the Helpers (al-Ansar) were the Aws and Khazraj of Madinah. The book mentions Sa'd ibn ar-Rabi' (RA), who offered to split his wealth with his new brother 'Abdur-Rahman ibn 'Awf (RA); 'Abdur-Rahman thanked him and asked only to be shown the market. Madinah also held Jewish tribes and a group, led by 'Abdullah ibn Ubayy, who outwardly accepted Islam while resenting the change."
+    "The Ansar, of Aws and Khazraj, had homes and land but old wounds from years of feuding; the Muhajirun had left everything behind, and their numbers kept growing. The book's best-known example is Sa'd ibn ar-Rabi' (RA), who offered his new brother 'Abdur-Rahman ibn 'Awf (RA) half of everything he owned; 'Abdur-Rahman (RA) thanked him, asked only to be shown the market, and was soon earning his own living.",
+    "Others in Madinah had not accepted Islam. Some Arab polytheists soon did; others, led by 'Abdullah ibn Ubayy, who had nearly been made the city's ruler, accepted Islam outwardly while resenting the change. Three Jewish tribes, Banu Qaynuqa', Banu an-Nadir and Banu Qurayzah, lived in and around the city. Their learned rabbi 'Abdullah ibn Salam (RA) accepted Islam soon after the arrival, while the book relates, through Safiyyah (RA), that her father Huyayy ibn Akhtab came back from meeting him at Quba troubled and set against him."
    ],
    "where": [
-    "The mosque, today Masjid an-Nabawi, stood beside the house of Abu Ayyub al-Ansari (RA), where the Prophet ﷺ first lodged. It was far more than a place of prayer: Muslims learned their religion there, councils met there, and the affairs of the community were run from it. A charter written soon afterwards set out how the Muslims and the other groups of the city would live and defend Madinah together."
+    "The mosque, today Masjid an-Nabawi, rose beside the house of Abu Ayyub (RA). It was more than a prayer hall: people learned the religion, councils met and the community's affairs were run there. On the way in he had prayed the first Jumu'ah in the valley of Banu Salim, after founding Masjid Quba. When Abu Bakr (RA) and Bilal (RA) fell ill with fever and longed for Makkah, the Prophet ﷺ prayed that Allah would make Madinah as dear to them as Makkah, or dearer."
    ],
    "whyItMatters": [
-    "In a few months, a community of refugees and hosts became a working society with a centre (the mosque), strong bonds (the brotherhood) and written rules (the charter). For a time the paired brothers even inherited from one another, until a verse revealed around Badr returned inheritance to blood relatives. These foundations carried the Muslims through the hard years that followed."
+    "Within months, refugees and their hosts had become an organised community with a centre (the mosque), close personal bonds (the brotherhood), a shared written law (the charter) and a daily rhythm of worship (the adhan). The book describes Madinah after the pact as an alliance of communities with the Prophet ﷺ at its head and the city as the capital of Islam. Old feuds were laid aside, the newcomers found work and shelter, and the rights of non-Muslim neighbours were written down. These foundations carried the Muslims through the hard years ahead."
    ],
    "lesson": [
-    "The helpers were ready to give away half of everything, and the emigrants took only what they needed and then worked to stand on their own feet. Generosity on one side and self-respect on the other made the brotherhood last. A strong community is built when people both give freely and avoid becoming a burden."
+    "The Helpers gave freely, and the Emigrants took only what they needed and then worked to stand on their own feet. Generosity on one side and self-respect on the other made the brotherhood last. A strong community is built on worship, on caring for one another and on fairness to everyone who shares the town."
    ]
   },
-  "keyLesson": "A community grows strong when people share generously and also work to support themselves.",
+  "keyLesson": "A community grows strong when people share generously, work to support themselves and treat their neighbours fairly.",
   "personIds": [
    "abu-bakr",
+   "aishah",
+   "umar",
    "bilal",
-   "abdullah-ibn-ubayy"
+   "abdullah-ibn-ubayy",
+   "huyayy-ibn-akhtab",
+   "safiyyah"
   ],
   "placeIds": [
    "masjid-an-nabawi",
    "masjid-quba",
+   "masjid-al-jumuah",
    "masjid-al-qiblatayn"
+  ],
+  "mapView": {
+   "lng": 39.611,
+   "lat": 24.468,
+   "zoom": 13
+  },
+  "reportsDiffer": {
+   "summary": "Historians differ on whether the Charter of Madinah was one document or several agreements written at different times, and on when each part was agreed. Reports also give different dates for his arrival, and the Sunan collections add the dream of 'Abdullah ibn Zayd (RA) to the account of how the adhan began.",
+   "bookView": "The book dates his arrival to Friday 12 Rabi' al-Awwal 1 AH (27 September 622 CE) and presents the alliance among the believers and the pact with the Jewish tribes as two parts of one wider framework, agreed soon after he settled in Madinah."
+  },
+  "quotes": [
+   {
+    "text": "They love those who emigrated to them and find not any want in their breasts of what they [i.e., the emigrants] were given but give [them] preference over themselves, even though they are in privation.",
+    "speaker": "Allah (the Qur'an), describing the Ansar",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 59:9 (Sahih International translation, excerpt)",
+     "surah": 59,
+     "ayah": "9",
+     "url": "https://quran.com/59/9",
+     "refChecked": true
+    }
+   }
   ],
   "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
-    "chapter": "A New Society being built / A Charter of Islamic Alliance",
-    "pages": "print pp. 187–190",
-    "refChecked": false
-   },
-   {
-    "kind": "book",
-    "label": "The Sealed Nectar",
-    "chapter": "Pre-Badr Missions and Invasions (change of the Qiblah)",
-    "pages": "print pp. 208–209",
+    "chapter": "Migration of the Prophet ﷺ",
+    "pages": "print pp. 176–177",
     "refChecked": false
    },
    {
     "kind": "book",
     "label": "The Sealed Nectar",
     "chapter": "The Status Quo in Madinah",
-    "pages": "print pp. 181–184",
+    "pages": "print pp. 181–186",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Charter of Islamic Alliance",
+    "pages": "print pp. 187–190",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Non-Aggression Pact with the Jews",
+    "pages": "print pp. 197–198",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Pre-Badr Missions and Invasions",
+    "pages": "print p. 208",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 8:75 (Sahih International translation)",
+    "surah": 8,
+    "ayah": "75",
+    "url": "https://quran.com/8/75",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 59:9 (Sahih International translation)",
+    "surah": 59,
+    "ayah": "9",
+    "url": "https://quran.com/59/9",
+    "refChecked": true
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 604 (Ibn 'Umar: how the call to prayer began; Bilal (RA) told to make the call)",
+    "collection": "Sahih al-Bukhari",
+    "number": "604",
     "refChecked": false
    }
   ],
-  "reviewStatus": "draft",
-  "kind": "event"
+  "reviewStatus": "draft"
  },
  {
   "id": "sariyyah-sif-al-bahr",
@@ -7721,50 +7793,81 @@
  {
   "id": "year-of-delegations",
   "era": "conquest",
+  "kind": "event",
   "order": 250,
   "title": "The Year of Delegations",
   "date": {
    "hijriYear": 9,
-   "hijriDisplay": "9–10 AH",
+   "hijriDisplay": "9–10 AH (a few delegations came earlier or later)",
    "ceYear": 630,
-   "ceDisplay": "630–631 CE",
-   "approx": true
+   "ceDisplay": "630–632 CE",
+   "approx": true,
+   "note": "By the tabular calendar 9 AH ran from about April 630 to April 631 CE and 10 AH to about March 632 CE. The book dates the first visit of 'Abd al-Qays to 5 AH or earlier and the last delegation it names, Nakha', to the middle of Muharram 11 AH."
   },
-  "summary": "After the conquest of Makkah and the expedition of Tabuk, tribes from all over Arabia sent delegations to Madinah to meet the Prophet ﷺ and accept Islam. The book notes that over seventy delegations are recorded.",
+  "summary": "After the conquest of Makkah and the expedition of Tabuk, tribes from every part of Arabia sent delegations to Madinah in the ninth and tenth years after the Hijrah to meet the Prophet ﷺ, learn about Islam and make agreements. The book notes that the early historians list more than seventy of them, among them Thaqif of Ta'if, the Christians of Najran, Hamdan, Tayy and Banu Hanifah.",
   "kids": [
-   "Once Makkah opened and the long trip to Tabuk ended, people across Arabia wanted to learn about Islam. Groups called delegations travelled to Madinah. The Prophet ﷺ welcomed them, answered their questions, and sent teachers home with them. Even the people of Ta'if, who had once been so unkind to him, sent a delegation and became Muslims."
+   "For years, many Arab tribes had waited to see what would happen between the Prophet ﷺ and Quraysh. When Makkah opened its gates, and after the long march to Tabuk, they made up their minds. Group after group rode to Madinah. These groups are called delegations.",
+   "The Prophet ﷺ welcomed them kindly. One group stayed in a tent inside the mosque, so they could hear the Qur'an and watch the Muslims pray. He answered their questions and sent teachers home with them.",
+   "The people of Ta'if, who had once treated him so badly, came and became Muslims. A young man from another tribe asked only for a prayer that his heart would be content, and he became the most contented of people. Allah sent a surah about people entering Islam in crowds."
   ],
   "deep": {
    "whatHappened": [
-    "Many tribes had waited to see how the struggle between the Prophet ﷺ and Quraysh would end; after the conquest they came quickly. Delegations arrived in great numbers in the ninth and tenth years. They came from Thaqif of Ta'if, Hamdan, Najran, Banu Hanifah, Tayy and many others. Messengers also came from the kings of Himyar, and a few tribes, such as 'Abd al-Qays, had come before the conquest."
+    "The book explains that many Arabs had been waiting: if he overcame his own people, they reasoned, he must be a true prophet. Once Makkah was opened in 8 AH, and even more after Tabuk in 9 AH, they hurried to Madinah. The early historians list over seventy delegations, and the book chooses the most significant, reminding readers that some came earlier, such as 'Abd al-Qays, whose first small group came in about 5 AH, and Daws, who arrived with at-Tufayl ibn 'Amr (RA) early in 7 AH.",
+    "Thaqif of Ta'if came in Ramadan 9 AH. Their chief 'Urwah ibn Mas'ud (RA) had accepted Islam the year before and gone home to invite them, and they had shot him with arrows and killed him. Months later, surrounded by tribes that had become Muslim, they sent 'Abd Yalil (RA) with five others, and a tent was put up for them in a corner of the mosque. They asked to keep wine, usury and fornication, to spare their idol al-Lat and to be excused from prayer; every request was refused. In the end they accepted Islam, asking only not to pull down al-Lat with their own hands, and he agreed: a party under Khalid ibn al-Walid (RA), with al-Mughirah ibn Shu'bah (RA), demolished it. The youngest delegate, 'Uthman ibn Abi al-'As (RA), spent the midday rest learning the Qur'an from the Prophet ﷺ, or from Abu Bakr (RA) when the Prophet ﷺ was sleeping, and was made leader of his people.",
+    "The Christians of Najran sent sixty men, led by their governor al-'Aqib, their chief as-Sayyid and their bishop Abu Harithah ibn 'Alqamah. They asked about 'Isa (AS), and verses of Surah Al 'Imran (3:59–61) were revealed. When they still would not accept, he proposed a mubahalah, each side calling on Allah to curse whichever of them was lying, and came out with al-Hasan (RA) and al-Husayn (RA), with Fatimah (RA) walking behind. They declined and made peace instead: a yearly payment of garments, a guarantee that they could practise their religion, and Abu 'Ubaydah ibn al-Jarrah (RA), whom he called the trustworthy one of this ummah, sent to receive what had been agreed.",
+    "Hamdan in Yemen did not respond to six months of invitation by Khalid (RA), but accepted Islam when 'Ali (RA) brought them the message, and on reading 'Ali's letter the Prophet ﷺ prostrated in thanks. Banu Hanifah came with Musaylimah, who wanted to be named his successor; he answered that he would not give him even the palm stalk in his hand, and Musaylimah later claimed prophethood. Zayd al-Khayl (RA) of Tayy impressed him so much that he renamed him Zayd al-Khayr, Zayd of goodness. The last group the book names, two hundred men of Nakha', came in Muharram 11 AH."
    ],
    "whoWasThere": [
-    "The Christians of Najran sent sixty men, led by their chief, their manager and their bishop. They discussed 'Isa (AS) with the Prophet ﷺ and chose to make a peace agreement; he sent Abu 'Ubaydah ibn al-Jarrah (RA), the trustworthy one of this nation, to receive what was agreed. Thaqif came in Ramadan 9 AH, after their chief 'Urwah ibn Mas'ud had been killed by his own people for calling them to Islam."
+    "Delegations ranged from a dozen people to two hundred. 'Udhrah came in Safar 9 AH and Bali in Rabi' al-Awwal; Fazarah complained of drought, and he prayed for rain for them from the minbar; Tujib brought the surplus of their zakah; messengers came from the kings of Himyar, and he sent Mu'adh ibn Jabal (RA) to them. Not every visitor came in good faith: the book records that two men of Banu 'Amir came planning to kill him, and that Allah protected him."
    ],
    "where": [
-    "The delegations came to Madinah, where the Prophet ﷺ received them, often in the mosque. They travelled from Yemen, Bahrain, Najd and the far north. Najran lay south of Makkah towards Yemen, some days' journey away. Many travelled for weeks across the desert, and the mosque in Madinah became a meeting place for people from every corner of Arabia."
+    "They came to Madinah, which by now was, as the book puts it, the headquarters of all Arabia. Visitors were usually received in the Prophet's ﷺ Mosque, and they travelled from Yemen, Bahrain, Najd, Ta'if and the borderlands of Syria; Najran lay about seven stages south of Makkah towards Yemen. Many went home with a teacher, a written pledge or a leader chosen from among themselves."
    ],
    "whyItMatters": [
-    "The book contrasts the 10,000 at the conquest of Makkah with the 30,000 at Tabuk to show how fast Islam had spread. The delegations carried Islam home to their tribes, so that by the end of his life most of Arabia had accepted it. Surah an-Nasr describes people entering the religion of Allah in crowds."
+    "The delegations show how far the message had spread. The book compares the ten thousand who marched to Makkah with the thirty thousand at Tabuk less than a year later, and the crowds at the Farewell Hajj after that. Surah an-Nasr speaks of people entering the religion of Allah in multitudes. The book is honest that not every heart had changed: some Bedouins simply followed their chiefs, as Qur'an 9:97–98 notes, and the apostasy after his death would test them. Others, such as 'Uthman ibn Abi al-'As (RA) and the young man of Tujib, kept their people firm when that test came."
    ],
    "lesson": [
-    "The Prophet ﷺ welcomed every delegation with patience, even tribes that had fought him. The lesson is that hearts open through kindness, clear teaching and good manners. He answered hard questions, such as those of the Christians of Najran, with revelation and calm argument, and left people room to decide."
+    "He welcomed former enemies, answered hard questions patiently, kept his word to those who made agreements with him and left the Christians of Najran free to keep their faith, yet he refused anything that would break the religion. People are won over by kindness, clear teaching and honesty, and firmness on principles can sit alongside generous manners."
    ]
   },
-  "keyLesson": "Welcome people kindly and teach them patiently; hearts open to gentleness.",
+  "keyLesson": "Welcome people kindly and teach them patiently, while staying firm on what matters most.",
   "personIds": [
    "abu-ubaydah",
-   "fatimah"
+   "fatimah",
+   "al-hasan",
+   "al-husayn",
+   "ali",
+   "khalid-ibn-al-walid",
+   "abu-bakr"
   ],
-  "placeIds": [],
-  "sourceRefs": [
+  "placeIds": [
+   "masjid-an-nabawi",
+   "taif"
+  ],
+  "mapView": {
+   "lng": 39.611,
+   "lat": 24.468,
+   "zoom": 5
+  },
+  "reportsDiffer": {
+   "summary": "The historians list the delegations differently and do not always agree on the year each one came; for some, such as 'Abd al-Qays, two separate visits are reported. Reports also differ on whether the leaders of Najran accepted Islam on their way home.",
+   "bookView": "The book gives over seventy delegations, most of them in 9 and 10 AH, a few before the conquest of Makkah and the last (Nakha') in Muharram 11 AH. It says it was reported that al-'Aqib and as-Sayyid became Muslims on reaching Najran."
+  },
+  "quotes": [
    {
-    "kind": "book",
-    "label": "The Sealed Nectar",
-    "chapter": "The Delegations",
-    "pages": "print pp. 441–460",
-    "refChecked": false
-   },
+    "text": "When the victory of Allāh has come and the conquest, and you see the people entering into the religion of Allāh in multitudes, then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of Repentance.",
+    "speaker": "Allah (the Qur'an), Surah an-Nasr",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 110:1–3 (Sahih International translation)",
+     "surah": 110,
+     "ayah": "1-3",
+     "url": "https://quran.com/110/1-3",
+     "refChecked": true
+    }
+   }
+  ],
+  "sourceRefs": [
    {
     "kind": "book",
     "label": "The Sealed Nectar",
@@ -7773,76 +7876,113 @@
     "refChecked": false
    },
    {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   },
+   {
     "kind": "quran",
-    "label": "Qur'an 110:1 (Sahih International translation)",
+    "label": "Qur'an 110:1–3 (Sahih International translation)",
     "surah": 110,
-    "ayah": "1",
-    "url": "https://quran.com/110/1",
+    "ayah": "1-3",
+    "url": "https://quran.com/110/1-3",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 3:59–61 (Sahih International translation)",
+    "surah": 3,
+    "ayah": "59-61",
+    "url": "https://quran.com/3/59-61",
+    "refChecked": true
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 9:97–99 (Sahih International translation)",
+    "surah": 9,
+    "ayah": "97-99",
+    "url": "https://quran.com/9/97-99",
     "refChecked": true
    }
   ],
-  "reviewStatus": "draft",
-  "kind": "event"
+  "reviewStatus": "draft"
  },
  {
   "id": "farewell-hajj",
   "era": "final",
+  "kind": "event",
   "order": 260,
   "title": "The Farewell Hajj",
   "date": {
    "hijriYear": 10,
-   "hijriDisplay": "Dhul-Hijjah 10 AH",
+   "hijriDisplay": "Late Dhul-Qa'dah – Dhul-Hijjah 10 AH (Day of 'Arafah: 9 Dhul-Hijjah)",
    "ceYear": 632,
-   "ceDisplay": "March 632 CE",
-   "approx": true
+   "ceDisplay": "February–March 632 CE",
+   "approx": true,
+   "note": "The book gives Hijri dates only. By the tabular calendar he set out in late February 632 CE and the Day of 'Arafah fell in early March 632 CE (Julian)."
   },
-  "summary": "In 10 AH the Prophet ﷺ performed his only Hajj with a vast crowd of Muslims and delivered his great sermon in the valley of 'Uranah (Batn al-Wadi) at 'Arafah. He then stood in supplication near Jabal al-Rahmah until sunset.",
+  "summary": "In 10 AH the Prophet ﷺ performed his only Hajj with a vast crowd of believers, and on the Day of 'Arafah he addressed them in the valley of 'Uranah (Batn al-Wadi) before standing in supplication near Jabal al-Rahmah until sunset. He declared life, property and honour sacred, cancelled the blood feuds and usury of the past, urged good treatment of women, and asked the people to bear witness that he had conveyed the message.",
   "kids": [
-   "The Prophet ﷺ went to Makkah for Hajj, and more than a hundred thousand Muslims came too. At 'Arafah he spoke to everyone from the valley, telling them that their lives, wealth and honour were sacred, and to treat one another, and women, well. Afterwards he stood near the Mount of Mercy, praying until sunset. A verse came telling the Muslims that their religion was now complete."
+   "In the tenth year after the Hijrah, the Prophet ﷺ told everyone he was going to Makkah for Hajj. People came from all over Arabia to go with him. There were so many that the book counts well over a hundred thousand!",
+   "On the Day of 'Arafah, he spoke to the huge crowd from a wide valley at 'Arafah. He told them that every person's life, belongings and good name are precious, that they must never hurt one another, and that they must be kind to women. He asked if he had passed on Allah's message, and everyone said yes. Then he stood near the Mount of Mercy, making du'a until the sun set.",
+   "A verse came that day telling the Muslims that Allah had completed their religion. It was his last Hajj, so it is called the Farewell Hajj."
   ],
   "deep": {
    "whatHappened": [
-    "He left Madinah in the last days of Dhul-Qa'dah, entered ihram at Dhul-Hulayfah, and reached Makkah on 4 Dhul-Hijjah. On the 8th he went to Mina; on the 9th to 'Arafah, where a tent had been set up at Namirah. Around midday he rode down into the valley and gave his sermon, then led the noon and afternoon prayers together. He moved on to the place of standing and stayed facing the qiblah, supplicating until sunset, then went to Muzdalifah, and on the 10th to Mina."
+    "Sending Mu'adh ibn Jabal (RA) to Yemen in 10 AH, he told him they might not meet again. When he announced that he would lead the Hajj himself, people poured into Madinah to travel with him.",
+    "On a Saturday in the last days of Dhul-Qa'dah he combed his hair, put on perfume and set out, reaching Dhul-Hulayfah, where he prayed and spent the night. Next day he bathed for ihram, 'A'ishah (RA) perfumed him, and he made the intention for 'Umrah joined with Hajj, then rode his camel al-Qaswa' declaring the oneness of Allah. After eight days on the road he entered Makkah on Sunday 4 Dhul-Hijjah, made tawaf of the Ka'bah and sa'i between Safa and Marwah, and camped at al-Hajun. Because he had brought sacrificial animals he stayed in ihram, but he told those who had none to make their rites an 'Umrah and come out of ihram. They hesitated until he said he would have done the same without his animals.",
+    "On 8 Dhul-Hijjah he went to Mina. On the 9th, after sunrise, he moved on to 'Arafah, where a tent had been pitched for him at Namirah. After the sun had passed its height he rode down into the valley and addressed the people. He declared their blood, property and honour as sacred as that day, that month and that town; he set the customs of the Jahiliyyah aside; he cancelled the old blood claims, starting with one owed to his own family, and the old usury, starting with what was owed to his uncle al-'Abbas (RA); he told them to fear Allah in how they treated women and set out the rights of husbands and wives; and he said he was leaving among them the Book of Allah, which would keep them from going astray if they held to it. When he asked what they would say about him, they testified that he had conveyed the message, and he pointed to the sky and back towards them, asking Allah three times to bear witness.",
+    "Bilal (RA) gave the call, and he led the noon and afternoon prayers together. He then rode to the place of standing, faced the qiblah and supplicated until the sun had set. With Usamah ibn Zayd (RA) riding behind him he went to Muzdalifah, joined the sunset and night prayers, rested, and after Fajr supplicated at al-Mash'ar al-Haram until it was bright. Before sunrise he left for Mina, threw seven small pebbles at the large Jamrah, and sacrificed sixty-three camels with his own hand, leaving the rest to 'Ali (RA). Then he went to the Ka'bah and drank Zamzam.",
+    "On the Day of Sacrifice he spoke again, reminding them of the four sacred months, warning them not to turn back to fighting one another, and telling those present to pass the message on to those absent. He spent the days of Tashriq in Mina, during which, the book says, Surah an-Nasr was revealed, then made the farewell tawaf and returned to Madinah."
    ],
    "whoWasThere": [
-    "The book gives the crowd as 124,000 or 144,000. 'A'ishah (RA) prepared him for ihram. Rabi'ah ibn Umayyah ibn Khalaf repeated his words loudly so that all could hear. 'Ali (RA) joined him in the sacrifice; he sacrificed sixty-three camels himself. 'Umar (RA) wept when the verse of completion was revealed. Bilal (RA) gave the call for the prayers."
+    "The book gives the number of pilgrims as 124,000 or 144,000, and pictures them like a sea around him. A man named Rabi'ah ibn Umayyah ibn Khalaf repeated his words aloud at 'Arafah so that people far away could hear, and 'Ali (RA) did the same for the address on the Day of Sacrifice. When Qur'an 5:3 was revealed, 'Umar (RA) wept, explaining that once something is complete, only decline can follow."
    ],
    "where": [
-    "The sermon was delivered in the valley of 'Uranah (Batn al-Wadi) at the edge of 'Arafah, near Namirah, not on top of any hill. After the prayers he moved to the place of standing at the foot of Jabal al-Rahmah, by its rocks, and he taught that the whole plain of 'Arafah is a place of standing. He also gave addresses in Mina on the Day of Sacrifice and the days that followed."
+    "The address on the Day of 'Arafah was given in the valley of 'Uranah (Batn al-Wadi), at the western edge of 'Arafah near Namirah, and not from the top of any hill. Afterwards he went to the place of standing by the rocks at the foot of Jabal al-Rahmah, the Mount of Mercy, and taught that the whole of 'Arafah is a place of standing, so pilgrims need not crowd onto the hill."
    ],
    "whyItMatters": [
-    "In the sermon he declared life and property sacred, cancelled the blood feuds and usury of the pre-Islamic era, urged kindness to women, and asked the people whether he had conveyed the message; they said he had. Qur'an 5:3, on the completion of the religion, was revealed at this Hajj. His rites became the model for every Hajj since."
+    "This was his only Hajj after the Hijrah, and the way he performed each rite became the model for every Hajj since. His addresses gathered the heart of his teaching into a few public words before the largest crowd he ever spoke to: the sanctity of life, property and honour, the end of tribal vengeance and usury, the rights of women, and the duty to carry the message on. The revelation of 5:3 marked the completion of the religion, and about three months later he passed away."
    ],
    "lesson": [
-    "Before a huge crowd he reminded people that they are equal before Allah and responsible for one another's rights. The Farewell Hajj teaches that faith is lived out in how we treat other people's lives, property and honour. He also asked the crowd to bear witness that he had delivered the message, a reminder that every listener now carried it onward."
+    "Before that huge crowd he did not speak of victories but of rights: do not harm one another's lives, property or honour, and treat women well. The Farewell Hajj teaches that worship and good conduct belong together, and that everyone who hears the message becomes responsible for passing it on."
    ]
   },
-  "keyLesson": "Protect other people's lives, property and honour as sacred.",
+  "keyLesson": "Treat every person's life, property and honour as sacred, and pass on the good you have learned.",
   "personIds": [
    "aishah",
    "ali",
    "umar",
    "bilal",
-   "al-abbas"
+   "al-abbas",
+   "usamah-ibn-zaid"
   ],
   "placeIds": [
    "jabal-ar-rahmah",
-   "masjid-al-khayf",
    "masjid-al-haram",
    "safa-and-marwah",
-   "zamzam"
+   "zamzam",
+   "masjid-al-khayf",
+   "jannat-al-mualla"
   ],
+  "mapView": {
+   "lng": 39.984,
+   "lat": 21.355,
+   "zoom": 12
+  },
   "reportsDiffer": {
-   "summary": "Sources give different sizes for the crowd at the Farewell Hajj.",
-   "bookView": "The book gives about 124,000 or 144,000 pilgrims."
+   "summary": "Sources give different sizes for the crowd. Jabir's account in Sahih Muslim has him say he was leaving the Book of Allah, while other reports add his Sunnah. Sahih al-Bukhari places the revelation of 5:3 on the Day of 'Arafah without tying it to the moment the address ended.",
+   "bookView": "The book gives 124,000 or 144,000 pilgrims (in its previous chapter, 100,000 or 144,000), mentions the Book of Allah and the Sunnah together, and places the revelation of 5:3 straight after the address at 'Arafah."
   },
   "quotes": [
    {
     "text": "This day I have perfected for you your religion and completed My favor upon you and have approved for you Islām as religion.",
-    "speaker": "Qur'an",
+    "speaker": "Allah (the Qur'an)",
     "source": {
      "kind": "quran",
-     "label": "Qur'an 5:3 (Sahih International translation)",
+     "label": "Qur'an 5:3 (Sahih International translation, excerpt)",
      "surah": 5,
      "ayah": "3",
      "url": "https://quran.com/5/3",
@@ -7855,7 +7995,14 @@
     "kind": "book",
     "label": "The Sealed Nectar",
     "chapter": "The Farewell Pilgrimage",
-    "pages": "print pp. 461–470",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   },
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "People embrace the Religion of Allah",
+    "pages": "print p. 442",
     "refChecked": false
    },
    {
@@ -7865,66 +8012,88 @@
     "ayah": "3",
     "url": "https://quran.com/5/3",
     "refChecked": true
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218 (Jabir ibn 'Abdullah: the Hajj of the Prophet ﷺ)",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
    }
   ],
-  "reviewStatus": "draft",
-  "kind": "event"
+  "reviewStatus": "draft"
  },
  {
   "id": "his-passing",
   "era": "final",
+  "kind": "event",
   "order": 270,
   "title": "His passing ﷺ",
   "date": {
    "hijriYear": 11,
-   "hijriDisplay": "12 Rabi' al-Awwal 11 AH",
+   "hijriDisplay": "Monday 12 Rabi' al-Awwal 11 AH",
    "ceYear": 632,
    "ceDisplay": "June 632 CE",
    "approx": true,
-   "note": "The book gives Monday 12 Rabi' al-Awwal 11 AH, at the age of sixty-three years and four days."
+   "note": "The book gives Monday 12 Rabi' al-Awwal 11 AH, at the age of sixty-three years and four days (print p. 479). The tabular calendar puts that date at about 7 June 632 CE (Julian); 8 June 632 CE is also often given."
   },
-  "summary": "In Rabi' al-Awwal 11 AH, after an illness of about two weeks, the Prophet ﷺ passed away in the room of 'A'ishah (RA) in Madinah. Abu Bakr (RA) steadied the grieving Muslims, and the Prophet ﷺ was buried where he died.",
+  "summary": "In Rabi' al-Awwal 11 AH, after an illness of thirteen or fourteen days spent mostly in the room of 'A'ishah (RA), the Prophet ﷺ passed away in Madinah on a Monday morning at the age of sixty-three. When the grieving companions could hardly believe it, Abu Bakr (RA) steadied them by reminding them that Allah lives forever and reciting Qur'an 3:144.",
   "kids": [
-   "After his Hajj, the Prophet ﷺ became ill with a high fever. He stayed in 'A'ishah's (RA) room, and asked Abu Bakr (RA) to lead the prayers. On his last morning he smiled to see the Muslims praying in neat rows. Later that day he passed away. People were heartbroken. Abu Bakr (RA) reminded them that Allah is always alive and that his message would carry on."
+   "A few months after the Hajj, the Prophet ﷺ became ill with a headache and a high fever. He stayed in the room of his wife 'A'ishah (RA), right next to the mosque. When he became too weak to lead the prayer, he asked Abu Bakr (RA) to lead it.",
+   "On his last morning, he lifted the curtain of the room and looked at the Muslims praying in neat rows. He smiled, happy to see them. Later that morning he passed away peacefully. He was sixty-three years old.",
+   "Everyone in Madinah was very sad. Abu Bakr (RA) gently reminded them of a verse of the Qur'an: messengers before him had passed away too, and Allah lives forever. We show our love for the Prophet ﷺ by following what he taught us."
   ],
   "deep": {
    "whatHappened": [
-    "The illness began at the end of Safar 11 AH, after he visited al-Baqi'. He kept leading prayers for eleven days, then moved to 'A'ishah's (RA) room. Five days before he died, the fever rose, and he asked for seven waterskins whose mouths had not been untied to be poured over him so he could go out and address the people. When he could no longer lead, Abu Bakr (RA) led the prayers. He passed away on Monday morning, 12 Rabi' al-Awwal."
+    "Signs of farewell had gathered through 10 AH. That Ramadan he spent twenty days in i'tikaf instead of ten, and Jibril (AS) went through the Qur'an with him twice. Early in Safar 11 AH he prayed for the martyrs of Uhud as though taking leave of them, and warned the people from the minbar that he feared for them the race for worldly riches more than any return to idols.",
+    "On Monday 29 Safar, coming back from a funeral at al-Baqi', he felt a headache and a fever so strong that its heat could be felt through the cloth tied around his head. He kept leading the prayers for eleven days. As it grew heavier his wives agreed that he be nursed where he wished, and, leaning on al-Fadl ibn al-'Abbas (RA) and 'Ali (RA), he moved to 'A'ishah's (RA) room for his last week.",
+    "Five days before his death the fever rose sharply. He asked for seven waterskins to be poured over him, then went to the mosque with his head bound and sat on the minbar. He warned against turning the graves of prophets into places of worship, offered to put right any wrong he had ever done anyone, urged kindness to the Ansar, and spoke of a servant whom Allah let choose between this world and what is with Him, who chose what is with Allah. Abu Bakr (RA) understood and wept.",
+    "On the Thursday he led the sunset prayer for the last time. At the night prayer he tried to rise and fainted again and again, so he sent word for Abu Bakr (RA) to lead, which he did for seventeen prayers. On the Sunday he freed his slaves, gave away the seven dinars he had and gave his weapons to the Muslims; that night 'A'ishah (RA) had to borrow oil for her lamp.",
+    "At dawn on Monday he lifted the curtain of the room, saw the Muslims in their rows behind Abu Bakr (RA), smiled, and signalled them to carry on. Later he spoke quietly with Fatimah (RA): she wept when he told her he would not recover, and smiled when he told her she would be the first of his household to join him. He kissed al-Hasan (RA) and al-Husayn (RA) and repeated his instruction to guard the prayer and care for those in their charge. Resting against 'A'ishah (RA), he cleaned his teeth with a siwak she had softened for him, wiped his face with water and, looking upward, asked to be joined to the highest companionship. He passed away in the late morning."
    ],
    "whoWasThere": [
-    "'A'ishah (RA) held him in his last moments and heard him ask to be joined to the highest companionship. 'Umar (RA), overwhelmed, refused to believe he had died, until Abu Bakr (RA) recited the verse that Muhammad is only a messenger, like those before him. His body was washed by al-'Abbas (RA), 'Ali (RA) and members of the household; Fatimah (RA) grieved deeply."
+    "'Umar (RA), overwhelmed, told the people that he had not died and would return. Abu Bakr (RA) rode in from his home at as-Sunh, went straight to the room, uncovered the Prophet's ﷺ face, kissed him and wept. Then he came out and told the people that whoever worshipped Muhammad ﷺ should know he had died, and whoever worshipped Allah should know that Allah is Ever-Living and never dies, and he recited Qur'an 3:144. Ibn 'Abbas (RA) said it was as if people had never heard the verse before. That same day the Ansar and Muhajirun met in the hall of Banu Sa'idah and pledged allegiance to Abu Bakr (RA) as caliph."
    ],
    "where": [
-    "He died and was buried in 'A'ishah's (RA) room, beside the mosque in Madinah. Abu Bakr (RA) reported that a prophet is buried where he dies, so the grave was dug there. People prayed over him in small groups, ten at a time. The room is now within Masjid an-Nabawi, under the Green Dome."
+    "He died in 'A'ishah's (RA) room, which opened onto the mosque in Madinah. On the Tuesday his body was washed in his clothing by al-'Abbas (RA), 'Ali (RA), al-Fadl (RA) and Qutham (RA), Usamah ibn Zayd (RA) and others of the household, and wrapped in three white cotton cloths. When people differed over where to bury him, Abu Bakr (RA) reported that a prophet is buried where he dies, so the grave was dug beneath his bed. People came in groups of ten to pray over him, first his family, then the Muhajirun, the Ansar, the women and the children, and he was buried in the night before Wednesday. The room now lies within Masjid an-Nabawi."
    ],
    "whyItMatters": [
-    "His death tested the young community, and it held together: the companions chose Abu Bakr (RA) as caliph the same day. In his final days he urged care for the prayer and for those under one's authority, and warned against making graves places of worship. He left almost nothing; even his armour was pledged with a Jewish neighbour for some barley."
+    "His death was the hardest test the young community had faced, and it held together: Abu Bakr's (RA) reminder turned grief back towards Allah, and a leader was chosen within a day. His last instructions sum up his teaching: guard the prayer, care for those in your charge, be good to the Ansar, and never make his grave, or any prophet's, a place of worship. He left the world owning almost nothing: his armour was in pledge with a Jewish neighbour for barley."
    ],
    "lesson": [
-    "Abu Bakr (RA) taught that whoever worshipped Muhammad should know he had died, and whoever worshipped Allah should know Allah never dies. His passing teaches that our faith is in Allah, and our love for the Prophet ﷺ is shown by holding on to what he taught."
+    "Love for the Prophet ﷺ is deep, but worship belongs to Allah alone, who never dies. Abu Bakr (RA) showed that true love means holding on to the message after the messenger has gone. We honour him by praying, being honest and kind, and following his Sunnah."
    ]
   },
-  "keyLesson": "Our worship is for Allah alone, and we honour the Prophet ﷺ by following his teaching.",
+  "keyLesson": "Our worship is for Allah alone, and we show our love for the Prophet ﷺ by following what he taught.",
   "personIds": [
    "aishah",
    "abu-bakr",
    "umar",
    "ali",
    "al-abbas",
-   "fatimah"
+   "fatimah",
+   "al-hasan",
+   "al-husayn",
+   "usamah-ibn-zaid"
   ],
   "placeIds": [
    "masjid-an-nabawi",
+   "jabal-uhud",
    "bir-ghars"
   ],
+  "mapView": {
+   "lng": 39.611,
+   "lat": 24.468,
+   "zoom": 14
+  },
   "reportsDiffer": {
-   "summary": "Reports give his illness as thirteen or fourteen days; 12 Rabi' al-Awwal 11 AH is the date usually given for his death.",
-   "bookView": "The book gives Monday 12 Rabi' al-Awwal 11 AH, an illness of thirteen or fourteen days, and an age of sixty-three years and four days."
+   "summary": "Reports differ on the length of the illness and on the day of the month of his death; 12 Rabi' al-Awwal is the date most often given. Some narrations give his age as sixty or sixty-five, but sixty-three is the best-known figure.",
+   "bookView": "The book gives an illness of thirteen or fourteen days beginning on Monday 29 Safar, and his death on Monday 12 Rabi' al-Awwal 11 AH, aged sixty-three years and four days."
   },
   "quotes": [
    {
-    "text": "Muḥammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels [to unbelief]?",
-    "speaker": "Qur'an",
+    "text": "Muḥammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels [to unbelief]? And he who turns back on his heels will never harm Allāh at all; but Allāh will reward the grateful.",
+    "speaker": "Allah (the Qur'an), recited by Abu Bakr (RA)",
     "source": {
      "kind": "quran",
      "label": "Qur'an 3:144 (Sahih International translation)",
@@ -7953,13 +8122,12 @@
    },
    {
     "kind": "hadith",
-    "label": "Sahih al-Bukhari 198",
+    "label": "Sahih al-Bukhari 198 ('A'ishah (RA): nursed in her house; seven waterskins poured over him)",
     "collection": "Sahih al-Bukhari",
     "number": "198",
     "refChecked": false
    }
   ],
-  "reviewStatus": "draft",
-  "kind": "event"
+  "reviewStatus": "draft"
  }
 ]

@@ -1,8 +1,8 @@
 # Draft report (spec §2.3)
 
-Nothing goes public as "reviewed" without a knowledgeable human check. **217 of 217** core items are `draft` (+ quiz questions: 543 draft).
+Nothing goes public as "reviewed" without a knowledgeable human check. **217 of 217** core items are `draft` (+ quiz questions: 551 draft).
 
-## Hadith references not yet checked on sunnah.com (88)
+## Hadith references not yet checked on sunnah.com (90)
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1303 — Sahih al-Bukhari 1303
 - ibrahim-ibn-muhammad: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043
 - mariyah: Sahih al-Bukhari 1043 — Sahih al-Bukhari 1043 (the eclipse on the day Ibrahim died)
@@ -19,6 +19,7 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **217 of 
 - abu-sufyan: Sahih al-Bukhari 7 — Sahih al-Bukhari 7 (Heraclius questions Abu Sufyan)
 - taif: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231 ('A'ishah (RA): the angel of the mountains)
 - taif: Sahih Muslim 1795 — Sahih Muslim 1795 ('A'ishah (RA): the angel of the mountains)
+- building-madinah: Sahih al-Bukhari 604 — Sahih al-Bukhari 604 (Ibn 'Umar: how the call to prayer began; Bilal (RA) told to make the call)
 - sariyyah-al-fuls: Sahih al-Bukhari 3595 — Sahih al-Bukhari 3595 ('Adi ibn Hatim (RA): the woman travelling from al-Hirah)
 - sariyyah-jeddah-coast: Sahih al-Bukhari 4340 — Sahih al-Bukhari 4340 (the commander who ordered his men into a fire)
 - sariyyah-ukkashah-jinab: Sahih al-Bukhari 6542 — Sahih al-Bukhari 6542 ('Ukkashah (RA) and the seventy thousand)
@@ -35,7 +36,8 @@ Nothing goes public as "reviewed" without a knowledgeable human check. **217 of 
 - sariyyah-dhul-khalasah: Sahih Muslim 2476 — Sahih Muslim 2476 (Jarir: Dhul-Khalasah)
 - sariyyah-usamah: Sahih al-Bukhari 4469 — Sahih al-Bukhari 4469 (Ibn 'Umar: Usamah's leadership questioned)
 - sariyyah-usamah: Sahih al-Bukhari 4469 — Sahih al-Bukhari 4469 (Ibn 'Umar: Usamah's leadership questioned)
-- his-passing: Sahih al-Bukhari 198 — Sahih al-Bukhari 198
+- farewell-hajj: Sahih Muslim 1218 — Sahih Muslim 1218 (Jabir ibn 'Abdullah: the Hajj of the Prophet ﷺ)
+- his-passing: Sahih al-Bukhari 198 — Sahih al-Bukhari 198 ('A'ishah (RA): nursed in her house; seven waterskins poured over him)
 - safa-and-marwah: Sahih al-Bukhari 3364 — Sahih al-Bukhari 3364 (Ibn 'Abbas on Hajar and Isma'il)
 - taif: Sahih al-Bukhari 3231 — Sahih al-Bukhari 3231 ('A'ishah (RA): the angel of the mountains)
 - masjid-quba: Sahih al-Bukhari 1193 — Sahih al-Bukhari 1193 (Ibn 'Umar: visiting Quba walking or riding)

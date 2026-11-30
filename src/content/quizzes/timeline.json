@@ -1445,221 +1445,6 @@
   "reviewStatus": "draft"
  },
  {
-  "id": "q-building-madinah-1",
-  "set": "timeline",
-  "level": "kids",
-  "q": "What was the first thing the Prophet ﷺ built when he arrived in Madinah?",
-  "options": [
-   "A market",
-   "A mosque",
-   "A fort",
-   "A palace"
-  ],
-  "answer": 1,
-  "explanation": "He built the mosque where his camel knelt, carrying bricks himself.",
-  "eventId": "building-madinah",
-  "sourceRefs": [
-   {
-    "kind": "book",
-    "label": "The Sealed Nectar",
-    "chapter": "A New Society being built / A Charter of Islamic Alliance",
-    "pages": "print pp. 187–190",
-    "refChecked": false
-   }
-  ],
-  "reviewStatus": "draft"
- },
- {
-  "id": "q-building-madinah-2",
-  "set": "timeline",
-  "level": "deep",
-  "q": "When Sa'd ibn ar-Rabi' (RA) offered half his wealth, what did 'Abdur-Rahman ibn 'Awf (RA) ask for instead?",
-  "options": [
-   "A house near the mosque",
-   "A camel to return to Makkah",
-   "To be shown the market",
-   "A share of the palm groves"
-  ],
-  "answer": 2,
-  "explanation": "He thanked his brother and asked to be directed to the market so he could earn his own living.",
-  "eventId": "building-madinah",
-  "sourceRefs": [
-   {
-    "kind": "book",
-    "label": "The Sealed Nectar",
-    "chapter": "A New Society being built / A Charter of Islamic Alliance",
-    "pages": "print pp. 187–190",
-    "refChecked": false
-   }
-  ],
-  "reviewStatus": "draft"
- },
- {
-  "id": "q-year-of-delegations-1",
-  "set": "timeline",
-  "level": "kids",
-  "q": "What were the delegations that came to Madinah?",
-  "options": [
-   "Armies",
-   "Groups sent by tribes to meet the Prophet ﷺ",
-   "Traders selling dates",
-   "Builders for the mosque"
-  ],
-  "answer": 1,
-  "explanation": "Tribes from all over Arabia sent groups to meet him and learn about Islam.",
-  "eventId": "year-of-delegations",
-  "sourceRefs": [
-   {
-    "kind": "book",
-    "label": "The Sealed Nectar",
-    "chapter": "The Delegations",
-    "pages": "print pp. 441–460",
-    "refChecked": false
-   }
-  ],
-  "reviewStatus": "draft"
- },
- {
-  "id": "q-year-of-delegations-2",
-  "set": "timeline",
-  "level": "deep",
-  "q": "Whom did the Prophet ﷺ send back with the delegation of Najran as 'the trustworthy one of this nation'?",
-  "options": [
-   "Mu'adh ibn Jabal (RA)",
-   "Khalid ibn al-Walid (RA)",
-   "Abu 'Ubaydah ibn al-Jarrah (RA)",
-   "Zaid ibn Harithah (RA)"
-  ],
-  "answer": 2,
-  "explanation": "Abu 'Ubaydah (RA) was sent to receive what had been agreed with Najran.",
-  "eventId": "year-of-delegations",
-  "sourceRefs": [
-   {
-    "kind": "book",
-    "label": "The Sealed Nectar",
-    "chapter": "The Delegations",
-    "pages": "print pp. 441–460",
-    "refChecked": false
-   }
-  ],
-  "reviewStatus": "draft"
- },
- {
-  "id": "q-farewell-hajj-1",
-  "set": "timeline",
-  "level": "kids",
-  "q": "Where did the Prophet ﷺ give his Farewell Sermon?",
-  "options": [
-   "On top of Mount Uhud",
-   "Inside the Ka'bah",
-   "In Madinah",
-   "In the valley of 'Uranah at 'Arafah"
-  ],
-  "answer": 3,
-  "explanation": "He spoke from the valley of 'Uranah (Batn al-Wadi) at 'Arafah, then stood near Jabal al-Rahmah.",
-  "eventId": "farewell-hajj",
-  "sourceRefs": [
-   {
-    "kind": "book",
-    "label": "The Sealed Nectar",
-    "chapter": "The Farewell Pilgrimage",
-    "pages": "print pp. 461–470",
-    "refChecked": false
-   }
-  ],
-  "reviewStatus": "draft"
- },
- {
-  "id": "q-farewell-hajj-2",
-  "set": "timeline",
-  "level": "deep",
-  "q": "Which verse was revealed at the Farewell Hajj, telling the Muslims their religion was complete?",
-  "options": [
-   "Qur'an 5:3",
-   "Qur'an 2:144",
-   "Qur'an 48:1",
-   "Qur'an 110:1"
-  ],
-  "answer": 0,
-  "explanation": "Qur'an 5:3 says that Allah has perfected the religion and completed His favour.",
-  "eventId": "farewell-hajj",
-  "sourceRefs": [
-   {
-    "kind": "book",
-    "label": "The Sealed Nectar",
-    "chapter": "The Farewell Pilgrimage",
-    "pages": "print pp. 461–470",
-    "refChecked": false
-   },
-   {
-    "kind": "quran",
-    "label": "Qur'an 5:3 (Sahih International translation)",
-    "surah": 5,
-    "ayah": "3",
-    "url": "https://quran.com/5/3",
-    "refChecked": true
-   }
-  ],
-  "reviewStatus": "draft"
- },
- {
-  "id": "q-his-passing-1",
-  "set": "timeline",
-  "level": "kids",
-  "q": "Who led the prayers when the Prophet ﷺ was too ill to do so?",
-  "options": [
-   "'Umar (RA)",
-   "Abu Bakr (RA)",
-   "'Ali (RA)",
-   "Bilal (RA)"
-  ],
-  "answer": 1,
-  "explanation": "He asked that Abu Bakr (RA) lead the people in prayer.",
-  "eventId": "his-passing",
-  "sourceRefs": [
-   {
-    "kind": "book",
-    "label": "The Sealed Nectar",
-    "chapter": "The Journey to Allah, the Sublime",
-    "pages": "print pp. 471–482",
-    "refChecked": false
-   }
-  ],
-  "reviewStatus": "draft"
- },
- {
-  "id": "q-his-passing-2",
-  "set": "timeline",
-  "level": "deep",
-  "q": "During his final illness, what did the Prophet ﷺ ask for before going out to address the people?",
-  "options": [
-   "Zamzam water to drink",
-   "To be carried to al-Baqi'",
-   "Seven waterskins, their mouths not yet untied, poured over him",
-   "Honey mixed with water"
-  ],
-  "answer": 2,
-  "explanation": "He asked for seven waterskins to be poured over him to ease the fever; this narration does not name any particular well.",
-  "eventId": "his-passing",
-  "sourceRefs": [
-   {
-    "kind": "book",
-    "label": "The Sealed Nectar",
-    "chapter": "The Journey to Allah, the Sublime",
-    "pages": "print pp. 471–482",
-    "refChecked": false
-   },
-   {
-    "kind": "hadith",
-    "label": "Sahih al-Bukhari 198",
-    "collection": "Sahih al-Bukhari",
-    "number": "198",
-    "refChecked": false
-   }
-  ],
-  "reviewStatus": "draft"
- },
- {
   "id": "q-sariyyah-sif-al-bahr-1",
   "set": "timeline",
   "level": "kids",
@@ -7332,6 +7117,436 @@
     "label": "Sahih al-Bukhari 4469 (Ibn 'Umar: Usamah's leadership questioned)",
     "collection": "Sahih al-Bukhari",
     "number": "4469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-building-madinah-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Where did the Prophet ﷺ build his mosque in Madinah?",
+  "options": [
+   "On top of a mountain",
+   "On the land where his camel knelt down",
+   "Inside a fort of Quraysh",
+   "Beside the sea"
+  ],
+  "answer": 1,
+  "explanation": "His camel knelt on land belonging to two orphans. It was bought from them, and the mosque was built there.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Charter of Islamic Alliance",
+    "pages": "print pp. 187–190",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-building-madinah-2",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who was told to call the adhan for the prayer in Madinah?",
+  "options": [
+   "Abu Ayyub (RA)",
+   "'Abdur-Rahman ibn 'Awf (RA)",
+   "Sa'd ibn ar-Rabi' (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 3,
+  "explanation": "After the companions discussed how to call people to prayer, Bilal (RA) was told to stand and make the call.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Charter of Islamic Alliance",
+    "pages": "print pp. 187–190",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih al-Bukhari 604 (Ibn 'Umar: how the call to prayer began)",
+    "collection": "Sahih al-Bukhari",
+    "number": "604",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-building-madinah-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Offered half of his brother's wealth, what did 'Abdur-Rahman ibn 'Awf (RA) ask for instead?",
+  "options": [
+   "To be shown the market",
+   "A house next to the mosque",
+   "A share of the palm groves",
+   "A horse and a sword"
+  ],
+  "answer": 0,
+  "explanation": "He thanked Sa'd ibn ar-Rabi' (RA), asked only to be shown the market, and soon earned his own living.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "A Charter of Islamic Alliance",
+    "pages": "print pp. 187–190",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-building-madinah-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Under the pact with the Jewish tribes, how were disputes between the parties to be settled?",
+  "options": [
+   "By the leaders of Quraysh",
+   "By a vote of every clan",
+   "By referring them to Allah and His Messenger ﷺ",
+   "By the ruler of Abyssinia"
+  ],
+  "answer": 2,
+  "explanation": "The pact said that any disagreement among those who signed it would be referred to Allah and His Messenger ﷺ.",
+  "eventId": "building-madinah",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "Non-Aggression Pact with the Jews",
+    "pages": "print pp. 197–198",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-year-of-delegations-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Where did the delegations travel to meet the Prophet ﷺ?",
+  "options": [
+   "Ta'if",
+   "Damascus",
+   "Madinah",
+   "Najran"
+  ],
+  "answer": 2,
+  "explanation": "The tribes sent their delegations to Madinah, where they were usually received in the mosque.",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-year-of-delegations-2",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Which people, who had once treated the Prophet ﷺ badly, sent a delegation and became Muslims?",
+  "options": [
+   "Thaqif, the people of Ta'if",
+   "The Byzantines",
+   "The people of Abyssinia",
+   "The Persians"
+  ],
+  "answer": 0,
+  "explanation": "Thaqif of Ta'if came in Ramadan 9 AH and accepted Islam.",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-year-of-delegations-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Whom did the Prophet ﷺ send with the people of Najran, calling him the trustworthy one of this ummah?",
+  "options": [
+   "Khalid ibn al-Walid (RA)",
+   "Mu'adh ibn Jabal (RA)",
+   "'Ali ibn Abi Talib (RA)",
+   "Abu 'Ubaydah ibn al-Jarrah (RA)"
+  ],
+  "answer": 3,
+  "explanation": "Najran asked for a trustworthy man to receive what had been agreed, and he sent Abu 'Ubaydah ibn al-Jarrah (RA).",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-year-of-delegations-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Why was 'Uthman ibn Abi al-'As (RA) made leader of Thaqif although he was the youngest delegate?",
+  "options": [
+   "He was the richest",
+   "He was the keenest to learn the Qur'an and the religion",
+   "He was the best fighter",
+   "He was the oldest chief's son"
+  ],
+  "answer": 1,
+  "explanation": "He spent the midday rest learning the Qur'an and asking about the religion, and the Prophet ﷺ appointed him for that eagerness.",
+  "eventId": "year-of-delegations",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Delegations",
+    "pages": "print pp. 443–457",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-farewell-hajj-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Where did the Prophet ﷺ give his great address on the Day of 'Arafah?",
+  "options": [
+   "On the roof of the Ka'bah",
+   "In the valley of 'Uranah at 'Arafah",
+   "On the top of Jabal al-Rahmah",
+   "In the market of Madinah"
+  ],
+  "answer": 1,
+  "explanation": "He spoke from the valley of 'Uranah (Batn al-Wadi) at 'Arafah, and only afterwards stood near Jabal al-Rahmah in supplication.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   },
+   {
+    "kind": "hadith",
+    "label": "Sahih Muslim 1218 (Jabir ibn 'Abdullah: the Hajj of the Prophet ﷺ)",
+    "collection": "Sahih Muslim",
+    "number": "1218",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-farewell-hajj-2",
+  "set": "timeline",
+  "level": "kids",
+  "q": "What did the Prophet ﷺ teach about people's lives, belongings and good name?",
+  "options": [
+   "They do not matter much",
+   "They only matter in Makkah",
+   "They are sacred and must not be harmed",
+   "They belong to the strongest tribe"
+  ],
+  "answer": 2,
+  "explanation": "He declared them as sacred as that holy day, month and town.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-farewell-hajj-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which verse, revealed at the Farewell Hajj, speaks of the religion being perfected?",
+  "options": [
+   "Qur'an 110:1",
+   "Qur'an 3:144",
+   "Qur'an 8:75",
+   "Qur'an 5:3"
+  ],
+  "answer": 3,
+  "explanation": "Qur'an 5:3 says that Allah has perfected the religion, completed His favour and approved Islam as religion.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 5:3 (Sahih International translation)",
+    "surah": 5,
+    "ayah": "3",
+    "url": "https://quran.com/5/3",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-farewell-hajj-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "How many pilgrims does the book give for the Farewell Hajj in its chapter on the pilgrimage?",
+  "options": [
+   "124,000 or 144,000",
+   "10,000",
+   "30,000",
+   "About 1,400"
+  ],
+  "answer": 0,
+  "explanation": "The book gives 124,000 or 144,000; reports of the crowd's size differ.",
+  "eventId": "farewell-hajj",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Farewell Pilgrimage",
+    "pages": "print pp. 461–469",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-his-passing-1",
+  "set": "timeline",
+  "level": "kids",
+  "q": "In whose room did the Prophet ﷺ stay during his last illness?",
+  "options": [
+   "Fatimah (RA)",
+   "'A'ishah (RA)",
+   "Hafsah (RA)",
+   "Umm Salamah (RA)"
+  ],
+  "answer": 1,
+  "explanation": "His wives agreed that he should be nursed in the room of 'A'ishah (RA), beside the mosque.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-his-passing-2",
+  "set": "timeline",
+  "level": "kids",
+  "q": "Who led the prayers when the Prophet ﷺ became too ill to lead them?",
+  "options": [
+   "'Umar (RA)",
+   "'Ali (RA)",
+   "Abu Bakr (RA)",
+   "Bilal (RA)"
+  ],
+  "answer": 2,
+  "explanation": "He sent word for Abu Bakr (RA) to lead the people in prayer.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-his-passing-3",
+  "set": "timeline",
+  "level": "deep",
+  "q": "Which verse did Abu Bakr (RA) recite to steady the grieving Muslims?",
+  "options": [
+   "Qur'an 3:144",
+   "Qur'an 5:3",
+   "Qur'an 110:1",
+   "Qur'an 59:9"
+  ],
+  "answer": 0,
+  "explanation": "He recited Qur'an 3:144, which says that Muhammad ﷺ is a messenger and that messengers before him had passed on.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
+    "refChecked": false
+   },
+   {
+    "kind": "quran",
+    "label": "Qur'an 3:144 (Sahih International translation)",
+    "surah": 3,
+    "ayah": "144",
+    "url": "https://quran.com/3/144",
+    "refChecked": true
+   }
+  ],
+  "reviewStatus": "draft"
+ },
+ {
+  "id": "q-his-passing-4",
+  "set": "timeline",
+  "level": "deep",
+  "q": "According to the book, how old was the Prophet ﷺ when he passed away?",
+  "options": [
+   "Forty years",
+   "Fifty-three years",
+   "Sixty years and two months",
+   "Sixty-three years and four days"
+  ],
+  "answer": 3,
+  "explanation": "The book gives sixty-three years and four days; a few narrations give other ages.",
+  "eventId": "his-passing",
+  "sourceRefs": [
+   {
+    "kind": "book",
+    "label": "The Sealed Nectar",
+    "chapter": "The Journey to Allah, the Sublime",
+    "pages": "print pp. 471–482",
     "refChecked": false
    }
   ],
