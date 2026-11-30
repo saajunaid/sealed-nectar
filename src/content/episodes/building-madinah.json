@@ -1,0 +1,447 @@
+{
+ "id": "building-madinah",
+ "number": 15,
+ "eventId": "building-madinah",
+ "title": "A New Home in Madinah",
+ "subtitle": "How a mosque, a brotherhood and a call to prayer built a new community",
+ "cover": {
+  "bg": "madinah",
+  "time": "day",
+  "props": [
+   {
+    "id": "mosque-palm",
+    "x": 50,
+    "y": 66,
+    "scale": 1.4
+   },
+   {
+    "id": "camel",
+    "x": 18,
+    "y": 74,
+    "scale": 0.9
+   },
+   {
+    "id": "palm",
+    "x": 85,
+    "y": 66,
+    "scale": 1
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "camel",
+      "x": 40,
+      "y": 72,
+      "scale": 1.1
+     },
+     {
+      "id": "palm",
+      "x": 12,
+      "y": 64,
+      "scale": 0.9
+     },
+     {
+      "id": "palm",
+      "x": 88,
+      "y": 66,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "After the long journey of the Hijrah, the Prophet ﷺ rode into Madinah on a Friday. Every family of the Ansar, the Helpers of Madinah, hoped that he would come and stay in their home.",
+   "alt": "A camel walking along a sandy lane in Madinah between two date palms"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "camel",
+      "x": 52,
+      "y": 74,
+      "scale": 1.2
+     },
+     {
+      "id": "house",
+      "x": 22,
+      "y": 64,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "But he let his camel walk on freely. It knelt down among the homes of Banu an-Najjar, his mother's relatives, stood up, walked a little way, then came back and knelt in the very same spot.",
+   "alt": "A camel resting on open ground beside a mud-brick house"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "house",
+      "x": 70,
+      "y": 62,
+      "scale": 1.1
+     },
+     {
+      "id": "camel",
+      "x": 30,
+      "y": 74,
+      "scale": 0.8,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "Abu Ayyub al-Ansari (RA) lived close by, and he joyfully welcomed the Prophet ﷺ into his house. The Prophet ﷺ stayed with him while the work of building a new community began.",
+   "alt": "A simple two-storey mud-brick house with a camel waiting outside"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 25,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "stones",
+      "x": 60,
+      "y": 80,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "The ground where the camel had knelt belonged to two orphans. It was bought from them, and there the very first task began: building a mosque.",
+   "alt": "An open plot of land with a palm tree and a pile of stones ready for building"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "stones",
+      "x": 30,
+      "y": 80,
+      "scale": 1.2
+     },
+     {
+      "id": "mosque-palm",
+      "x": 68,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "dust",
+      "x": 45,
+      "y": 84,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Everyone helped. The Prophet ﷺ carried mud bricks and stones himself, working side by side with his companions. As they worked, he recited a short verse asking Allah to forgive the Muhajirun and the Ansar.",
+   "alt": "Stacks of mud bricks and stones beside a half-built mosque, a little dust in the air"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 62,
+      "scale": 1.6
+     },
+     {
+      "id": "palm",
+      "x": 12,
+      "y": 66,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "The walls were made of mud brick. Trunks of palm trees held up a roof of palm leaves. Small rooms for the Prophet's ﷺ family were built beside it.",
+   "alt": "The finished mosque with palm-trunk pillars and a roof of palm leaves"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "At first the Muslims in Madinah prayed facing Jerusalem. By the book's dating, the direction of prayer was turned towards the Ka'bah in Makkah in Sha'ban of the year 2 AH."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "mats-lamp",
+      "x": 50,
+      "y": 74,
+      "scale": 1.3
+     },
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 58,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "The mosque was much more than a place to pray. Here the Muslims learned about their religion, met to discuss important matters and ran the affairs of the town. A shelter at the back housed believers who had no home.",
+   "alt": "Inside the palm-roofed mosque at night: a prayer mat and a glowing lamp"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "camels",
+      "x": 40,
+      "y": 72,
+      "scale": 1
+     },
+     {
+      "id": "dust",
+      "x": 70,
+      "y": 82,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Many Muslims had left Makkah with almost nothing: no homes, no work and no money. They were called the Muhajirun, the Emigrants, and more of them kept arriving. How could the town care for them all?",
+   "alt": "A small line of camels on a desert road at dusk, kicking up dust"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "house",
+      "x": 50,
+      "y": 62,
+      "scale": 1.3
+     },
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 42,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ had a wise plan. In the house of Anas ibn Malik (RA), ninety men met, half Emigrants and half Helpers. He paired them up as brothers in faith, each Emigrant with a Helper.",
+   "alt": "A house at night with a single lamp glowing in its window"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 25,
+      "y": 64,
+      "scale": 1.2
+     },
+     {
+      "id": "palm",
+      "x": 50,
+      "y": 62,
+      "scale": 1.3
+     },
+     {
+      "id": "palm",
+      "x": 75,
+      "y": 64,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "The Helpers even offered to divide their palm gardens with their new brothers. The Prophet ﷺ did not want to burden them, so instead the Emigrants helped to tend the palm trees, and the dates were shared between them at harvest time.",
+   "alt": "A grove of tall date palms heavy with fruit"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 35,
+      "y": 74,
+      "scale": 0.9
+     },
+     {
+      "id": "house",
+      "x": 72,
+      "y": 64,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Sa'd ibn ar-Rabi' (RA) offered his new brother 'Abdur-Rahman ibn 'Awf (RA) half of everything he owned. 'Abdur-Rahman (RA) thanked him warmly and asked only to be shown the way to the market. Soon he was earning his own living.",
+   "alt": "A market street with laden camels and mud-brick houses"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "And [also for] those who were settled in the Home [i.e.,al-Madīnah] and [adopted] the faith before them. They love those who emigrated to them and find not any want in their breasts of what they [i.e., the emigrants] were given but give [them] preference over themselves, even though they are in privation. And whoever is protected from the stinginess of his soul - it is those who will be the successful.",
+    "arabic": "وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلْإِيمَـٰنَ مِن قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِى صُدُورِهِمْ حَاجَةً مِّمَّآ أُوتُوا۟ وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ۚ وَمَن يُوقَ شُحَّ نَفْسِهِۦ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+    "speaker": "The Qur'an, Surah al-Hashr",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 59:9 (Sahih International translation)",
+     "surah": 59,
+     "ayah": "9",
+     "url": "https://quran.com/59/9",
+     "refChecked": true
+    }
+   },
+   "caption": "The Qur'an praises the Ansar for their generosity in Surah al-Hashr."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 40,
+      "y": 56,
+      "scale": 1.3
+     },
+     {
+      "id": "inkpot",
+      "x": 70,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ also had an agreement written down. It made the believers one community. A pact with the Jewish tribes let each side keep its own religion, and everyone promised to defend Madinah together.",
+   "alt": "An unrolled scroll beside an inkpot and a reed pen"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 62,
+      "scale": 1.4
+     },
+     {
+      "id": "light",
+      "x": 50,
+      "y": 30,
+      "scale": 0.8
+     }
+    ],
+    "label": "اللّٰهُ أَكْبَر"
+   },
+   "caption": "When it was time to pray, Bilal (RA) called out the adhan, the call to prayer, inviting everyone to the mosque. Its words are still called out from mosques all around the world today.",
+   "alt": "The palm-roofed mosque at dusk with a soft glow rising above it and calligraphy in the sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 44,
+      "scale": 1.2
+     },
+     {
+      "id": "palm",
+      "x": 15,
+      "y": 66,
+      "scale": 0.8
+     },
+     {
+      "id": "palm",
+      "x": 86,
+      "y": 66,
+      "scale": 0.8
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "In just a few months, people who had lost everything and the people who took them in had become one family, with a mosque at its heart. Sharing, hard work and fairness made Madinah strong for the years ahead.",
+   "alt": "Madinah at night under the stars, a soft golden light glowing above the town with his name in calligraphy"
+  }
+ ],
+ "badge": {
+  "name": "Brothers in Faith",
+  "description": "You read how the Prophet ﷺ built a mosque and joined the Emigrants and the Helpers as brothers in Madinah."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Migration of the Prophet ﷺ",
+   "pages": "print pp. 176–177",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "A New Society being built",
+   "pages": "print pp. 187–189",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "A Charter of Islamic Alliance",
+   "pages": "print pp. 189–190",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Non-Aggression Pact with the Jews",
+   "pages": "print pp. 197–198",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 59:9 (Sahih International translation)",
+   "surah": 59,
+   "ayah": "9",
+   "url": "https://quran.com/59/9",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

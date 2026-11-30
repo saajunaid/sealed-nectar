@@ -1,0 +1,395 @@
+{
+ "id": "mutah",
+ "number": 21,
+ "eventId": "mutah",
+ "title": "The Banner at Mu'tah",
+ "subtitle": "Three brave leaders, and a wise retreat that brought an army home",
+ "cover": {
+  "bg": "desert",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "banners",
+    "x": 50,
+    "y": 58,
+    "scale": 1.4
+   },
+   {
+    "id": "dust",
+    "x": 50,
+    "y": 82,
+    "scale": 1.4
+   },
+   {
+    "id": "wind",
+    "x": 22,
+    "y": 30,
+    "scale": 1
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camel",
+      "x": 40,
+      "y": 72,
+      "scale": 1.1
+     },
+     {
+      "id": "scroll",
+      "x": 72,
+      "y": 40,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ sent a messenger, al-Harith ibn 'Umayr (RA), north towards Syria. He carried a letter from the Prophet ﷺ for the ruler of Busra, a town in that land.",
+   "alt": "A single camel on a long desert road, with a rolled letter drawn above it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "fortress",
+      "x": 60,
+      "y": 58,
+      "scale": 1.3
+     },
+     {
+      "id": "banners",
+      "x": 28,
+      "y": 70,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "On the way, al-Harith (RA) was stopped by Shurahbil ibn 'Amr al-Ghassani, a governor who served the Byzantine emperor. Shurahbil had him put to death. Messengers were meant to be safe, so this was a very grave wrong.",
+   "alt": "A stone fortress on the edge of the desert at dusk, with banners flying beside it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 50,
+      "y": 60,
+      "scale": 1.2
+     },
+     {
+      "id": "camels",
+      "x": 22,
+      "y": 74,
+      "scale": 1
+     },
+     {
+      "id": "tents",
+      "x": 78,
+      "y": 72,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "In Madinah an army of 3,000 was made ready under a white banner. The Prophet ﷺ named three leaders in turn: Zaid ibn Harithah (RA), then Ja'far ibn Abi Talib (RA), then 'Abdullah ibn Rawahah (RA).",
+   "alt": "Madinah's palm groves with a white banner raised, camels and tents gathered below it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 18,
+      "y": 66,
+      "scale": 1
+     },
+     {
+      "id": "house",
+      "x": 50,
+      "y": 70,
+      "scale": 0.9
+     },
+     {
+      "id": "monastery",
+      "x": 80,
+      "y": 62,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "He gave them rules of mercy. They must never break a promise or betray anyone. They must not harm children, women, old people or monks, and they must not cut down trees or destroy homes.",
+   "alt": "A peaceful scene of a palm tree, a small house and a quiet monastery standing untouched"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "camels",
+      "x": 55,
+      "y": 74,
+      "scale": 1.1,
+      "flip": true
+     },
+     {
+      "id": "lamp",
+      "x": 20,
+      "y": 38,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "As the army left, 'Abdullah ibn Rawahah (RA) wept. He explained that he was not crying for this world. He was thinking of a verse about the Hereafter that he had heard the Prophet ﷺ recite.",
+   "alt": "Camels setting off from Madinah at dusk, a small lamp glowing nearby"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "night",
+    "props": [
+     {
+      "id": "campfires",
+      "x": 50,
+      "y": 76,
+      "scale": 1.4
+     },
+     {
+      "id": "tents",
+      "x": 22,
+      "y": 68,
+      "scale": 0.9
+     },
+     {
+      "id": "tents",
+      "x": 80,
+      "y": 66,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "At Ma'an they heard frightening news. The emperor Heraclius had gathered a vast army, joined by Arab tribes such as Lakhm and Judham. The book says a hundred thousand Byzantine troops and a hundred thousand allies.",
+   "alt": "A desert camp at night with tents and many small campfires"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "night",
+    "props": [
+     {
+      "id": "campfires",
+      "x": 40,
+      "y": 78,
+      "scale": 0.9
+     },
+     {
+      "id": "scroll",
+      "x": 70,
+      "y": 40,
+      "scale": 0.6
+     },
+     {
+      "id": "inkpot",
+      "x": 78,
+      "y": 60,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "For two nights they talked it over. Some wanted to write to the Prophet ﷺ for advice. Then 'Abdullah ibn Rawahah (RA) reminded them that they had never relied on numbers, and they marched on.",
+   "alt": "A small campfire under the night sky, with a scroll and an inkpot with a reed pen beside it"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Mu'tah is a village east of the Dead Sea, in what is now Jordan. This was the first time a Muslim army met the forces of the Byzantine Empire, the greatest power of that age."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 45,
+      "y": 58,
+      "scale": 1.3
+     },
+     {
+      "id": "dust",
+      "x": 50,
+      "y": 82,
+      "scale": 1.5
+     },
+     {
+      "id": "arrows",
+      "x": 72,
+      "y": 28,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "The two armies met at Mu'tah. Zaid (RA) carried the banner until he was martyred. Then Ja'far (RA) took it and held it high, until he too gave his life.",
+   "alt": "A white banner standing in swirling dust, with arrows flying high across the sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 50,
+      "y": 60,
+      "scale": 1.1
+     },
+     {
+      "id": "wind",
+      "x": 25,
+      "y": 35,
+      "scale": 1.1
+     },
+     {
+      "id": "dust",
+      "x": 60,
+      "y": 82,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "'Abdullah ibn Rawahah (RA) raised the banner next, and he was martyred as well. Thabit ibn Arqam (RA) lifted it and asked the Muslims to choose a leader. They agreed on Khalid ibn al-Walid (RA).",
+   "alt": "The banner still flying in a strong desert wind, dust blowing across the ground"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 22,
+      "y": 62,
+      "scale": 0.9
+     },
+     {
+      "id": "banners",
+      "x": 78,
+      "y": 62,
+      "scale": 0.9
+     },
+     {
+      "id": "dust",
+      "x": 50,
+      "y": 80,
+      "scale": 1.6
+     }
+    ]
+   },
+   "caption": "Khalid (RA) saw that they could not win against so many. He swapped the right and left wings and brought a group up from the back. The enemy thought new troops had arrived.",
+   "alt": "Two groups of banners on either side of the desert, with fresh dust rising between them"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "camels",
+      "x": 35,
+      "y": 74,
+      "scale": 1.1,
+      "flip": true
+     },
+     {
+      "id": "dust",
+      "x": 65,
+      "y": 80,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "Step by step, the Muslims drew back in good order. The Byzantines feared a trap in the open desert, so they did not follow. Khalid (RA) led the army safely home.",
+   "alt": "Camels walking away across the desert at dusk, leaving a trail of dust"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 62,
+      "scale": 1.2
+     },
+     {
+      "id": "lamp",
+      "x": 22,
+      "y": 40,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "The book records twelve Muslims martyred at Mu'tah. Ja'far (RA) became known as Ja'far of the two wings, because it was said that Allah gave him two wings in Paradise.",
+   "alt": "The palm-trunk mosque of Madinah at night, a lamp glowing softly beside it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 30,
+      "y": 72,
+      "scale": 1
+     },
+     {
+      "id": "banners",
+      "x": 70,
+      "y": 64,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Mu'tah did not avenge al-Harith (RA), but a small army had faced the strongest empire and come home. Tribes like Sulaym, Ghatafan and Fazarah then came to Islam. It shows that courage and wisdom belong together.",
+   "alt": "A line of camels on an open road under a clear sky, a banner flying ahead"
+  }
+ ],
+ "badge": {
+  "name": "The Banner of Mu'tah",
+  "description": "You read how a small army faced a great empire at Mu'tah and came home safely."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Battle of Mu'tah",
+   "pages": "print pp. 383–386",
+   "refChecked": false
+  }
+ ],
+ "reviewStatus": "draft"
+}

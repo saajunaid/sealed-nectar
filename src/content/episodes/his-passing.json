@@ -1,0 +1,397 @@
+{
+ "id": "his-passing",
+ "number": 27,
+ "eventId": "his-passing",
+ "title": "His Passing ﷺ",
+ "subtitle": "The last days of the Prophet ﷺ, and the gift he left behind",
+ "cover": {
+  "bg": "madinah",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "mosque-palm",
+    "x": 50,
+    "y": 62,
+    "scale": 1.1
+   },
+   {
+    "id": "light",
+    "x": 50,
+    "y": 26,
+    "scale": 1.2
+   }
+  ],
+  "label": "مُحَمَّد ﷺ"
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 62,
+      "scale": 1.2
+     },
+     {
+      "id": "lamp",
+      "x": 22,
+      "y": 40,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "In his last year there were signs that the Prophet's ﷺ life was coming to its end. In Ramadan 10 AH he spent twenty days in the mosque in worship, not ten, and Jibril (AS) went through the Qur'an with him twice.",
+   "alt": "The palm-trunk mosque of Madinah at night, a lamp glowing"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 20,
+      "y": 68,
+      "scale": 0.8
+     },
+     {
+      "id": "light",
+      "x": 60,
+      "y": 30,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Early in Safar 11 AH he went to Uhud and prayed for the martyrs buried there, as if saying goodbye. Then he warned the people not to compete with each other for riches.",
+   "alt": "Mount Uhud under a calm sky, a gentle light above it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "palm",
+      "x": 25,
+      "y": 66,
+      "scale": 0.9
+     },
+     {
+      "id": "cloud",
+      "x": 70,
+      "y": 22,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "On Monday 29 Safar, coming home from a funeral, he felt a headache and a high fever. Even so, he kept leading the prayers for eleven days.",
+   "alt": "The palm groves of Madinah at dusk with clouds gathering"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 40,
+      "y": 62,
+      "scale": 1.1
+     },
+     {
+      "id": "house",
+      "x": 78,
+      "y": 68,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "As he grew weaker, his wives agreed that he could be cared for where he wished. He moved to the room of 'A'ishah (RA), right next to the mosque, for his last week.",
+   "alt": "A small house beside the palm-trunk mosque in daylight"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 62,
+      "scale": 1.2
+     },
+     {
+      "id": "light",
+      "x": 50,
+      "y": 28,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Five days before the end, he came to the mosque and sat on the minbar. He offered to put right any wrong he had ever done anyone. He asked them to be kind to the Ansar, the Helpers of Madinah.",
+   "alt": "The mosque of Madinah with a warm light resting above its palm-leaf roof"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 45,
+      "y": 62,
+      "scale": 1.1
+     },
+     {
+      "id": "cloud",
+      "x": 78,
+      "y": 22,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "He spoke of a servant whom Allah let choose between this world and what is with Allah, and who chose what is with Allah. Abu Bakr (RA) understood that he meant himself, and wept.",
+   "alt": "The mosque under a quiet sky with a passing cloud"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "mats-lamp",
+      "x": 50,
+      "y": 70,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "When he became too weak to stand, he asked Abu Bakr (RA) to lead the prayers. Abu Bakr (RA) led seventeen prayers in his place.",
+   "alt": "A prayer mat and a lamp in the mosque at night"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 45,
+      "scale": 0.9
+     },
+     {
+      "id": "house",
+      "x": 25,
+      "y": 70,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "On Sunday he freed his slaves and gave away the seven dinars he had. That night, 'A'ishah (RA) had to borrow oil from a neighbour for her lamp.",
+   "alt": "A small house at night with one lamp burning low"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "The Prophet ﷺ left this world owning almost nothing. The book says his armour was held by a Jewish neighbour as a pledge for some barley."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "mats-lamp",
+      "x": 40,
+      "y": 72,
+      "scale": 1
+     },
+     {
+      "id": "light",
+      "x": 70,
+      "y": 30,
+      "scale": 1.1
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "At dawn on Monday, the Muslims were praying in rows behind Abu Bakr (RA). The Prophet ﷺ lifted the curtain of his room and looked at them. He smiled, happy to see them praying, and signalled them to carry on.",
+   "alt": "Prayer mats in neat rows in the early morning light, a soft glow with his name in calligraphy"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 1
+     },
+     {
+      "id": "palm",
+      "x": 80,
+      "y": 66,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Later that morning he spoke gently with his daughter Fatimah (RA) and kissed his grandsons al-Hasan (RA) and al-Husayn (RA). He reminded everyone to guard the prayer and to care for those in their charge.",
+   "alt": "A gentle light shining over the palm trees of Madinah"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 1.5
+     }
+    ],
+    "label": "اللّٰه"
+   },
+   "caption": "Resting against 'A'ishah (RA), he cleaned his teeth with a siwak and, looking upward, asked to be joined with the highest companions. Then he passed away, on Monday 12 Rabi' al-Awwal 11 AH. He was sixty-three.",
+   "alt": "A calm sky filled with a soft radiant light"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "cloud",
+      "x": 30,
+      "y": 22,
+      "scale": 1.1
+     },
+     {
+      "id": "cloud",
+      "x": 72,
+      "y": 18,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Madinah was filled with sorrow. 'Umar (RA) was so overwhelmed that he could not believe it. Then Abu Bakr (RA) came, reminded them that Allah is Ever-Living and never dies, and recited a verse.",
+   "alt": "Madinah under a grey sky, clouds drifting overhead"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "Muḥammad is not but a messenger. [Other] messengers have passed on before him. So if he was to die or be killed, would you turn back on your heels [to unbelief]? And he who turns back on his heels will never harm Allāh at all; but Allāh will reward the grateful.",
+    "arabic": "وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ قَدْ خَلَتْ مِن قَبْلِهِ ٱلرُّسُلُ ۚ أَفَإِي۟ن مَّاتَ أَوْ قُتِلَ ٱنقَلَبْتُمْ عَلَىٰٓ أَعْقَـٰبِكُمْ ۚ وَمَن يَنقَلِبْ عَلَىٰ عَقِبَيْهِ فَلَن يَضُرَّ ٱللَّهَ شَيْـًٔا ۗ وَسَيَجْزِى ٱللَّهُ ٱلشَّـٰكِرِينَ",
+    "speaker": "The Qur'an, Surah Al 'Imran",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 3:144 (Sahih International translation)",
+     "surah": 3,
+     "ayah": "144",
+     "url": "https://quran.com/3/144",
+     "refChecked": true
+    }
+   },
+   "caption": "Abu Bakr (RA) recited this verse from Surah Al 'Imran."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 62,
+      "scale": 1.2
+     },
+     {
+      "id": "lamp",
+      "x": 25,
+      "y": 40,
+      "scale": 0.6
+     },
+     {
+      "id": "lamp",
+      "x": 75,
+      "y": 40,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "People came in small groups to pray for him: his family, the Muhajirun, the Ansar, the women and the children. He was buried in the room where he had passed away, which now lies within his mosque.",
+   "alt": "The palm-trunk mosque at night, softly lit by two lamps"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 38,
+      "y": 42,
+      "scale": 1
+     },
+     {
+      "id": "inkpot",
+      "x": 64,
+      "y": 62,
+      "scale": 0.8
+     },
+     {
+      "id": "light",
+      "x": 50,
+      "y": 26,
+      "scale": 1
+     }
+    ],
+    "label": "لَا إِلٰهَ إِلَّا اللّٰه"
+   },
+   "caption": "He left behind no riches, but something far greater: the Qur'an and his Sunnah, his example. The Muslims held on to them, and still do. We show our love for him by following what he taught.",
+   "alt": "An open scroll and an inkpot with a reed pen under a warm light, calligraphy above"
+  }
+ ],
+ "badge": {
+  "name": "What He Left Us",
+  "description": "You read how the Prophet ﷺ passed away and left the Qur'an and his Sunnah to guide us."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Journey to Allah, the Sublime",
+   "pages": "print pp. 471–482",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 3:144 (Sahih International translation)",
+   "surah": 3,
+   "ayah": "144",
+   "url": "https://quran.com/3/144",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

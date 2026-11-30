@@ -1,0 +1,377 @@
+{
+ "id": "hijrah",
+ "number": 14,
+ "eventId": "hijrah",
+ "title": "The Great Journey",
+ "subtitle": "How the Prophet ﷺ left Makkah and found a new home in Madinah",
+ "cover": {
+  "bg": "desert",
+  "time": "night",
+  "props": [
+   {
+    "id": "camels",
+    "x": 40,
+    "y": 74,
+    "scale": 1.1
+   },
+   {
+    "id": "light",
+    "x": 75,
+    "y": 28,
+    "scale": 0.9
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "house",
+      "x": 50,
+      "y": 70,
+      "scale": 1
+     },
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 50,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "By late summer of 622 CE, almost all the Muslims had moved to Yathrib. Alarmed, the leaders of Quraysh met in their council house, Dar an-Nadwah, and agreed on a terrible plan against the Prophet's ﷺ life.",
+   "alt": "A council house in Makkah at dusk, one lamp lit at its door"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "And [remember, O Muḥammad], when those who disbelieved plotted against you to restrain you or kill you or evict you [from Makkah]. But they plan, and Allāh plans. And Allāh is the best of planners.",
+    "arabic": "وَإِذْ يَمْكُرُ بِكَ ٱلَّذِينَ كَفَرُوا۟ لِيُثْبِتُوكَ أَوْ يَقْتُلُوكَ أَوْ يُخْرِجُوكَ ۚ وَيَمْكُرُونَ وَيَمْكُرُ ٱللَّهُ ۖ وَٱللَّهُ خَيْرُ ٱلْمَـٰكِرِينَ",
+    "speaker": "The Qur'an, Surah al-Anfal",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 8:30 (Sahih International translation)",
+     "surah": 8,
+     "ayah": "30",
+     "url": "https://quran.com/8/30",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah later reminded the Prophet ﷺ of their plotting in the Qur'an."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "house",
+      "x": 35,
+      "y": 70,
+      "scale": 0.9
+     },
+     {
+      "id": "camels",
+      "x": 70,
+      "y": 76,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "But Allah told the Prophet ﷺ about the plot and gave him permission to leave. At midday he went to his dear friend Abu Bakr (RA), who had kept two camels ready, and they agreed to travel together.",
+   "alt": "A house in Makkah in the bright midday sun, camels resting nearby"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "house",
+      "x": 50,
+      "y": 70,
+      "scale": 1.1
+     },
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 52,
+      "scale": 0.4
+     }
+    ]
+   },
+   "caption": "That night, men waited outside his house to attack him. The Prophet ﷺ asked 'Ali (RA) to sleep in his bed under his green cloak, and told him that no harm would reach him.",
+   "alt": "A house at night, a lamp glowing faintly behind its door"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 70,
+      "y": 40,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Then the Prophet ﷺ walked out right past them, reciting verses from Surah Ya-Sin, and they did not notice him. He and Abu Bakr (RA) slipped away into the dark.",
+   "alt": "Makkah asleep at night, a faint glow moving away from the houses"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "cave-thawr",
+    "time": "night",
+    "props": []
+   },
+   "caption": "Instead of heading north towards Yathrib, they went south, the way no one expected. They climbed rocky Mount Thawr, about five miles away, and hid in a cave there for three nights.",
+   "alt": "The rocky mouth of the cave on Mount Thawr under the night sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "cave-thawr",
+    "time": "night",
+    "props": [
+     {
+      "id": "sheep",
+      "x": 40,
+      "y": 80,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Each night Abu Bakr's son 'Abdullah (RA) came with news from Makkah and left before dawn. The shepherd 'Amir ibn Fuhayrah (RA) brought his flock by, so that they had milk to drink.",
+   "alt": "A small flock grazing on the rocky slope below the cave at night"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "cave-thawr",
+    "time": "day",
+    "props": [
+     {
+      "id": "dust",
+      "x": 50,
+      "y": 82,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "Quraysh offered a hundred camels for each of them. Searchers came right to the mouth of the cave. Abu Bakr (RA) was afraid they would be seen, but the Prophet ﷺ calmly told him that Allah was with them.",
+   "alt": "Dust kicked up on the path right outside the cave mouth"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "cave-thawr",
+    "time": "day",
+    "props": [
+     {
+      "id": "spider-web",
+      "x": 50,
+      "y": 50,
+      "scale": 1.1
+     },
+     {
+      "id": "dove-nest",
+      "x": 75,
+      "y": 62,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Tradition holds that a spider spun a web across the mouth of the cave and doves made a nest there, so the searchers thought no one was inside. The book does not mention this.",
+   "alt": "The cave mouth with a spider's web stretched across it and a dove's nest beside it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "cave-thawr",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "camels",
+      "x": 50,
+      "y": 78,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "After three nights their guide, 'Abdullah ibn Urayqit, came with the camels. He was not a Muslim, but Abu Bakr (RA) trusted him. Asma' (RA) brought food, tied up with half of her own waistband.",
+   "alt": "Camels waiting at the foot of the mountain at dusk"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Because Asma' bint Abi Bakr (RA) tore her waistband in two to tie up the food, she was known ever after as Dhat an-Nitaqayn: she of the two waistbands."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 40,
+      "y": 76,
+      "scale": 1
+     },
+     {
+      "id": "tree",
+      "x": 80,
+      "y": 70,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "The guide led them along little-used paths near the Red Sea coast, far from the usual road. Quraysh had not expected them to come this way.",
+   "alt": "Camels travelling along a lonely path near the sea coast"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "horse",
+      "x": 50,
+      "y": 74,
+      "scale": 1.2
+     },
+     {
+      "id": "dust",
+      "x": 55,
+      "y": 84,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "Suraqah ibn Malik (RA), who became a Muslim later, chased them for the reward. But his horse stumbled again and again. He asked for safety, was given a written promise, and turned back.",
+   "alt": "A horse alone with its legs sunk deep in the sand, dust swirling around it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 25,
+      "y": 66,
+      "scale": 1
+     },
+     {
+      "id": "house",
+      "x": 65,
+      "y": 72,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "On Monday, 8 Rabi' al-Awwal, they reached Quba, just outside Yathrib. People had waited for him every morning, and now they welcomed him with joy. There the foundation of Masjid Quba was laid.",
+   "alt": "Green palm groves and houses at the edge of Madinah in morning light"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "camel",
+      "x": 50,
+      "y": 74,
+      "scale": 1.1
+     },
+     {
+      "id": "palm",
+      "x": 20,
+      "y": 66,
+      "scale": 0.9
+     },
+     {
+      "id": "house",
+      "x": 78,
+      "y": 70,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "On Friday he rode on into the city, and its people welcomed him with happy songs. His camel knelt among the families of Banu an-Najjar, and Abu Ayyub al-Ansari (RA) took him into his home.",
+   "alt": "A camel kneeling among palm trees and houses in Madinah"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 1.2
+     },
+     {
+      "id": "palm",
+      "x": 80,
+      "y": 66,
+      "scale": 0.8
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "The Hijrah gave the Muslims a home where they could live their faith in peace. Years later, they began their calendar from this year. Trust in Allah and careful planning had gone hand in hand.",
+   "alt": "Madinah at dusk, a soft golden light glowing above the palms, with his name in calligraphy"
+  }
+ ],
+ "badge": {
+  "name": "The Hijrah",
+  "description": "You read how the Prophet ﷺ travelled from Makkah to Madinah with Abu Bakr (RA)."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Vanguard of Migration",
+   "pages": "print pp. 163–165",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "In An-Nadwah (Council) House",
+   "pages": "print pp. 166–167",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Migration of the Prophet ﷺ",
+   "pages": "print pp. 168–177",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 8:30 (Sahih International translation)",
+   "surah": 8,
+   "ayah": "30",
+   "url": "https://quran.com/8/30",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

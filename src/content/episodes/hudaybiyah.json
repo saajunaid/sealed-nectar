@@ -1,0 +1,356 @@
+{
+ "id": "hudaybiyah",
+ "number": 19,
+ "eventId": "hudaybiyah",
+ "title": "The Peace of al-Hudaybiyah",
+ "subtitle": "When a hard-looking treaty turned out to be a clear victory",
+ "cover": {
+  "bg": "desert",
+  "time": "day",
+  "props": [
+   {
+    "id": "tree",
+    "x": 60,
+    "y": 62,
+    "scale": 1.4
+   },
+   {
+    "id": "garland-camels",
+    "x": 25,
+    "y": 74,
+    "scale": 0.9
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 42,
+      "scale": 1
+     },
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 68,
+      "scale": 0.9
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "In Madinah, the Prophet ﷺ saw in a dream that he and his companions entered the Sacred Mosque in Makkah in safety and performed 'Umrah. The Muslims were overjoyed. For six years they had not been able to visit the Ka'bah.",
+   "alt": "Madinah at night with a soft light shining above the mosque and his name in calligraphy"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "garland-camels",
+      "x": 40,
+      "y": 72,
+      "scale": 1.2
+     },
+     {
+      "id": "camels",
+      "x": 75,
+      "y": 74,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "In Dhul-Qa'dah of the year 6 AH, about 1,500 Muslims set out. They wore the simple clothes of pilgrims, led camels garlanded for sacrifice, and carried no weapons except swords kept in their sheaths.",
+   "alt": "Camels decorated with garlands walking along the road towards Makkah"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "dust",
+      "x": 70,
+      "y": 74,
+      "scale": 1.2
+     },
+     {
+      "id": "banners",
+      "x": 80,
+      "y": 60,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "But Quraysh decided to block the road. The Muslims agreed that they would fight no one unless they were kept away from the House, and they turned onto a rough, rocky path instead.",
+   "alt": "A rocky mountain path, with banners and dust blocking the far end of the road"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "camel",
+      "x": 50,
+      "y": 72,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "At a mountain pass, the Prophet's ﷺ camel knelt down and would not move. He declared that he would accept any plan from Quraysh that respected what Allah had made sacred. Then the camel rose and went on.",
+   "alt": "A camel resting on the ground in a rocky mountain pass"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "well",
+      "x": 50,
+      "y": 72,
+      "scale": 1.3
+     },
+     {
+      "id": "tents",
+      "x": 20,
+      "y": 68,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "They camped at al-Hudaybiyah, beside a well with very little water. The book reports that when the Prophet ﷺ placed an arrow from his quiver in it, water welled up, and everyone drank their fill.",
+   "alt": "A desert well beside a few tents, full of fresh water"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "camel",
+      "x": 30,
+      "y": 72,
+      "scale": 0.9
+     },
+     {
+      "id": "tents",
+      "x": 70,
+      "y": 68,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Messengers went back and forth. The Prophet ﷺ told them the Muslims had come only to visit the Ka'bah, not for war. One envoy, 'Urwah ibn Mas'ud, said he had seen the courts of great kings but never a leader so honoured by his people.",
+   "alt": "A lone camel arriving at the pilgrims' tents at dusk"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "kaaba",
+      "x": 50,
+      "y": 64,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "'Uthman ibn 'Affan (RA) went into Makkah to explain. Quraysh offered to let him circle the Ka'bah himself, but he refused while the Prophet ﷺ was kept out. Then his return was delayed, and the Muslims feared he had been killed.",
+   "alt": "The Ka'bah in the valley of Makkah at dusk"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "tree",
+      "x": 50,
+      "y": 60,
+      "scale": 1.6
+     },
+     {
+      "id": "light",
+      "x": 50,
+      "y": 30,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "The Muslims gathered under a tree and pledged to the Prophet ﷺ that they would stand firm, whatever happened. This promise is called the Pledge of Ridwan. Seeing how determined they were, Quraysh agreed to make a treaty.",
+   "alt": "A broad acacia tree in the desert with a soft light shining above it"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "Certainly was Allāh pleased with the believers when they pledged allegiance to you, [O Muḥammad], under the tree, and He knew what was in their hearts, so He sent down tranquility upon them and rewarded them with an imminent conquest",
+    "arabic": "۞ لَّقَدْ رَضِىَ ٱللَّهُ عَنِ ٱلْمُؤْمِنِينَ إِذْ يُبَايِعُونَكَ تَحْتَ ٱلشَّجَرَةِ فَعَلِمَ مَا فِى قُلُوبِهِمْ فَأَنزَلَ ٱلسَّكِينَةَ عَلَيْهِمْ وَأَثَـٰبَهُمْ فَتْحًا قَرِيبًا",
+    "speaker": "The Qur'an, Surah al-Fath",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 48:18 (Sahih International translation)",
+     "surah": 48,
+     "ayah": "18",
+     "url": "https://quran.com/48/18",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah speaks of the pledge under the tree in Surah al-Fath."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 40,
+      "y": 58,
+      "scale": 1.3
+     },
+     {
+      "id": "inkpot",
+      "x": 70,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "'Ali (RA) wrote the treaty. Suhayl ibn 'Amr, speaking for Quraysh, objected to the title Messenger of Allah. For the sake of peace, the Prophet ﷺ agreed to write simply Muhammad, son of 'Abdullah.",
+   "alt": "A treaty scroll beside an inkpot and a reed pen"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 50,
+      "y": 56,
+      "scale": 1.5
+     }
+    ]
+   },
+   "caption": "The treaty said there would be no fighting for ten years. The Muslims must go home now and return next year for three days. Anyone from Quraysh who joined the Muslims without permission must be sent back, but not the other way round.",
+   "alt": "A long treaty scroll unrolled in the sunlight"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "garland-camels",
+      "x": 40,
+      "y": 74,
+      "scale": 1
+     },
+     {
+      "id": "tents",
+      "x": 75,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Many Muslims found the terms very hard, and 'Umar (RA) was deeply troubled. When no one moved to offer their sacrifices, Umm Salamah (RA) advised the Prophet ﷺ to do it himself first. When they saw him, everyone followed.",
+   "alt": "Garlanded camels waiting beside the tents at dusk"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "About 1,400 to 1,500 Muslims came to al-Hudaybiyah. Only two years later, 10,000 marched with the Prophet ﷺ to Makkah. In the peaceful years between, more people became Muslim than in all the years before."
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "Indeed, We have given you, [O Muḥammad], a clear conquest",
+    "arabic": "إِنَّا فَتَحْنَا لَكَ فَتْحًا مُّبِينًا",
+    "speaker": "The Qur'an, Surah al-Fath",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 48:1 (Sahih International translation)",
+     "surah": 48,
+     "ayah": "1",
+     "url": "https://quran.com/48/1",
+     "refChecked": true
+    }
+   },
+   "caption": "On the way home, Surah al-Fath was revealed. It called the treaty a clear victory."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 26,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "The treaty looked like a loss, but it opened the way for Islam to spread in peace. The Prophet ﷺ kept his word even when it was hard, and keeping your word is a true kind of strength.",
+   "alt": "The Ka'bah close up in bright daylight with a soft light above it"
+  }
+ ],
+ "badge": {
+  "name": "Keeper of Promises",
+  "description": "You read how the Prophet ﷺ chose peace at al-Hudaybiyah and Allah called it a clear victory."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Al-Hudaibiyah Treaty (Dhul Qa'dah 6 A.H.)",
+   "pages": "print pp. 339–345",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Al-Hudaibiya Treaty: Socio-political Impact",
+   "pages": "print pp. 346–348",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 48:18 (Sahih International translation)",
+   "surah": 48,
+   "ayah": "18",
+   "url": "https://quran.com/48/18",
+   "refChecked": true
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 48:1 (Sahih International translation)",
+   "surah": 48,
+   "ayah": "1",
+   "url": "https://quran.com/48/1",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

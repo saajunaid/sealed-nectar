@@ -1,0 +1,376 @@
+{
+ "id": "tabuk",
+ "number": 24,
+ "eventId": "tabuk",
+ "title": "The Long March to Tabuk",
+ "subtitle": "A journey of hardship, a victory without a battle, and three men who told the truth",
+ "cover": {
+  "bg": "desert",
+  "time": "day",
+  "props": [
+   {
+    "id": "camels",
+    "x": 40,
+    "y": 72,
+    "scale": 1.3
+   },
+   {
+    "id": "wind",
+    "x": 70,
+    "y": 28,
+    "scale": 1
+   },
+   {
+    "id": "dust",
+    "x": 60,
+    "y": 82,
+    "scale": 1
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 40,
+      "y": 72,
+      "scale": 1
+     },
+     {
+      "id": "dust",
+      "x": 75,
+      "y": 80,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Traders arriving from Syria brought worrying news. They said a Byzantine army of more than forty thousand, joined by allied Arab tribes, was gathering in the north.",
+   "alt": "A small trading caravan of camels on the road from the north"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "wind",
+      "x": 50,
+      "y": 30,
+      "scale": 1.2
+     },
+     {
+      "id": "dust",
+      "x": 40,
+      "y": 82,
+      "scale": 1.3
+     },
+     {
+      "id": "tree",
+      "x": 80,
+      "y": 68,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "It was the hottest time of the year, there was drought, and the road was very long. Still, the Prophet ﷺ decided it was better to go and meet them than to wait. This time he told everyone where they were going.",
+   "alt": "A scorching desert with hot wind, blowing dust and one dry acacia tree"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 35,
+      "y": 72,
+      "scale": 1.2
+     },
+     {
+      "id": "palm",
+      "x": 80,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Everyone gave what they could. 'Uthman (RA) gave until his gift reached nine hundred camels and a hundred horses, plus a thousand dinars. Abu Bakr (RA) gave all he owned, 'Umar (RA) half, and women gave their jewellery.",
+   "alt": "Many camels gathered among the palm trees of Madinah"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "palm",
+      "x": 20,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Some poor men came asking for a camel to ride, but none was left. They turned away in tears because they could not go. The Qur'an honours them for their sincere hearts.",
+   "alt": "An empty road leading out of Madinah at dusk, a single palm tree beside it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 40,
+      "y": 72,
+      "scale": 1.3
+     },
+     {
+      "id": "tree",
+      "x": 78,
+      "y": 66,
+      "scale": 0.9
+     },
+     {
+      "id": "dust",
+      "x": 60,
+      "y": 82,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "About 30,000 set out on a Thursday, the biggest Muslim army yet. There were so few camels that eighteen men took turns on one, and some ate leaves. It was called the army of hardship.",
+   "alt": "A long line of camels crossing the hot desert, past an acacia tree"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 35,
+      "y": 66,
+      "scale": 1.4
+     },
+     {
+      "id": "well",
+      "x": 72,
+      "y": 74,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "On the way they passed al-Hijr, where the people of Thamud had carved homes into the rocks. The Prophet ﷺ told them not to drink its water, except from the well of the she-camel of Salih (AS).",
+   "alt": "Huge carved rocks in a mountain valley, an old stone well nearby"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "cloud",
+      "x": 50,
+      "y": 22,
+      "scale": 1.4
+     },
+     {
+      "id": "rain",
+      "x": 50,
+      "y": 50,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "The army ran short of water and told the Prophet ﷺ. He prayed to Allah, and Allah sent a cloud. It rained, and everyone drank and filled their waterskins.",
+   "alt": "A rain cloud over the desert, rain falling on the dry sand"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "When they reached Tabuk, its spring was only a trickle. Mu'adh ibn Jabal (RA) reported that the Prophet ﷺ washed his face and hands with a little of it, poured it back, and then water flowed in plenty."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "night",
+    "props": [
+     {
+      "id": "tents",
+      "x": 30,
+      "y": 68,
+      "scale": 1
+     },
+     {
+      "id": "campfires",
+      "x": 60,
+      "y": 78,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "The army camped at Tabuk for about twenty days. But the Byzantine army never came out to fight. The book says they scattered back inside their own lands.",
+   "alt": "A quiet army camp at Tabuk at night, tents and small campfires"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sea",
+    "time": "day",
+    "props": [
+     {
+      "id": "ship",
+      "x": 60,
+      "y": 60,
+      "scale": 1
+     },
+     {
+      "id": "scroll",
+      "x": 25,
+      "y": 38,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Instead, nearby towns made peace. Yuhanna ibn Ru'bah, ruler of Aylah by the sea, came and agreed to pay the jizyah, a tax for protection. Each town received a written promise of safety.",
+   "alt": "A ship on the sea near Aylah, a written scroll drawn above"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "camels",
+      "x": 30,
+      "y": 76,
+      "scale": 0.9
+     },
+     {
+      "id": "palm",
+      "x": 80,
+      "y": 68,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "After about fifty days away, the army came home. As Madinah came into view, the Prophet ﷺ spoke of Mount Uhud as a mountain that loves us and that we love.",
+   "alt": "Mount Uhud glowing at dusk, camels returning towards the palm groves"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 50,
+      "y": 62,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "Back in Madinah, more than eighty men who had stayed behind came with excuses. But three sincere believers, Ka'b ibn Malik, Murarah ibn ar-Rabi' and Hilal ibn Umayyah (RA), had no excuse, and they told the truth.",
+   "alt": "The palm-trunk mosque of Madinah in daylight"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "night",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 42,
+      "scale": 0.8
+     },
+     {
+      "id": "palm",
+      "x": 20,
+      "y": 66,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "For fifty days nobody spoke to the three. It was very hard for them. They waited patiently and turned to Allah, until Allah sent down verses accepting their repentance.",
+   "alt": "Madinah at night, a single lamp glowing beside a palm tree"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "And [He also forgave] the three who were left alone [i.e., boycotted, regretting their error] to the point that the earth closed in on them in spite of its vastness and their souls confined [i.e., anguished] them and they were certain that there is no refuge from Allāh except in Him. Then He turned to them so they could repent. Indeed, Allāh is the Accepting of Repentance, the Merciful.",
+    "arabic": "وَعَلَى ٱلثَّلَـٰثَةِ ٱلَّذِينَ خُلِّفُوا۟ حَتَّىٰٓ إِذَا ضَاقَتْ عَلَيْهِمُ ٱلْأَرْضُ بِمَا رَحُبَتْ وَضَاقَتْ عَلَيْهِمْ أَنفُسُهُمْ وَظَنُّوٓا۟ أَن لَّا مَلْجَأَ مِنَ ٱللَّهِ إِلَّآ إِلَيْهِ ثُمَّ تَابَ عَلَيْهِمْ لِيَتُوبُوٓا۟ ۚ إِنَّ ٱللَّهَ هُوَ ٱلتَّوَّابُ ٱلرَّحِيمُ",
+    "speaker": "The Qur'an, Surah at-Tawbah",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 9:118 (Sahih International translation)",
+     "surah": 9,
+     "ayah": "118",
+     "url": "https://quran.com/9/118",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah forgave the three in Surah at-Tawbah, in a verse still recited today."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 35,
+      "y": 72,
+      "scale": 1
+     },
+     {
+      "id": "light",
+      "x": 70,
+      "y": 30,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Tabuk was won without a battle, and more tribes than ever came to Madinah afterwards. It also teaches that telling the truth about our mistakes is better than a clever excuse.",
+   "alt": "Camels on a sunlit road with a soft light ahead"
+  }
+ ],
+ "badge": {
+  "name": "The Army of Hardship",
+  "description": "You read how the Muslims marched to Tabuk in great heat and how honesty was rewarded."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Invasion of Tabuk (Rajab, 9 A.H.)",
+   "pages": "print pp. 422–434",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 9:118 (Sahih International translation)",
+   "surah": 9,
+   "ayah": "118",
+   "url": "https://quran.com/9/118",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

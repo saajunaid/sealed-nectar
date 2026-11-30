@@ -1,0 +1,431 @@
+{
+ "id": "pre-islamic-arabia",
+ "number": 1,
+ "eventId": "pre-islamic-arabia",
+ "title": "Arabia Before Islam",
+ "subtitle": "The House of Ibrahim (AS), the idols, and a land of tribes, caravans and poets",
+ "cover": {
+  "bg": "makkah-valley",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "camels",
+    "x": 25,
+    "y": 74,
+    "scale": 1.1
+   },
+   {
+    "id": "palm",
+    "x": 85,
+    "y": 66,
+    "scale": 0.9
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 30,
+      "y": 76,
+      "scale": 1
+     },
+     {
+      "id": "tree",
+      "x": 72,
+      "y": 68,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Long, long ago, Ibrahim (AS) brought his wife Hajar and their baby son Isma'il (AS) to a dry, rocky valley in Arabia. There was no water there, and nobody lived there at all.",
+   "alt": "An empty, rocky desert valley under a blazing sun, with one small acacia tree"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "well",
+      "x": 50,
+      "y": 74,
+      "scale": 1.2
+     },
+     {
+      "id": "light",
+      "x": 50,
+      "y": 52,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "Allah made a spring of fresh water rise out of the ground to keep them alive. That spring is Zamzam. Later a tribe from Yemen called Jurhum asked Hajar if they could live beside it.",
+   "alt": "A stone well in the desert with a soft glow of light rising above the water"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "stones",
+      "x": 28,
+      "y": 80,
+      "scale": 1.1
+     },
+     {
+      "id": "stones",
+      "x": 72,
+      "y": 82,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "When Isma'il (AS) had grown up, he and his father raised the walls of the Ka'bah together, a simple House for worshipping Allah alone. Then Ibrahim (AS) called on everyone to come to it on pilgrimage.",
+   "alt": "The valley of Makkah with the plain stone Ka'bah at its centre and building stones heaped nearby"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "And [mention] when Abraham was raising the foundations of the House and [with him] Ishmael, [saying], \"Our Lord, accept [this] from us. Indeed, You are the Hearing, the Knowing.",
+    "arabic": "وَإِذْ يَرْفَعُ إِبْرَٰهِـۧمُ ٱلْقَوَاعِدَ مِنَ ٱلْبَيْتِ وَإِسْمَـٰعِيلُ رَبَّنَا تَقَبَّلْ مِنَّآ ۖ إِنَّكَ أَنتَ ٱلسَّمِيعُ ٱلْعَلِيمُ",
+    "speaker": "The Qur'an, Surah al-Baqarah",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 2:127 (Sahih International translation)",
+     "surah": 2,
+     "ayah": "127",
+     "url": "https://quran.com/2/127",
+     "refChecked": true
+    }
+   },
+   "caption": "The Qur'an remembers how Ibrahim (AS) and Isma'il (AS) prayed to Allah while they were building the House."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 30,
+      "y": 72,
+      "scale": 1.2
+     },
+     {
+      "id": "kaaba",
+      "x": 80,
+      "y": 62,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "The children of Isma'il (AS) grew into many families and tribes, and they spread across Arabia. For a long time most of them worshipped Allah alone, as Ibrahim (AS) had taught, and visitors kept coming to the House.",
+   "alt": "A caravan of camels crossing the desert towards the small black cube of the Ka'bah"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "idols",
+      "x": 60,
+      "y": 70,
+      "scale": 1.2
+     },
+     {
+      "id": "wind",
+      "x": 25,
+      "y": 40,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "But slowly, over many years, people forgot. The book says a respected chief called 'Amr ibn Luhayy saw idols being worshipped in Syria. He brought an idol named Hubal back with him and set it up at the Ka'bah.",
+   "alt": "Plain standing stones on the roadside at dusk, with the wind blowing across the sand"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "idols",
+      "x": 18,
+      "y": 74,
+      "scale": 1
+     },
+     {
+      "id": "idols",
+      "x": 82,
+      "y": 74,
+      "scale": 1,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "After that, idol worship spread all over Arabia. Every tribe, and many homes, had idols of their own. By the time Makkah was opened to Islam, 360 idols stood around the Ka'bah.",
+   "alt": "The Ka'bah at dusk with rows of standing stones crowded around it"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Some of Ibrahim's (AS) ways never disappeared. Even in the days of the idols, the Arabs still honoured the Ka'bah, walked around it, made pilgrimage, stood at 'Arafah and offered sacrifices, though they mixed in wrong additions of their own."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "tents",
+      "x": 25,
+      "y": 70,
+      "scale": 1.1
+     },
+     {
+      "id": "banners",
+      "x": 55,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "tents",
+      "x": 80,
+      "y": 72,
+      "scale": 0.9,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "Arabia was a land of tribes. Your tribe was like a giant family that protected you. Tribes stood by their own members even when they were in the wrong, so small quarrels could grow into long wars.",
+   "alt": "Desert tents of different tribes with banners fluttering above them"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camels",
+      "x": 40,
+      "y": 72,
+      "scale": 1.4
+     },
+     {
+      "id": "dust",
+      "x": 75,
+      "y": 82,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Trade was the main way the Arabs earned their living. The book says Hashim, the great-grandfather of the Prophet ﷺ, began the two great trading journeys of Quraysh, the tribe of Makkah: one in winter and one in summer.",
+   "alt": "A long trading caravan of loaded camels on the desert road, kicking up dust"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "For the accustomed security of the Quraysh - Their accustomed security [in] the caravan of winter and summer - Let them worship the Lord of this House, Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear.",
+    "arabic": "لِإِيلَـٰفِ قُرَيْشٍ إِۦلَـٰفِهِمْ رِحْلَةَ ٱلشِّتَآءِ وَٱلصَّيْفِ فَلْيَعْبُدُوا۟ رَبَّ هَـٰذَا ٱلْبَيْتِ ٱلَّذِىٓ أَطْعَمَهُم مِّن جُوعٍ وَءَامَنَهُم مِّنْ خَوْفٍۭ",
+    "speaker": "The Qur'an, Surah Quraysh",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 106:1–4 (Sahih International translation)",
+     "surah": 106,
+     "ayah": "1-4",
+     "url": "https://quran.com/106/1-4",
+     "refChecked": true
+    }
+   },
+   "caption": "Allah mentions these winter and summer caravans in Surah Quraysh, and reminds Quraysh who fed them and kept them safe."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "tents",
+      "x": 22,
+      "y": 70,
+      "scale": 1
+     },
+     {
+      "id": "camel",
+      "x": 55,
+      "y": 74,
+      "scale": 0.9
+     },
+     {
+      "id": "campfires",
+      "x": 78,
+      "y": 80,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Travelling was dangerous, because tribes often raided each other. But in four sacred months, fighting stopped. Then people could travel in safety and gather at great fairs and markets, such as 'Ukaz, to trade and meet.",
+   "alt": "A market camp in the desert at dusk: tents, a resting camel and glowing campfires"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "night",
+    "props": [
+     {
+      "id": "tents",
+      "x": 35,
+      "y": 70,
+      "scale": 1.1
+     },
+     {
+      "id": "campfires",
+      "x": 62,
+      "y": 80,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "The Arabs loved fine words, and their great poets were famous. The book says almost half of their old poetry praised one thing: being generous to guests. Some would give a hungry traveller their own last food.",
+   "alt": "A desert camp at night under the stars, a campfire glowing beside a tent"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "tents",
+      "x": 30,
+      "y": 70,
+      "scale": 1
+     },
+     {
+      "id": "lamp",
+      "x": 52,
+      "y": 62,
+      "scale": 0.6
+     },
+     {
+      "id": "camels",
+      "x": 76,
+      "y": 76,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "They had other fine qualities too. They kept their promises, even when it cost them dearly. They hated being treated unfairly, and the simple desert life made many of them truthful and honest.",
+   "alt": "Camels resting beside a tent, with a lamp glowing at its door"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "idols",
+      "x": 40,
+      "y": 72,
+      "scale": 1.1
+     },
+     {
+      "id": "wind",
+      "x": 70,
+      "y": 40,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "But there was much that was wrong. Idols were worshipped, wine and gambling were common, and the weak were often treated harshly. Some fathers, afraid of being poor or ashamed, did not even let their baby daughters live.",
+   "alt": "Standing stones on a windswept plain under a darkening evening sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 45,
+      "scale": 0.9
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "This was Arabia, a land of great gifts and great wrongs. Into it, and into the family of Hashim who served the pilgrims, Allah would send the final Messenger, Muhammad ﷺ, to call people back to worshipping Allah alone.",
+   "alt": "Makkah at night under the stars, a soft golden light glowing above the valley with his name in calligraphy"
+  }
+ ],
+ "badge": {
+  "name": "Arabia Before Islam",
+  "description": "You read how the House built by Ibrahim (AS) was filled with idols, and what life in Arabia was like before Islam."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Location and Nature of Arab Tribes",
+   "pages": "print pp. 15–21",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Religions of the Arabs",
+   "pages": "print pp. 34–42",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Aspects of Pre-Islamic Arabian Society",
+   "pages": "print pp. 43–47",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Lineage and Family of Muhammad ﷺ",
+   "pages": "print pp. 49–55",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 2:127 (Sahih International translation)",
+   "surah": 2,
+   "ayah": "127",
+   "url": "https://quran.com/2/127",
+   "refChecked": true
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 106:1–4 (Sahih International translation)",
+   "surah": 106,
+   "ayah": "1-4",
+   "url": "https://quran.com/106/1-4",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

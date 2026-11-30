@@ -1,0 +1,333 @@
+{
+ "id": "farewell-hajj",
+ "number": 26,
+ "eventId": "farewell-hajj",
+ "title": "The Farewell Hajj",
+ "subtitle": "The Prophet's ﷺ only Hajj, and his great address at 'Arafah",
+ "cover": {
+  "bg": "arafat",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "tents",
+    "x": 25,
+    "y": 70,
+    "scale": 0.9
+   },
+   {
+    "id": "light",
+    "x": 60,
+    "y": 30,
+    "scale": 1.2
+   }
+  ],
+  "label": "لَا إِلٰهَ إِلَّا اللّٰه"
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "camel",
+      "x": 40,
+      "y": 74,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "In the tenth year after the Hijrah, the Prophet ﷺ sent Mu'adh ibn Jabal (RA) to Yemen. He told Mu'adh that they might not meet again after that year, and Mu'adh wept.",
+   "alt": "A lone camel setting off along the road south at dusk"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "tents",
+      "x": 30,
+      "y": 70,
+      "scale": 1
+     },
+     {
+      "id": "camels",
+      "x": 70,
+      "y": 72,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Then the Prophet ﷺ announced that he would go on Hajj himself. People poured into Madinah from all over Arabia to travel with him.",
+   "alt": "Madinah's palm groves surrounded by many new tents and camels"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "camel",
+      "x": 45,
+      "y": 72,
+      "scale": 1.1
+     },
+     {
+      "id": "palm",
+      "x": 15,
+      "y": 66,
+      "scale": 0.8
+     }
+    ],
+    "label": "لَا إِلٰهَ إِلَّا اللّٰه"
+   },
+   "caption": "In the last days of Dhul-Qa'dah he set out. At Dhul-Hulayfah he entered ihram, the state of a pilgrim, and rode his camel al-Qaswa', declaring that there is no god but Allah.",
+   "alt": "A camel on the road from Madinah, palms behind, with calligraphy above"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "garland-camels",
+      "x": 35,
+      "y": 74,
+      "scale": 1
+     },
+     {
+      "id": "kaaba",
+      "x": 70,
+      "y": 60,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "He brought camels for sacrifice, decorated with garlands. After eight days on the road he reached Makkah on 4 Dhul-Hijjah. He circled the Ka'bah and walked between Safa and Marwah.",
+   "alt": "Garlanded sacrificial camels arriving in the valley of Makkah, the Ka'bah ahead"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mina",
+    "time": "day",
+    "props": [
+     {
+      "id": "tents",
+      "x": 50,
+      "y": 68,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "On 8 Dhul-Hijjah he went to Mina. The next morning, after sunrise, he moved on to 'Arafah, where a tent had been put up for him at Namirah.",
+   "alt": "The valley of Mina filled with white tents"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "arafat",
+    "time": "day",
+    "props": [
+     {
+      "id": "camel",
+      "x": 40,
+      "y": 74,
+      "scale": 0.9
+     },
+     {
+      "id": "light",
+      "x": 60,
+      "y": 32,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "After midday he rode down into the valley of 'Uranah, at the edge of 'Arafah, and spoke to the pilgrims. The book says there were 124,000 or 144,000 of them.",
+   "alt": "The wide plain of 'Arafah under the midday sun, a camel and a soft light in the valley"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "arafat",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 50,
+      "y": 38,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "He told them that each person's life, belongings and good name are sacred, as sacred as that day, that month and that town. The old blood feuds and usury were cancelled, starting with claims owed to his own family.",
+   "alt": "The plain of 'Arafah with an open scroll drawn in the sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "arafat",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 35,
+      "y": 40,
+      "scale": 0.8
+     },
+     {
+      "id": "inkpot",
+      "x": 62,
+      "y": 60,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "He told them to fear Allah in how they treated women and to be good to them. The book records that he said he was leaving them the Book of Allah and his Sunnah. Holding to them, they would not go astray.",
+   "alt": "A scroll and an inkpot with a reed pen on the plain of 'Arafah"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 50,
+      "scale": 1.4
+     },
+     {
+      "id": "cloud",
+      "x": 80,
+      "y": 20,
+      "scale": 0.7
+     }
+    ],
+    "label": "اللّٰه"
+   },
+   "caption": "He asked what they would say about him. They said he had passed on the message. He pointed to the sky and back to them, asking Allah three times to be the witness.",
+   "alt": "A bright open sky with a radiant light"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "There were so many pilgrims that a man named Rabi'ah ibn Umayyah ibn Khalaf repeated the Prophet's ﷺ words in a loud voice, so that people far away could hear."
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "This day I have perfected for you your religion and completed My favor upon you and have approved for you Islām as religion.",
+    "arabic": "ٱلْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ وَأَتْمَمْتُ عَلَيْكُمْ نِعْمَتِى وَرَضِيتُ لَكُمُ ٱلْإِسْلَـٰمَ دِينًا",
+    "speaker": "The Qur'an, Surah al-Ma'idah",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 5:3 (Sahih International translation, excerpt)",
+     "surah": 5,
+     "ayah": "3",
+     "url": "https://quran.com/5/3",
+     "refChecked": true
+    }
+   },
+   "caption": "The book says that after the address at 'Arafah this verse came down, from Surah al-Ma'idah."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "arafat",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "rock",
+      "x": 45,
+      "y": 74,
+      "scale": 1.2
+     },
+     {
+      "id": "light",
+      "x": 55,
+      "y": 35,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Then he rode to the place of standing, by the rocks at the foot of Jabal ar-Rahmah, the Mount of Mercy. He made du'a until the sun set. He taught that all of 'Arafah is a place of standing.",
+   "alt": "Large rocks at the foot of a hill on the plain of 'Arafah at sunset, a soft glow above"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mina",
+    "time": "day",
+    "props": [
+     {
+      "id": "stones",
+      "x": 30,
+      "y": 78,
+      "scale": 0.9
+     },
+     {
+      "id": "garland-camels",
+      "x": 70,
+      "y": 72,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "After a night at Muzdalifah he went to Mina. He threw seven small pebbles at the big Jamrah and sacrificed sixty-three camels himself. 'Ali (RA) sacrificed the rest.",
+   "alt": "Small pebbles on the ground at Mina and garlanded camels nearby"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "night",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 20,
+      "y": 40,
+      "scale": 0.6
+     },
+     {
+      "id": "light",
+      "x": 60,
+      "y": 30,
+      "scale": 1
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "This was his only Hajj after the Hijrah, so it is called the Farewell Hajj. Every Hajj since follows his way. About three months later he passed away.",
+   "alt": "The Ka'bah at night, lit by a lamp, with his name in calligraphy above"
+  }
+ ],
+ "badge": {
+  "name": "Farewell Hajj",
+  "description": "You read how the Prophet ﷺ performed his only Hajj and taught the pilgrims at 'Arafah."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Farewell Pilgrimage",
+   "pages": "print pp. 461–469",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 5:3 (Sahih International translation, excerpt)",
+   "surah": 5,
+   "ayah": "3",
+   "url": "https://quran.com/5/3",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

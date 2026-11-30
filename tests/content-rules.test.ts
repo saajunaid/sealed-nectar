@@ -163,3 +163,33 @@ describe('accuracy wording (§7)', () => {
     }
   })
 })
+
+describe('Story Mode episodes (spec §3.5, DEPICTION_POLICY D4/S1–S2)', () => {
+  type PanelLike = { type: string; alt?: string; caption?: string; text?: string; quote?: { arabic?: string; source: { kind: string; refChecked?: boolean } } }
+  type Ep = { id: string; number: number; eventId: string; panels: PanelLike[] }
+  const eps = readDir<Ep>('episodes').map((d) => d.data).sort((a, b) => a.number - b.number)
+  const human = /\b(person|people|man|men|woman|women|boy|girl|child|children|soldier|soldiers|rider|figure|silhouette|shadow|face|hand|hands|crowd|angel|buraq|narrator)\b/i
+  it('every main (non-expedition) timeline event has exactly one episode, numbered 1..n in story order', () => {
+    const main = events.filter((e) => (e.kind ?? 'event') === 'event' || e.kind === 'major').sort((a, b) => a.order - b.order).map((e) => e.id)
+    expect(eps.map((e) => e.eventId)).toEqual(main)
+    expect(eps.map((e) => e.number)).toEqual(eps.map((_, i) => i + 1))
+    for (const e of eps) expect(e.id).toBe(e.eventId)
+  })
+  it('each episode has 5–8 story quiz questions', () => {
+    for (const e of eps) {
+      const n = quizzes.filter((q) => q.set === 'story' && q.eventId === e.eventId).length
+      expect(n >= 5 && n <= 8, `${e.id}: ${n} story questions`).toBe(true)
+    }
+  })
+  it('panel alt text never describes a person, figure, angel or al-Buraq', () => {
+    for (const e of eps) for (const [i, p] of e.panels.entries()) if (p.alt) expect(human.test(p.alt), `${e.id} panel ${i}: ${p.alt}`).toBe(false)
+  })
+  it('quote panels are Qur\'an only, checked, with Arabic; captions carry no quotation marks', () => {
+    for (const e of eps)
+      for (const [i, p] of e.panels.entries()) {
+        if (p.type === 'quote') expect(p.quote?.source.kind === 'quran' && p.quote.source.refChecked === true && !!p.quote.arabic, `${e.id} panel ${i}`).toBe(true)
+        const cap = String(p.caption ?? p.text ?? '')
+        expect(/["“”]/.test(cap), `${e.id} panel ${i}: quotation marks in a caption`).toBe(false)
+      }
+  })
+})

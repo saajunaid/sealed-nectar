@@ -1,0 +1,367 @@
+{
+ "id": "first-revelation",
+ "number": 5,
+ "eventId": "first-revelation",
+ "title": "Read! The First Revelation",
+ "subtitle": "The night in the Cave of Hira that changed the world",
+ "cover": {
+  "bg": "cave-hira",
+  "time": "night",
+  "props": [
+   {
+    "id": "light",
+    "x": 50,
+    "y": 45,
+    "scale": 1.4
+   }
+  ],
+  "label": "اقْرَأْ"
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "idols",
+      "x": 30,
+      "y": 74,
+      "scale": 0.9
+     },
+     {
+      "id": "idols",
+      "x": 72,
+      "y": 74,
+      "scale": 0.8,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "As Muhammad ﷺ came close to forty, the idol worship and wrongdoing in Makkah troubled him more and more. He did not yet know how to put it right, and he longed to be alone to think and worship.",
+   "alt": "The valley of Makkah at dusk, standing stones crowded near the Ka'bah"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 30,
+      "y": 78,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "He would climb Jabal an-Nour, the Mountain of Light, about two miles from Makkah, to a small cave called Hira. He took barley meal and water, and stayed there for several nights at a time.",
+   "alt": "A steep rocky mountain rising above the valley in the afternoon sun"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "cave-hira",
+    "time": "night",
+    "props": [
+     {
+      "id": "mats-lamp",
+      "x": 50,
+      "y": 78,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "He shared his simple food with travellers who passed by. Ramadan above all was his time for this quiet worship. For six months before, the book says, he had seen dreams that came true just as he saw them.",
+   "alt": "Inside a small rocky cave at night, a prayer mat and a little lamp"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "The Cave of Hira is tiny. The book says it is about four yards long and less than two yards wide, smaller than many bedrooms. Today visitors still climb the mountain to see it."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "cave-hira",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 48,
+      "scale": 1.6
+     }
+    ]
+   },
+   "caption": "Then, one night in Ramadan, when he was forty, the angel Jibril (AS) came to him in the cave and told him to read. Muhammad ﷺ answered that he could not read.",
+   "alt": "The little cave at night, filled with a bright, soft light"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "cave-hira",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 50,
+      "scale": 2
+     }
+    ],
+    "label": "اقْرَأْ"
+   },
+   "caption": "Three times the command came, and each time the angel held him tightly, then let him go. Then Jibril (AS) brought him the very first words of the Qur'an.",
+   "alt": "Light pouring through the cave, with the word Iqra, Read, in calligraphy above"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "Recite in the name of your Lord who created Created man from a clinging substance. Recite, and your Lord is the most Generous - Who taught by the pen Taught man that which he knew not.",
+    "arabic": "ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ عَلَّمَ ٱلْإِنسَـٰنَ مَا لَمْ يَعْلَمْ",
+    "speaker": "The Qur'an, Surah al-'Alaq",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 96:1–5 (Sahih International translation)",
+     "surah": 96,
+     "ayah": "1-5",
+     "url": "https://quran.com/96/1-5",
+     "refChecked": true
+    }
+   },
+   "caption": "These are the opening verses of Surah al-'Alaq. They were the very first words of the Qur'an that Allah ever revealed to him."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "night",
+    "props": [
+     {
+      "id": "rock",
+      "x": 65,
+      "y": 78,
+      "scale": 0.9
+     },
+     {
+      "id": "lamp",
+      "x": 25,
+      "y": 62,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "He hurried home to his wife, Khadijah (RA), with his heart pounding. He asked her to cover him, and she wrapped him up until his fear had calmed.",
+   "alt": "A rocky mountain path under the night stars, with a small lamp glowing far below"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "house",
+      "x": 45,
+      "y": 66,
+      "scale": 1.3
+     },
+     {
+      "id": "lamp",
+      "x": 60,
+      "y": 56,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "He told her everything. Khadijah (RA) comforted him. She said Allah would never disgrace him, because he was good to his relatives, helped the weak and the poor, and was generous to guests.",
+   "alt": "A Makkan house at night, a warm lamp glowing in its doorway"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "house",
+      "x": 25,
+      "y": 66,
+      "scale": 1
+     },
+     {
+      "id": "scroll",
+      "x": 62,
+      "y": 74,
+      "scale": 0.9
+     },
+     {
+      "id": "lamp",
+      "x": 78,
+      "y": 60,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "She took him to her cousin Waraqah ibn Nawfal, an old, blind and learned man who had become a Christian and wrote out scripture in Hebrew. Waraqah said this was the same angel Allah had sent to Musa (AS).",
+   "alt": "Houses of Makkah at night, with an open scroll and a small lamp in front"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 50,
+      "y": 74,
+      "scale": 0.8
+     },
+     {
+      "id": "cloud",
+      "x": 75,
+      "y": 20,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Waraqah also warned that his own people would one day drive him out, and he wished he could live long enough to help him. But Waraqah died only a few days later.",
+   "alt": "A rolled scroll resting quietly in the valley of Makkah under an evening cloud"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "cloud",
+      "x": 30,
+      "y": 30,
+      "scale": 1
+     },
+     {
+      "id": "cloud",
+      "x": 75,
+      "y": 22,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Then the revelation stopped for a while. The book says the pause lasted only a few days. The Prophet ﷺ was very sad, and he longed for it to come back.",
+   "alt": "A wide, quiet evening sky with a few drifting clouds"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "sky",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 35,
+      "scale": 1.8
+     },
+     {
+      "id": "cloud",
+      "x": 15,
+      "y": 20,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "One day, while he was walking, he heard a voice and looked up. There was the same angel from the cave, between the sky and the earth. Afraid, he went home and asked to be covered again.",
+   "alt": "A great soft light glowing high in the open daytime sky"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "O you who covers himself [with a garment], Arise and warn.",
+    "arabic": "يَـٰٓأَيُّهَا ٱلْمُدَّثِّرُ قُمْ فَأَنذِرْ",
+    "speaker": "The Qur'an, Surah al-Muddaththir",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 74:1–2 (Sahih International translation)",
+     "surah": 74,
+     "ayah": "1-2",
+     "url": "https://quran.com/74/1-2",
+     "refChecked": true
+    }
+   },
+   "caption": "Then Allah revealed the opening of Surah al-Muddaththir, The One Who Is Covered, telling him to begin his work."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 1
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "From then on, revelation came often, for twenty-three years. Muhammad ﷺ was now the Messenger of Allah. And the very first command Allah sent him was to read, so seeking knowledge is at the heart of a Muslim's life.",
+   "alt": "The valley of Makkah in morning light, a warm glow above it and his name in calligraphy"
+  }
+ ],
+ "badge": {
+  "name": "Read!",
+  "description": "You read how the first verses of the Qur'an came to Muhammad ﷺ in the Cave of Hira."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "In the Cave of Hira'",
+   "pages": "print p. 67",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Gabriel brings down the Revelation",
+   "pages": "print pp. 67–70",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Interruption of Revelation",
+   "pages": "print p. 70",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Once more, Gabriel brings Allah's Revelation",
+   "pages": "print p. 71",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 96:1–5 (Sahih International translation)",
+   "surah": 96,
+   "ayah": "1-5",
+   "url": "https://quran.com/96/1-5",
+   "refChecked": true
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 74:1–2 (Sahih International translation)",
+   "surah": 74,
+   "ayah": "1-2",
+   "url": "https://quran.com/74/1-2",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

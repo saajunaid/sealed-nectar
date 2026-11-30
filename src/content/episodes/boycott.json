@@ -1,0 +1,306 @@
+{
+ "id": "boycott",
+ "number": 9,
+ "eventId": "boycott",
+ "title": "Three Hard Years in the Valley",
+ "subtitle": "How a family stayed loyal through hunger, and how an unfair pact ended",
+ "cover": {
+  "bg": "valley",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "tree",
+    "x": 30,
+    "y": 70,
+    "scale": 1
+   },
+   {
+    "id": "light",
+    "x": 70,
+    "y": 30,
+    "scale": 0.8
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 12,
+      "y": 68,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Quraysh were worried. Hamzah (RA) and 'Umar (RA) had become Muslims, and the Prophet ﷺ would not give up his message. His uncle Abu Talib gathered the whole family to protect him. Only one, his uncle Abu Lahab, sided with Quraysh.",
+   "alt": "Makkah by day, the Ka'bah standing in the centre of the valley"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 40,
+      "y": 70,
+      "scale": 1.2
+     },
+     {
+      "id": "inkpot",
+      "x": 65,
+      "y": 76,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "So the leaders of Quraysh made an unfair agreement. No one would trade with Banu Hashim and Banu al-Muttalib, marry them, visit them or even speak to them, until they handed over the Prophet ﷺ.",
+   "alt": "A scroll and a reed pen beside an inkpot, with mountains behind"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll",
+      "x": 80,
+      "y": 72,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "The agreement was written down and hung up inside the Ka'bah, so that every clan of Quraysh would see it and keep to it.",
+   "alt": "The Ka'bah close up, with a rolled scroll beside it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "house",
+      "x": 35,
+      "y": 74,
+      "scale": 0.7
+     },
+     {
+      "id": "house",
+      "x": 62,
+      "y": 76,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "Abu Talib led the two clans into a narrow valley on the eastern side of Makkah, called Shi'b Abi Talib. Believers and non-believers from the family went in together, to stand by the Prophet ﷺ.",
+   "alt": "A narrow rocky ravine at dusk with a few small houses tucked between the cliffs"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "tree",
+      "x": 60,
+      "y": 70,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "The boycott began in the month of Muharram and lasted three long years. Quraysh bought up the goods that traders brought to Makkah, so that hardly any food could reach the valley.",
+   "alt": "The ravine by day, bare and dry, with a single thin acacia tree"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "tree",
+      "x": 40,
+      "y": 70,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Food ran so short that the families ate leaves from the trees and pieces of dried animal skin. At night, the cries of hungry children could be heard from the valley.",
+   "alt": "The ravine at night under a pale sky, a bare tree beside the rocks"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "camel",
+      "x": 45,
+      "y": 74,
+      "scale": 0.9
+     },
+     {
+      "id": "lamp",
+      "x": 75,
+      "y": 40,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "Now and then a kind relative crept in with food after dark. Once Hakim ibn Hizam (RA) was taking wheat to his aunt Khadijah (RA). Abu Jahl tried to stop him, until another Makkan stepped in.",
+   "alt": "A single camel carrying a sack along a dark path, a small lamp glowing ahead"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "mats-lamp",
+      "x": 50,
+      "y": 74,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Abu Talib feared that someone might attack his nephew in the dark. So each night he had the Prophet ﷺ lie down in one place, then quietly moved him to another once everyone was asleep.",
+   "alt": "A prayer mat and a small lamp in a dark rocky corner"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [],
+    "label": "لَا إِلٰهَ إِلَّا اللّٰه"
+   },
+   "caption": "Through all of this the Prophet ﷺ stayed patient. He still went to the Ka'bah to pray, and he kept inviting visitors who came for trade and pilgrimage to worship Allah alone.",
+   "alt": "The Ka'bah in morning light with calligraphy above it"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "In the sacred months, when fighting stopped, the families could come out to buy food. But the sellers raised their prices so high that they could hardly afford anything."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 30,
+      "y": 40,
+      "scale": 0.5
+     },
+     {
+      "id": "lamp",
+      "x": 70,
+      "y": 44,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "After three years, some Makkans felt ashamed. Hisham ibn 'Amr, who had been secretly sending food at night, gathered four others. They agreed the unfair pact must end, because the families in the valley were their own relatives.",
+   "alt": "Makkah at dusk, lamps beginning to glow in the houses"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 15,
+      "y": 30,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "The five spoke out openly at the Ka'bah. Abu Jahl argued, but they stood by one another. Then Abu Talib told everyone that his nephew had been informed that the sheet was eaten away, all but the name of Allah.",
+   "alt": "The Ka'bah at dusk with a single lamp glowing beside it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [
+     {
+      "id": "scroll-eaten",
+      "x": 50,
+      "y": 70,
+      "scale": 1.4
+     }
+    ],
+    "label": "اللّٰه"
+   },
+   "caption": "Al-Mut'im ibn 'Adi went to look, and found it so. Tradition holds that tiny insects had eaten the sheet, leaving only the words with Allah's name. The book calls them ants or white ants.",
+   "alt": "A crumbling, termite-eaten scroll, with the name of Allah in calligraphy above it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 70,
+      "y": 30,
+      "scale": 1.1
+     },
+     {
+      "id": "palm",
+      "x": 15,
+      "y": 70,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "The pact was cancelled, and at last the families walked out of the valley and went home. They had stayed loyal through hunger. Hardship borne with patience and trust in Allah does not last forever.",
+   "alt": "The mouth of the ravine in bright sunshine, the path leading out towards the open valley"
+  }
+ ],
+ "badge": {
+  "name": "Patient in the Valley",
+  "description": "You read how the Prophet's ﷺ family stayed loyal through three years of boycott."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Abu Talib assembles Bani Hashim",
+   "pages": "print p. 116",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "General Social Boycott",
+   "pages": "print p. 117",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "A Pact of Injustice and Aggression",
+   "pages": "print pp. 117–119",
+   "refChecked": false
+  }
+ ],
+ "reviewStatus": "draft"
+}

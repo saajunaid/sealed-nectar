@@ -1,0 +1,372 @@
+{
+ "id": "open-dawah",
+ "number": 7,
+ "eventId": "open-dawah",
+ "title": "The Call from Safa",
+ "subtitle": "When the message was shared openly, and the believers stood firm",
+ "cover": {
+  "bg": "safa",
+  "time": "day",
+  "props": [
+   {
+    "id": "light",
+    "x": 50,
+    "y": 35,
+    "scale": 1.2
+   }
+  ],
+  "label": "لَا إِلٰهَ إِلَّا اللّٰه"
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "house",
+      "x": 30,
+      "y": 68,
+      "scale": 1
+     },
+     {
+      "id": "house",
+      "x": 65,
+      "y": 66,
+      "scale": 1.1
+     }
+    ]
+   },
+   "caption": "After three quiet years, Allah commanded the Prophet ﷺ to warn his closest relatives. So he invited his clan, Banu Hashim, together with some of Banu al-Muttalib: about forty-five of them.",
+   "alt": "Houses of the clan of Banu Hashim in the valley of Makkah by day"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "And warn, [O Muḥammad], your closest kindred.",
+    "arabic": "وَأَنذِرْ عَشِيرَتَكَ ٱلْأَقْرَبِينَ",
+    "speaker": "The Qur'an, Surah ash-Shu'ara'",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 26:214 (Sahih International translation)",
+     "surah": 26,
+     "ayah": "214",
+     "url": "https://quran.com/26/214",
+     "refChecked": true
+    }
+   },
+   "caption": "This short verse, from Surah ash-Shu'ara', began the open call. Allah told him to start with his own family."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "house",
+      "x": 45,
+      "y": 66,
+      "scale": 1.3
+     },
+     {
+      "id": "lamp",
+      "x": 30,
+      "y": 56,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "At the first meeting, his uncle Abu Lahab spoke first. He warned that the family could not stand against all the Arabs. The Prophet ﷺ said nothing that day.",
+   "alt": "A Makkan house at night, a lamp burning low beside it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "house",
+      "x": 45,
+      "y": 66,
+      "scale": 1.3
+     },
+     {
+      "id": "light",
+      "x": 70,
+      "y": 40,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "At a second gathering, he praised Allah and told them there is no god but Him. He said Allah had sent him to them and to all people, and that everyone will be raised again and asked about their deeds.",
+   "alt": "The same house in daylight, with a soft glow in the sky above"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "house",
+      "x": 40,
+      "y": 66,
+      "scale": 1.2
+     },
+     {
+      "id": "lamp",
+      "x": 58,
+      "y": 56,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "His uncle Abu Talib promised to protect him, though he would not leave the old religion of 'Abd al-Muttalib. When Abu Lahab urged him to stop his nephew, Abu Talib swore to defend him as long as he lived.",
+   "alt": "A sturdy Makkan house at dusk, its door lit by a lamp"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "safa",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 75,
+      "y": 80,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "Then the Prophet ﷺ climbed the little hill of Safa, near the Ka'bah. He called out the old cry that warned of danger, and the clans of Quraysh hurried to gather below.",
+   "alt": "The rocky hill of Safa in bright morning light"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "safa",
+    "time": "day",
+    "props": [
+     {
+      "id": "dust",
+      "x": 25,
+      "y": 82,
+      "scale": 1.2
+     },
+     {
+      "id": "dust",
+      "x": 70,
+      "y": 84,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "He asked them whether they would believe him if he told them horsemen in the valley were about to attack. They said yes, because they had never known him to tell a lie.",
+   "alt": "Dust rising in the valley below the hill of Safa"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "safa",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 1.2
+     }
+    ],
+    "label": "لَا إِلٰهَ إِلَّا اللّٰه"
+   },
+   "caption": "Then he told them he was a warner, sent before a severe punishment, and called them to worship Allah alone. He told his own family that being related to him could not save them before Allah.",
+   "alt": "The hill of Safa with a soft light above it and calligraphy in the sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "safa",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "wind",
+      "x": 50,
+      "y": 40,
+      "scale": 1.2
+     },
+     {
+      "id": "dust",
+      "x": 40,
+      "y": 82,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "But his uncle Abu Lahab answered angrily and cursed him for calling them together for this. Allah then revealed a whole surah about Abu Lahab.",
+   "alt": "Wind sweeping dust across the hill of Safa at dusk"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "May the hands of Abū Lahab be ruined, and ruined is he. His wealth will not avail him or that which he gained.",
+    "arabic": "تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ مَآ أَغْنَىٰ عَنْهُ مَالُهُۥ وَمَا كَسَبَ",
+    "speaker": "The Qur'an, Surah al-Masad",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 111:1–2 (Sahih International translation)",
+     "surah": 111,
+     "ayah": "1-2",
+     "url": "https://quran.com/111/1-2",
+     "refChecked": true
+    }
+   },
+   "caption": "Surah al-Masad begins like this. It tells that Abu Lahab's wealth and power would not help him at all."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "day",
+    "props": [
+     {
+      "id": "idols",
+      "x": 20,
+      "y": 74,
+      "scale": 0.9
+     },
+     {
+      "id": "idols",
+      "x": 80,
+      "y": 74,
+      "scale": 0.9,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "Soon the Prophet ﷺ was commanded to proclaim the message openly. He showed plainly that the idols had no power at all. The leaders of Quraysh grew angry, afraid of losing their power and their old ways.",
+   "alt": "Standing stones around the Ka'bah under a bright sky"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "kaaba-close",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 15,
+      "y": 30,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "Some began to harm him. Once, as he bowed down in prayer at the Ka'bah, 'Uqbah ibn Abi Mu'ayt, urged on by Abu Jahl, threw the messy insides of a slaughtered camel onto his back. His daughter Fatimah (RA) came and removed it.",
+   "alt": "The Ka'bah at dusk, quiet and still"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 50,
+      "y": 76,
+      "scale": 1.2
+     }
+    ],
+    "label": "أَحَدٌ أَحَدٌ"
+   },
+   "caption": "Those with no tribe to protect them suffered most. Bilal (RA), enslaved by Umayyah ibn Khalaf, was hurt and laid on burning sand under heavy stones. He kept affirming that Allah is One, until Abu Bakr (RA) bought him and set him free.",
+   "alt": "A heavy rock on scorching desert sand under a blazing sun, calligraphy above"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "desert",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "palm",
+      "x": 25,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "palm",
+      "x": 78,
+      "y": 66,
+      "scale": 0.8,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "'Ammar (RA) and his parents, Yasir (RA) and Sumayyah (RA), suffered too. The Prophet ﷺ comforted them and promised them Paradise. Yasir (RA) and Sumayyah (RA) gave their lives, and Sumayyah (RA) is remembered as the first martyr of Islam.",
+   "alt": "Palm trees against a glowing sunset sky over the desert"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Abu Lahab was not just the Prophet's ﷺ uncle. He also lived right next door! Yet he became one of the fiercest opponents of Islam, while his other uncle, Abu Talib, protected him."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 42,
+      "scale": 1
+     }
+    ],
+    "label": "اللّٰهُ أَكْبَر"
+   },
+   "caption": "The call from Safa made Islam public. Now faith, not tribe, decided where people stood. Bilal (RA), Sumayyah (RA) and the others showed what real strength is: holding on to the truth with patience.",
+   "alt": "The valley of Makkah at dusk under a glowing sky, with calligraphy above"
+  }
+ ],
+ "badge": {
+  "name": "The Call from Safa",
+  "description": "You read how the Prophet ﷺ called Makkah openly to Islam, and how the first believers stayed patient."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Second Phase: Open Preaching",
+   "pages": "print pp. 81–85",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Persecutions",
+   "pages": "print pp. 92–98",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 26:214 (Sahih International translation)",
+   "surah": 26,
+   "ayah": "214",
+   "url": "https://quran.com/26/214",
+   "refChecked": true
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 111:1–2 (Sahih International translation)",
+   "surah": 111,
+   "ayah": "1-2",
+   "url": "https://quran.com/111/1-2",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

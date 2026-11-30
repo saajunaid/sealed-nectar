@@ -1,0 +1,344 @@
+{
+ "id": "taif",
+ "number": 11,
+ "eventId": "taif",
+ "title": "The Road to Ta'if",
+ "subtitle": "Hurt and turned away, he answered with prayer and mercy",
+ "cover": {
+  "bg": "garden",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "grapes",
+    "x": 30,
+    "y": 66,
+    "scale": 1.2
+   },
+   {
+    "id": "light",
+    "x": 70,
+    "y": 32,
+    "scale": 0.9
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "dust",
+      "x": 80,
+      "y": 78,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "After the Year of Grief, Makkah felt harder than ever. So in Shawwal of the tenth year of Prophethood, the Prophet ﷺ set out for Ta'if, a town in the mountains about sixty kilometres away.",
+   "alt": "The valley of Makkah by day, a road leading out towards distant hills"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "tree",
+      "x": 25,
+      "y": 70,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "He took only one companion: Zaid ibn Harithah (RA), whom he had freed and raised like a son. They hoped the people of Ta'if would listen to the message of Islam.",
+   "alt": "A long, empty mountain road under the morning sun, an acacia tree at its side"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "garden",
+    "time": "day",
+    "props": [
+     {
+      "id": "house",
+      "x": 30,
+      "y": 66,
+      "scale": 0.9
+     },
+     {
+      "id": "fortress",
+      "x": 72,
+      "y": 58,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Ta'if was cooler and greener than Makkah, full of orchards and vineyards. It was the home of the tribe of Thaqif. The Prophet ﷺ went first to its leaders, three brothers.",
+   "alt": "Green orchards and stone houses in the hills of Ta'if"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "garden",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "house",
+      "x": 40,
+      "y": 68,
+      "scale": 1
+     },
+     {
+      "id": "house",
+      "x": 70,
+      "y": 70,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "But the three brothers mocked him and turned him away rudely. For about ten days he spoke to one person after another, gently inviting them to Allah. Not one would accept.",
+   "alt": "The houses of Ta'if among their vineyards in the evening light"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "stones",
+      "x": 40,
+      "y": 78,
+      "scale": 1.1
+     },
+     {
+      "id": "dust",
+      "x": 65,
+      "y": 80,
+      "scale": 1.2
+     }
+    ]
+   },
+   "caption": "Then the town turned against him. People jeered and threw stones as he left, and the Prophet ﷺ was hurt. Zaid (RA) was wounded on the head while trying to shield him.",
+   "alt": "Scattered stones and drifting dust on a hillside path"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "garden",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "grapes",
+      "x": 35,
+      "y": 64,
+      "scale": 1.3
+     },
+     {
+      "id": "tree",
+      "x": 75,
+      "y": 68,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "At last the chase stopped. Tired and hurt, they rested by the wall of a vineyard outside the town. It belonged to 'Utbah and Shaybah, two chiefs from Makkah.",
+   "alt": "A quiet vineyard wall at dusk, with bunches of grapes hanging on the vines"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "garden",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 1.1
+     }
+    ],
+    "label": "اللّٰه"
+   },
+   "caption": "There, the Seerah books tell us, the Prophet ﷺ turned to Allah in prayer. He told Allah how weak and helpless he felt, and said that if Allah was not displeased with him, nothing else mattered.",
+   "alt": "The vineyard at dusk with a soft glow and calligraphy above it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "garden",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "grapes",
+      "x": 50,
+      "y": 70,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "'Utbah and Shaybah felt sorry for their relative. They sent their Christian servant, 'Addas, with a plate of grapes. The Prophet ﷺ began to eat with the name of Allah, which surprised 'Addas.",
+   "alt": "A plate piled with grapes resting on a low garden wall"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "garden",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "grapes",
+      "x": 25,
+      "y": 66,
+      "scale": 0.9
+     },
+     {
+      "id": "light",
+      "x": 65,
+      "y": 42,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "'Addas said he came from Nineveh. The Prophet ﷺ told him that Nineveh was the town of Yunus (AS), a prophet, and that Yunus (AS) was his brother in prophethood. Amazed, 'Addas kissed his hands.",
+   "alt": "Vines and grapes in the evening, with a gentle glow among the leaves"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Years later, 'A'ishah (RA) asked the Prophet ﷺ whether any day had been harder for him than the day of Uhud. In her report, he said that what he suffered on this journey was harder still."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "cloud",
+      "x": 50,
+      "y": 20,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "On the way home, at Qarn al-Manazil, he looked up and saw a cloud above him. Jibril (AS) came with the angel of the mountains, who offered, if he wished, to bring the two mountains of Makkah down upon its people.",
+   "alt": "A single cloud above the mountains at dusk"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mountains",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 38,
+      "scale": 1.2
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "But the Prophet ﷺ did not wish it. Instead, he hoped that from their children would come people who worship Allah alone. He chose mercy, even for those who had hurt him.",
+   "alt": "Mountains at dusk with a warm light glowing between the peaks"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "And [mention, O Muḥammad], when We directed to you a few of the jinn, listening to the Qur’ān. And when they attended it, they said, \"Listen attentively.\" And when it was concluded, they went back to their people as warners.",
+    "arabic": "وَإِذْ صَرَفْنَآ إِلَيْكَ نَفَرًا مِّنَ ٱلْجِنِّ يَسْتَمِعُونَ ٱلْقُرْءَانَ فَلَمَّا حَضَرُوهُ قَالُوٓا۟ أَنصِتُوا۟ ۖ فَلَمَّا قُضِىَ وَلَّوْا۟ إِلَىٰ قَوْمِهِم مُّنذِرِينَ",
+    "speaker": "The Qur'an, Surah al-Ahqaf",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 46:29 (Sahih International translation)",
+     "surah": 46,
+     "ayah": "29",
+     "url": "https://quran.com/46/29",
+     "refChecked": true
+    }
+   },
+   "caption": "On the way back he stayed some days at Nakhlah. There, as the Qur'an tells us, a group of jinn listened to his recitation."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "night",
+    "props": [
+     {
+      "id": "lamp",
+      "x": 50,
+      "y": 45,
+      "scale": 0.7
+     }
+    ]
+   },
+   "caption": "He came back into Makkah under the protection of al-Mut'im ibn 'Adi, a Makkan leader who was not a Muslim. In time his hope came true: the people of Makkah and of Ta'if accepted Islam.",
+   "alt": "Makkah at night, one lamp glowing softly in the valley"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "garden",
+    "time": "day",
+    "props": [
+     {
+      "id": "grapes",
+      "x": 25,
+      "y": 66,
+      "scale": 0.9
+     },
+     {
+      "id": "palm",
+      "x": 78,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Ta'if teaches us something beautiful. When he was hurt, the Prophet ﷺ turned to Allah first and chose mercy over anger. And a stranger's small kindness, a plate of grapes, was never forgotten.",
+   "alt": "The orchards of Ta'if in bright daylight"
+  }
+ ],
+ "badge": {
+  "name": "Mercy at Ta'if",
+  "description": "You read how the Prophet ﷺ answered hurt at Ta'if with prayer and mercy."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Calling unto Islam beyond Makkah",
+   "pages": "print pp. 136–140",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 46:29 (Sahih International translation)",
+   "surah": 46,
+   "ayah": "29",
+   "url": "https://quran.com/46/29",
+   "refChecked": true
+  },
+  {
+   "kind": "hadith",
+   "label": "Sahih al-Bukhari 3231 ('A'ishah (RA): the angel of the mountains)",
+   "collection": "Sahih al-Bukhari",
+   "number": "3231",
+   "refChecked": false
+  },
+  {
+   "kind": "hadith",
+   "label": "Sahih Muslim 1795 ('A'ishah (RA): the angel of the mountains)",
+   "collection": "Sahih Muslim",
+   "number": "1795",
+   "refChecked": false
+  }
+ ],
+ "reviewStatus": "draft"
+}

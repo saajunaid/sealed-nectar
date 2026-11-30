@@ -1,0 +1,379 @@
+{
+ "id": "uhud",
+ "number": 17,
+ "eventId": "uhud",
+ "title": "The Archers' Hill",
+ "subtitle": "A hard day at Mount Uhud, and the lesson it taught",
+ "cover": {
+  "bg": "uhud",
+  "time": "dusk",
+  "props": [
+   {
+    "id": "rock",
+    "x": 70,
+    "y": 72,
+    "scale": 1
+   },
+   {
+    "id": "arrows",
+    "x": 40,
+    "y": 28,
+    "scale": 1
+   },
+   {
+    "id": "banners",
+    "x": 22,
+    "y": 70,
+    "scale": 0.8
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "makkah-valley",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 35,
+      "y": 64,
+      "scale": 1
+     },
+     {
+      "id": "camels",
+      "x": 68,
+      "y": 74,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "A year after Badr, Quraysh wanted revenge. They spent the profits of Abu Sufyan's caravan on a new army, and in Shawwal of the year 3 AH they marched towards Madinah with three thousand men.",
+   "alt": "Banners and a long line of camels leaving the valley of Makkah"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "mosque-palm",
+      "x": 45,
+      "y": 64,
+      "scale": 1.1
+     },
+     {
+      "id": "lamp",
+      "x": 78,
+      "y": 42,
+      "scale": 0.5
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ thought it best to defend Madinah from inside the town. But many companions, especially those who had missed Badr, wanted to go out and meet the army. He listened to them and agreed.",
+   "alt": "The palm-roofed mosque of Madinah at dusk with a lamp glowing nearby"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "night",
+    "props": [
+     {
+      "id": "dust",
+      "x": 60,
+      "y": 80,
+      "scale": 1
+     },
+     {
+      "id": "camel",
+      "x": 30,
+      "y": 72,
+      "scale": 0.8,
+      "flip": true
+     }
+    ]
+   },
+   "caption": "He set out with a thousand men. But before dawn, 'Abdullah ibn Ubayy turned back with about three hundred of his followers. That left the Prophet ﷺ with only about seven hundred.",
+   "alt": "A dark road before dawn with a single camel heading back the other way"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 20,
+      "y": 66,
+      "scale": 0.9
+     },
+     {
+      "id": "tents",
+      "x": 62,
+      "y": 72,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "A guide led them along a short track past the farms of Banu Harithah. They camped on the lower slopes of Uhud, the long mountain north of Madinah, with the mountain at their backs.",
+   "alt": "A few tents on the lower slopes of Mount Uhud, with palm trees at the edge of the farms"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 70,
+      "y": 72,
+      "scale": 1.3
+     },
+     {
+      "id": "arrows",
+      "x": 70,
+      "y": 40,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Nearby stood a small hill. The Prophet ﷺ placed fifty archers on it under 'Abdullah ibn Jubair (RA). He told them to keep the horsemen away and never to leave, whether the Muslims were winning or losing.",
+   "alt": "A small rocky hill in front of Mount Uhud with arrows resting on its top"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "The archers' little hill can still be seen today, about a hundred and fifty metres from where the Muslims camped. It is called Jabal ar-Rumat, which means the Mount of the Archers."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 35,
+      "y": 64,
+      "scale": 1.1
+     },
+     {
+      "id": "dust",
+      "x": 70,
+      "y": 78,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "The battle began. At first the Muslims pressed forward bravely, and the Makkan army broke and began to run. It looked as if the day was already won.",
+   "alt": "Banners moving forward below Mount Uhud while dust drifts away to the side"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "day",
+    "props": [
+     {
+      "id": "rock",
+      "x": 60,
+      "y": 74,
+      "scale": 1.2
+     },
+     {
+      "id": "dust",
+      "x": 45,
+      "y": 84,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Then most of the archers made a mistake. Forty of them thought the battle was over and came down to collect what the enemy had left behind, even though their commander reminded them of the order. Only about ten stayed.",
+   "alt": "The small rocky hill, almost empty now, with dust stirring at its foot"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "dust",
+      "x": 40,
+      "y": 76,
+      "scale": 1.6
+     },
+     {
+      "id": "wind",
+      "x": 70,
+      "y": 40,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "The Makkan horsemen saw the empty hill. They rode round it, overcame the few archers who remained and came at the Muslims from behind. Suddenly everything was confusion.",
+   "alt": "Great clouds of dust and a gusting wind sweeping round the foot of the mountain at dusk"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 40,
+      "scale": 0.9
+     },
+     {
+      "id": "rock",
+      "x": 25,
+      "y": 74,
+      "scale": 0.9
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "It became a very hard day. The Prophet ﷺ was wounded, and a false rumour spread that he had been killed. A small group of companions, among them Talhah (RA) and Sa'd ibn Abi Waqqas (RA), stayed close and shielded him.",
+   "alt": "A soft light glowing on the dark slope of the mountain at dusk, with his name in calligraphy"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "rock",
+      "x": 60,
+      "y": 60,
+      "scale": 1
+     },
+     {
+      "id": "light",
+      "x": 62,
+      "y": 40,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ called his companions to him and led them steadily up the slopes of Uhud, where the Makkans could not reach them. Soon afterwards, Quraysh left for Makkah without attacking the town.",
+   "alt": "The rocky upper slopes of Uhud at dusk with a small glow high on the mountain"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "night",
+    "props": [
+     {
+      "id": "grave",
+      "x": 45,
+      "y": 76,
+      "scale": 1
+     },
+     {
+      "id": "palm",
+      "x": 80,
+      "y": 66,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "About seventy Muslims were martyred that day. Among them were the Prophet's ﷺ uncle Hamzah (RA) and Mus'ab ibn 'Umair (RA), who had carried the banner. The Prophet ﷺ grieved deeply. The martyrs were buried close to where they fell.",
+   "alt": "Simple graves at the foot of Mount Uhud under a night sky"
+  },
+  {
+   "type": "quote",
+   "quote": {
+    "text": "So do not weaken and do not grieve, and you will be superior if you are [true] believers.",
+    "arabic": "وَلَا تَهِنُوا۟ وَلَا تَحْزَنُوا۟ وَأَنتُمُ ٱلْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ",
+    "speaker": "The Qur'an, Surah Al 'Imran",
+    "source": {
+     "kind": "quran",
+     "label": "Qur'an 3:139 (Sahih International translation)",
+     "surah": 3,
+     "ayah": "139",
+     "url": "https://quran.com/3/139",
+     "refChecked": true
+    }
+   },
+   "caption": "After Uhud, Allah comforted the believers in Surah Al 'Imran."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "road",
+    "time": "day",
+    "props": [
+     {
+      "id": "banners",
+      "x": 45,
+      "y": 66,
+      "scale": 1
+     },
+     {
+      "id": "camels",
+      "x": 72,
+      "y": 74,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "The very next day, the Prophet ﷺ led the wounded Muslims out again, as far as Hamra' al-Asad. It showed everyone that the believers were not broken.",
+   "alt": "A banner raised on the desert road in bright morning light, camels following"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "uhud",
+    "time": "day",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 36,
+      "scale": 1
+     },
+     {
+      "id": "rock",
+      "x": 70,
+      "y": 74,
+      "scale": 0.9
+     }
+    ],
+    "label": "اللّٰه"
+   },
+   "caption": "Uhud taught a lesson the Muslims never forgot: keep to your duty, even when the danger seems to have passed. And after a setback, do not give up. Trust Allah, stand up again and carry on.",
+   "alt": "Mount Uhud in calm daylight with a soft light above it and calligraphy in the sky"
+  }
+ ],
+ "badge": {
+  "name": "Hold Your Post",
+  "description": "You read how the Muslims learned at Uhud to keep to their duty and never give up."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Battle of Uhud",
+   "pages": "print pp. 245–295",
+   "refChecked": false
+  },
+  {
+   "kind": "quran",
+   "label": "Qur'an 3:139 (Sahih International translation)",
+   "surah": 3,
+   "ayah": "139",
+   "url": "https://quran.com/3/139",
+   "refChecked": true
+  }
+ ],
+ "reviewStatus": "draft"
+}

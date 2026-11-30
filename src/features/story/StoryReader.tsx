@@ -9,6 +9,8 @@ import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from 
 import type { z } from 'zod'
 import { ArtPanel } from '../../art/kit'
 import { episodeById, episodes } from '../../content/episodes'
+import { eventRef } from '../../content/lookup'
+import { ERAS } from '../../content/meta'
 import type { Episode, Panel as PanelT } from '../../schemas'
 import { useStore } from '../../lib/storage'
 import { Arabic, SectionHeader, SourceList, DraftBadge } from '../../components/ui'
@@ -20,25 +22,31 @@ type P = z.infer<typeof PanelT>
 
 export function StoryList() {
   const [badges] = useStore<string[]>('badges', [])
+  const groups = ERAS.map((era) => ({ era, eps: episodes.filter((e) => eventRef[e.eventId]?.era === era.id) })).filter((g) => g.eps.length)
   return (
     <div>
-      <SectionHeader kicker="Story Mode" title="The Seerah as a comic" lede="Illustrated episodes told by a narrator, with places, animals and objects — never drawings of people. Read on screen or print them as a comic book." />
-      <ol className="grid gap-5 list-none p-0" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))' }}>
-        {episodes.map((e) => (
-          <li key={e.id} className="card overflow-hidden">
-            <Link to="/story/$id" params={{ id: e.id }} className="block no-underline text-ink">
-              <ArtPanel art={e.cover} id={`cover-${e.id}`} title={`Cover: ${e.title}`} />
-              <div className="p-4">
-                <span className="label">Episode {e.number}</span>
-                <h2 className="h-card mt-1">{e.title}</h2>
-                <p className="text-sm text-ink-soft m-0 mt-1">{e.subtitle}</p>
-                {badges.includes(e.id) && <span className="tag mt-2"><Award size={12} aria-hidden /> Badge earned</span>}
-              </div>
-            </Link>
-          </li>
-        ))}
-        <li className="card p-5 text-ink-soft flex items-center">More episodes are coming after this one is reviewed.</li>
-      </ol>
+      <SectionHeader kicker="Story Mode" title="The Seerah as a comic" lede="The whole story, episode by episode, told by the author in captions — with places, animals, objects and light, never drawings of people. Read on screen or print each one as a comic book." />
+      <p className="label mb-4">{badges.filter((b) => episodeById.has(b)).length} of {episodes.length} episodes read</p>
+      {groups.map(({ era, eps }) => (
+        <section key={era.id} aria-labelledby={`era-${era.id}`} className="mb-8">
+          <h2 id={`era-${era.id}`} className="h-card mb-3">{era.label}</h2>
+          <ol className="grid gap-5 list-none p-0 m-0" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))' }}>
+            {eps.map((e) => (
+              <li key={e.id} className="card overflow-hidden">
+                <Link to="/story/$id" params={{ id: e.id }} className="block no-underline text-ink">
+                  <ArtPanel art={e.cover} id={`cover-${e.id}`} title={`Cover: ${e.title}`} />
+                  <div className="p-4">
+                    <span className="label">Episode {e.number}</span>
+                    <h3 className="h-card mt-1">{e.title}</h3>
+                    <p className="text-sm text-ink-soft m-0 mt-1">{e.subtitle}</p>
+                    {badges.includes(e.id) && <span className="tag mt-2"><Award size={12} aria-hidden /> Badge earned</span>}
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))}
     </div>
   )
 }
@@ -109,7 +117,7 @@ export function StoryReader() {
   const { id } = useParams({ from: '/story/$id' })
   const ep = episodeById.get(id)
   if (!ep) return <NotFound what="episode" />
-  return <Reader ep={ep} />
+  return <Reader key={ep.id} ep={ep} />
 }
 
 function Reader({ ep }: { ep: Ep }) {
@@ -125,6 +133,8 @@ function Reader({ ep }: { ep: Ep }) {
   })
   const finished = i === n - 1
   useEffect(() => { if (finished && !badges.includes(ep.id)) setBadges([...badges, ep.id]) }, [finished, badges, ep.id, setBadges])
+  const at = episodes.findIndex((e) => e.id === ep.id)
+  const prev = episodes[at - 1], next = episodes[at + 1]
   const pages: P[][] = []
   for (let k = 0; k < n; k += 4) pages.push(ep.panels.slice(k, k + 4))
 
@@ -183,6 +193,12 @@ function Reader({ ep }: { ep: Ep }) {
           <Link to="/timeline/$id" params={{ id: ep.eventId }} className="btn">Read the full story</Link>
         </div>
       )}
+
+      <nav className="no-print flex flex-wrap gap-3 mt-4" aria-label="Episodes">
+        {prev && <Link to="/story/$id" params={{ id: prev.id }} className="btn"><ChevronLeft size={18} aria-hidden /> Episode {prev.number}: {prev.title}</Link>}
+        <span className="flex-1" />
+        {next && <Link to="/story/$id" params={{ id: next.id }} className="btn btn-primary">Episode {next.number}: {next.title} <ChevronRight size={18} aria-hidden /></Link>}
+      </nav>
 
       <section className="comic-page comic-sources">
         <h2 className="h-card">About this comic</h2>

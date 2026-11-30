@@ -1,0 +1,373 @@
+{
+ "id": "aqabah-pledges",
+ "number": 13,
+ "eventId": "aqabah-pledges",
+ "title": "Promises in the Night",
+ "subtitle": "How believers from Yathrib opened a new home for Islam",
+ "cover": {
+  "bg": "mina",
+  "time": "night",
+  "props": [
+   {
+    "id": "tents",
+    "x": 30,
+    "y": 70,
+    "scale": 1
+   },
+   {
+    "id": "campfires",
+    "x": 60,
+    "y": 80,
+    "scale": 1
+   },
+   {
+    "id": "light",
+    "x": 78,
+    "y": 28,
+    "scale": 0.8
+   }
+  ]
+ },
+ "panels": [
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mina",
+    "time": "night",
+    "props": [
+     {
+      "id": "tents",
+      "x": 30,
+      "y": 70,
+      "scale": 1
+     },
+     {
+      "id": "campfires",
+      "x": 65,
+      "y": 80,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Every year at pilgrimage time, Arab tribes camped at Mina, near Makkah. The Prophet ﷺ often visited them at night to invite them to Allah, so that Quraysh could not get in the way.",
+   "alt": "Tents and small campfires spread across the valley of Mina at night"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mina",
+    "time": "night",
+    "props": [
+     {
+      "id": "rock",
+      "x": 50,
+      "y": 72,
+      "scale": 1.3
+     }
+    ]
+   },
+   "caption": "In the eleventh year of Prophethood, at a mountain pass called 'Aqabah, he came upon six men from the city of Yathrib. He sat with them and explained Islam to them.",
+   "alt": "A rocky mountain pass at the edge of Mina under the stars"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 25,
+      "y": 66,
+      "scale": 1
+     },
+     {
+      "id": "palm",
+      "x": 75,
+      "y": 64,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "These men had often heard their Jewish neighbours say that a prophet would soon come. Now they felt sure they had found him, and they became Muslim. They hoped Allah would unite their divided people through him.",
+   "alt": "The palm groves of Yathrib in the afternoon sun"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "house",
+      "x": 35,
+      "y": 70,
+      "scale": 0.9
+     },
+     {
+      "id": "house",
+      "x": 65,
+      "y": 72,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "Back home they talked about him so much that his name was soon heard in homes all over Yathrib.",
+   "alt": "Houses of Yathrib at dusk among palm trees"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mina",
+    "time": "night",
+    "props": [
+     {
+      "id": "rock",
+      "x": 40,
+      "y": 72,
+      "scale": 1.1
+     },
+     {
+      "id": "light",
+      "x": 70,
+      "y": 35,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "The next pilgrimage season, twelve men came from Yathrib, from the tribes of Khazraj and Aws. At 'Aqabah they made a solemn promise to the Prophet ﷺ. This was the first pledge.",
+   "alt": "The pass of 'Aqabah at night with a soft light glowing above the rocks"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mina",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 45,
+      "scale": 1.1
+     }
+    ],
+    "label": "لَا إِلٰهَ إِلَّا اللّٰه"
+   },
+   "caption": "They promised to worship Allah alone, not to steal or spread lies about anyone, to live clean and honest lives, and to obey him in everything good.",
+   "alt": "The night sky over Mina with calligraphy glowing above it"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "well",
+      "x": 40,
+      "y": 74,
+      "scale": 1
+     },
+     {
+      "id": "palm",
+      "x": 72,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "The Prophet ﷺ sent Mus'ab ibn 'Umair (RA) home with them as their teacher. He stayed with As'ad ibn Zurarah (RA) and taught the Qur'an, and Islam spread from house to house.",
+   "alt": "A well among palm trees in Yathrib"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "well",
+      "x": 55,
+      "y": 74,
+      "scale": 1.1
+     },
+     {
+      "id": "tree",
+      "x": 20,
+      "y": 70,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "One day a chief, Usayd ibn Hudayr (RA), came angrily with his spear. Mus'ab (RA) calmly asked him to sit and listen first; if he disliked it, he could leave. Usayd planted his spear in the sand and listened.",
+   "alt": "A well in the shade of trees in the afternoon"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "dusk",
+    "props": [
+     {
+      "id": "house",
+      "x": 30,
+      "y": 70,
+      "scale": 0.9
+     },
+     {
+      "id": "palm",
+      "x": 70,
+      "y": 66,
+      "scale": 0.9
+     }
+    ]
+   },
+   "caption": "Usayd (RA) became Muslim. Then Sa'd ibn Mu'adh (RA) listened and believed too. By that evening, nearly all of Sa'd's clan, Banu 'Abd al-Ashhal, had accepted Islam.",
+   "alt": "Palm trees and houses of Yathrib glowing in the evening light"
+  },
+  {
+   "type": "fact",
+   "title": "Did you know?",
+   "text": "Mus'ab ibn 'Umair (RA) was the first envoy of Islam: the first teacher the Prophet ﷺ sent to another city. Within about a year, there were Muslims in almost every family of the Ansar, the Helpers of Madinah."
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mina",
+    "time": "night",
+    "props": [
+     {
+      "id": "tents",
+      "x": 40,
+      "y": 70,
+      "scale": 1.1
+     },
+     {
+      "id": "campfires",
+      "x": 70,
+      "y": 80,
+      "scale": 0.8
+     }
+    ]
+   },
+   "caption": "The year after, more than seventy believers came with the pilgrims from Yathrib. During the days of Tashriq, after a third of the night had passed, they slipped quietly out of their tents.",
+   "alt": "Rows of tents at Mina, their campfires burning low late at night"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mina",
+    "time": "night",
+    "props": [
+     {
+      "id": "rock",
+      "x": 50,
+      "y": 72,
+      "scale": 1.2
+     },
+     {
+      "id": "lamp",
+      "x": 25,
+      "y": 45,
+      "scale": 0.6
+     }
+    ]
+   },
+   "caption": "Seventy-three men and two women gathered at 'Aqabah. The Prophet ﷺ came with his uncle al-'Abbas (RA), who was not yet a Muslim. He warned them to take his nephew only if they would truly defend him.",
+   "alt": "The dark mountain pass of 'Aqabah lit by a single lamp"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mina",
+    "time": "night",
+    "props": [
+     {
+      "id": "light",
+      "x": 50,
+      "y": 45,
+      "scale": 1.2
+     }
+    ],
+    "label": "مُحَمَّد ﷺ"
+   },
+   "caption": "They pledged to obey in easy times and hard ones, to spend in plenty and in need, to stand up for what is right, and to protect him as they protected their own families. Paradise was promised in return.",
+   "alt": "A soft radiant light over the pass at night, with his name in calligraphy"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "mina",
+    "time": "night",
+    "props": [
+     {
+      "id": "tents",
+      "x": 60,
+      "y": 70,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "Twelve leaders were chosen, nine from the Khazraj and three from the Aws. Then everyone crept back to the camp. By the time Quraysh were sure of what had happened, the pilgrims had left for home.",
+   "alt": "Quiet tents at Mina under the stars, the campfires out"
+  },
+  {
+   "type": "scene",
+   "art": {
+    "bg": "madinah",
+    "time": "day",
+    "props": [
+     {
+      "id": "palm",
+      "x": 25,
+      "y": 66,
+      "scale": 1
+     },
+     {
+      "id": "light",
+      "x": 70,
+      "y": 32,
+      "scale": 1
+     }
+    ]
+   },
+   "caption": "This second pledge changed everything. The believers of Yathrib, soon called the Ansar, had opened their city to Islam. Soon the Prophet ﷺ allowed the Muslims to move there. A promise kept for Allah changed history.",
+   "alt": "The palm groves of Yathrib in bright sunshine with a soft glow above them"
+  }
+ ],
+ "badge": {
+  "name": "Promise at 'Aqabah",
+  "description": "You read how the believers of Yathrib pledged to protect the Prophet ﷺ at 'Aqabah."
+ },
+ "sourceRefs": [
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "Hope inspiring Breezes from the Madinese",
+   "pages": "print pp. 145–146",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The First 'Aqabah Pledge",
+   "pages": "print p. 154",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Muslim Envoy in Madinah",
+   "pages": "print pp. 154–156",
+   "refChecked": false
+  },
+  {
+   "kind": "book",
+   "label": "The Sealed Nectar",
+   "chapter": "The Second 'Aqabah Pledge",
+   "pages": "print pp. 157–162",
+   "refChecked": false
+  }
+ ],
+ "reviewStatus": "draft"
+}
